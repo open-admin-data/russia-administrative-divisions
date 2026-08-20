@@ -1,0 +1,45 @@
+{
+  "id": "RU74D038",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'-Kutskiy",
+    "en": "Ust'-Kutskiy",
+    "slug": "ust-kutskiy-ru74d038"
+  },
+  "code": {
+    "id": "RU74D038",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.817",
+    "lon": "105.877"
+  },
+  "metadata": {},
+  "source": {}
+}

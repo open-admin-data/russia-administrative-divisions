@@ -1,0 +1,45 @@
+{
+  "id": "RU57D037",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tashlinskiy",
+    "en": "Tashlinskiy",
+    "slug": "tashlinskiy-ru57d037"
+  },
+  "code": {
+    "id": "RU57D037",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU57",
+    "level": 1,
+    "name": {
+      "local": "Orenburg",
+      "en": "Orenburg",
+      "slug": "orenburg-ru57"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.761",
+    "lon": "52.813"
+  },
+  "metadata": {},
+  "source": {}
+}

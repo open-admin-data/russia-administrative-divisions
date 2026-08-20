@@ -1,0 +1,45 @@
+{
+  "id": "RU79D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Aleksinskiy",
+    "en": "Aleksinskiy",
+    "slug": "aleksinskiy-ru79d003"
+  },
+  "code": {
+    "id": "RU79D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU79",
+    "level": 1,
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.418",
+    "lon": "37.153"
+  },
+  "metadata": {},
+  "source": {}
+}

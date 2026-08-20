@@ -1,0 +1,94 @@
+# Leningrad — Russia Administrative Divisions
+
+> 17 districts
+> Code: RU16
+> Coordinates: 60.129, 31.661
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Boksitogorskiy
+
+Code: RU16D012, Coordinates: 59.532, 34.801
+
+
+### Gatchinskiy
+
+Code: RU16D008, Coordinates: 59.408, 30.191
+
+
+### Kingiseppskiy
+
+Code: RU16D005, Coordinates: 59.509, 28.647
+
+
+### Kirishskiy
+
+Code: RU16D013, Coordinates: 59.363, 32.505
+
+
+### Kirovskiy
+
+Code: RU16D009, Coordinates: 59.73, 31.484
+
+
+### Lomonosovskiy
+
+Code: RU16D004, Coordinates: 59.813, 29.369
+
+
+### Luzhskiy
+
+Code: RU16D014, Coordinates: 58.748, 29.792
+
+
+### Podporozhskiy
+
+Code: RU16D007, Coordinates: 60.821, 34.713
+
+
+### Priozerskiy
+
+Code: RU16D011, Coordinates: 60.789, 30.03
+
+
+### Slancevskiy
+
+Code: RU16D016, Coordinates: 59.081, 28.359
+
+
+### Slantsevskiy
+
+Code: RU16D015, Coordinates: 60.278, 32.4
+
+
+### Sosnovoborskiy
+
+Code: RU16D017, Coordinates: 59.885, 29.109
+
+
+### Tikhvinskiy
+
+Code: RU16D006, Coordinates: 59.816, 33.419
+
+
+### Tosnenskiy
+
+Code: RU16D002, Coordinates: 59.352, 31.031
+
+
+### Volosovskiy
+
+Code: RU16D001, Coordinates: 59.38, 29.347
+
+
+### Vsevolozhskiy
+
+Code: RU16D003, Coordinates: 60.194, 30.668
+
+
+### Vyborgskiy
+
+Code: RU16D010, Coordinates: 60.596, 29.164
+
+

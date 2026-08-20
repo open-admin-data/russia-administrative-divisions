@@ -1,0 +1,45 @@
+{
+  "id": "RU11D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jalutorovskiy",
+    "en": "Jalutorovskiy",
+    "slug": "jalutorovskiy-ru11d011"
+  },
+  "code": {
+    "id": "RU11D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.879",
+    "lon": "66.48"
+  },
+  "metadata": {},
+  "source": {}
+}

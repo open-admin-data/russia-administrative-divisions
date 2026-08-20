@@ -1,0 +1,45 @@
+{
+  "id": "RU61D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dubovskiy",
+    "en": "Dubovskiy",
+    "slug": "dubovskiy-ru61d001"
+  },
+  "code": {
+    "id": "RU61D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.3",
+    "lon": "44.729"
+  },
+  "metadata": {},
+  "source": {}
+}

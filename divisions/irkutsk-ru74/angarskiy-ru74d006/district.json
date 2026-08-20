@@ -1,0 +1,45 @@
+{
+  "id": "RU74D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Angarskiy",
+    "en": "Angarskiy",
+    "slug": "angarskiy-ru74d006"
+  },
+  "code": {
+    "id": "RU74D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.361",
+    "lon": "103.748"
+  },
+  "metadata": {},
+  "source": {}
+}

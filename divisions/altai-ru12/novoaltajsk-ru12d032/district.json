@@ -1,0 +1,45 @@
+{
+  "id": "RU12D032",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novoaltajsk",
+    "en": "Novoaltajsk",
+    "slug": "novoaltajsk-ru12d032"
+  },
+  "code": {
+    "id": "RU12D032",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.404",
+    "lon": "83.932"
+  },
+  "metadata": {},
+  "source": {}
+}

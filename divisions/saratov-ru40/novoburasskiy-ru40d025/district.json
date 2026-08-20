@@ -1,0 +1,45 @@
+{
+  "id": "RU40D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novoburasskiy",
+    "en": "Novoburasskiy",
+    "slug": "novoburasskiy-ru40d025"
+  },
+  "code": {
+    "id": "RU40D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.1",
+    "lon": "46.026"
+  },
+  "metadata": {},
+  "source": {}
+}

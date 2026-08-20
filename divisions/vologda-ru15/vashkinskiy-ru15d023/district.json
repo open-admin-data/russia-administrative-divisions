@@ -1,0 +1,45 @@
+{
+  "id": "RU15D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vashkinskiy",
+    "en": "Vashkinskiy",
+    "slug": "vashkinskiy-ru15d023"
+  },
+  "code": {
+    "id": "RU15D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU15",
+    "level": 1,
+    "name": {
+      "local": "Vologda",
+      "en": "Vologda",
+      "slug": "vologda-ru15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.42",
+    "lon": "38.046"
+  },
+  "metadata": {},
+  "source": {}
+}

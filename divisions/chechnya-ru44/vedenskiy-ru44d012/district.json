@@ -1,0 +1,45 @@
+{
+  "id": "RU44D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vedenskiy",
+    "en": "Vedenskiy",
+    "slug": "vedenskiy-ru44d012"
+  },
+  "code": {
+    "id": "RU44D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU44",
+    "level": 1,
+    "name": {
+      "local": "Chechnya",
+      "en": "Chechnya",
+      "slug": "chechnya-ru44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.942",
+    "lon": "46.084"
+  },
+  "metadata": {},
+  "source": {}
+}

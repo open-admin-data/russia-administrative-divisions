@@ -1,0 +1,45 @@
+{
+  "id": "RU43D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Solncevskiy",
+    "en": "Solncevskiy",
+    "slug": "solncevskiy-ru43d024"
+  },
+  "code": {
+    "id": "RU43D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU43",
+    "level": 1,
+    "name": {
+      "local": "Kursk",
+      "en": "Kursk",
+      "slug": "kursk-ru43"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.467",
+    "lon": "36.732"
+  },
+  "metadata": {},
+  "source": {}
+}

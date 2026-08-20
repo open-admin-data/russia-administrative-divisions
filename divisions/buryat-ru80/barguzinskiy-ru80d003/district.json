@@ -1,0 +1,45 @@
+{
+  "id": "RU80D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Barguzinskiy",
+    "en": "Barguzinskiy",
+    "slug": "barguzinskiy-ru80d003"
+  },
+  "code": {
+    "id": "RU80D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU80",
+    "level": 1,
+    "name": {
+      "local": "Buryat",
+      "en": "Buryat",
+      "slug": "buryat-ru80"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.77",
+    "lon": "109.13"
+  },
+  "metadata": {},
+  "source": {}
+}

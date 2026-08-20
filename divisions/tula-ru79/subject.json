@@ -1,0 +1,33 @@
+{
+  "id": "RU79",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Tula",
+    "en": "Tula",
+    "slug": "tula-ru79"
+  },
+  "code": {
+    "id": "RU79",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.963",
+    "lon": "37.808"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/tula-ru79/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

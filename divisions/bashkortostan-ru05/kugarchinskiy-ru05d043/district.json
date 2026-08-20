@@ -1,0 +1,45 @@
+{
+  "id": "RU05D043",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kugarchinskiy",
+    "en": "Kugarchinskiy",
+    "slug": "kugarchinskiy-ru05d043"
+  },
+  "code": {
+    "id": "RU05D043",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.697",
+    "lon": "56.666"
+  },
+  "metadata": {},
+  "source": {}
+}

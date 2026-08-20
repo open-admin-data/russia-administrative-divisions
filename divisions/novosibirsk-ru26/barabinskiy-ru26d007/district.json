@@ -1,0 +1,45 @@
+{
+  "id": "RU26D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Barabinskiy",
+    "en": "Barabinskiy",
+    "slug": "barabinskiy-ru26d007"
+  },
+  "code": {
+    "id": "RU26D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU26",
+    "level": 1,
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.066",
+    "lon": "78.087"
+  },
+  "metadata": {},
+  "source": {}
+}

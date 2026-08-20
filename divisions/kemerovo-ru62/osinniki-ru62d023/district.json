@@ -1,0 +1,45 @@
+{
+  "id": "RU62D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Osinniki",
+    "en": "Osinniki",
+    "slug": "osinniki-ru62d023"
+  },
+  "code": {
+    "id": "RU62D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU62",
+    "level": 1,
+    "name": {
+      "local": "Kemerovo",
+      "en": "Kemerovo",
+      "slug": "kemerovo-ru62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.629",
+    "lon": "87.376"
+  },
+  "metadata": {},
+  "source": {}
+}

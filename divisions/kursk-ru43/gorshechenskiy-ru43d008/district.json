@@ -1,0 +1,45 @@
+{
+  "id": "RU43D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gorshechenskiy",
+    "en": "Gorshechenskiy",
+    "slug": "gorshechenskiy-ru43d008"
+  },
+  "code": {
+    "id": "RU43D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU43",
+    "level": 1,
+    "name": {
+      "local": "Kursk",
+      "en": "Kursk",
+      "slug": "kursk-ru43"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.496",
+    "lon": "38.107"
+  },
+  "metadata": {},
+  "source": {}
+}

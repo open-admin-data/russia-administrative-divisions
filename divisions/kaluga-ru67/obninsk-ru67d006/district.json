@@ -1,0 +1,45 @@
+{
+  "id": "RU67D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Obninsk",
+    "en": "Obninsk",
+    "slug": "obninsk-ru67d006"
+  },
+  "code": {
+    "id": "RU67D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU67",
+    "level": 1,
+    "name": {
+      "local": "Kaluga",
+      "en": "Kaluga",
+      "slug": "kaluga-ru67"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.106",
+    "lon": "36.6"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU74D041",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zima",
+    "en": "Zima",
+    "slug": "zima-ru74d041"
+  },
+  "code": {
+    "id": "RU74D041",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.913",
+    "lon": "102.044"
+  },
+  "metadata": {},
+  "source": {}
+}

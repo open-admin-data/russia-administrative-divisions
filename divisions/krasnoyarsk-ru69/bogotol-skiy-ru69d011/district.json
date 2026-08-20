@@ -1,0 +1,45 @@
+{
+  "id": "RU69D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bogotol'skiy",
+    "en": "Bogotol'skiy",
+    "slug": "bogotol-skiy-ru69d011"
+  },
+  "code": {
+    "id": "RU69D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.28",
+    "lon": "89.81"
+  },
+  "metadata": {},
+  "source": {}
+}

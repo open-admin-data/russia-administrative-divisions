@@ -1,0 +1,33 @@
+{
+  "id": "RU73",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Pskov",
+    "en": "Pskov",
+    "slug": "pskov-ru73"
+  },
+  "code": {
+    "id": "RU73",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.197",
+    "lon": "29.059"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/pskov-ru73/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

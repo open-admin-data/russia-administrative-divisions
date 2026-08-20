@@ -1,0 +1,45 @@
+{
+  "id": "RU58D030",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chertanovo JUzhnoe",
+    "en": "Chertanovo JUzhnoe",
+    "slug": "chertanovo-juzhnoe-ru58d030"
+  },
+  "code": {
+    "id": "RU58D030",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.59",
+    "lon": "37.597"
+  },
+  "metadata": {},
+  "source": {}
+}

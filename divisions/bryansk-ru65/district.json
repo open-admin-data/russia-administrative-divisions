@@ -1,0 +1,1487 @@
+[
+  {
+    "id": "RU65D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Brasovskiy",
+      "en": "Brasovskiy",
+      "slug": "brasovskiy-ru65d002"
+    },
+    "code": {
+      "id": "RU65D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.636",
+      "lon": "34.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Brjansk",
+      "en": "Brjansk",
+      "slug": "brjansk-ru65d003"
+    },
+    "code": {
+      "id": "RU65D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.265",
+      "lon": "34.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Brjanskiy",
+      "en": "Brjanskiy",
+      "slug": "brjanskiy-ru65d004"
+    },
+    "code": {
+      "id": "RU65D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.416",
+      "lon": "34.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Djat'kovskiy",
+      "en": "Djat'kovskiy",
+      "slug": "djat-kovskiy-ru65d005"
+    },
+    "code": {
+      "id": "RU65D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.685",
+      "lon": "34.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dubrovskiy",
+      "en": "Dubrovskiy",
+      "slug": "dubrovskiy-ru65d006"
+    },
+    "code": {
+      "id": "RU65D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.651",
+      "lon": "33.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Fokino",
+      "en": "Fokino",
+      "slug": "fokino-ru65d007"
+    },
+    "code": {
+      "id": "RU65D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.455",
+      "lon": "34.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gordeevskiy",
+      "en": "Gordeevskiy",
+      "slug": "gordeevskiy-ru65d008"
+    },
+    "code": {
+      "id": "RU65D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.961",
+      "lon": "31.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karachevskiy",
+      "en": "Karachevskiy",
+      "slug": "karachevskiy-ru65d010"
+    },
+    "code": {
+      "id": "RU65D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.105",
+      "lon": "34.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kletnjanskiy",
+      "en": "Kletnjanskiy",
+      "slug": "kletnjanskiy-ru65d011"
+    },
+    "code": {
+      "id": "RU65D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.372",
+      "lon": "33.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Klimovo",
+      "en": "Klimovo",
+      "slug": "klimovo-ru65d012"
+    },
+    "code": {
+      "id": "RU65D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.38",
+      "lon": "32.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Klimovskiy",
+      "en": "Klimovskiy",
+      "slug": "klimovskiy-ru65d013"
+    },
+    "code": {
+      "id": "RU65D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.22",
+      "lon": "32.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Klincovskiy",
+      "en": "Klincovskiy",
+      "slug": "klincovskiy-ru65d014"
+    },
+    "code": {
+      "id": "RU65D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.775",
+      "lon": "32.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Klincy",
+      "en": "Klincy",
+      "slug": "klincy-ru65d015"
+    },
+    "code": {
+      "id": "RU65D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.738",
+      "lon": "32.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Komarichskiy",
+      "en": "Komarichskiy",
+      "slug": "komarichskiy-ru65d016"
+    },
+    "code": {
+      "id": "RU65D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.384",
+      "lon": "34.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnogorskiy",
+      "en": "Krasnogorskiy",
+      "slug": "krasnogorskiy-ru65d001"
+    },
+    "code": {
+      "id": "RU65D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.027",
+      "lon": "31.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mglinskiy",
+      "en": "Mglinskiy",
+      "slug": "mglinskiy-ru65d017"
+    },
+    "code": {
+      "id": "RU65D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.099",
+      "lon": "32.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Navlinskiy",
+      "en": "Navlinskiy",
+      "slug": "navlinskiy-ru65d018"
+    },
+    "code": {
+      "id": "RU65D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.879",
+      "lon": "34.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novozybkov",
+      "en": "Novozybkov",
+      "slug": "novozybkov-ru65d019"
+    },
+    "code": {
+      "id": "RU65D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.54",
+      "lon": "31.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novozybkovskiy",
+      "en": "Novozybkovskiy",
+      "slug": "novozybkovskiy-ru65d020"
+    },
+    "code": {
+      "id": "RU65D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.585",
+      "lon": "31.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pochepskiy",
+      "en": "Pochepskiy",
+      "slug": "pochepskiy-ru65d021"
+    },
+    "code": {
+      "id": "RU65D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.897",
+      "lon": "33.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pogarskiy",
+      "en": "Pogarskiy",
+      "slug": "pogarskiy-ru65d022"
+    },
+    "code": {
+      "id": "RU65D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.539",
+      "lon": "33.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rognedinskiy",
+      "en": "Rognedinskiy",
+      "slug": "rognedinskiy-ru65d023"
+    },
+    "code": {
+      "id": "RU65D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.873",
+      "lon": "33.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sel'co",
+      "en": "Sel'co",
+      "slug": "sel-co-ru65d024"
+    },
+    "code": {
+      "id": "RU65D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.368",
+      "lon": "34.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sevskiy",
+      "en": "Sevskiy",
+      "slug": "sevskiy-ru65d025"
+    },
+    "code": {
+      "id": "RU65D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.137",
+      "lon": "34.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Starodub",
+      "en": "Starodub",
+      "slug": "starodub-ru65d009"
+    },
+    "code": {
+      "id": "RU65D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.581",
+      "lon": "32.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Starodubskiy",
+      "en": "Starodubskiy",
+      "slug": "starodubskiy-ru65d026"
+    },
+    "code": {
+      "id": "RU65D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.411",
+      "lon": "32.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Surazhskiy",
+      "en": "Surazhskiy",
+      "slug": "surazhskiy-ru65d027"
+    },
+    "code": {
+      "id": "RU65D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.066",
+      "lon": "32.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Suzemskiy",
+      "en": "Suzemskiy",
+      "slug": "suzemskiy-ru65d028"
+    },
+    "code": {
+      "id": "RU65D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.34",
+      "lon": "34.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Trubchevskiy",
+      "en": "Trubchevskiy",
+      "slug": "trubchevskiy-ru65d029"
+    },
+    "code": {
+      "id": "RU65D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.623",
+      "lon": "33.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Unechskiy",
+      "en": "Unechskiy",
+      "slug": "unechskiy-ru65d030"
+    },
+    "code": {
+      "id": "RU65D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.842",
+      "lon": "32.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vygonichskiy",
+      "en": "Vygonichskiy",
+      "slug": "vygonichskiy-ru65d031"
+    },
+    "code": {
+      "id": "RU65D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.061",
+      "lon": "33.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zhirjatinskiy",
+      "en": "Zhirjatinskiy",
+      "slug": "zhirjatinskiy-ru65d032"
+    },
+    "code": {
+      "id": "RU65D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.222",
+      "lon": "33.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU65D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zlynkovskiy",
+      "en": "Zlynkovskiy",
+      "slug": "zlynkovskiy-ru65d033"
+    },
+    "code": {
+      "id": "RU65D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU65",
+        "level": 1,
+        "name": {
+          "local": "Bryansk",
+          "en": "Bryansk",
+          "slug": "bryansk-ru65"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.338",
+      "lon": "31.808"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

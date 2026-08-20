@@ -1,0 +1,45 @@
+{
+  "id": "RU34D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Skopin",
+    "en": "Skopin",
+    "slug": "skopin-ru34d022"
+  },
+  "code": {
+    "id": "RU34D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU34",
+    "level": 1,
+    "name": {
+      "local": "Ryazan",
+      "en": "Ryazan",
+      "slug": "ryazan-ru34"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.808",
+    "lon": "39.55"
+  },
+  "metadata": {},
+  "source": {}
+}

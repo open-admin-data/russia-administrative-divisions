@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "RU26D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Baganskiy",
+      "en": "Baganskiy",
+      "slug": "baganskiy-ru26d006"
+    },
+    "code": {
+      "id": "RU26D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.004",
+      "lon": "77.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Barabinskiy",
+      "en": "Barabinskiy",
+      "slug": "barabinskiy-ru26d007"
+    },
+    "code": {
+      "id": "RU26D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.066",
+      "lon": "78.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Berdsk",
+      "en": "Berdsk",
+      "slug": "berdsk-ru26d008"
+    },
+    "code": {
+      "id": "RU26D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.747",
+      "lon": "83.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bolotninskiy",
+      "en": "Bolotninskiy",
+      "slug": "bolotninskiy-ru26d009"
+    },
+    "code": {
+      "id": "RU26D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.73",
+      "lon": "84.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chanovskiy",
+      "en": "Chanovskiy",
+      "slug": "chanovskiy-ru26d010"
+    },
+    "code": {
+      "id": "RU26D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.224",
+      "lon": "77.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cherepanovskiy",
+      "en": "Cherepanovskiy",
+      "slug": "cherepanovskiy-ru26d011"
+    },
+    "code": {
+      "id": "RU26D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.213",
+      "lon": "83.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chistoozjornyj",
+      "en": "Chistoozjornyj",
+      "slug": "chistoozjornyj-ru26d012"
+    },
+    "code": {
+      "id": "RU26D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.652",
+      "lon": "76.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chulymskiy",
+      "en": "Chulymskiy",
+      "slug": "chulymskiy-ru26d013"
+    },
+    "code": {
+      "id": "RU26D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.934",
+      "lon": "80.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dovolenskiy",
+      "en": "Dovolenskiy",
+      "slug": "dovolenskiy-ru26d014"
+    },
+    "code": {
+      "id": "RU26D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.515",
+      "lon": "79.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Iskitim",
+      "en": "Iskitim",
+      "slug": "iskitim-ru26d015"
+    },
+    "code": {
+      "id": "RU26D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.633",
+      "lon": "83.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Iskitimskiy",
+      "en": "Iskitimskiy",
+      "slug": "iskitimskiy-ru26d002"
+    },
+    "code": {
+      "id": "RU26D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.7",
+      "lon": "83.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karasukskiy",
+      "en": "Karasukskiy",
+      "slug": "karasukskiy-ru26d016"
+    },
+    "code": {
+      "id": "RU26D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.787",
+      "lon": "78.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kargatskiy",
+      "en": "Kargatskiy",
+      "slug": "kargatskiy-ru26d017"
+    },
+    "code": {
+      "id": "RU26D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.209",
+      "lon": "80.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kochenjovskiy",
+      "en": "Kochenjovskiy",
+      "slug": "kochenjovskiy-ru26d018"
+    },
+    "code": {
+      "id": "RU26D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.099",
+      "lon": "81.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kochkovskiy",
+      "en": "Kochkovskiy",
+      "slug": "kochkovskiy-ru26d019"
+    },
+    "code": {
+      "id": "RU26D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.272",
+      "lon": "80.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kol'covo",
+      "en": "Kol'covo",
+      "slug": "kol-covo-ru26d020"
+    },
+    "code": {
+      "id": "RU26D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.925",
+      "lon": "83.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kolyvanskiy",
+      "en": "Kolyvanskiy",
+      "slug": "kolyvanskiy-ru26d021"
+    },
+    "code": {
+      "id": "RU26D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.894",
+      "lon": "82.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnozjorskiy",
+      "en": "Krasnozjorskiy",
+      "slug": "krasnozjorskiy-ru26d022"
+    },
+    "code": {
+      "id": "RU26D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.972",
+      "lon": "79.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kupinskiy",
+      "en": "Kupinskiy",
+      "slug": "kupinskiy-ru26d023"
+    },
+    "code": {
+      "id": "RU26D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.497",
+      "lon": "77.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kuybyshevskiy",
+      "en": "Kuybyshevskiy",
+      "slug": "kuybyshevskiy-ru26d026"
+    },
+    "code": {
+      "id": "RU26D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.47",
+      "lon": "78.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kyshtovskiy",
+      "en": "Kyshtovskiy",
+      "slug": "kyshtovskiy-ru26d024"
+    },
+    "code": {
+      "id": "RU26D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.702",
+      "lon": "76.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Masljaninskiy",
+      "en": "Masljaninskiy",
+      "slug": "masljaninskiy-ru26d025"
+    },
+    "code": {
+      "id": "RU26D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.426",
+      "lon": "84.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Moshkovskiy",
+      "en": "Moshkovskiy",
+      "slug": "moshkovskiy-ru26d005"
+    },
+    "code": {
+      "id": "RU26D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.358",
+      "lon": "83.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26d003"
+    },
+    "code": {
+      "id": "RU26D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.028",
+      "lon": "82.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novosibirskiy",
+      "en": "Novosibirskiy",
+      "slug": "novosibirskiy-ru26d001"
+    },
+    "code": {
+      "id": "RU26D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.833",
+      "lon": "82.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ob'",
+      "en": "Ob'",
+      "slug": "ob-ru26d027"
+    },
+    "code": {
+      "id": "RU26D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.003",
+      "lon": "82.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ordynskiy",
+      "en": "Ordynskiy",
+      "slug": "ordynskiy-ru26d028"
+    },
+    "code": {
+      "id": "RU26D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.353",
+      "lon": "81.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Suzunskiy",
+      "en": "Suzunskiy",
+      "slug": "suzunskiy-ru26d029"
+    },
+    "code": {
+      "id": "RU26D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.964",
+      "lon": "82.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tatarskiy",
+      "en": "Tatarskiy",
+      "slug": "tatarskiy-ru26d004"
+    },
+    "code": {
+      "id": "RU26D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.136",
+      "lon": "75.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Toguchinskiy",
+      "en": "Toguchinskiy",
+      "slug": "toguchinskiy-ru26d030"
+    },
+    "code": {
+      "id": "RU26D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.087",
+      "lon": "84.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ubinskiy",
+      "en": "Ubinskiy",
+      "slug": "ubinskiy-ru26d031"
+    },
+    "code": {
+      "id": "RU26D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.951",
+      "lon": "80.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Tarkskiy",
+      "en": "Ust'-Tarkskiy",
+      "slug": "ust-tarkskiy-ru26d032"
+    },
+    "code": {
+      "id": "RU26D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.805",
+      "lon": "75.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vengerovskiy",
+      "en": "Vengerovskiy",
+      "slug": "vengerovskiy-ru26d033"
+    },
+    "code": {
+      "id": "RU26D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.894",
+      "lon": "76.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU26D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zdvinskiy",
+      "en": "Zdvinskiy",
+      "slug": "zdvinskiy-ru26d034"
+    },
+    "code": {
+      "id": "RU26D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU26",
+        "level": 1,
+        "name": {
+          "local": "Novosibirsk",
+          "en": "Novosibirsk",
+          "slug": "novosibirsk-ru26"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.631",
+      "lon": "78.58"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "RU77D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Loukhskiy",
+    "en": "Loukhskiy",
+    "slug": "loukhskiy-ru77d009"
+  },
+  "code": {
+    "id": "RU77D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU77",
+    "level": 1,
+    "name": {
+      "local": "Karelia",
+      "en": "Karelia",
+      "slug": "karelia-ru77"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "66.101",
+    "lon": "31.262"
+  },
+  "metadata": {},
+  "source": {}
+}

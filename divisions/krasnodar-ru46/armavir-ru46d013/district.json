@@ -1,0 +1,45 @@
+{
+  "id": "RU46D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Armavir",
+    "en": "Armavir",
+    "slug": "armavir-ru46d013"
+  },
+  "code": {
+    "id": "RU46D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.977",
+    "lon": "41.126"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU18D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "ZATO Aleksandrovsk",
+    "en": "ZATO Aleksandrovsk",
+    "slug": "zato-aleksandrovsk-ru18d015"
+  },
+  "code": {
+    "id": "RU18D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU18",
+    "level": 1,
+    "name": {
+      "local": "Murmansk",
+      "en": "Murmansk",
+      "slug": "murmansk-ru18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "69.167",
+    "lon": "33.183"
+  },
+  "metadata": {},
+  "source": {}
+}

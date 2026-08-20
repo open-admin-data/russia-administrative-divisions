@@ -1,0 +1,45 @@
+{
+  "id": "RU18D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kovdorskiy",
+    "en": "Kovdorskiy",
+    "slug": "kovdorskiy-ru18d008"
+  },
+  "code": {
+    "id": "RU18D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU18",
+    "level": 1,
+    "name": {
+      "local": "Murmansk",
+      "en": "Murmansk",
+      "slug": "murmansk-ru18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "67.55",
+    "lon": "31.089"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU49D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gornomarijskiy",
+    "en": "Gornomarijskiy",
+    "slug": "gornomarijskiy-ru49d001"
+  },
+  "code": {
+    "id": "RU49D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU49",
+    "level": 1,
+    "name": {
+      "local": "Mari El",
+      "en": "Mari El",
+      "slug": "mari-el-ru49"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.467",
+    "lon": "46.467"
+  },
+  "metadata": {},
+  "source": {}
+}

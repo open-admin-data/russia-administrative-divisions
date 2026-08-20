@@ -1,0 +1,45 @@
+{
+  "id": "RU40D032",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rovenskiy",
+    "en": "Rovenskiy",
+    "slug": "rovenskiy-ru40d032"
+  },
+  "code": {
+    "id": "RU40D032",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.77",
+    "lon": "46.255"
+  },
+  "metadata": {},
+  "source": {}
+}

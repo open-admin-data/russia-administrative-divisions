@@ -1,0 +1,45 @@
+{
+  "id": "RU53D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chernogorsk",
+    "en": "Chernogorsk",
+    "slug": "chernogorsk-ru53d008"
+  },
+  "code": {
+    "id": "RU53D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU53",
+    "level": 1,
+    "name": {
+      "local": "Khakassia",
+      "en": "Khakassia",
+      "slug": "khakassia-ru53"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.825",
+    "lon": "91.298"
+  },
+  "metadata": {},
+  "source": {}
+}

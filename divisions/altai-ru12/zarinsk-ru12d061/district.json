@@ -1,0 +1,45 @@
+{
+  "id": "RU12D061",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zarinsk",
+    "en": "Zarinsk",
+    "slug": "zarinsk-ru12d061"
+  },
+  "code": {
+    "id": "RU12D061",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.701",
+    "lon": "84.97"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU28D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vjazemskiy",
+    "en": "Vjazemskiy",
+    "slug": "vjazemskiy-ru28d019"
+  },
+  "code": {
+    "id": "RU28D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU28",
+    "level": 1,
+    "name": {
+      "local": "Khabarovsk",
+      "en": "Khabarovsk",
+      "slug": "khabarovsk-ru28"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.485",
+    "lon": "135.054"
+  },
+  "metadata": {},
+  "source": {}
+}

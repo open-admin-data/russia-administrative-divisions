@@ -1,0 +1,45 @@
+{
+  "id": "RU57D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Buzuluk",
+    "en": "Buzuluk",
+    "slug": "buzuluk-ru57d010"
+  },
+  "code": {
+    "id": "RU57D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU57",
+    "level": 1,
+    "name": {
+      "local": "Orenburg",
+      "en": "Orenburg",
+      "slug": "orenburg-ru57"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.788",
+    "lon": "52.262"
+  },
+  "metadata": {},
+  "source": {}
+}

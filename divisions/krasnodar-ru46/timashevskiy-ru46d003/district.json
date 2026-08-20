@@ -1,0 +1,45 @@
+{
+  "id": "RU46D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Timashevskiy",
+    "en": "Timashevskiy",
+    "slug": "timashevskiy-ru46d003"
+  },
+  "code": {
+    "id": "RU46D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.578",
+    "lon": "38.953"
+  },
+  "metadata": {},
+  "source": {}
+}

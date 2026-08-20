@@ -1,0 +1,45 @@
+{
+  "id": "RU74D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Alarskiy",
+    "en": "Alarskiy",
+    "slug": "alarskiy-ru74d010"
+  },
+  "code": {
+    "id": "RU74D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.227",
+    "lon": "102.661"
+  },
+  "metadata": {},
+  "source": {}
+}

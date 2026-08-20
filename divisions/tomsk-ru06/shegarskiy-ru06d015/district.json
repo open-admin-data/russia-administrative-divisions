@@ -1,0 +1,45 @@
+{
+  "id": "RU06D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shegarskiy",
+    "en": "Shegarskiy",
+    "slug": "shegarskiy-ru06d015"
+  },
+  "code": {
+    "id": "RU06D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU06",
+    "level": 1,
+    "name": {
+      "local": "Tomsk",
+      "en": "Tomsk",
+      "slug": "tomsk-ru06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.703",
+    "lon": "83.745"
+  },
+  "metadata": {},
+  "source": {}
+}

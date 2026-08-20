@@ -1,0 +1,45 @@
+{
+  "id": "RU64D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pavinskiy",
+    "en": "Pavinskiy",
+    "slug": "pavinskiy-ru64d022"
+  },
+  "code": {
+    "id": "RU64D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU64",
+    "level": 1,
+    "name": {
+      "local": "Kostroma",
+      "en": "Kostroma",
+      "slug": "kostroma-ru64"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.118",
+    "lon": "46.148"
+  },
+  "metadata": {},
+  "source": {}
+}

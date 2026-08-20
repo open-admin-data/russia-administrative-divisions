@@ -1,0 +1,45 @@
+{
+  "id": "RU46D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ejskiy",
+    "en": "Ejskiy",
+    "slug": "ejskiy-ru46d017"
+  },
+  "code": {
+    "id": "RU46D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.504",
+    "lon": "38.273"
+  },
+  "metadata": {},
+  "source": {}
+}

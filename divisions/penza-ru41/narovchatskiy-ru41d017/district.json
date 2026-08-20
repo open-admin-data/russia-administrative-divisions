@@ -1,0 +1,45 @@
+{
+  "id": "RU41D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Narovchatskiy",
+    "en": "Narovchatskiy",
+    "slug": "narovchatskiy-ru41d017"
+  },
+  "code": {
+    "id": "RU41D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.816",
+    "lon": "43.67"
+  },
+  "metadata": {},
+  "source": {}
+}

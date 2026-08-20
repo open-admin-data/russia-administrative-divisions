@@ -1,0 +1,45 @@
+{
+  "id": "RU51D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kalacheevskiy",
+    "en": "Kalacheevskiy",
+    "slug": "kalacheevskiy-ru51d011"
+  },
+  "code": {
+    "id": "RU51D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.401",
+    "lon": "41.094"
+  },
+  "metadata": {},
+  "source": {}
+}

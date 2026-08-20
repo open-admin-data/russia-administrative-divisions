@@ -1,0 +1,45 @@
+{
+  "id": "RU26D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chistoozjornyj",
+    "en": "Chistoozjornyj",
+    "slug": "chistoozjornyj-ru26d012"
+  },
+  "code": {
+    "id": "RU26D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU26",
+    "level": 1,
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.652",
+    "lon": "76.497"
+  },
+  "metadata": {},
+  "source": {}
+}

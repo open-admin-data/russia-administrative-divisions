@@ -1,0 +1,45 @@
+{
+  "id": "RU47D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Azovskiy",
+    "en": "Azovskiy",
+    "slug": "azovskiy-ru47d008"
+  },
+  "code": {
+    "id": "RU47D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.871",
+    "lon": "39.114"
+  },
+  "metadata": {},
+  "source": {}
+}

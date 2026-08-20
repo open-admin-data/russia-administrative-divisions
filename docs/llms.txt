@@ -1,0 +1,216 @@
+# Russia Administrative Divisions
+
+> Open dataset of Russia's administrative hierarchy:
+> 83 federal subjects, 2,287 districts.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total federal subjects: 83
+- Total districts: 2,287
+- Coordinates: included (all levels)
+- Last updated: 2026-08-20
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All federal subjects (JSON)](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/data/all-subject.json)
+- [All districts (JSON)](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/data/all-district.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/data/schema.json)
+
+## Browse by Federal Subject
+
+- [Samara](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/samara-ru01/) — 34 districts
+- [Udmurt](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/udmurt-ru02/) — 28 districts
+- [Chelyabinsk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/chelyabinsk-ru03/) — 40 districts
+- [Chukotka](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/chukotka-ru04/) — 7 districts
+- [Bashkortostan](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/bashkortostan-ru05/) — 61 districts
+- [Tomsk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/tomsk-ru06/) — 19 districts
+- [Belgorod](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/belgorod-ru07/) — 20 districts
+- [Smolensk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/smolensk-ru08/) — 23 districts
+- [Stavropol](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/stavropol-ru09/) — 28 districts
+- [Tambov](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/tambov-ru10/) — 26 districts
+- [Tyumen](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/tyumen-ru11/) — 25 districts
+- [Altai](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/altai-ru12/) — 64 districts
+- [Sakha](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/sakha-ru13/) — 36 districts
+- [Oryol](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/oryol-ru14/) — 24 districts
+- [Vologda](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/vologda-ru15/) — 26 districts
+- [Leningrad](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/leningrad-ru16/) — 17 districts
+- [North Ossetia-Alania](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/north-ossetia-alania-ru17/) — 8 districts
+- [Murmansk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/murmansk-ru18/) — 15 districts
+- [Mordovia](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/mordovia-ru19/) — 22 districts
+- [Magadan](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/magadan-ru20/) — 9 districts
+- [Kirov](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/kirov-ru21/) — 42 districts
+- [Ulyanovsk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/ulyanovsk-ru22/) — 22 districts
+- [Karachay-Cherkess](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/karachay-cherkess-ru23/) — 11 districts
+- [Lipetsk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/lipetsk-ru24/) — 19 districts
+- [Khanty-Mansi](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/khanty-mansi-ru25/) — 18 districts
+- [Novosibirsk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/novosibirsk-ru26/) — 34 districts
+- [Yamalo-Nenets](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/yamalo-nenets-ru27/) — 13 districts
+- [Khabarovsk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/khabarovsk-ru28/) — 19 districts
+- [Gorno-Altay](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/gorno-altay-ru29/) — 11 districts
+- [Amur](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/amur-ru30/) — 26 districts
+- [Kalmykia](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/kalmykia-ru31/) — 12 districts
+- [Kamchatka](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/kamchatka-ru32/) — 14 districts
+- [Yaroslavl](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/yaroslavl-ru33/) — 17 districts
+- [Ryazan](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/ryazan-ru34/) — 26 districts
+- [Arkhangelsk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/arkhangelsk-ru35/) — 27 districts
+- [Perm](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/perm-ru36/) — 41 districts
+- [Vladimir](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/vladimir-ru37/) — 18 districts
+- [Astrakhan](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/astrakhan-ru38/) — 12 districts
+- [Yevrey](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/yevrey-ru39/) — 4 districts
+- [Saratov](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/saratov-ru40/) — 38 districts
+- [Penza](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/penza-ru41/) — 26 districts
+- [Zabaykalsky](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/zabaykalsky-ru42/) — 32 districts
+- [Kursk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/kursk-ru43/) — 28 districts
+- [Chechnya](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/chechnya-ru44/) — 12 districts
+- [Primorsky](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/primorsky-ru45/) — 26 districts
+- [Krasnodar](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/krasnodar-ru46/) — 68 districts
+- [Rostov](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/rostov-ru47/) — 49 districts
+- [Tuva](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/tuva-ru48/) — 19 districts
+- [Mari El](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/mari-el-ru49/) — 15 districts
+- [Tver](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/tver-ru50/) — 42 districts
+- [Voronezh](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/voronezh-ru51/) — 29 districts
+- [Nizhny Novgorod](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/nizhny-novgorod-ru52/) — 44 districts
+- [Khakassia](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/khakassia-ru53/) — 12 districts
+- [Tatarstan](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/tatarstan-ru54/) — 44 districts
+- [Saint Petersburg](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/saint-petersburg-ru55/) — 1 districts
+- [Komi](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/komi-ru56/) — 20 districts
+- [Orenburg](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/orenburg-ru57/) — 39 districts
+- [Moscow](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/moscow-ru58/) — 117 districts
+- [Kabardino-Balkar](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/kabardino-balkar-ru59/) — 13 districts
+- [Novgorod](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/novgorod-ru60/) — 22 districts
+- [Volgograd](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/volgograd-ru61/) — 30 districts
+- [Kemerovo](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/kemerovo-ru62/) — 30 districts
+- [Chuvash](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/chuvash-ru63/) — 24 districts
+- [Kostroma](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/kostroma-ru64/) — 29 districts
+- [Bryansk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/bryansk-ru65/) — 33 districts
+- [Sakhalin](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/sakhalin-ru66/) — 16 districts
+- [Kaluga](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/kaluga-ru67/) — 24 districts
+- [Adygea](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/adygea-ru68/) — 9 districts
+- [Krasnoyarsk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/krasnoyarsk-ru69/) — 57 districts
+- [Ivanovo](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/ivanovo-ru70/) — 25 districts
+- [Kurgan](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/kurgan-ru71/) — 22 districts
+- [Moscow Oblast](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/moscow-oblast-ru72/) — 69 districts
+- [Pskov](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/pskov-ru73/) — 24 districts
+- [Irkutsk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/irkutsk-ru74/) — 42 districts
+- [Sverdlovsk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/sverdlovsk-ru75/) — 71 districts
+- [Omsk](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/omsk-ru76/) — 32 districts
+- [Karelia](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/karelia-ru77/) — 18 districts
+- [Dagestan](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/dagestan-ru78/) — 51 districts
+- [Tula](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/tula-ru79/) — 21 districts
+- [Buryat](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/buryat-ru80/) — 23 districts
+- [Nenets](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/nenets-ru81/) — 2 districts
+- [Kaliningrad](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/kaliningrad-ru82/) — 20 districts
+- [Ingushetia](https://github.com/open-admin-data/russia-administrative-divisions/tree/main/divisions/ingushetia-ru83/) — 1 districts
+
+## Per-Federal Subject Full Data
+
+- [Samara](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/samara-ru01.txt)
+- [Udmurt](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/udmurt-ru02.txt)
+- [Chelyabinsk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/chelyabinsk-ru03.txt)
+- [Chukotka](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/chukotka-ru04.txt)
+- [Bashkortostan](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/bashkortostan-ru05.txt)
+- [Tomsk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/tomsk-ru06.txt)
+- [Belgorod](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/belgorod-ru07.txt)
+- [Smolensk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/smolensk-ru08.txt)
+- [Stavropol](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/stavropol-ru09.txt)
+- [Tambov](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/tambov-ru10.txt)
+- [Tyumen](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/tyumen-ru11.txt)
+- [Altai](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/altai-ru12.txt)
+- [Sakha](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/sakha-ru13.txt)
+- [Oryol](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/oryol-ru14.txt)
+- [Vologda](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/vologda-ru15.txt)
+- [Leningrad](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/leningrad-ru16.txt)
+- [North Ossetia-Alania](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/north-ossetia-alania-ru17.txt)
+- [Murmansk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/murmansk-ru18.txt)
+- [Mordovia](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/mordovia-ru19.txt)
+- [Magadan](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/magadan-ru20.txt)
+- [Kirov](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/kirov-ru21.txt)
+- [Ulyanovsk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/ulyanovsk-ru22.txt)
+- [Karachay-Cherkess](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/karachay-cherkess-ru23.txt)
+- [Lipetsk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/lipetsk-ru24.txt)
+- [Khanty-Mansi](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/khanty-mansi-ru25.txt)
+- [Novosibirsk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/novosibirsk-ru26.txt)
+- [Yamalo-Nenets](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/yamalo-nenets-ru27.txt)
+- [Khabarovsk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/khabarovsk-ru28.txt)
+- [Gorno-Altay](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/gorno-altay-ru29.txt)
+- [Amur](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/amur-ru30.txt)
+- [Kalmykia](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/kalmykia-ru31.txt)
+- [Kamchatka](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/kamchatka-ru32.txt)
+- [Yaroslavl](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/yaroslavl-ru33.txt)
+- [Ryazan](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/ryazan-ru34.txt)
+- [Arkhangelsk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/arkhangelsk-ru35.txt)
+- [Perm](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/perm-ru36.txt)
+- [Vladimir](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/vladimir-ru37.txt)
+- [Astrakhan](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/astrakhan-ru38.txt)
+- [Yevrey](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/yevrey-ru39.txt)
+- [Saratov](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/saratov-ru40.txt)
+- [Penza](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/penza-ru41.txt)
+- [Zabaykalsky](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/zabaykalsky-ru42.txt)
+- [Kursk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/kursk-ru43.txt)
+- [Chechnya](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/chechnya-ru44.txt)
+- [Primorsky](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/primorsky-ru45.txt)
+- [Krasnodar](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/krasnodar-ru46.txt)
+- [Rostov](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/rostov-ru47.txt)
+- [Tuva](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/tuva-ru48.txt)
+- [Mari El](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/mari-el-ru49.txt)
+- [Tver](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/tver-ru50.txt)
+- [Voronezh](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/voronezh-ru51.txt)
+- [Nizhny Novgorod](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/nizhny-novgorod-ru52.txt)
+- [Khakassia](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/khakassia-ru53.txt)
+- [Tatarstan](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/tatarstan-ru54.txt)
+- [Saint Petersburg](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/saint-petersburg-ru55.txt)
+- [Komi](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/komi-ru56.txt)
+- [Orenburg](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/orenburg-ru57.txt)
+- [Moscow](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/moscow-ru58.txt)
+- [Kabardino-Balkar](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/kabardino-balkar-ru59.txt)
+- [Novgorod](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/novgorod-ru60.txt)
+- [Volgograd](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/volgograd-ru61.txt)
+- [Kemerovo](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/kemerovo-ru62.txt)
+- [Chuvash](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/chuvash-ru63.txt)
+- [Kostroma](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/kostroma-ru64.txt)
+- [Bryansk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/bryansk-ru65.txt)
+- [Sakhalin](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/sakhalin-ru66.txt)
+- [Kaluga](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/kaluga-ru67.txt)
+- [Adygea](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/adygea-ru68.txt)
+- [Krasnoyarsk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/krasnoyarsk-ru69.txt)
+- [Ivanovo](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/ivanovo-ru70.txt)
+- [Kurgan](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/kurgan-ru71.txt)
+- [Moscow Oblast](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/moscow-oblast-ru72.txt)
+- [Pskov](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/pskov-ru73.txt)
+- [Irkutsk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/irkutsk-ru74.txt)
+- [Sverdlovsk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/sverdlovsk-ru75.txt)
+- [Omsk](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/omsk-ru76.txt)
+- [Karelia](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/karelia-ru77.txt)
+- [Dagestan](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/dagestan-ru78.txt)
+- [Tula](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/tula-ru79.txt)
+- [Buryat](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/buryat-ru80.txt)
+- [Nenets](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/nenets-ru81.txt)
+- [Kaliningrad](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/kaliningrad-ru82.txt)
+- [Ingushetia](https://raw.githubusercontent.com/open-admin-data/russia-administrative-divisions/main/docs/llms-full/ingushetia-ru83.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (federal subject), 2 (district)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Russia Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/russia-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

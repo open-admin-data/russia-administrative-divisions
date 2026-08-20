@@ -1,0 +1,45 @@
+{
+  "id": "RU69D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ehvenkijskiy",
+    "en": "Ehvenkijskiy",
+    "slug": "ehvenkijskiy-ru69d018"
+  },
+  "code": {
+    "id": "RU69D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "64.806",
+    "lon": "98.746"
+  },
+  "metadata": {},
+  "source": {}
+}

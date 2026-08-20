@@ -1,0 +1,45 @@
+{
+  "id": "RU74D037",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'-Ilimsk",
+    "en": "Ust'-Ilimsk",
+    "slug": "ust-ilimsk-ru74d037"
+  },
+  "code": {
+    "id": "RU74D037",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.006",
+    "lon": "102.78"
+  },
+  "metadata": {},
+  "source": {}
+}

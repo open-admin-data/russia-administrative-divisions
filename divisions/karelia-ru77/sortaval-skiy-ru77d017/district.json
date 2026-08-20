@@ -1,0 +1,45 @@
+{
+  "id": "RU77D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sortaval'skiy",
+    "en": "Sortaval'skiy",
+    "slug": "sortaval-skiy-ru77d017"
+  },
+  "code": {
+    "id": "RU77D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU77",
+    "level": 1,
+    "name": {
+      "local": "Karelia",
+      "en": "Karelia",
+      "slug": "karelia-ru77"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.792",
+    "lon": "30.51"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU05D037",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ishimbajskiy",
+    "en": "Ishimbajskiy",
+    "slug": "ishimbajskiy-ru05d037"
+  },
+  "code": {
+    "id": "RU05D037",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.484",
+    "lon": "56.57"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU45D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nadezhdinskiy",
+    "en": "Nadezhdinskiy",
+    "slug": "nadezhdinskiy-ru45d003"
+  },
+  "code": {
+    "id": "RU45D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.508",
+    "lon": "131.84"
+  },
+  "metadata": {},
+  "source": {}
+}

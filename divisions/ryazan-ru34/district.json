@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "RU34D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chuchkovskiy",
+      "en": "Chuchkovskiy",
+      "slug": "chuchkovskiy-ru34d004"
+    },
+    "code": {
+      "id": "RU34D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.304",
+      "lon": "41.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ermishinskiy",
+      "en": "Ermishinskiy",
+      "slug": "ermishinskiy-ru34d005"
+    },
+    "code": {
+      "id": "RU34D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.791",
+      "lon": "42.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kadomskiy",
+      "en": "Kadomskiy",
+      "slug": "kadomskiy-ru34d007"
+    },
+    "code": {
+      "id": "RU34D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.528",
+      "lon": "42.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kasimov",
+      "en": "Kasimov",
+      "slug": "kasimov-ru34d008"
+    },
+    "code": {
+      "id": "RU34D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.948",
+      "lon": "41.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kasimovskiy",
+      "en": "Kasimovskiy",
+      "slug": "kasimovskiy-ru34d002"
+    },
+    "code": {
+      "id": "RU34D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.945",
+      "lon": "41.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Klepikovskiy",
+      "en": "Klepikovskiy",
+      "slug": "klepikovskiy-ru34d003"
+    },
+    "code": {
+      "id": "RU34D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.082",
+      "lon": "40.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Korablinskiy",
+      "en": "Korablinskiy",
+      "slug": "korablinskiy-ru34d009"
+    },
+    "code": {
+      "id": "RU34D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.963",
+      "lon": "39.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Miloslavskiy",
+      "en": "Miloslavskiy",
+      "slug": "miloslavskiy-ru34d010"
+    },
+    "code": {
+      "id": "RU34D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.541",
+      "lon": "39.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novoderevenskiy",
+      "en": "Novoderevenskiy",
+      "slug": "novoderevenskiy-ru34d011"
+    },
+    "code": {
+      "id": "RU34D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.486",
+      "lon": "40.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pitelinskiy",
+      "en": "Pitelinskiy",
+      "slug": "pitelinskiy-ru34d012"
+    },
+    "code": {
+      "id": "RU34D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.621",
+      "lon": "41.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pronskiy",
+      "en": "Pronskiy",
+      "slug": "pronskiy-ru34d013"
+    },
+    "code": {
+      "id": "RU34D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.127",
+      "lon": "39.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Putjatinskiy",
+      "en": "Putjatinskiy",
+      "slug": "putjatinskiy-ru34d014"
+    },
+    "code": {
+      "id": "RU34D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.132",
+      "lon": "41.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rjazan'",
+      "en": "Rjazan'",
+      "slug": "rjazan-ru34d006"
+    },
+    "code": {
+      "id": "RU34D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.617",
+      "lon": "39.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rjazhskiy",
+      "en": "Rjazhskiy",
+      "slug": "rjazhskiy-ru34d015"
+    },
+    "code": {
+      "id": "RU34D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.701",
+      "lon": "40.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rybnovskiy",
+      "en": "Rybnovskiy",
+      "slug": "rybnovskiy-ru34d001"
+    },
+    "code": {
+      "id": "RU34D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.842",
+      "lon": "39.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sapozhkovskiy",
+      "en": "Sapozhkovskiy",
+      "slug": "sapozhkovskiy-ru34d016"
+    },
+    "code": {
+      "id": "RU34D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.961",
+      "lon": "40.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Saraevskiy",
+      "en": "Saraevskiy",
+      "slug": "saraevskiy-ru34d017"
+    },
+    "code": {
+      "id": "RU34D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.714",
+      "lon": "41.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sasovo",
+      "en": "Sasovo",
+      "slug": "sasovo-ru34d018"
+    },
+    "code": {
+      "id": "RU34D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.35",
+      "lon": "41.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sasovskiy",
+      "en": "Sasovskiy",
+      "slug": "sasovskiy-ru34d019"
+    },
+    "code": {
+      "id": "RU34D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.359",
+      "lon": "42.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shatskiy",
+      "en": "Shatskiy",
+      "slug": "shatskiy-ru34d020"
+    },
+    "code": {
+      "id": "RU34D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.007",
+      "lon": "41.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shilovskiy",
+      "en": "Shilovskiy",
+      "slug": "shilovskiy-ru34d021"
+    },
+    "code": {
+      "id": "RU34D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.51",
+      "lon": "41.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Skopin",
+      "en": "Skopin",
+      "slug": "skopin-ru34d022"
+    },
+    "code": {
+      "id": "RU34D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.808",
+      "lon": "39.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Skopinskiy",
+      "en": "Skopinskiy",
+      "slug": "skopinskiy-ru34d023"
+    },
+    "code": {
+      "id": "RU34D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.863",
+      "lon": "39.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Starozhilovskiy",
+      "en": "Starozhilovskiy",
+      "slug": "starozhilovskiy-ru34d024"
+    },
+    "code": {
+      "id": "RU34D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.236",
+      "lon": "40.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ukholovskiy",
+      "en": "Ukholovskiy",
+      "slug": "ukholovskiy-ru34d025"
+    },
+    "code": {
+      "id": "RU34D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.715",
+      "lon": "40.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU34D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zakharovskiy",
+      "en": "Zakharovskiy",
+      "slug": "zakharovskiy-ru34d026"
+    },
+    "code": {
+      "id": "RU34D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU34",
+        "level": 1,
+        "name": {
+          "local": "Ryazan",
+          "en": "Ryazan",
+          "slug": "ryazan-ru34"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.394",
+      "lon": "39.308"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "RU05D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Burzjanskiy",
+    "en": "Burzjanskiy",
+    "slug": "burzjanskiy-ru05d019"
+  },
+  "code": {
+    "id": "RU05D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.131",
+    "lon": "57.402"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU26D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kupinskiy",
+    "en": "Kupinskiy",
+    "slug": "kupinskiy-ru26d023"
+  },
+  "code": {
+    "id": "RU26D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU26",
+    "level": 1,
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.497",
+    "lon": "77.424"
+  },
+  "metadata": {},
+  "source": {}
+}

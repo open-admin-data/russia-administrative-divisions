@@ -1,0 +1,45 @@
+{
+  "id": "RU37D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kovrov",
+    "en": "Kovrov",
+    "slug": "kovrov-ru37d014"
+  },
+  "code": {
+    "id": "RU37D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU37",
+    "level": 1,
+    "name": {
+      "local": "Vladimir",
+      "en": "Vladimir",
+      "slug": "vladimir-ru37"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.36",
+    "lon": "41.318"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,99 @@
+# Karelia — Russia Administrative Divisions
+
+> 18 districts
+> Code: RU77
+> Coordinates: 63.548, 33.192
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Belomorskiy
+
+Code: RU77D007, Coordinates: 64.503, 34.449
+
+
+### Kaleval&#39;skiy
+
+Code: RU77D003, Coordinates: 64.95, 31.595
+
+
+### Kemskiy
+
+Code: RU77D004, Coordinates: 65.182, 33.988
+
+
+### Kondopozhskiy
+
+Code: RU77D008, Coordinates: 62.433, 34.039
+
+
+### Kostomukshskiy
+
+Code: RU77D012, Coordinates: 64.767, 30.421
+
+
+### Lakhdenpokhskiy
+
+Code: RU77D005, Coordinates: 61.424, 30.043
+
+
+### Loukhskiy
+
+Code: RU77D009, Coordinates: 66.101, 31.262
+
+
+### Medvezh&#39;egorskiy
+
+Code: RU77D011, Coordinates: 62.689, 35.272
+
+
+### Muezerskiy
+
+Code: RU77D006, Coordinates: 63.737, 31.706
+
+
+### Oloneckij
+
+Code: RU77D013, Coordinates: 61.028, 32.809
+
+
+### Petrozavodskiy
+
+Code: RU77D001, Coordinates: 61.777, 34.41
+
+
+### Pitkjarantskiy
+
+Code: RU77D014, Coordinates: 61.258, 31.661
+
+
+### Prionezhskiy
+
+Code: RU77D002, Coordinates: 61.575, 34.883
+
+
+### Prjazhinskiy
+
+Code: RU77D015, Coordinates: 61.831, 33.266
+
+
+### Pudozhskiy
+
+Code: RU77D010, Coordinates: 62.153, 36.625
+
+
+### Segezhskiy
+
+Code: RU77D016, Coordinates: 63.658, 34.39
+
+
+### Sortaval&#39;skiy
+
+Code: RU77D017, Coordinates: 61.792, 30.51
+
+
+### Suojarvskiy
+
+Code: RU77D018, Coordinates: 62.43, 32.088
+
+

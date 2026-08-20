@@ -1,0 +1,45 @@
+{
+  "id": "RU78D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Cuntinskiy",
+    "en": "Cuntinskiy",
+    "slug": "cuntinskiy-ru78d019"
+  },
+  "code": {
+    "id": "RU78D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU78",
+    "level": 1,
+    "name": {
+      "local": "Dagestan",
+      "en": "Dagestan",
+      "slug": "dagestan-ru78"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.197",
+    "lon": "45.956"
+  },
+  "metadata": {},
+  "source": {}
+}

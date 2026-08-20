@@ -1,0 +1,45 @@
+{
+  "id": "RU78D048",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sulejman-Stal'skiy",
+    "en": "Sulejman-Stal'skiy",
+    "slug": "sulejman-stal-skiy-ru78d048"
+  },
+  "code": {
+    "id": "RU78D048",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU78",
+    "level": 1,
+    "name": {
+      "local": "Dagestan",
+      "en": "Dagestan",
+      "slug": "dagestan-ru78"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "41.648",
+    "lon": "48.148"
+  },
+  "metadata": {},
+  "source": {}
+}

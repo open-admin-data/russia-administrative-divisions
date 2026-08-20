@@ -1,0 +1,45 @@
+{
+  "id": "RU70D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shuja",
+    "en": "Shuja",
+    "slug": "shuja-ru70d018"
+  },
+  "code": {
+    "id": "RU70D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU70",
+    "level": 1,
+    "name": {
+      "local": "Ivanovo",
+      "en": "Ivanovo",
+      "slug": "ivanovo-ru70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU70",
+      "level": 1,
+      "name": {
+        "local": "Ivanovo",
+        "en": "Ivanovo",
+        "slug": "ivanovo-ru70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.856",
+    "lon": "41.351"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU40D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ekaterinovskiy",
+    "en": "Ekaterinovskiy",
+    "slug": "ekaterinovskiy-ru40d016"
+  },
+  "code": {
+    "id": "RU40D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.069",
+    "lon": "44.401"
+  },
+  "metadata": {},
+  "source": {}
+}

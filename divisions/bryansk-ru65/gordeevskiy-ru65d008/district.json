@@ -1,0 +1,45 @@
+{
+  "id": "RU65D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gordeevskiy",
+    "en": "Gordeevskiy",
+    "slug": "gordeevskiy-ru65d008"
+  },
+  "code": {
+    "id": "RU65D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU65",
+    "level": 1,
+    "name": {
+      "local": "Bryansk",
+      "en": "Bryansk",
+      "slug": "bryansk-ru65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.961",
+    "lon": "31.871"
+  },
+  "metadata": {},
+  "source": {}
+}

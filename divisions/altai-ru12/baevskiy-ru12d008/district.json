@@ -1,0 +1,45 @@
+{
+  "id": "RU12D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Baevskiy",
+    "en": "Baevskiy",
+    "slug": "baevskiy-ru12d008"
+  },
+  "code": {
+    "id": "RU12D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.337",
+    "lon": "80.639"
+  },
+  "metadata": {},
+  "source": {}
+}

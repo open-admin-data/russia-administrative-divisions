@@ -1,0 +1,45 @@
+{
+  "id": "RU58D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Podolsky",
+    "en": "Podolsky",
+    "slug": "podolsky-ru58d015"
+  },
+  "code": {
+    "id": "RU58D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.394",
+    "lon": "37.241"
+  },
+  "metadata": {},
+  "source": {}
+}

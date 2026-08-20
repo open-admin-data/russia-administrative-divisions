@@ -1,0 +1,45 @@
+{
+  "id": "RU46D040",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vyselkovskiy",
+    "en": "Vyselkovskiy",
+    "slug": "vyselkovskiy-ru46d040"
+  },
+  "code": {
+    "id": "RU46D040",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.666",
+    "lon": "39.763"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU65D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Navlinskiy",
+    "en": "Navlinskiy",
+    "slug": "navlinskiy-ru65d018"
+  },
+  "code": {
+    "id": "RU65D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU65",
+    "level": 1,
+    "name": {
+      "local": "Bryansk",
+      "en": "Bryansk",
+      "slug": "bryansk-ru65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.879",
+    "lon": "34.4"
+  },
+  "metadata": {},
+  "source": {}
+}

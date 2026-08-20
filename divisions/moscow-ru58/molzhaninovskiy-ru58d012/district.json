@@ -1,0 +1,45 @@
+{
+  "id": "RU58D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Molzhaninovskiy",
+    "en": "Molzhaninovskiy",
+    "slug": "molzhaninovskiy-ru58d012"
+  },
+  "code": {
+    "id": "RU58D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.932",
+    "lon": "37.384"
+  },
+  "metadata": {},
+  "source": {}
+}

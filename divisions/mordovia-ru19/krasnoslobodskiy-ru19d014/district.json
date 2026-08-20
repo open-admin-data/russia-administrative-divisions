@@ -1,0 +1,45 @@
+{
+  "id": "RU19D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnoslobodskiy",
+    "en": "Krasnoslobodskiy",
+    "slug": "krasnoslobodskiy-ru19d014"
+  },
+  "code": {
+    "id": "RU19D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.413",
+    "lon": "43.816"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU74D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nizhneudinskiy",
+    "en": "Nizhneudinskiy",
+    "slug": "nizhneudinskiy-ru74d004"
+  },
+  "code": {
+    "id": "RU74D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.998",
+    "lon": "98.498"
+  },
+  "metadata": {},
+  "source": {}
+}

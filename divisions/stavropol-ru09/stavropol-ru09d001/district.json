@@ -1,0 +1,45 @@
+{
+  "id": "RU09D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Stavropol'",
+    "en": "Stavropol'",
+    "slug": "stavropol-ru09d001"
+  },
+  "code": {
+    "id": "RU09D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU09",
+    "level": 1,
+    "name": {
+      "local": "Stavropol",
+      "en": "Stavropol",
+      "slug": "stavropol-ru09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.034",
+    "lon": "41.956"
+  },
+  "metadata": {},
+  "source": {}
+}

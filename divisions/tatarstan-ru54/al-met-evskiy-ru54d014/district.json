@@ -1,0 +1,45 @@
+{
+  "id": "RU54D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Al'met'evskiy",
+    "en": "Al'met'evskiy",
+    "slug": "al-met-evskiy-ru54d014"
+  },
+  "code": {
+    "id": "RU54D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.926",
+    "lon": "52.113"
+  },
+  "metadata": {},
+  "source": {}
+}

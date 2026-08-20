@@ -1,0 +1,74 @@
+# Yamalo-Nenets — Russia Administrative Divisions
+
+> 13 districts
+> Code: RU27
+> Coordinates: 65.033, 78.36
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Gubkinskiy
+
+Code: RU27D004, Coordinates: 64.413, 76.388
+
+
+### Jamal&#39;skiy
+
+Code: RU27D008, Coordinates: 70.135, 70.589
+
+
+### Krasnosel&#39;kupskiy
+
+Code: RU27D009, Coordinates: 64.557, 82.276
+
+
+### Labytnangi
+
+Code: RU27D005, Coordinates: 66.653, 66.332
+
+
+### Muravlenko
+
+Code: RU27D006, Coordinates: 63.785, 74.588
+
+
+### Nadymskiy
+
+Code: RU27D001, Coordinates: 65.228, 73.266
+
+
+### Nojabr&#39;sk
+
+Code: RU27D007, Coordinates: 63.167, 75.384
+
+
+### Novyj Urengoj
+
+Code: RU27D010, Coordinates: 66.096, 76.593
+
+
+### Priural&#39;skiy
+
+Code: RU27D011, Coordinates: 67.194, 67.7
+
+
+### Purovskiy
+
+Code: RU27D003, Coordinates: 65.026, 77.946
+
+
+### Salekhard
+
+Code: RU27D002, Coordinates: 66.376, 66.528
+
+
+### Shuryshkarskiy
+
+Code: RU27D012, Coordinates: 65.618, 64.695
+
+
+### Tazovskiy
+
+Code: RU27D013, Coordinates: 67.889, 80.259
+
+

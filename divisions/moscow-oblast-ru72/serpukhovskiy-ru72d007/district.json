@@ -1,0 +1,45 @@
+{
+  "id": "RU72D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Serpukhovskiy",
+    "en": "Serpukhovskiy",
+    "slug": "serpukhovskiy-ru72d007"
+  },
+  "code": {
+    "id": "RU72D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.916",
+    "lon": "37.567"
+  },
+  "metadata": {},
+  "source": {}
+}

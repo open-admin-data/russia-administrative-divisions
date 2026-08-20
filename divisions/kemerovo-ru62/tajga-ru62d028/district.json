@@ -1,0 +1,45 @@
+{
+  "id": "RU62D028",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tajga",
+    "en": "Tajga",
+    "slug": "tajga-ru62d028"
+  },
+  "code": {
+    "id": "RU62D028",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU62",
+    "level": 1,
+    "name": {
+      "local": "Kemerovo",
+      "en": "Kemerovo",
+      "slug": "kemerovo-ru62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.065",
+    "lon": "85.621"
+  },
+  "metadata": {},
+  "source": {}
+}

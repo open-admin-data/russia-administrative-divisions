@@ -1,0 +1,139 @@
+# Ryazan — Russia Administrative Divisions
+
+> 26 districts
+> Code: RU34
+> Coordinates: 54.373, 40.598
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Chuchkovskiy
+
+Code: RU34D004, Coordinates: 54.304, 41.45
+
+
+### Ermishinskiy
+
+Code: RU34D005, Coordinates: 54.791, 42.145
+
+
+### Kadomskiy
+
+Code: RU34D007, Coordinates: 54.528, 42.413
+
+
+### Kasimov
+
+Code: RU34D008, Coordinates: 54.948, 41.409
+
+
+### Kasimovskiy
+
+Code: RU34D002, Coordinates: 54.945, 41.694
+
+
+### Klepikovskiy
+
+Code: RU34D003, Coordinates: 55.082, 40.43
+
+
+### Korablinskiy
+
+Code: RU34D009, Coordinates: 53.963, 39.984
+
+
+### Miloslavskiy
+
+Code: RU34D010, Coordinates: 53.541, 39.287
+
+
+### Novoderevenskiy
+
+Code: RU34D011, Coordinates: 53.486, 40.288
+
+
+### Pitelinskiy
+
+Code: RU34D012, Coordinates: 54.621, 41.776
+
+
+### Pronskiy
+
+Code: RU34D013, Coordinates: 54.127, 39.551
+
+
+### Putjatinskiy
+
+Code: RU34D014, Coordinates: 54.132, 41.11
+
+
+### Rjazan&#39;
+
+Code: RU34D006, Coordinates: 54.617, 39.724
+
+
+### Rjazhskiy
+
+Code: RU34D015, Coordinates: 53.701, 40.118
+
+
+### Rybnovskiy
+
+Code: RU34D001, Coordinates: 54.842, 39.574
+
+
+### Sapozhkovskiy
+
+Code: RU34D016, Coordinates: 53.961, 40.778
+
+
+### Saraevskiy
+
+Code: RU34D017, Coordinates: 53.714, 41.075
+
+
+### Sasovo
+
+Code: RU34D018, Coordinates: 54.35, 41.918
+
+
+### Sasovskiy
+
+Code: RU34D019, Coordinates: 54.359, 42.139
+
+
+### Shatskiy
+
+Code: RU34D020, Coordinates: 54.007, 41.753
+
+
+### Shilovskiy
+
+Code: RU34D021, Coordinates: 54.51, 41.168
+
+
+### Skopin
+
+Code: RU34D022, Coordinates: 53.808, 39.55
+
+
+### Skopinskiy
+
+Code: RU34D023, Coordinates: 53.863, 39.386
+
+
+### Starozhilovskiy
+
+Code: RU34D024, Coordinates: 54.236, 40.028
+
+
+### Ukholovskiy
+
+Code: RU34D025, Coordinates: 53.715, 40.543
+
+
+### Zakharovskiy
+
+Code: RU34D026, Coordinates: 54.394, 39.308
+
+

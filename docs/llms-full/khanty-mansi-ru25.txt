@@ -1,0 +1,99 @@
+# Khanty-Mansi — Russia Administrative Divisions
+
+> 18 districts
+> Code: RU25
+> Coordinates: 61.605, 66.755
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Jugorsk
+
+Code: RU25D002, Coordinates: 61.365, 63.317
+
+
+### Khanty-Mansijsk
+
+Code: RU25D003, Coordinates: 61.011, 69.104
+
+
+### Khanty-Mansijskiy
+
+Code: RU25D014, Coordinates: 61.852, 68.772
+
+
+### Kogalymskiy
+
+Code: RU25D015, Coordinates: 62.256, 74.495
+
+
+### Kondinskiy
+
+Code: RU25D016, Coordinates: 59.721, 66.253
+
+
+### Langepas
+
+Code: RU25D004, Coordinates: 61.259, 75.186
+
+
+### Megion
+
+Code: RU25D005, Coordinates: 61.011, 76.061
+
+
+### Neftejugansk
+
+Code: RU25D006, Coordinates: 61.089, 72.611
+
+
+### Neftejuganskiy
+
+Code: RU25D017, Coordinates: 60.325, 72.058
+
+
+### Nizhnevartovsk
+
+Code: RU25D007, Coordinates: 60.958, 76.55
+
+
+### Nizhnevartovskiy
+
+Code: RU25D018, Coordinates: 61.885, 80.583
+
+
+### Njagan&#39;
+
+Code: RU25D013, Coordinates: 62.134, 65.559
+
+
+### Pokachi
+
+Code: RU25D008, Coordinates: 61.741, 75.515
+
+
+### Pyt&#39;-Jakh
+
+Code: RU25D009, Coordinates: 60.733, 72.824
+
+
+### Raduzhnyj
+
+Code: RU25D010, Coordinates: 62.121, 77.462
+
+
+### Surgut
+
+Code: RU25D011, Coordinates: 61.289, 73.465
+
+
+### Surgutskiy
+
+Code: RU25D001, Coordinates: 62.281, 72.904
+
+
+### Uraj
+
+Code: RU25D012, Coordinates: 60.106, 64.808
+
+

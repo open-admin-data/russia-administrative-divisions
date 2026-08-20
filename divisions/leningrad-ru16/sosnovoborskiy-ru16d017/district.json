@@ -1,0 +1,45 @@
+{
+  "id": "RU16D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sosnovoborskiy",
+    "en": "Sosnovoborskiy",
+    "slug": "sosnovoborskiy-ru16d017"
+  },
+  "code": {
+    "id": "RU16D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU16",
+    "level": 1,
+    "name": {
+      "local": "Leningrad",
+      "en": "Leningrad",
+      "slug": "leningrad-ru16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU16",
+      "level": 1,
+      "name": {
+        "local": "Leningrad",
+        "en": "Leningrad",
+        "slug": "leningrad-ru16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.885",
+    "lon": "29.109"
+  },
+  "metadata": {},
+  "source": {}
+}

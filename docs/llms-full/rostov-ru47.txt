@@ -1,0 +1,254 @@
+# Rostov — Russia Administrative Divisions
+
+> 49 districts
+> Code: RU47
+> Coordinates: 47.536, 41.012
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Aksajskiy
+
+Code: RU47D006, Coordinates: 47.276, 39.962
+
+
+### Azov
+
+Code: RU47D007, Coordinates: 47.1, 39.418
+
+
+### Azovskiy
+
+Code: RU47D008, Coordinates: 46.871, 39.114
+
+
+### Bagaevskiy
+
+Code: RU47D009, Coordinates: 47.247, 40.389
+
+
+### Batajsk
+
+Code: RU47D010, Coordinates: 47.131, 39.76
+
+
+### Belokalitvinskiy
+
+Code: RU47D011, Coordinates: 48.17, 40.838
+
+
+### Bokovskiy
+
+Code: RU47D012, Coordinates: 49.271, 41.675
+
+
+### Celinskiy
+
+Code: RU47D013, Coordinates: 46.636, 41.025
+
+
+### Chertkovskiy
+
+Code: RU47D014, Coordinates: 49.42, 40.588
+
+
+### Cimljanskiy
+
+Code: RU47D015, Coordinates: 47.784, 42.16
+
+
+### Doneck
+
+Code: RU47D016, Coordinates: 48.323, 40.026
+
+
+### Egorlykskiy
+
+Code: RU47D017, Coordinates: 46.457, 40.569
+
+
+### Gukovo
+
+Code: RU47D018, Coordinates: 48.049, 39.943
+
+
+### Kagal&#39;nickij
+
+Code: RU47D019, Coordinates: 46.913, 40.057
+
+
+### Kamensk-SHakhtinskiy
+
+Code: RU47D020, Coordinates: 48.284, 40.236
+
+
+### Kamenskiy
+
+Code: RU47D005, Coordinates: 48.398, 40.474
+
+
+### Kasharskiy
+
+Code: RU47D021, Coordinates: 49.03, 41.23
+
+
+### Krasnosulinskiy
+
+Code: RU47D022, Coordinates: 47.988, 40.351
+
+
+### Martynovskiy
+
+Code: RU47D023, Coordinates: 47.265, 41.517
+
+
+### Matveevo-Kurganskiy
+
+Code: RU47D024, Coordinates: 47.535, 38.643
+
+
+### Miljutinskiy
+
+Code: RU47D025, Coordinates: 48.705, 41.675
+
+
+### Millerovskiy
+
+Code: RU47D001, Coordinates: 48.983, 40.432
+
+
+### Mjasnikovskiy
+
+Code: RU47D026, Coordinates: 47.362, 39.462
+
+
+### Morozovskiy
+
+Code: RU47D027, Coordinates: 48.27, 41.848
+
+
+### Neklinovskiy
+
+Code: RU47D003, Coordinates: 47.277, 38.676
+
+
+### Novocherkassk
+
+Code: RU47D028, Coordinates: 47.423, 40.093
+
+
+### Novoshakhtinsk
+
+Code: RU47D029, Coordinates: 47.784, 39.921
+
+
+### Oblivskiy
+
+Code: RU47D030, Coordinates: 48.687, 42.473
+
+
+### Peschanokopskiy
+
+Code: RU47D031, Coordinates: 46.151, 41.291
+
+
+### Proletarskiy
+
+Code: RU47D032, Coordinates: 46.94, 41.667
+
+
+### Remontnenskiy
+
+Code: RU47D033, Coordinates: 46.468, 43.469
+
+
+### Rodionovo-Nesvetajskiy
+
+Code: RU47D034, Coordinates: 47.68, 39.587
+
+
+### Rostov-na-Donu
+
+Code: RU47D035, Coordinates: 47.24, 39.695
+
+
+### Sal&#39;skiy
+
+Code: RU47D036, Coordinates: 46.553, 41.452
+
+
+### Semikarakorskiy
+
+Code: RU47D037, Coordinates: 47.464, 40.955
+
+
+### Shakhty
+
+Code: RU47D038, Coordinates: 47.713, 40.256
+
+
+### Sholokhovskiy
+
+Code: RU47D039, Coordinates: 49.663, 41.777
+
+
+### Tacinskiy
+
+Code: RU47D040, Coordinates: 48.151, 41.311
+
+
+### Taganrog
+
+Code: RU47D041, Coordinates: 47.235, 38.888
+
+
+### Tarasovskiy
+
+Code: RU47D004, Coordinates: 48.705, 40.581
+
+
+### Ust&#39;-Doneckij
+
+Code: RU47D042, Coordinates: 47.731, 40.785
+
+
+### Verkhnedonskoj
+
+Code: RU47D043, Coordinates: 49.797, 41.245
+
+
+### Veselovskiy
+
+Code: RU47D044, Coordinates: 47.194, 40.811
+
+
+### Volgodonsk
+
+Code: RU47D046, Coordinates: 47.525, 42.221
+
+
+### Volgodonskoj
+
+Code: RU47D045, Coordinates: 47.449, 41.991
+
+
+### Zavetinskiy
+
+Code: RU47D047, Coordinates: 47.012, 43.803
+
+
+### Zernogradskiy
+
+Code: RU47D002, Coordinates: 46.874, 40.504
+
+
+### Zimovnikovskiy
+
+Code: RU47D048, Coordinates: 47.015, 42.636
+
+
+### Zverevo
+
+Code: RU47D049, Coordinates: 48.048, 40.16
+
+

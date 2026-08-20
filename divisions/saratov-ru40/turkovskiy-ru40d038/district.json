@@ -1,0 +1,45 @@
+{
+  "id": "RU40D038",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Turkovskiy",
+    "en": "Turkovskiy",
+    "slug": "turkovskiy-ru40d038"
+  },
+  "code": {
+    "id": "RU40D038",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.12",
+    "lon": "43.107"
+  },
+  "metadata": {},
+  "source": {}
+}

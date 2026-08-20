@@ -1,0 +1,45 @@
+{
+  "id": "RU52D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dal'nekonstantinovskiy",
+    "en": "Dal'nekonstantinovskiy",
+    "slug": "dal-nekonstantinovskiy-ru52d012"
+  },
+  "code": {
+    "id": "RU52D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU52",
+    "level": 1,
+    "name": {
+      "local": "Nizhny Novgorod",
+      "en": "Nizhny Novgorod",
+      "slug": "nizhny-novgorod-ru52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.815",
+    "lon": "44.094"
+  },
+  "metadata": {},
+  "source": {}
+}

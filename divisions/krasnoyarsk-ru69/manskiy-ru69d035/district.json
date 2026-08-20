@@ -1,0 +1,45 @@
+{
+  "id": "RU69D035",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Manskiy",
+    "en": "Manskiy",
+    "slug": "manskiy-ru69d035"
+  },
+  "code": {
+    "id": "RU69D035",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.253",
+    "lon": "93.577"
+  },
+  "metadata": {},
+  "source": {}
+}

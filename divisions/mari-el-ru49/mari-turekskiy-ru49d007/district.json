@@ -1,0 +1,45 @@
+{
+  "id": "RU49D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mari-Turekskiy",
+    "en": "Mari-Turekskiy",
+    "slug": "mari-turekskiy-ru49d007"
+  },
+  "code": {
+    "id": "RU49D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU49",
+    "level": 1,
+    "name": {
+      "local": "Mari El",
+      "en": "Mari El",
+      "slug": "mari-el-ru49"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.707",
+    "lon": "49.848"
+  },
+  "metadata": {},
+  "source": {}
+}

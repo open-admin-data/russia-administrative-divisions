@@ -1,0 +1,45 @@
+{
+  "id": "RU54D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Laishevskiy",
+    "en": "Laishevskiy",
+    "slug": "laishevskiy-ru54d005"
+  },
+  "code": {
+    "id": "RU54D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.454",
+    "lon": "49.414"
+  },
+  "metadata": {},
+  "source": {}
+}

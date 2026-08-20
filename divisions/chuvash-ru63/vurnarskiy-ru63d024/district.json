@@ -1,0 +1,45 @@
+{
+  "id": "RU63D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vurnarskiy",
+    "en": "Vurnarskiy",
+    "slug": "vurnarskiy-ru63d024"
+  },
+  "code": {
+    "id": "RU63D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU63",
+    "level": 1,
+    "name": {
+      "local": "Chuvash",
+      "en": "Chuvash",
+      "slug": "chuvash-ru63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.532",
+    "lon": "46.959"
+  },
+  "metadata": {},
+  "source": {}
+}

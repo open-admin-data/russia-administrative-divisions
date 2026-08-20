@@ -1,0 +1,45 @@
+{
+  "id": "RU05D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Beloreckij",
+    "en": "Beloreckij",
+    "slug": "beloreckij-ru05d014"
+  },
+  "code": {
+    "id": "RU05D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.956",
+    "lon": "58.196"
+  },
+  "metadata": {},
+  "source": {}
+}

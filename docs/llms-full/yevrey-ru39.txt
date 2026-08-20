@@ -1,0 +1,29 @@
+# Yevrey — Russia Administrative Divisions
+
+> 4 districts
+> Code: RU39
+> Coordinates: 48.475, 131.892
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Birobidzhan
+
+Code: RU39D003, Coordinates: 48.787, 132.89
+
+
+### Birobidzhanskiy
+
+Code: RU39D004, Coordinates: 48.444, 132.834
+
+
+### Obluchenskiy
+
+Code: RU39D002, Coordinates: 48.912, 131.866
+
+
+### Smidovichskiy
+
+Code: RU39D001, Coordinates: 48.481, 133.712
+
+

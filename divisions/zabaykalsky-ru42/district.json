@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "RU42D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aginskiy",
+      "en": "Aginskiy",
+      "slug": "aginskiy-ru42d001"
+    },
+    "code": {
+      "id": "RU42D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.787",
+      "lon": "114.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Akshinskiy",
+      "en": "Akshinskiy",
+      "slug": "akshinskiy-ru42d007"
+    },
+    "code": {
+      "id": "RU42D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.248",
+      "lon": "113.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aleksandrovo-Zavodskiy",
+      "en": "Aleksandrovo-Zavodskiy",
+      "slug": "aleksandrovo-zavodskiy-ru42d008"
+    },
+    "code": {
+      "id": "RU42D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.91",
+      "lon": "118.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Balejskiy",
+      "en": "Balejskiy",
+      "slug": "balejskiy-ru42d009"
+    },
+    "code": {
+      "id": "RU42D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.547",
+      "lon": "116.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Borzinskiy",
+      "en": "Borzinskiy",
+      "slug": "borzinskiy-ru42d002"
+    },
+    "code": {
+      "id": "RU42D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.472",
+      "lon": "116.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chernyshevskiy",
+      "en": "Chernyshevskiy",
+      "slug": "chernyshevskiy-ru42d010"
+    },
+    "code": {
+      "id": "RU42D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.849",
+      "lon": "117.08"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chita",
+      "en": "Chita",
+      "slug": "chita-ru42d013"
+    },
+    "code": {
+      "id": "RU42D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.068",
+      "lon": "113.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chitinskiy",
+      "en": "Chitinskiy",
+      "slug": "chitinskiy-ru42d011"
+    },
+    "code": {
+      "id": "RU42D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.241",
+      "lon": "113.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dul'durginskiy",
+      "en": "Dul'durginskiy",
+      "slug": "dul-durginskiy-ru42d005"
+    },
+    "code": {
+      "id": "RU42D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.815",
+      "lon": "113.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gazimuro-Zavodskiy",
+      "en": "Gazimuro-Zavodskiy",
+      "slug": "gazimuro-zavodskiy-ru42d012"
+    },
+    "code": {
+      "id": "RU42D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.424",
+      "lon": "119.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kalarskiy",
+      "en": "Kalarskiy",
+      "slug": "kalarskiy-ru42d014"
+    },
+    "code": {
+      "id": "RU42D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.403",
+      "lon": "118.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kalganskiy",
+      "en": "Kalganskiy",
+      "slug": "kalganskiy-ru42d015"
+    },
+    "code": {
+      "id": "RU42D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.944",
+      "lon": "118.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karymskiy",
+      "en": "Karymskiy",
+      "slug": "karymskiy-ru42d016"
+    },
+    "code": {
+      "id": "RU42D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.819",
+      "lon": "114.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khilokskiy",
+      "en": "Khilokskiy",
+      "slug": "khilokskiy-ru42d017"
+    },
+    "code": {
+      "id": "RU42D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.502",
+      "lon": "111.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnochikojskiy",
+      "en": "Krasnochikojskiy",
+      "slug": "krasnochikojskiy-ru42d018"
+    },
+    "code": {
+      "id": "RU42D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.974",
+      "lon": "109.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnokamenskiy",
+      "en": "Krasnokamenskiy",
+      "slug": "krasnokamenskiy-ru42d019"
+    },
+    "code": {
+      "id": "RU42D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.962",
+      "lon": "118.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kyrinskiy",
+      "en": "Kyrinskiy",
+      "slug": "kyrinskiy-ru42d020"
+    },
+    "code": {
+      "id": "RU42D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.795",
+      "lon": "111.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mogochinskiy",
+      "en": "Mogochinskiy",
+      "slug": "mogochinskiy-ru42d006"
+    },
+    "code": {
+      "id": "RU42D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.676",
+      "lon": "120.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mogojtujskiy",
+      "en": "Mogojtujskiy",
+      "slug": "mogojtujskiy-ru42d021"
+    },
+    "code": {
+      "id": "RU42D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.273",
+      "lon": "115.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nerchinskiy",
+      "en": "Nerchinskiy",
+      "slug": "nerchinskiy-ru42d022"
+    },
+    "code": {
+      "id": "RU42D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.563",
+      "lon": "116.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nerchinsko-Zavodskiy",
+      "en": "Nerchinsko-Zavodskiy",
+      "slug": "nerchinsko-zavodskiy-ru42d023"
+    },
+    "code": {
+      "id": "RU42D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.527",
+      "lon": "119.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Olovjanninskiy",
+      "en": "Olovjanninskiy",
+      "slug": "olovjanninskiy-ru42d025"
+    },
+    "code": {
+      "id": "RU42D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.93",
+      "lon": "116.201"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ononskiy",
+      "en": "Ononskiy",
+      "slug": "ononskiy-ru42d026"
+    },
+    "code": {
+      "id": "RU42D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.262",
+      "lon": "115.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Petrovsk-Zabajkal'skiy",
+      "en": "Petrovsk-Zabajkal'skiy",
+      "slug": "petrovsk-zabajkal-skiy-ru42d004"
+    },
+    "code": {
+      "id": "RU42D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.292",
+      "lon": "108.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Priargunskiy",
+      "en": "Priargunskiy",
+      "slug": "priargunskiy-ru42d027"
+    },
+    "code": {
+      "id": "RU42D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.402",
+      "lon": "118.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shelopuginskiy",
+      "en": "Shelopuginskiy",
+      "slug": "shelopuginskiy-ru42d028"
+    },
+    "code": {
+      "id": "RU42D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.709",
+      "lon": "117.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shilkinskiy",
+      "en": "Shilkinskiy",
+      "slug": "shilkinskiy-ru42d029"
+    },
+    "code": {
+      "id": "RU42D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.822",
+      "lon": "115.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sretenskiy",
+      "en": "Sretenskiy",
+      "slug": "sretenskiy-ru42d003"
+    },
+    "code": {
+      "id": "RU42D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.506",
+      "lon": "118.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tungiro-Olekminskiy",
+      "en": "Tungiro-Olekminskiy",
+      "slug": "tungiro-olekminskiy-ru42d030"
+    },
+    "code": {
+      "id": "RU42D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.982",
+      "lon": "119.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tungokochenskiy",
+      "en": "Tungokochenskiy",
+      "slug": "tungokochenskiy-ru42d031"
+    },
+    "code": {
+      "id": "RU42D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.708",
+      "lon": "115.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uletovskiy",
+      "en": "Uletovskiy",
+      "slug": "uletovskiy-ru42d024"
+    },
+    "code": {
+      "id": "RU42D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.098",
+      "lon": "114.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU42D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zabajkal'skiy",
+      "en": "Zabajkal'skiy",
+      "slug": "zabajkal-skiy-ru42d032"
+    },
+    "code": {
+      "id": "RU42D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU42",
+        "level": 1,
+        "name": {
+          "local": "Zabaykalsky",
+          "en": "Zabaykalsky",
+          "slug": "zabaykalsky-ru42"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.936",
+      "lon": "117.246"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

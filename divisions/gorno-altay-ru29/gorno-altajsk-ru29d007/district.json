@@ -1,0 +1,45 @@
+{
+  "id": "RU29D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gorno-Altajsk",
+    "en": "Gorno-Altajsk",
+    "slug": "gorno-altajsk-ru29d007"
+  },
+  "code": {
+    "id": "RU29D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU29",
+    "level": 1,
+    "name": {
+      "local": "Gorno-Altay",
+      "en": "Gorno-Altay",
+      "slug": "gorno-altay-ru29"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.945",
+    "lon": "85.96"
+  },
+  "metadata": {},
+  "source": {}
+}

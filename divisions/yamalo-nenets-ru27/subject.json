@@ -1,0 +1,33 @@
+{
+  "id": "RU27",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Yamalo-Nenets",
+    "en": "Yamalo-Nenets",
+    "slug": "yamalo-nenets-ru27"
+  },
+  "code": {
+    "id": "RU27",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "65.033",
+    "lon": "78.36"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/yamalo-nenets-ru27/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

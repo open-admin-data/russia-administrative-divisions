@@ -1,0 +1,497 @@
+[
+  {
+    "id": "RU23D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Abazinskiy",
+      "en": "Abazinskiy",
+      "slug": "abazinskiy-ru23d005"
+    },
+    "code": {
+      "id": "RU23D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU23",
+        "level": 1,
+        "name": {
+          "local": "Karachay-Cherkess",
+          "en": "Karachay-Cherkess",
+          "slug": "karachay-cherkess-ru23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.043",
+      "lon": "41.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU23D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Adyge-Khabl'skiy",
+      "en": "Adyge-Khabl'skiy",
+      "slug": "adyge-khabl-skiy-ru23d006"
+    },
+    "code": {
+      "id": "RU23D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU23",
+        "level": 1,
+        "name": {
+          "local": "Karachay-Cherkess",
+          "en": "Karachay-Cherkess",
+          "slug": "karachay-cherkess-ru23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.398",
+      "lon": "41.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU23D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cherkessk",
+      "en": "Cherkessk",
+      "slug": "cherkessk-ru23d007"
+    },
+    "code": {
+      "id": "RU23D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU23",
+        "level": 1,
+        "name": {
+          "local": "Karachay-Cherkess",
+          "en": "Karachay-Cherkess",
+          "slug": "karachay-cherkess-ru23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.221",
+      "lon": "42.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU23D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karachaevsk",
+      "en": "Karachaevsk",
+      "slug": "karachaevsk-ru23d008"
+    },
+    "code": {
+      "id": "RU23D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU23",
+        "level": 1,
+        "name": {
+          "local": "Karachay-Cherkess",
+          "en": "Karachay-Cherkess",
+          "slug": "karachay-cherkess-ru23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.768",
+      "lon": "41.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU23D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karachaevskiy",
+      "en": "Karachaevskiy",
+      "slug": "karachaevskiy-ru23d004"
+    },
+    "code": {
+      "id": "RU23D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU23",
+        "level": 1,
+        "name": {
+          "local": "Karachay-Cherkess",
+          "en": "Karachay-Cherkess",
+          "slug": "karachay-cherkess-ru23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.491",
+      "lon": "42.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU23D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khabezskiy",
+      "en": "Khabezskiy",
+      "slug": "khabezskiy-ru23d009"
+    },
+    "code": {
+      "id": "RU23D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU23",
+        "level": 1,
+        "name": {
+          "local": "Karachay-Cherkess",
+          "en": "Karachay-Cherkess",
+          "slug": "karachay-cherkess-ru23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.196",
+      "lon": "41.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU23D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Malokarachaevskiy",
+      "en": "Malokarachaevskiy",
+      "slug": "malokarachaevskiy-ru23d002"
+    },
+    "code": {
+      "id": "RU23D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU23",
+        "level": 1,
+        "name": {
+          "local": "Karachay-Cherkess",
+          "en": "Karachay-Cherkess",
+          "slug": "karachay-cherkess-ru23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.789",
+      "lon": "42.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU23D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Prikubanskiy",
+      "en": "Prikubanskiy",
+      "slug": "prikubanskiy-ru23d010"
+    },
+    "code": {
+      "id": "RU23D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU23",
+        "level": 1,
+        "name": {
+          "local": "Karachay-Cherkess",
+          "en": "Karachay-Cherkess",
+          "slug": "karachay-cherkess-ru23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.213",
+      "lon": "42.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU23D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Urupskiy",
+      "en": "Urupskiy",
+      "slug": "urupskiy-ru23d003"
+    },
+    "code": {
+      "id": "RU23D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU23",
+        "level": 1,
+        "name": {
+          "local": "Karachay-Cherkess",
+          "en": "Karachay-Cherkess",
+          "slug": "karachay-cherkess-ru23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.796",
+      "lon": "41.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU23D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Dzhegutinskiy",
+      "en": "Ust'-Dzhegutinskiy",
+      "slug": "ust-dzhegutinskiy-ru23d011"
+    },
+    "code": {
+      "id": "RU23D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU23",
+        "level": 1,
+        "name": {
+          "local": "Karachay-Cherkess",
+          "en": "Karachay-Cherkess",
+          "slug": "karachay-cherkess-ru23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.966",
+      "lon": "42.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU23D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zelenchukskiy",
+      "en": "Zelenchukskiy",
+      "slug": "zelenchukskiy-ru23d001"
+    },
+    "code": {
+      "id": "RU23D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU23",
+        "level": 1,
+        "name": {
+          "local": "Karachay-Cherkess",
+          "en": "Karachay-Cherkess",
+          "slug": "karachay-cherkess-ru23"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.759",
+      "lon": "41.546"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

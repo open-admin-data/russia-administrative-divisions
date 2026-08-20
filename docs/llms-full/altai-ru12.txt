@@ -1,0 +1,329 @@
+# Altai — Russia Administrative Divisions
+
+> 64 districts
+> Code: RU12
+> Coordinates: 52.166, 82.234
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Alejsk
+
+Code: RU12D005, Coordinates: 52.482, 82.765
+
+
+### Alejskiy
+
+Code: RU12D006, Coordinates: 52.512, 82.487
+
+
+### Altajskiy
+
+Code: RU12D007, Coordinates: 51.834, 85.284
+
+
+### Baevskiy
+
+Code: RU12D008, Coordinates: 53.337, 80.639
+
+
+### Barnaul
+
+Code: RU12D003, Coordinates: 53.284, 83.688
+
+
+### Belokurikha
+
+Code: RU12D009, Coordinates: 52.009, 84.97
+
+
+### Bijsk
+
+Code: RU12D010, Coordinates: 52.517, 85.135
+
+
+### Bijskiy
+
+Code: RU12D011, Coordinates: 52.592, 85.642
+
+
+### Burlinskiy
+
+Code: RU12D012, Coordinates: 53.303, 78.206
+
+
+### Bystroistokskiy
+
+Code: RU12D013, Coordinates: 52.361, 84.491
+
+
+### Celinnyj
+
+Code: RU12D014, Coordinates: 53.02, 85.662
+
+
+### Charyshskiy
+
+Code: RU12D015, Coordinates: 51.31, 83.644
+
+
+### El&#39;covskiy
+
+Code: RU12D016, Coordinates: 53.202, 86.468
+
+
+### Jarovoe
+
+Code: RU12D017, Coordinates: 52.931, 78.573
+
+
+### Kalmanskiy
+
+Code: RU12D018, Coordinates: 53.019, 83.411
+
+
+### Kamen&#39;-na-Obi
+
+Code: RU12D019, Coordinates: 53.79, 81.321
+
+
+### Khabarskiy
+
+Code: RU12D020, Coordinates: 53.549, 79.681
+
+
+### Kljuchevskiy
+
+Code: RU12D021, Coordinates: 52.252, 79.372
+
+
+### Kosikhinskiy
+
+Code: RU12D022, Coordinates: 53.349, 84.624
+
+
+### Krasnoshhekovskiy
+
+Code: RU12D023, Coordinates: 51.619, 82.942
+
+
+### Krutikhinskiy
+
+Code: RU12D001, Coordinates: 54.026, 80.936
+
+
+### Kulundinskiy
+
+Code: RU12D024, Coordinates: 52.608, 79.073
+
+
+### Kur&#39;inskiy
+
+Code: RU12D025, Coordinates: 51.611, 82.282
+
+
+### Kytmanovskiy
+
+Code: RU12D026, Coordinates: 53.454, 85.389
+
+
+### Loktevskiy
+
+Code: RU12D027, Coordinates: 51.055, 81.596
+
+
+### Mamontovskiy
+
+Code: RU12D028, Coordinates: 52.766, 81.753
+
+
+### Mikhajlovskiy
+
+Code: RU12D029, Coordinates: 51.807, 79.713
+
+
+### Nemeckij Nacional&#39;nyj
+
+Code: RU12D030, Coordinates: 53.29, 78.973
+
+
+### Novichikhinskiy
+
+Code: RU12D031, Coordinates: 52.163, 81.382
+
+
+### Novoaltajsk
+
+Code: RU12D032, Coordinates: 53.404, 83.932
+
+
+### Pankrushikhinskiy
+
+Code: RU12D033, Coordinates: 53.819, 80.366
+
+
+### Pervomajskiy
+
+Code: RU12D034, Coordinates: 53.497, 84.147
+
+
+### Petropavlovskiy
+
+Code: RU12D035, Coordinates: 52.102, 84.125
+
+
+### Pospelikhinskiy
+
+Code: RU12D036, Coordinates: 51.874, 81.802
+
+
+### Rebrikhinskiy
+
+Code: RU12D037, Coordinates: 53.02, 82.226
+
+
+### Rodinskiy
+
+Code: RU12D038, Coordinates: 52.487, 80.266
+
+
+### Romanovskiy
+
+Code: RU12D039, Coordinates: 52.61, 81.108
+
+
+### Rubcovsk
+
+Code: RU12D040, Coordinates: 51.515, 81.208
+
+
+### Rubcovskiy
+
+Code: RU12D041, Coordinates: 51.458, 81.505
+
+
+### Shelabolikhinskiy
+
+Code: RU12D042, Coordinates: 53.441, 82.21
+
+
+### Shipunovskiy
+
+Code: RU12D043, Coordinates: 52.23, 82.158
+
+
+### Sibirskiy
+
+Code: RU12D044, Coordinates: 53.56, 83.818
+
+
+### Slav
+
+Code: RU12D045, Coordinates: 52.981, 78.645
+
+
+### Slavskiy
+
+Code: RU12D046, Coordinates: 53.116, 79.124
+
+
+### Smolenskiy
+
+Code: RU12D002, Coordinates: 52.253, 84.972
+
+
+### Soloneshenskiy
+
+Code: RU12D047, Coordinates: 51.627, 84.431
+
+
+### Soltonskiy
+
+Code: RU12D048, Coordinates: 52.8, 86.621
+
+
+### Suetskiy
+
+Code: RU12D049, Coordinates: 53.3, 79.981
+
+
+### Tabunskiy
+
+Code: RU12D050, Coordinates: 52.926, 79.017
+
+
+### Tal&#39;menskiy
+
+Code: RU12D051, Coordinates: 53.727, 83.47
+
+
+### Tjumencevskiy
+
+Code: RU12D052, Coordinates: 53.225, 81.566
+
+
+### Togul&#39;skiy
+
+Code: RU12D053, Coordinates: 53.501, 86.018
+
+
+### Topchikhinskiy
+
+Code: RU12D054, Coordinates: 52.685, 83.163
+
+
+### Tret&#39;jakovskiy
+
+Code: RU12D055, Coordinates: 50.9, 82.332
+
+
+### Uglovskiy
+
+Code: RU12D056, Coordinates: 51.295, 80.056
+
+
+### Ust&#39;-Kalmanskiy
+
+Code: RU12D057, Coordinates: 51.971, 83.437
+
+
+### Ust&#39;-Pristanskiy
+
+Code: RU12D058, Coordinates: 52.374, 83.627
+
+
+### Volchikhinskiy
+
+Code: RU12D059, Coordinates: 52.011, 80.474
+
+
+### Zalesovskiy
+
+Code: RU12D060, Coordinates: 54.107, 84.745
+
+
+### Zarinsk
+
+Code: RU12D061, Coordinates: 53.701, 84.97
+
+
+### Zarinskiy
+
+Code: RU12D004, Coordinates: 53.954, 85.381
+
+
+### Zav&#39;jalovskiy
+
+Code: RU12D062, Coordinates: 52.897, 80.786
+
+
+### Zmeinogorskiy
+
+Code: RU12D063, Coordinates: 51.192, 82.251
+
+
+### Zonal&#39;nyj
+
+Code: RU12D064, Coordinates: 52.706, 84.951
+
+

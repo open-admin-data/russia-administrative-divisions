@@ -1,0 +1,45 @@
+{
+  "id": "RU72D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dmitrovskiy",
+    "en": "Dmitrovskiy",
+    "slug": "dmitrovskiy-ru72d017"
+  },
+  "code": {
+    "id": "RU72D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.322",
+    "lon": "37.423"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU09D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Neftekumskiy",
+    "en": "Neftekumskiy",
+    "slug": "neftekumskiy-ru09d018"
+  },
+  "code": {
+    "id": "RU09D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU09",
+    "level": 1,
+    "name": {
+      "local": "Stavropol",
+      "en": "Stavropol",
+      "slug": "stavropol-ru09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.564",
+    "lon": "45.04"
+  },
+  "metadata": {},
+  "source": {}
+}

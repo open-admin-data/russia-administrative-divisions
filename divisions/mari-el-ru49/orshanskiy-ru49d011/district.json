@@ -1,0 +1,45 @@
+{
+  "id": "RU49D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Orshanskiy",
+    "en": "Orshanskiy",
+    "slug": "orshanskiy-ru49d011"
+  },
+  "code": {
+    "id": "RU49D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU49",
+    "level": 1,
+    "name": {
+      "local": "Mari El",
+      "en": "Mari El",
+      "slug": "mari-el-ru49"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.884",
+    "lon": "48.033"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU01D026",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pokhvistnevo",
+    "en": "Pokhvistnevo",
+    "slug": "pokhvistnevo-ru01d026"
+  },
+  "code": {
+    "id": "RU01D026",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU01",
+    "level": 1,
+    "name": {
+      "local": "Samara",
+      "en": "Samara",
+      "slug": "samara-ru01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.649",
+    "lon": "52.14"
+  },
+  "metadata": {},
+  "source": {}
+}

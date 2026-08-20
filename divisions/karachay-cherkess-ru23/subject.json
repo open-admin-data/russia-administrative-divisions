@@ -1,0 +1,33 @@
+{
+  "id": "RU23",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Karachay-Cherkess",
+    "en": "Karachay-Cherkess",
+    "slug": "karachay-cherkess-ru23"
+  },
+  "code": {
+    "id": "RU23",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.698",
+    "lon": "41.873"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/karachay-cherkess-ru23/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

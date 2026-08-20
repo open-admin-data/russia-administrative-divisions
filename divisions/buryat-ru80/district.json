@@ -1,0 +1,1037 @@
+[
+  {
+    "id": "RU80D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Barguzinskiy",
+      "en": "Barguzinskiy",
+      "slug": "barguzinskiy-ru80d003"
+    },
+    "code": {
+      "id": "RU80D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.77",
+      "lon": "109.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bauntovskiy",
+      "en": "Bauntovskiy",
+      "slug": "bauntovskiy-ru80d007"
+    },
+    "code": {
+      "id": "RU80D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.69",
+      "lon": "113.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bichurskiy",
+      "en": "Bichurskiy",
+      "slug": "bichurskiy-ru80d008"
+    },
+    "code": {
+      "id": "RU80D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.539",
+      "lon": "107.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dzhidinskiy",
+      "en": "Dzhidinskiy",
+      "slug": "dzhidinskiy-ru80d001"
+    },
+    "code": {
+      "id": "RU80D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.76",
+      "lon": "104.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Eravninskiy",
+      "en": "Eravninskiy",
+      "slug": "eravninskiy-ru80d009"
+    },
+    "code": {
+      "id": "RU80D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.888",
+      "lon": "112.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ivolginskiy",
+      "en": "Ivolginskiy",
+      "slug": "ivolginskiy-ru80d004"
+    },
+    "code": {
+      "id": "RU80D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.65",
+      "lon": "106.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kabanskiy",
+      "en": "Kabanskiy",
+      "slug": "kabanskiy-ru80d005"
+    },
+    "code": {
+      "id": "RU80D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.052",
+      "lon": "106.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khorinskiy",
+      "en": "Khorinskiy",
+      "slug": "khorinskiy-ru80d011"
+    },
+    "code": {
+      "id": "RU80D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.478",
+      "lon": "109.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kizhinginskiy",
+      "en": "Kizhinginskiy",
+      "slug": "kizhinginskiy-ru80d012"
+    },
+    "code": {
+      "id": "RU80D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.752",
+      "lon": "110.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kjakhtinskiy",
+      "en": "Kjakhtinskiy",
+      "slug": "kjakhtinskiy-ru80d013"
+    },
+    "code": {
+      "id": "RU80D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.524",
+      "lon": "106.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kurumkanskiy",
+      "en": "Kurumkanskiy",
+      "slug": "kurumkanskiy-ru80d014"
+    },
+    "code": {
+      "id": "RU80D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.707",
+      "lon": "111.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mujskiy",
+      "en": "Mujskiy",
+      "slug": "mujskiy-ru80d015"
+    },
+    "code": {
+      "id": "RU80D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.218",
+      "lon": "114.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mukhorshibirskiy",
+      "en": "Mukhorshibirskiy",
+      "slug": "mukhorshibirskiy-ru80d016"
+    },
+    "code": {
+      "id": "RU80D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.164",
+      "lon": "108.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Okinskiy",
+      "en": "Okinskiy",
+      "slug": "okinskiy-ru80d017"
+    },
+    "code": {
+      "id": "RU80D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.461",
+      "lon": "100.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pribajkal'skiy",
+      "en": "Pribajkal'skiy",
+      "slug": "pribajkal-skiy-ru80d018"
+    },
+    "code": {
+      "id": "RU80D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.68",
+      "lon": "108.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Selenginskiy",
+      "en": "Selenginskiy",
+      "slug": "selenginskiy-ru80d002"
+    },
+    "code": {
+      "id": "RU80D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.064",
+      "lon": "106.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Severo-Bajkal'skiy",
+      "en": "Severo-Bajkal'skiy",
+      "slug": "severo-bajkal-skiy-ru80d019"
+    },
+    "code": {
+      "id": "RU80D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.973",
+      "lon": "110.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Severobajkal'sk",
+      "en": "Severobajkal'sk",
+      "slug": "severobajkal-sk-ru80d020"
+    },
+    "code": {
+      "id": "RU80D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.648",
+      "lon": "109.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tarbagatajskiy",
+      "en": "Tarbagatajskiy",
+      "slug": "tarbagatajskiy-ru80d021"
+    },
+    "code": {
+      "id": "RU80D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.541",
+      "lon": "107.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tunkinskiy",
+      "en": "Tunkinskiy",
+      "slug": "tunkinskiy-ru80d006"
+    },
+    "code": {
+      "id": "RU80D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.52",
+      "lon": "102.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ulan-Udeh",
+      "en": "Ulan-Udeh",
+      "slug": "ulan-udeh-ru80d010"
+    },
+    "code": {
+      "id": "RU80D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.823",
+      "lon": "107.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zaigraevskiy",
+      "en": "Zaigraevskiy",
+      "slug": "zaigraevskiy-ru80d022"
+    },
+    "code": {
+      "id": "RU80D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.834",
+      "lon": "108.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU80D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zakamenskiy",
+      "en": "Zakamenskiy",
+      "slug": "zakamenskiy-ru80d023"
+    },
+    "code": {
+      "id": "RU80D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU80",
+        "level": 1,
+        "name": {
+          "local": "Buryat",
+          "en": "Buryat",
+          "slug": "buryat-ru80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.652",
+      "lon": "103.536"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

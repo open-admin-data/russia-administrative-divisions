@@ -1,0 +1,45 @@
+{
+  "id": "RU19D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Atjur'evskiy",
+    "en": "Atjur'evskiy",
+    "slug": "atjur-evskiy-ru19d002"
+  },
+  "code": {
+    "id": "RU19D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.352",
+    "lon": "43.296"
+  },
+  "metadata": {},
+  "source": {}
+}

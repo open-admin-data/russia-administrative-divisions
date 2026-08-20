@@ -1,0 +1,33 @@
+{
+  "id": "RU28",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Khabarovsk",
+    "en": "Khabarovsk",
+    "slug": "khabarovsk-ru28"
+  },
+  "code": {
+    "id": "RU28",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.72",
+    "lon": "136.625"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/khabarovsk-ru28/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

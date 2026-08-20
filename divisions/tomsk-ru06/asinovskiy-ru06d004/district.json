@@ -1,0 +1,45 @@
+{
+  "id": "RU06D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Asinovskiy",
+    "en": "Asinovskiy",
+    "slug": "asinovskiy-ru06d004"
+  },
+  "code": {
+    "id": "RU06D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU06",
+    "level": 1,
+    "name": {
+      "local": "Tomsk",
+      "en": "Tomsk",
+      "slug": "tomsk-ru06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.376",
+    "lon": "85.502"
+  },
+  "metadata": {},
+  "source": {}
+}

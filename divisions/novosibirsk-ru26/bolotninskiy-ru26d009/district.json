@@ -1,0 +1,45 @@
+{
+  "id": "RU26D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bolotninskiy",
+    "en": "Bolotninskiy",
+    "slug": "bolotninskiy-ru26d009"
+  },
+  "code": {
+    "id": "RU26D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU26",
+    "level": 1,
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.73",
+    "lon": "84.181"
+  },
+  "metadata": {},
+  "source": {}
+}

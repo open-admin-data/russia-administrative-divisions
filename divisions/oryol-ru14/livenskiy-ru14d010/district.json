@@ -1,0 +1,45 @@
+{
+  "id": "RU14D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Livenskiy",
+    "en": "Livenskiy",
+    "slug": "livenskiy-ru14d010"
+  },
+  "code": {
+    "id": "RU14D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU14",
+    "level": 1,
+    "name": {
+      "local": "Oryol",
+      "en": "Oryol",
+      "slug": "oryol-ru14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.342",
+    "lon": "37.772"
+  },
+  "metadata": {},
+  "source": {}
+}

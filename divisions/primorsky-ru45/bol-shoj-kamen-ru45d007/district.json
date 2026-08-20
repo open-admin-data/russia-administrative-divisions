@@ -1,0 +1,45 @@
+{
+  "id": "RU45D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bol'shoj Kamen'",
+    "en": "Bol'shoj Kamen'",
+    "slug": "bol-shoj-kamen-ru45d007"
+  },
+  "code": {
+    "id": "RU45D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.1",
+    "lon": "132.363"
+  },
+  "metadata": {},
+  "source": {}
+}

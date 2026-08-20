@@ -1,0 +1,119 @@
+# Kurgan — Russia Administrative Divisions
+
+> 22 districts
+> Code: RU71
+> Coordinates: 55.392, 64.194
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Al&#39;menevskiy
+
+Code: RU71D002, Coordinates: 54.876, 63.364
+
+
+### Chastoozerskiy
+
+Code: RU71D003, Coordinates: 55.504, 67.919
+
+
+### Dalmatovskiy
+
+Code: RU71D004, Coordinates: 56.168, 62.971
+
+
+### Jurgamyshskiy
+
+Code: RU71D006, Coordinates: 55.427, 64.523
+
+
+### Kargapol&#39;skiy
+
+Code: RU71D007, Coordinates: 55.916, 64.672
+
+
+### Katajskiy
+
+Code: RU71D008, Coordinates: 56.167, 62.405
+
+
+### Ketovskiy
+
+Code: RU71D009, Coordinates: 55.306, 64.979
+
+
+### Kurgan
+
+Code: RU71D001, Coordinates: 55.441, 65.313
+
+
+### Kurtamyshskiy
+
+Code: RU71D010, Coordinates: 54.78, 64.428
+
+
+### Lebjazh&#39;evskiy
+
+Code: RU71D011, Coordinates: 55.261, 66.499
+
+
+### Makushinskiy
+
+Code: RU71D012, Coordinates: 55.181, 67.19
+
+
+### Mokrousovskiy
+
+Code: RU71D013, Coordinates: 55.767, 66.93
+
+
+### Petukhovskiy
+
+Code: RU71D014, Coordinates: 55.155, 67.979
+
+
+### Polovinskiy
+
+Code: RU71D015, Coordinates: 54.844, 66.097
+
+
+### Pritobol&#39;nyj
+
+Code: RU71D016, Coordinates: 54.871, 65.287
+
+
+### Safakulevskiy
+
+Code: RU71D017, Coordinates: 54.928, 62.458
+
+
+### Shadrinskiy
+
+Code: RU71D005, Coordinates: 56.131, 63.7
+
+
+### Shatrovskiy
+
+Code: RU71D018, Coordinates: 56.497, 64.688
+
+
+### Shchuchanskiy
+
+Code: RU71D019, Coordinates: 55.29, 62.691
+
+
+### Shumikhinskiy
+
+Code: RU71D020, Coordinates: 55.465, 63.213
+
+
+### Vargashinskiy
+
+Code: RU71D021, Coordinates: 55.412, 65.957
+
+
+### Zverinogolovskiy
+
+Code: RU71D022, Coordinates: 54.519, 64.82
+
+

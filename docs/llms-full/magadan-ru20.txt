@@ -1,0 +1,54 @@
+# Magadan — Russia Administrative Divisions
+
+> 9 districts
+> Code: RU20
+> Coordinates: 63.241, 154.925
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Jagodninskiy
+
+Code: RU20D002, Coordinates: 62.673, 150.122
+
+
+### Khasynskiy
+
+Code: RU20D003, Coordinates: 61.353, 152.032
+
+
+### Magadan
+
+Code: RU20D001, Coordinates: 59.71, 150.868
+
+
+### Ol&#39;skiy
+
+Code: RU20D004, Coordinates: 60.152, 153.348
+
+
+### Omsukchanskiy
+
+Code: RU20D005, Coordinates: 63.058, 156.338
+
+
+### Severo-EHvenskiy
+
+Code: RU20D006, Coordinates: 63.538, 160.626
+
+
+### Srednekanskiy
+
+Code: RU20D007, Coordinates: 64.222, 153.961
+
+
+### Susumanskiy
+
+Code: RU20D008, Coordinates: 63.263, 146.74
+
+
+### Ten&#39;kinskiy
+
+Code: RU20D009, Coordinates: 61.678, 148.65
+
+

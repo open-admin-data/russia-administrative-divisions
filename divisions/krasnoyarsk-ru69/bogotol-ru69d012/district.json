@@ -1,0 +1,45 @@
+{
+  "id": "RU69D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bogotol",
+    "en": "Bogotol",
+    "slug": "bogotol-ru69d012"
+  },
+  "code": {
+    "id": "RU69D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.21",
+    "lon": "89.523"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU07D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Volokonovskiy",
+    "en": "Volokonovskiy",
+    "slug": "volokonovskiy-ru07d003"
+  },
+  "code": {
+    "id": "RU07D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU07",
+    "level": 1,
+    "name": {
+      "local": "Belgorod",
+      "en": "Belgorod",
+      "slug": "belgorod-ru07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.466",
+    "lon": "37.8"
+  },
+  "metadata": {},
+  "source": {}
+}

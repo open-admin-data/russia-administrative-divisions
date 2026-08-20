@@ -1,0 +1,45 @@
+{
+  "id": "RU42D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Borzinskiy",
+    "en": "Borzinskiy",
+    "slug": "borzinskiy-ru42d002"
+  },
+  "code": {
+    "id": "RU42D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU42",
+    "level": 1,
+    "name": {
+      "local": "Zabaykalsky",
+      "en": "Zabaykalsky",
+      "slug": "zabaykalsky-ru42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.472",
+    "lon": "116.731"
+  },
+  "metadata": {},
+  "source": {}
+}

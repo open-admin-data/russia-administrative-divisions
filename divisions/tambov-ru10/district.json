@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "RU10D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bondarskiy",
+      "en": "Bondarskiy",
+      "slug": "bondarskiy-ru10d002"
+    },
+    "code": {
+      "id": "RU10D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.97",
+      "lon": "42.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gavrilovskiy",
+      "en": "Gavrilovskiy",
+      "slug": "gavrilovskiy-ru10d006"
+    },
+    "code": {
+      "id": "RU10D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.91",
+      "lon": "42.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Inzhavinskiy",
+      "en": "Inzhavinskiy",
+      "slug": "inzhavinskiy-ru10d014"
+    },
+    "code": {
+      "id": "RU10D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.306",
+      "lon": "42.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kirsanov",
+      "en": "Kirsanov",
+      "slug": "kirsanov-ru10d007"
+    },
+    "code": {
+      "id": "RU10D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.658",
+      "lon": "42.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kirsanovskiy",
+      "en": "Kirsanovskiy",
+      "slug": "kirsanovskiy-ru10d015"
+    },
+    "code": {
+      "id": "RU10D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.645",
+      "lon": "42.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kotovsk",
+      "en": "Kotovsk",
+      "slug": "kotovsk-ru10d008"
+    },
+    "code": {
+      "id": "RU10D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.59",
+      "lon": "41.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Michurinsk",
+      "en": "Michurinsk",
+      "slug": "michurinsk-ru10d009"
+    },
+    "code": {
+      "id": "RU10D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.897",
+      "lon": "40.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Michurinskiy",
+      "en": "Michurinskiy",
+      "slug": "michurinskiy-ru10d016"
+    },
+    "code": {
+      "id": "RU10D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.92",
+      "lon": "40.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mordovskiy",
+      "en": "Mordovskiy",
+      "slug": "mordovskiy-ru10d017"
+    },
+    "code": {
+      "id": "RU10D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.208",
+      "lon": "40.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Morshansk",
+      "en": "Morshansk",
+      "slug": "morshansk-ru10d010"
+    },
+    "code": {
+      "id": "RU10D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.45",
+      "lon": "41.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Morshanskiy",
+      "en": "Morshanskiy",
+      "slug": "morshanskiy-ru10d018"
+    },
+    "code": {
+      "id": "RU10D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.604",
+      "lon": "41.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Muchkapskiy",
+      "en": "Muchkapskiy",
+      "slug": "muchkapskiy-ru10d019"
+    },
+    "code": {
+      "id": "RU10D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.876",
+      "lon": "42.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nikiforovskiy",
+      "en": "Nikiforovskiy",
+      "slug": "nikiforovskiy-ru10d020"
+    },
+    "code": {
+      "id": "RU10D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.871",
+      "lon": "40.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pichaevskiy",
+      "en": "Pichaevskiy",
+      "slug": "pichaevskiy-ru10d021"
+    },
+    "code": {
+      "id": "RU10D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.247",
+      "lon": "42.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rasskazovo",
+      "en": "Rasskazovo",
+      "slug": "rasskazovo-ru10d011"
+    },
+    "code": {
+      "id": "RU10D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.654",
+      "lon": "41.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rasskazovskiy",
+      "en": "Rasskazovskiy",
+      "slug": "rasskazovskiy-ru10d005"
+    },
+    "code": {
+      "id": "RU10D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.566",
+      "lon": "42.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rzhaksinskiy",
+      "en": "Rzhaksinskiy",
+      "slug": "rzhaksinskiy-ru10d022"
+    },
+    "code": {
+      "id": "RU10D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.189",
+      "lon": "42.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sampurskiy",
+      "en": "Sampurskiy",
+      "slug": "sampurskiy-ru10d004"
+    },
+    "code": {
+      "id": "RU10D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.26",
+      "lon": "41.639"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Starojur'evskiy",
+      "en": "Starojur'evskiy",
+      "slug": "starojur-evskiy-ru10d023"
+    },
+    "code": {
+      "id": "RU10D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.356",
+      "lon": "40.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tambov",
+      "en": "Tambov",
+      "slug": "tambov-ru10d012"
+    },
+    "code": {
+      "id": "RU10D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.723",
+      "lon": "41.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tokarevskiy",
+      "en": "Tokarevskiy",
+      "slug": "tokarevskiy-ru10d001"
+    },
+    "code": {
+      "id": "RU10D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.07",
+      "lon": "41.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Umetskiy",
+      "en": "Umetskiy",
+      "slug": "umetskiy-ru10d024"
+    },
+    "code": {
+      "id": "RU10D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.681",
+      "lon": "43.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uvarovo",
+      "en": "Uvarovo",
+      "slug": "uvarovo-ru10d013"
+    },
+    "code": {
+      "id": "RU10D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.976",
+      "lon": "42.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uvarovskiy",
+      "en": "Uvarovskiy",
+      "slug": "uvarovskiy-ru10d025"
+    },
+    "code": {
+      "id": "RU10D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.882",
+      "lon": "42.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zherdevskiy",
+      "en": "Zherdevskiy",
+      "slug": "zherdevskiy-ru10d026"
+    },
+    "code": {
+      "id": "RU10D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.906",
+      "lon": "41.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU10D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Znamenskiy",
+      "en": "Znamenskiy",
+      "slug": "znamenskiy-ru10d003"
+    },
+    "code": {
+      "id": "RU10D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU10",
+        "level": 1,
+        "name": {
+          "local": "Tambov",
+          "en": "Tambov",
+          "slug": "tambov-ru10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.38",
+      "lon": "41.351"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

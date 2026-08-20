@@ -1,0 +1,45 @@
+{
+  "id": "RU31D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ovikovskiy",
+    "en": "Ovikovskiy",
+    "slug": "ovikovskiy-ru31d003"
+  },
+  "code": {
+    "id": "RU31D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU31",
+    "level": 1,
+    "name": {
+      "local": "Kalmykia",
+      "en": "Kalmykia",
+      "slug": "kalmykia-ru31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.076",
+    "lon": "41.95"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU13D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "New Siberia Islands",
+    "en": "New Siberia Islands",
+    "slug": "new-siberia-islands-ru13d020"
+  },
+  "code": {
+    "id": "RU13D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "75.427",
+    "lon": "138.967"
+  },
+  "metadata": {},
+  "source": {}
+}

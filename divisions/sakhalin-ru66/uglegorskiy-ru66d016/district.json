@@ -1,0 +1,45 @@
+{
+  "id": "RU66D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Uglegorskiy",
+    "en": "Uglegorskiy",
+    "slug": "uglegorskiy-ru66d016"
+  },
+  "code": {
+    "id": "RU66D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU66",
+    "level": 1,
+    "name": {
+      "local": "Sakhalin",
+      "en": "Sakhalin",
+      "slug": "sakhalin-ru66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.074",
+    "lon": "142.266"
+  },
+  "metadata": {},
+  "source": {}
+}

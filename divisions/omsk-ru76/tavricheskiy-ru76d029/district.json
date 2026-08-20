@@ -1,0 +1,45 @@
+{
+  "id": "RU76D029",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tavricheskiy",
+    "en": "Tavricheskiy",
+    "slug": "tavricheskiy-ru76d029"
+  },
+  "code": {
+    "id": "RU76D029",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU76",
+    "level": 1,
+    "name": {
+      "local": "Omsk",
+      "en": "Omsk",
+      "slug": "omsk-ru76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.538",
+    "lon": "73.638"
+  },
+  "metadata": {},
+  "source": {}
+}

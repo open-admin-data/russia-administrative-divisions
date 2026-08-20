@@ -1,0 +1,45 @@
+{
+  "id": "RU77D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Medvezh'egorskiy",
+    "en": "Medvezh'egorskiy",
+    "slug": "medvezh-egorskiy-ru77d011"
+  },
+  "code": {
+    "id": "RU77D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU77",
+    "level": 1,
+    "name": {
+      "local": "Karelia",
+      "en": "Karelia",
+      "slug": "karelia-ru77"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "62.689",
+    "lon": "35.272"
+  },
+  "metadata": {},
+  "source": {}
+}

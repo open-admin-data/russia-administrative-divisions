@@ -1,0 +1,45 @@
+{
+  "id": "RU21D037",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Verkhnekamskiy",
+    "en": "Verkhnekamskiy",
+    "slug": "verkhnekamskiy-ru21d037"
+  },
+  "code": {
+    "id": "RU21D037",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU21",
+    "level": 1,
+    "name": {
+      "local": "Kirov",
+      "en": "Kirov",
+      "slug": "kirov-ru21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.793",
+    "lon": "52.464"
+  },
+  "metadata": {},
+  "source": {}
+}

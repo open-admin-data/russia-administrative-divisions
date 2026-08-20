@@ -1,0 +1,33 @@
+{
+  "id": "RU51",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Voronezh",
+    "en": "Voronezh",
+    "slug": "voronezh-ru51"
+  },
+  "code": {
+    "id": "RU51",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 29
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.911",
+    "lon": "40.197"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/voronezh-ru51/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

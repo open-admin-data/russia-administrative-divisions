@@ -1,0 +1,45 @@
+{
+  "id": "RU18D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Apatitskiy",
+    "en": "Apatitskiy",
+    "slug": "apatitskiy-ru18d006"
+  },
+  "code": {
+    "id": "RU18D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU18",
+    "level": 1,
+    "name": {
+      "local": "Murmansk",
+      "en": "Murmansk",
+      "slug": "murmansk-ru18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "67.373",
+    "lon": "33.377"
+  },
+  "metadata": {},
+  "source": {}
+}

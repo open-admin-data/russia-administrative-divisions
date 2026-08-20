@@ -1,0 +1,33 @@
+{
+  "id": "RU47",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Rostov",
+    "en": "Rostov",
+    "slug": "rostov-ru47"
+  },
+  "code": {
+    "id": "RU47",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 49
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.536",
+    "lon": "41.012"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/rostov-ru47/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

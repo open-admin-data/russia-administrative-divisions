@@ -1,0 +1,45 @@
+{
+  "id": "RU35D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mirnyj",
+    "en": "Mirnyj",
+    "slug": "mirnyj-ru35d016"
+  },
+  "code": {
+    "id": "RU35D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU35",
+    "level": 1,
+    "name": {
+      "local": "Arkhangelsk",
+      "en": "Arkhangelsk",
+      "slug": "arkhangelsk-ru35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "62.96",
+    "lon": "40.896"
+  },
+  "metadata": {},
+  "source": {}
+}

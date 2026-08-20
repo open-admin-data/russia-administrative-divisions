@@ -1,0 +1,45 @@
+{
+  "id": "RU72D054",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ljubereckij",
+    "en": "Ljubereckij",
+    "slug": "ljubereckij-ru72d054"
+  },
+  "code": {
+    "id": "RU72D054",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.665",
+    "lon": "38.001"
+  },
+  "metadata": {},
+  "source": {}
+}

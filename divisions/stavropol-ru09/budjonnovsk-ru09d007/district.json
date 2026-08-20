@@ -1,0 +1,45 @@
+{
+  "id": "RU09D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Budjonnovsk",
+    "en": "Budjonnovsk",
+    "slug": "budjonnovsk-ru09d007"
+  },
+  "code": {
+    "id": "RU09D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU09",
+    "level": 1,
+    "name": {
+      "local": "Stavropol",
+      "en": "Stavropol",
+      "slug": "stavropol-ru09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.799",
+    "lon": "44.141"
+  },
+  "metadata": {},
+  "source": {}
+}

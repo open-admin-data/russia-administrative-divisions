@@ -1,0 +1,45 @@
+{
+  "id": "RU11D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tobol'skiy",
+    "en": "Tobol'skiy",
+    "slug": "tobol-skiy-ru11d002"
+  },
+  "code": {
+    "id": "RU11D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.471",
+    "lon": "67.677"
+  },
+  "metadata": {},
+  "source": {}
+}

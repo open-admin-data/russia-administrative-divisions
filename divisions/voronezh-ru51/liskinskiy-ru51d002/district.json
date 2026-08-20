@@ -1,0 +1,45 @@
+{
+  "id": "RU51D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Liskinskiy",
+    "en": "Liskinskiy",
+    "slug": "liskinskiy-ru51d002"
+  },
+  "code": {
+    "id": "RU51D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.04",
+    "lon": "39.546"
+  },
+  "metadata": {},
+  "source": {}
+}

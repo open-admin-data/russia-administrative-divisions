@@ -1,0 +1,33 @@
+{
+  "id": "RU17",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "North Ossetia-Alania",
+    "en": "North Ossetia-Alania",
+    "slug": "north-ossetia-alania-ru17"
+  },
+  "code": {
+    "id": "RU17",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.056",
+    "lon": "44.358"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/north-ossetia-alania-ru17/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

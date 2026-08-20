@@ -1,0 +1,45 @@
+{
+  "id": "RU75D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnoural'sk",
+    "en": "Krasnoural'sk",
+    "slug": "krasnoural-sk-ru75d024"
+  },
+  "code": {
+    "id": "RU75D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.344",
+    "lon": "60.255"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU18D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ostrovnoj",
+    "en": "Ostrovnoj",
+    "slug": "ostrovnoj-ru18d011"
+  },
+  "code": {
+    "id": "RU18D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU18",
+    "level": 1,
+    "name": {
+      "local": "Murmansk",
+      "en": "Murmansk",
+      "slug": "murmansk-ru18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "67.973",
+    "lon": "39.565"
+  },
+  "metadata": {},
+  "source": {}
+}

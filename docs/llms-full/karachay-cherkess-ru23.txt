@@ -1,0 +1,64 @@
+# Karachay-Cherkess — Russia Administrative Divisions
+
+> 11 districts
+> Code: RU23
+> Coordinates: 43.698, 41.873
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Abazinskiy
+
+Code: RU23D005, Coordinates: 44.043, 41.872
+
+
+### Adyge-Khabl&#39;skiy
+
+Code: RU23D006, Coordinates: 44.398, 41.757
+
+
+### Cherkessk
+
+Code: RU23D007, Coordinates: 44.221, 42.065
+
+
+### Karachaevsk
+
+Code: RU23D008, Coordinates: 43.768, 41.908
+
+
+### Karachaevskiy
+
+Code: RU23D004, Coordinates: 43.491, 42.007
+
+
+### Khabezskiy
+
+Code: RU23D009, Coordinates: 44.196, 41.816
+
+
+### Malokarachaevskiy
+
+Code: RU23D002, Coordinates: 43.789, 42.474
+
+
+### Prikubanskiy
+
+Code: RU23D010, Coordinates: 44.213, 42.249
+
+
+### Urupskiy
+
+Code: RU23D003, Coordinates: 43.796, 41.027
+
+
+### Ust&#39;-Dzhegutinskiy
+
+Code: RU23D011, Coordinates: 43.966, 42.083
+
+
+### Zelenchukskiy
+
+Code: RU23D001, Coordinates: 43.759, 41.546
+
+

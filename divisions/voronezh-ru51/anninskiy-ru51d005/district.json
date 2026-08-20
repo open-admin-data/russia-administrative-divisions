@@ -1,0 +1,45 @@
+{
+  "id": "RU51D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Anninskiy",
+    "en": "Anninskiy",
+    "slug": "anninskiy-ru51d005"
+  },
+  "code": {
+    "id": "RU51D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.503",
+    "lon": "40.602"
+  },
+  "metadata": {},
+  "source": {}
+}

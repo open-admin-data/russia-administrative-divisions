@@ -1,0 +1,45 @@
+{
+  "id": "RU69D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Borodino",
+    "en": "Borodino",
+    "slug": "borodino-ru69d016"
+  },
+  "code": {
+    "id": "RU69D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.899",
+    "lon": "94.911"
+  },
+  "metadata": {},
+  "source": {}
+}

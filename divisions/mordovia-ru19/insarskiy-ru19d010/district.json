@@ -1,0 +1,45 @@
+{
+  "id": "RU19D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Insarskiy",
+    "en": "Insarskiy",
+    "slug": "insarskiy-ru19d010"
+  },
+  "code": {
+    "id": "RU19D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.796",
+    "lon": "44.473"
+  },
+  "metadata": {},
+  "source": {}
+}

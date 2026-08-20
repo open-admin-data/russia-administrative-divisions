@@ -1,0 +1,45 @@
+{
+  "id": "RU79D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zaokskiy",
+    "en": "Zaokskiy",
+    "slug": "zaokskiy-ru79d002"
+  },
+  "code": {
+    "id": "RU79D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU79",
+    "level": 1,
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.649",
+    "lon": "37.457"
+  },
+  "metadata": {},
+  "source": {}
+}

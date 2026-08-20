@@ -1,0 +1,45 @@
+{
+  "id": "RU05D035",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Iglinskiy",
+    "en": "Iglinskiy",
+    "slug": "iglinskiy-ru05d035"
+  },
+  "code": {
+    "id": "RU05D035",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.792",
+    "lon": "56.529"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU63D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novocheboksarsk",
+    "en": "Novocheboksarsk",
+    "slug": "novocheboksarsk-ru63d010"
+  },
+  "code": {
+    "id": "RU63D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU63",
+    "level": 1,
+    "name": {
+      "local": "Chuvash",
+      "en": "Chuvash",
+      "slug": "chuvash-ru63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.101",
+    "lon": "47.513"
+  },
+  "metadata": {},
+  "source": {}
+}

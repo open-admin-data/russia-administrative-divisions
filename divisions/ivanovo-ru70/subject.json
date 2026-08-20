@@ -1,0 +1,33 @@
+{
+  "id": "RU70",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Ivanovo",
+    "en": "Ivanovo",
+    "slug": "ivanovo-ru70"
+  },
+  "code": {
+    "id": "RU70",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 25
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.982",
+    "lon": "41.525"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/ivanovo-ru70/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

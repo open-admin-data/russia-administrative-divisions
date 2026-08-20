@@ -1,0 +1,109 @@
+# Komi — Russia Administrative Divisions
+
+> 20 districts
+> Code: RU56
+> Coordinates: 63.997, 54.101
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Inta
+
+Code: RU56D002, Coordinates: 66.046, 60.471
+
+
+### Izhemskiy
+
+Code: RU56D009, Coordinates: 65.32, 53.907
+
+
+### Knjazhpogostskiy
+
+Code: RU56D010, Coordinates: 63.525, 51.452
+
+
+### Kojskiy
+
+Code: RU56D011, Coordinates: 60.508, 51.174
+
+
+### Kortkerosskiy
+
+Code: RU56D012, Coordinates: 61.938, 51.977
+
+
+### Pechora
+
+Code: RU56D003, Coordinates: 64.914, 56.551
+
+
+### Priluzskiy
+
+Code: RU56D013, Coordinates: 60.191, 49.303
+
+
+### Sosnogorsk
+
+Code: RU56D014, Coordinates: 63.704, 54.938
+
+
+### Syktyvdinskiy
+
+Code: RU56D004, Coordinates: 61.706, 50.39
+
+
+### Syktyvkar
+
+Code: RU56D005, Coordinates: 61.711, 50.775
+
+
+### Sysol&#39;skiy
+
+Code: RU56D001, Coordinates: 61.073, 49.968
+
+
+### Troicko-Pechorskiy
+
+Code: RU56D016, Coordinates: 62.339, 57.425
+
+
+### Udorskiy
+
+Code: RU56D017, Coordinates: 63.466, 48.346
+
+
+### Ukhta
+
+Code: RU56D007, Coordinates: 63.644, 53.076
+
+
+### Usinsk
+
+Code: RU56D008, Coordinates: 66.29, 56.478
+
+
+### Ust&#39;-Cilemskiy
+
+Code: RU56D018, Coordinates: 65.647, 51.524
+
+
+### Ust&#39;-Kulomskiy
+
+Code: RU56D019, Coordinates: 61.8, 54.446
+
+
+### Ust&#39;-Vymskiy
+
+Code: RU56D020, Coordinates: 62.198, 49.734
+
+
+### Vorkuta
+
+Code: RU56D006, Coordinates: 67.457, 64.443
+
+
+### Vuktyl
+
+Code: RU56D015, Coordinates: 63.891, 57.259
+
+

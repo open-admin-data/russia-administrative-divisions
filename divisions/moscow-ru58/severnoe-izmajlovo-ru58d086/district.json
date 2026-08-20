@@ -1,0 +1,45 @@
+{
+  "id": "RU58D086",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Severnoe Izmajlovo",
+    "en": "Severnoe Izmajlovo",
+    "slug": "severnoe-izmajlovo-ru58d086"
+  },
+  "code": {
+    "id": "RU58D086",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.806",
+    "lon": "37.798"
+  },
+  "metadata": {},
+  "source": {}
+}

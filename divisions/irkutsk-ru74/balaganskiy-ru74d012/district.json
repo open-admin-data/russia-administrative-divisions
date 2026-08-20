@@ -1,0 +1,45 @@
+{
+  "id": "RU74D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Balaganskiy",
+    "en": "Balaganskiy",
+    "slug": "balaganskiy-ru74d012"
+  },
+  "code": {
+    "id": "RU74D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.618",
+    "lon": "102.793"
+  },
+  "metadata": {},
+  "source": {}
+}

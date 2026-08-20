@@ -1,0 +1,1982 @@
+[
+  {
+    "id": "RU52D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ardatovskiy",
+      "en": "Ardatovskiy",
+      "slug": "ardatovskiy-ru52d007"
+    },
+    "code": {
+      "id": "RU52D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.304",
+      "lon": "43.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arzamas",
+      "en": "Arzamas",
+      "slug": "arzamas-ru52d014"
+    },
+    "code": {
+      "id": "RU52D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.393",
+      "lon": "43.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arzamasskiy",
+      "en": "Arzamasskiy",
+      "slug": "arzamasskiy-ru52d004"
+    },
+    "code": {
+      "id": "RU52D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.539",
+      "lon": "43.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Balakhninskiy",
+      "en": "Balakhninskiy",
+      "slug": "balakhninskiy-ru52d003"
+    },
+    "code": {
+      "id": "RU52D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.475",
+      "lon": "43.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bol'sheboldinskiy",
+      "en": "Bol'sheboldinskiy",
+      "slug": "bol-sheboldinskiy-ru52d008"
+    },
+    "code": {
+      "id": "RU52D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.012",
+      "lon": "45.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bol'shemurashkinskiy",
+      "en": "Bol'shemurashkinskiy",
+      "slug": "bol-shemurashkinskiy-ru52d009"
+    },
+    "code": {
+      "id": "RU52D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.805",
+      "lon": "44.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bor",
+      "en": "Bor",
+      "slug": "bor-ru52d015"
+    },
+    "code": {
+      "id": "RU52D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.31",
+      "lon": "44.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buturlinskiy",
+      "en": "Buturlinskiy",
+      "slug": "buturlinskiy-ru52d010"
+    },
+    "code": {
+      "id": "RU52D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.518",
+      "lon": "44.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chkalovskiy",
+      "en": "Chkalovskiy",
+      "slug": "chkalovskiy-ru52d011"
+    },
+    "code": {
+      "id": "RU52D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.668",
+      "lon": "43.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dal'nekonstantinovskiy",
+      "en": "Dal'nekonstantinovskiy",
+      "slug": "dal-nekonstantinovskiy-ru52d012"
+    },
+    "code": {
+      "id": "RU52D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.815",
+      "lon": "44.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Diveevskiy",
+      "en": "Diveevskiy",
+      "slug": "diveevskiy-ru52d006"
+    },
+    "code": {
+      "id": "RU52D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.073",
+      "lon": "43.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dzerzhinsk",
+      "en": "Dzerzhinsk",
+      "slug": "dzerzhinsk-ru52d016"
+    },
+    "code": {
+      "id": "RU52D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.291",
+      "lon": "43.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "eckij",
+      "en": "eckij",
+      "slug": "eckij-ru52d020"
+    },
+    "code": {
+      "id": "RU52D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.762",
+      "lon": "43.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gaginskiy",
+      "en": "Gaginskiy",
+      "slug": "gaginskiy-ru52d013"
+    },
+    "code": {
+      "id": "RU52D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.225",
+      "lon": "44.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Knjagininskiy",
+      "en": "Knjagininskiy",
+      "slug": "knjagininskiy-ru52d021"
+    },
+    "code": {
+      "id": "RU52D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.783",
+      "lon": "45.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Koverninskiy",
+      "en": "Koverninskiy",
+      "slug": "koverninskiy-ru52d022"
+    },
+    "code": {
+      "id": "RU52D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.147",
+      "lon": "43.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnobakovskiy",
+      "en": "Krasnobakovskiy",
+      "slug": "krasnobakovskiy-ru52d023"
+    },
+    "code": {
+      "id": "RU52D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.102",
+      "lon": "45.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnooktjabr'skiy",
+      "en": "Krasnooktjabr'skiy",
+      "slug": "krasnooktjabr-skiy-ru52d024"
+    },
+    "code": {
+      "id": "RU52D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.313",
+      "lon": "45.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kstovskiy",
+      "en": "Kstovskiy",
+      "slug": "kstovskiy-ru52d001"
+    },
+    "code": {
+      "id": "RU52D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.085",
+      "lon": "44.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kulebakskiy",
+      "en": "Kulebakskiy",
+      "slug": "kulebakskiy-ru52d025"
+    },
+    "code": {
+      "id": "RU52D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.38",
+      "lon": "42.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lukojanovskiy",
+      "en": "Lukojanovskiy",
+      "slug": "lukojanovskiy-ru52d026"
+    },
+    "code": {
+      "id": "RU52D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.019",
+      "lon": "44.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lyskovskiy",
+      "en": "Lyskovskiy",
+      "slug": "lyskovskiy-ru52d005"
+    },
+    "code": {
+      "id": "RU52D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.174",
+      "lon": "45.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Navashinskiy",
+      "en": "Navashinskiy",
+      "slug": "navashinskiy-ru52d002"
+    },
+    "code": {
+      "id": "RU52D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.613",
+      "lon": "42.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizhnij Nov",
+      "en": "Nizhnij Nov",
+      "slug": "nizhnij-nov-ru52d017"
+    },
+    "code": {
+      "id": "RU52D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.291",
+      "lon": "43.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Perevozskiy",
+      "en": "Perevozskiy",
+      "slug": "perevozskiy-ru52d027"
+    },
+    "code": {
+      "id": "RU52D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.573",
+      "lon": "44.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pil'ninskiy",
+      "en": "Pil'ninskiy",
+      "slug": "pil-ninskiy-ru52d028"
+    },
+    "code": {
+      "id": "RU52D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.507",
+      "lon": "45.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pochinkovskiy",
+      "en": "Pochinkovskiy",
+      "slug": "pochinkovskiy-ru52d029"
+    },
+    "code": {
+      "id": "RU52D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.719",
+      "lon": "44.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sechenovskiy",
+      "en": "Sechenovskiy",
+      "slug": "sechenovskiy-ru52d030"
+    },
+    "code": {
+      "id": "RU52D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.211",
+      "lon": "45.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Semjonovskiy",
+      "en": "Semjonovskiy",
+      "slug": "semjonovskiy-ru52d031"
+    },
+    "code": {
+      "id": "RU52D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.886",
+      "lon": "44.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sergachskiy",
+      "en": "Sergachskiy",
+      "slug": "sergachskiy-ru52d032"
+    },
+    "code": {
+      "id": "RU52D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.555",
+      "lon": "45.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shakhunskiy",
+      "en": "Shakhunskiy",
+      "slug": "shakhunskiy-ru52d018"
+    },
+    "code": {
+      "id": "RU52D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.742",
+      "lon": "46.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sharangskiy",
+      "en": "Sharangskiy",
+      "slug": "sharangskiy-ru52d033"
+    },
+    "code": {
+      "id": "RU52D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.125",
+      "lon": "46.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shatkovskiy",
+      "en": "Shatkovskiy",
+      "slug": "shatkovskiy-ru52d034"
+    },
+    "code": {
+      "id": "RU52D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.178",
+      "lon": "44.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sokol'skiy",
+      "en": "Sokol'skiy",
+      "slug": "sokol-skiy-ru52d035"
+    },
+    "code": {
+      "id": "RU52D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.138",
+      "lon": "43.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tonkinskiy",
+      "en": "Tonkinskiy",
+      "slug": "tonkinskiy-ru52d036"
+    },
+    "code": {
+      "id": "RU52D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.277",
+      "lon": "46.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tonshaevskiy",
+      "en": "Tonshaevskiy",
+      "slug": "tonshaevskiy-ru52d037"
+    },
+    "code": {
+      "id": "RU52D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.779",
+      "lon": "47.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Urenskiy",
+      "en": "Urenskiy",
+      "slug": "urenskiy-ru52d038"
+    },
+    "code": {
+      "id": "RU52D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.482",
+      "lon": "45.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vachskiy",
+      "en": "Vachskiy",
+      "slug": "vachskiy-ru52d039"
+    },
+    "code": {
+      "id": "RU52D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.816",
+      "lon": "42.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vadskiy",
+      "en": "Vadskiy",
+      "slug": "vadskiy-ru52d040"
+    },
+    "code": {
+      "id": "RU52D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.497",
+      "lon": "44.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Varnavinskiy",
+      "en": "Varnavinskiy",
+      "slug": "varnavinskiy-ru52d041"
+    },
+    "code": {
+      "id": "RU52D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.503",
+      "lon": "44.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D042",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vetluzhskiy",
+      "en": "Vetluzhskiy",
+      "slug": "vetluzhskiy-ru52d042"
+    },
+    "code": {
+      "id": "RU52D042",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.828",
+      "lon": "45.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D043",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vorotynskiy",
+      "en": "Vorotynskiy",
+      "slug": "vorotynskiy-ru52d043"
+    },
+    "code": {
+      "id": "RU52D043",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.245",
+      "lon": "45.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D044",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Voznesenskiy",
+      "en": "Voznesenskiy",
+      "slug": "voznesenskiy-ru52d044"
+    },
+    "code": {
+      "id": "RU52D044",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.922",
+      "lon": "42.853"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU52D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vyksa",
+      "en": "Vyksa",
+      "slug": "vyksa-ru52d019"
+    },
+    "code": {
+      "id": "RU52D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU52",
+        "level": 1,
+        "name": {
+          "local": "Nizhny Novgorod",
+          "en": "Nizhny Novgorod",
+          "slug": "nizhny-novgorod-ru52"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.175",
+      "lon": "42.193"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

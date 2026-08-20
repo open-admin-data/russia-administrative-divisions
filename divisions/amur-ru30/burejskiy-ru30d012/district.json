@@ -1,0 +1,45 @@
+{
+  "id": "RU30D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Burejskiy",
+    "en": "Burejskiy",
+    "slug": "burejskiy-ru30d012"
+  },
+  "code": {
+    "id": "RU30D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU30",
+    "level": 1,
+    "name": {
+      "local": "Amur",
+      "en": "Amur",
+      "slug": "amur-ru30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.097",
+    "lon": "130.184"
+  },
+  "metadata": {},
+  "source": {}
+}

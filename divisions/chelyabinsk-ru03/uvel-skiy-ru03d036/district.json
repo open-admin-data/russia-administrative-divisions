@@ -1,0 +1,45 @@
+{
+  "id": "RU03D036",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Uvel'skiy",
+    "en": "Uvel'skiy",
+    "slug": "uvel-skiy-ru03d036"
+  },
+  "code": {
+    "id": "RU03D036",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU03",
+    "level": 1,
+    "name": {
+      "local": "Chelyabinsk",
+      "en": "Chelyabinsk",
+      "slug": "chelyabinsk-ru03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.487",
+    "lon": "61.45"
+  },
+  "metadata": {},
+  "source": {}
+}

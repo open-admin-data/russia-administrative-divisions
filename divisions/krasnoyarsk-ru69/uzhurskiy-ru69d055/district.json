@@ -1,0 +1,45 @@
+{
+  "id": "RU69D055",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Uzhurskiy",
+    "en": "Uzhurskiy",
+    "slug": "uzhurskiy-ru69d055"
+  },
+  "code": {
+    "id": "RU69D055",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.377",
+    "lon": "90.091"
+  },
+  "metadata": {},
+  "source": {}
+}

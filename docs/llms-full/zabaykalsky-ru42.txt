@@ -1,0 +1,169 @@
+# Zabaykalsky — Russia Administrative Divisions
+
+> 32 districts
+> Code: RU42
+> Coordinates: 52.224, 116.804
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Aginskiy
+
+Code: RU42D001, Coordinates: 50.787, 114.603
+
+
+### Akshinskiy
+
+Code: RU42D007, Coordinates: 50.248, 113.028
+
+
+### Aleksandrovo-Zavodskiy
+
+Code: RU42D008, Coordinates: 50.91, 118.038
+
+
+### Balejskiy
+
+Code: RU42D009, Coordinates: 51.547, 116.977
+
+
+### Borzinskiy
+
+Code: RU42D002, Coordinates: 50.472, 116.731
+
+
+### Chernyshevskiy
+
+Code: RU42D010, Coordinates: 52.849, 117.08
+
+
+### Chita
+
+Code: RU42D013, Coordinates: 52.068, 113.401
+
+
+### Chitinskiy
+
+Code: RU42D011, Coordinates: 52.241, 113.988
+
+
+### Dul&#39;durginskiy
+
+Code: RU42D005, Coordinates: 50.815, 113.475
+
+
+### Gazimuro-Zavodskiy
+
+Code: RU42D012, Coordinates: 52.424, 119.752
+
+
+### Kalarskiy
+
+Code: RU42D014, Coordinates: 56.403, 118.555
+
+
+### Kalganskiy
+
+Code: RU42D015, Coordinates: 50.944, 118.845
+
+
+### Karymskiy
+
+Code: RU42D016, Coordinates: 51.819, 114.62
+
+
+### Khilokskiy
+
+Code: RU42D017, Coordinates: 51.502, 111.242
+
+
+### Krasnochikojskiy
+
+Code: RU42D018, Coordinates: 49.974, 109.138
+
+
+### Krasnokamenskiy
+
+Code: RU42D019, Coordinates: 49.962, 118.17
+
+
+### Kyrinskiy
+
+Code: RU42D020, Coordinates: 49.795, 111.788
+
+
+### Mogochinskiy
+
+Code: RU42D006, Coordinates: 53.676, 120.262
+
+
+### Mogojtujskiy
+
+Code: RU42D021, Coordinates: 51.273, 115.199
+
+
+### Nerchinskiy
+
+Code: RU42D022, Coordinates: 52.563, 116.113
+
+
+### Nerchinsko-Zavodskiy
+
+Code: RU42D023, Coordinates: 51.527, 119.547
+
+
+### Olovjanninskiy
+
+Code: RU42D025, Coordinates: 50.93, 116.201
+
+
+### Ononskiy
+
+Code: RU42D026, Coordinates: 50.262, 115.351
+
+
+### Petrovsk-Zabajkal&#39;skiy
+
+Code: RU42D004, Coordinates: 51.292, 108.851
+
+
+### Priargunskiy
+
+Code: RU42D027, Coordinates: 50.402, 118.836
+
+
+### Shelopuginskiy
+
+Code: RU42D028, Coordinates: 51.709, 117.638
+
+
+### Shilkinskiy
+
+Code: RU42D029, Coordinates: 51.822, 115.696
+
+
+### Sretenskiy
+
+Code: RU42D003, Coordinates: 52.506, 118.552
+
+
+### Tungiro-Olekminskiy
+
+Code: RU42D030, Coordinates: 54.982, 119.914
+
+
+### Tungokochenskiy
+
+Code: RU42D031, Coordinates: 53.708, 115.867
+
+
+### Uletovskiy
+
+Code: RU42D024, Coordinates: 51.098, 114.549
+
+
+### Zabajkal&#39;skiy
+
+Code: RU42D032, Coordinates: 49.936, 117.246
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "RU54D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Al'keevskiy",
+    "en": "Al'keevskiy",
+    "slug": "al-keevskiy-ru54d013"
+  },
+  "code": {
+    "id": "RU54D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.81",
+    "lon": "49.914"
+  },
+  "metadata": {},
+  "source": {}
+}

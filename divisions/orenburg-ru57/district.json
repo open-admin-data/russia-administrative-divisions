@@ -1,0 +1,1757 @@
+[
+  {
+    "id": "RU57D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Abdulinskiy",
+      "en": "Abdulinskiy",
+      "slug": "abdulinskiy-ru57d003"
+    },
+    "code": {
+      "id": "RU57D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.815",
+      "lon": "53.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Adamovskiy",
+      "en": "Adamovskiy",
+      "slug": "adamovskiy-ru57d004"
+    },
+    "code": {
+      "id": "RU57D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.588",
+      "lon": "59.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Akbulakskiy",
+      "en": "Akbulakskiy",
+      "slug": "akbulakskiy-ru57d005"
+    },
+    "code": {
+      "id": "RU57D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.926",
+      "lon": "55.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Asekeevskiy",
+      "en": "Asekeevskiy",
+      "slug": "asekeevskiy-ru57d006"
+    },
+    "code": {
+      "id": "RU57D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.433",
+      "lon": "52.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Beljaevskiy",
+      "en": "Beljaevskiy",
+      "slug": "beljaevskiy-ru57d007"
+    },
+    "code": {
+      "id": "RU57D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.38",
+      "lon": "56.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buguruslan",
+      "en": "Buguruslan",
+      "slug": "buguruslan-ru57d008"
+    },
+    "code": {
+      "id": "RU57D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.627",
+      "lon": "52.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buguruslanskiy",
+      "en": "Buguruslanskiy",
+      "slug": "buguruslanskiy-ru57d009"
+    },
+    "code": {
+      "id": "RU57D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.756",
+      "lon": "52.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buzuluk",
+      "en": "Buzuluk",
+      "slug": "buzuluk-ru57d010"
+    },
+    "code": {
+      "id": "RU57D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.788",
+      "lon": "52.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buzulukskiy",
+      "en": "Buzulukskiy",
+      "slug": "buzulukskiy-ru57d011"
+    },
+    "code": {
+      "id": "RU57D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.037",
+      "lon": "52.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dombarovskiy",
+      "en": "Dombarovskiy",
+      "slug": "dombarovskiy-ru57d012"
+    },
+    "code": {
+      "id": "RU57D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.835",
+      "lon": "59.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gaj",
+      "en": "Gaj",
+      "slug": "gaj-ru57d013"
+    },
+    "code": {
+      "id": "RU57D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.47",
+      "lon": "58.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gajskiy",
+      "en": "Gajskiy",
+      "slug": "gajskiy-ru57d014"
+    },
+    "code": {
+      "id": "RU57D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.641",
+      "lon": "58.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Grachevskiy",
+      "en": "Grachevskiy",
+      "slug": "grachevskiy-ru57d015"
+    },
+    "code": {
+      "id": "RU57D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.963",
+      "lon": "52.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ilekskiy",
+      "en": "Ilekskiy",
+      "slug": "ilekskiy-ru57d016"
+    },
+    "code": {
+      "id": "RU57D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.474",
+      "lon": "53.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jasnenskiy",
+      "en": "Jasnenskiy",
+      "slug": "jasnenskiy-ru57d017"
+    },
+    "code": {
+      "id": "RU57D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.102",
+      "lon": "60.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Komarovskiy",
+      "en": "Komarovskiy",
+      "slug": "komarovskiy-ru57d018"
+    },
+    "code": {
+      "id": "RU57D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.024",
+      "lon": "59.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kurmanaevskiy",
+      "en": "Kurmanaevskiy",
+      "slug": "kurmanaevskiy-ru57d019"
+    },
+    "code": {
+      "id": "RU57D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.363",
+      "lon": "51.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kuvandykskiy",
+      "en": "Kuvandykskiy",
+      "slug": "kuvandykskiy-ru57d020"
+    },
+    "code": {
+      "id": "RU57D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.317",
+      "lon": "57.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kvarkenskiy",
+      "en": "Kvarkenskiy",
+      "slug": "kvarkenskiy-ru57d021"
+    },
+    "code": {
+      "id": "RU57D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.217",
+      "lon": "59.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Matveevskiy",
+      "en": "Matveevskiy",
+      "slug": "matveevskiy-ru57d022"
+    },
+    "code": {
+      "id": "RU57D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.333",
+      "lon": "53.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mednogorsk",
+      "en": "Mednogorsk",
+      "slug": "mednogorsk-ru57d023"
+    },
+    "code": {
+      "id": "RU57D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.451",
+      "lon": "57.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novoorskiy",
+      "en": "Novoorskiy",
+      "slug": "novoorskiy-ru57d024"
+    },
+    "code": {
+      "id": "RU57D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.451",
+      "lon": "59.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novosergievskiy",
+      "en": "Novosergievskiy",
+      "slug": "novosergievskiy-ru57d025"
+    },
+    "code": {
+      "id": "RU57D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.022",
+      "lon": "53.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novotroick",
+      "en": "Novotroick",
+      "slug": "novotroick-ru57d026"
+    },
+    "code": {
+      "id": "RU57D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.243",
+      "lon": "58.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Orenburg",
+      "en": "Orenburg",
+      "slug": "orenburg-ru57d001"
+    },
+    "code": {
+      "id": "RU57D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.818",
+      "lon": "55.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Orenburgskiy",
+      "en": "Orenburgskiy",
+      "slug": "orenburgskiy-ru57d027"
+    },
+    "code": {
+      "id": "RU57D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.507",
+      "lon": "54.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Orsk",
+      "en": "Orsk",
+      "slug": "orsk-ru57d002"
+    },
+    "code": {
+      "id": "RU57D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.191",
+      "lon": "58.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Perevolockij",
+      "en": "Perevolockij",
+      "slug": "perevolockij-ru57d028"
+    },
+    "code": {
+      "id": "RU57D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.914",
+      "lon": "54.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ponomarevskiy",
+      "en": "Ponomarevskiy",
+      "slug": "ponomarevskiy-ru57d029"
+    },
+    "code": {
+      "id": "RU57D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.194",
+      "lon": "54.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sakmarskiy",
+      "en": "Sakmarskiy",
+      "slug": "sakmarskiy-ru57d030"
+    },
+    "code": {
+      "id": "RU57D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.007",
+      "lon": "55.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Saraktashskiy",
+      "en": "Saraktashskiy",
+      "slug": "saraktashskiy-ru57d031"
+    },
+    "code": {
+      "id": "RU57D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.857",
+      "lon": "56.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sharlykskiy",
+      "en": "Sharlykskiy",
+      "slug": "sharlykskiy-ru57d032"
+    },
+    "code": {
+      "id": "RU57D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.945",
+      "lon": "54.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sol'-Ileckij",
+      "en": "Sol'-Ileckij",
+      "slug": "sol-ileckij-ru57d033"
+    },
+    "code": {
+      "id": "RU57D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.119",
+      "lon": "55.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sorochinsk",
+      "en": "Sorochinsk",
+      "slug": "sorochinsk-ru57d035"
+    },
+    "code": {
+      "id": "RU57D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.415",
+      "lon": "53.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sorochinskiy",
+      "en": "Sorochinskiy",
+      "slug": "sorochinskiy-ru57d034"
+    },
+    "code": {
+      "id": "RU57D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.392",
+      "lon": "53.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Svetlinskiy",
+      "en": "Svetlinskiy",
+      "slug": "svetlinskiy-ru57d036"
+    },
+    "code": {
+      "id": "RU57D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.949",
+      "lon": "60.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tashlinskiy",
+      "en": "Tashlinskiy",
+      "slug": "tashlinskiy-ru57d037"
+    },
+    "code": {
+      "id": "RU57D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.761",
+      "lon": "52.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tjul'ganskiy",
+      "en": "Tjul'ganskiy",
+      "slug": "tjul-ganskiy-ru57d038"
+    },
+    "code": {
+      "id": "RU57D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.356",
+      "lon": "56.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU57D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tockij",
+      "en": "Tockij",
+      "slug": "tockij-ru57d039"
+    },
+    "code": {
+      "id": "RU57D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU57",
+        "level": 1,
+        "name": {
+          "local": "Orenburg",
+          "en": "Orenburg",
+          "slug": "orenburg-ru57"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.32",
+      "lon": "52.547"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

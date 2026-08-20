@@ -1,0 +1,45 @@
+{
+  "id": "RU69D031",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnojarsk",
+    "en": "Krasnojarsk",
+    "slug": "krasnojarsk-ru69d031"
+  },
+  "code": {
+    "id": "RU69D031",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.022",
+    "lon": "92.929"
+  },
+  "metadata": {},
+  "source": {}
+}

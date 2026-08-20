@@ -1,0 +1,45 @@
+{
+  "id": "RU54D040",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sarmanovskiy",
+    "en": "Sarmanovskiy",
+    "slug": "sarmanovskiy-ru54d040"
+  },
+  "code": {
+    "id": "RU54D040",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.252",
+    "lon": "52.679"
+  },
+  "metadata": {},
+  "source": {}
+}

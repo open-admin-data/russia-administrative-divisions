@@ -1,0 +1,45 @@
+{
+  "id": "RU75D058",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Reftinskiy",
+    "en": "Reftinskiy",
+    "slug": "reftinskiy-ru75d058"
+  },
+  "code": {
+    "id": "RU75D058",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.084",
+    "lon": "61.666"
+  },
+  "metadata": {},
+  "source": {}
+}

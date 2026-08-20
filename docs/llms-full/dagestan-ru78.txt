@@ -1,0 +1,264 @@
+# Dagestan — Russia Administrative Divisions
+
+> 51 districts
+> Code: RU78
+> Coordinates: 42.465, 47.041
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Agul&#39;skiy
+
+Code: RU78D013, Coordinates: 41.829, 47.619
+
+
+### Akhtynskiy
+
+Code: RU78D007, Coordinates: 41.36, 47.666
+
+
+### Akhvakhskiy
+
+Code: RU78D002, Coordinates: 42.549, 46.339
+
+
+### Akushinskiy
+
+Code: RU78D014, Coordinates: 42.207, 47.365
+
+
+### Babajurtovskiy
+
+Code: RU78D015, Coordinates: 43.577, 47.145
+
+
+### Botlikhskiy
+
+Code: RU78D012, Coordinates: 42.729, 46.265
+
+
+### Bujnaksk
+
+Code: RU78D024, Coordinates: 42.819, 47.113
+
+
+### Bujnakskiy
+
+Code: RU78D016, Coordinates: 42.697, 47.164
+
+
+### Charodinskiy
+
+Code: RU78D017, Coordinates: 42.111, 46.804
+
+
+### Cumadinskiy
+
+Code: RU78D018, Coordinates: 42.474, 46.063
+
+
+### Cuntinskiy
+
+Code: RU78D019, Coordinates: 42.197, 45.956
+
+
+### Dagestanskie Ogni
+
+Code: RU78D025, Coordinates: 42.114, 48.193
+
+
+### Dakhadaevskiy
+
+Code: RU78D020, Coordinates: 42.077, 47.555
+
+
+### Derbent
+
+Code: RU78D026, Coordinates: 42.055, 48.286
+
+
+### Derbentskiy
+
+Code: RU78D021, Coordinates: 42.029, 48.213
+
+
+### Dokuzparinskiy
+
+Code: RU78D022, Coordinates: 41.366, 47.89
+
+
+### Gergebil&#39;skiy
+
+Code: RU78D023, Coordinates: 42.513, 47.007
+
+
+### Gumbetovskiy
+
+Code: RU78D006, Coordinates: 42.791, 46.53
+
+
+### Gunibskiy
+
+Code: RU78D005, Coordinates: 42.31, 46.958
+
+
+### Izberbash
+
+Code: RU78D027, Coordinates: 42.553, 47.873
+
+
+### Juzhno-Sukhokumsk
+
+Code: RU78D028, Coordinates: 44.658, 45.646
+
+
+### Kajakentskiy
+
+Code: RU78D033, Coordinates: 42.342, 47.89
+
+
+### Kajtagskiy
+
+Code: RU78D034, Coordinates: 42.115, 47.883
+
+
+### Karabudakhkentskiy
+
+Code: RU78D035, Coordinates: 42.658, 47.548
+
+
+### Kaspijsk
+
+Code: RU78D029, Coordinates: 42.873, 47.644
+
+
+### Kazbekovskiy
+
+Code: RU78D011, Coordinates: 43.011, 46.657
+
+
+### Khasavjurt
+
+Code: RU78D030, Coordinates: 43.272, 46.59
+
+
+### Khasavjurtovskiy
+
+Code: RU78D036, Coordinates: 43.346, 46.721
+
+
+### Khivskiy
+
+Code: RU78D037, Coordinates: 41.761, 47.925
+
+
+### Khunzakhskiy
+
+Code: RU78D038, Coordinates: 42.584, 46.643
+
+
+### Kiziljurt
+
+Code: RU78D031, Coordinates: 43.205, 46.892
+
+
+### Kiziljurtovskiy
+
+Code: RU78D039, Coordinates: 43.172, 46.987
+
+
+### Kizljar
+
+Code: RU78D032, Coordinates: 43.846, 46.718
+
+
+### Kizljarskiy
+
+Code: RU78D040, Coordinates: 44.026, 47.001
+
+
+### Kulinskiy
+
+Code: RU78D010, Coordinates: 41.97, 47.217
+
+
+### Kumtorkalinskiy
+
+Code: RU78D041, Coordinates: 43.207, 47.218
+
+
+### Kurakhskiy
+
+Code: RU78D004, Coordinates: 41.605, 47.78
+
+
+### Lakskiy
+
+Code: RU78D042, Coordinates: 42.127, 47.055
+
+
+### Levashinskiy
+
+Code: RU78D043, Coordinates: 42.439, 47.297
+
+
+### Magaramkentskiy
+
+Code: RU78D009, Coordinates: 41.668, 48.374
+
+
+### Makhachkala
+
+Code: RU78D008, Coordinates: 42.934, 47.519
+
+
+### Nogajskiy
+
+Code: RU78D044, Coordinates: 44.377, 45.969
+
+
+### Novolakskiy
+
+Code: RU78D003, Coordinates: 43.149, 46.481
+
+
+### Rutul&#39;skiy
+
+Code: RU78D045, Coordinates: 41.623, 47.298
+
+
+### Sergokalinskiy
+
+Code: RU78D046, Coordinates: 42.359, 47.618
+
+
+### Shamil&#39;skiy
+
+Code: RU78D047, Coordinates: 42.385, 46.522
+
+
+### Sulejman-Stal&#39;skiy
+
+Code: RU78D048, Coordinates: 41.648, 48.148
+
+
+### Tabasaranskiy
+
+Code: RU78D001, Coordinates: 41.937, 48.013
+
+
+### Tarumovskiy
+
+Code: RU78D049, Coordinates: 44.301, 46.597
+
+
+### Tljaratinskiy
+
+Code: RU78D050, Coordinates: 42.064, 46.425
+
+
+### Uncukul&#39;skiy
+
+Code: RU78D051, Coordinates: 42.699, 46.832
+
+

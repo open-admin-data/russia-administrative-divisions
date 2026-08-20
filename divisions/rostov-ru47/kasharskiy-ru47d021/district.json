@@ -1,0 +1,45 @@
+{
+  "id": "RU47D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kasharskiy",
+    "en": "Kasharskiy",
+    "slug": "kasharskiy-ru47d021"
+  },
+  "code": {
+    "id": "RU47D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.03",
+    "lon": "41.23"
+  },
+  "metadata": {},
+  "source": {}
+}

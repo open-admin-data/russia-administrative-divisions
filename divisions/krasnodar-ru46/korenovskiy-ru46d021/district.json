@@ -1,0 +1,45 @@
+{
+  "id": "RU46D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Korenovskiy",
+    "en": "Korenovskiy",
+    "slug": "korenovskiy-ru46d021"
+  },
+  "code": {
+    "id": "RU46D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.495",
+    "lon": "39.39"
+  },
+  "metadata": {},
+  "source": {}
+}

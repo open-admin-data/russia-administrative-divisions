@@ -1,0 +1,45 @@
+{
+  "id": "RU17D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Alagirskiy",
+    "en": "Alagirskiy",
+    "slug": "alagirskiy-ru17d001"
+  },
+  "code": {
+    "id": "RU17D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU17",
+    "level": 1,
+    "name": {
+      "local": "North Ossetia-Alania",
+      "en": "North Ossetia-Alania",
+      "slug": "north-ossetia-alania-ru17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU17",
+      "level": 1,
+      "name": {
+        "local": "North Ossetia-Alania",
+        "en": "North Ossetia-Alania",
+        "slug": "north-ossetia-alania-ru17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.778",
+    "lon": "44.083"
+  },
+  "metadata": {},
+  "source": {}
+}

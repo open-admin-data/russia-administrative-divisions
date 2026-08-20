@@ -1,0 +1,45 @@
+{
+  "id": "RU28D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bikinskiy",
+    "en": "Bikinskiy",
+    "slug": "bikinskiy-ru28d001"
+  },
+  "code": {
+    "id": "RU28D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU28",
+    "level": 1,
+    "name": {
+      "local": "Khabarovsk",
+      "en": "Khabarovsk",
+      "slug": "khabarovsk-ru28"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.929",
+    "lon": "134.249"
+  },
+  "metadata": {},
+  "source": {}
+}

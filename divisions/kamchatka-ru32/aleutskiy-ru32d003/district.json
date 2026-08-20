@@ -1,0 +1,45 @@
+{
+  "id": "RU32D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Aleutskiy",
+    "en": "Aleutskiy",
+    "slug": "aleutskiy-ru32d003"
+  },
+  "code": {
+    "id": "RU32D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU32",
+    "level": 1,
+    "name": {
+      "local": "Kamchatka",
+      "en": "Kamchatka",
+      "slug": "kamchatka-ru32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.062",
+    "lon": "166.214"
+  },
+  "metadata": {},
+  "source": {}
+}

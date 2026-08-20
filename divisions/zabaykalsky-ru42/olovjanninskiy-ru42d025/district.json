@@ -1,0 +1,45 @@
+{
+  "id": "RU42D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Olovjanninskiy",
+    "en": "Olovjanninskiy",
+    "slug": "olovjanninskiy-ru42d025"
+  },
+  "code": {
+    "id": "RU42D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU42",
+    "level": 1,
+    "name": {
+      "local": "Zabaykalsky",
+      "en": "Zabaykalsky",
+      "slug": "zabaykalsky-ru42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.93",
+    "lon": "116.201"
+  },
+  "metadata": {},
+  "source": {}
+}

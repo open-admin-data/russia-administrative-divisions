@@ -1,0 +1,45 @@
+{
+  "id": "RU46D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'-Labinskiy",
+    "en": "Ust'-Labinskiy",
+    "slug": "ust-labinskiy-ru46d001"
+  },
+  "code": {
+    "id": "RU46D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.276",
+    "lon": "39.809"
+  },
+  "metadata": {},
+  "source": {}
+}

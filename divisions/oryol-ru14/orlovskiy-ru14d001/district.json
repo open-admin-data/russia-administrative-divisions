@@ -1,0 +1,45 @@
+{
+  "id": "RU14D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Orlovskiy",
+    "en": "Orlovskiy",
+    "slug": "orlovskiy-ru14d001"
+  },
+  "code": {
+    "id": "RU14D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU14",
+    "level": 1,
+    "name": {
+      "local": "Oryol",
+      "en": "Oryol",
+      "slug": "oryol-ru14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.132",
+    "lon": "35.974"
+  },
+  "metadata": {},
+  "source": {}
+}

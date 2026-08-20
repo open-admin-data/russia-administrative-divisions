@@ -1,0 +1,45 @@
+{
+  "id": "RU42D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nerchinskiy",
+    "en": "Nerchinskiy",
+    "slug": "nerchinskiy-ru42d022"
+  },
+  "code": {
+    "id": "RU42D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU42",
+    "level": 1,
+    "name": {
+      "local": "Zabaykalsky",
+      "en": "Zabaykalsky",
+      "slug": "zabaykalsky-ru42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.563",
+    "lon": "116.113"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU24D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Khlevenskiy",
+    "en": "Khlevenskiy",
+    "slug": "khlevenskiy-ru24d011"
+  },
+  "code": {
+    "id": "RU24D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU24",
+    "level": 1,
+    "name": {
+      "local": "Lipetsk",
+      "en": "Lipetsk",
+      "slug": "lipetsk-ru24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.181",
+    "lon": "39.095"
+  },
+  "metadata": {},
+  "source": {}
+}

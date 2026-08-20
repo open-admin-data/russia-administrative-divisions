@@ -1,0 +1,45 @@
+{
+  "id": "RU46D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kavkazskiy",
+    "en": "Kavkazskiy",
+    "slug": "kavkazskiy-ru46d020"
+  },
+  "code": {
+    "id": "RU46D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.529",
+    "lon": "40.619"
+  },
+  "metadata": {},
+  "source": {}
+}

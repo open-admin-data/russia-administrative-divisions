@@ -1,0 +1,45 @@
+{
+  "id": "RU23D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Adyge-Khabl'skiy",
+    "en": "Adyge-Khabl'skiy",
+    "slug": "adyge-khabl-skiy-ru23d006"
+  },
+  "code": {
+    "id": "RU23D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU23",
+    "level": 1,
+    "name": {
+      "local": "Karachay-Cherkess",
+      "en": "Karachay-Cherkess",
+      "slug": "karachay-cherkess-ru23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.398",
+    "lon": "41.757"
+  },
+  "metadata": {},
+  "source": {}
+}

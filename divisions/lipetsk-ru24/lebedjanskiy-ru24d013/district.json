@@ -1,0 +1,45 @@
+{
+  "id": "RU24D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Lebedjanskiy",
+    "en": "Lebedjanskiy",
+    "slug": "lebedjanskiy-ru24d013"
+  },
+  "code": {
+    "id": "RU24D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU24",
+    "level": 1,
+    "name": {
+      "local": "Lipetsk",
+      "en": "Lipetsk",
+      "slug": "lipetsk-ru24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.959",
+    "lon": "39.207"
+  },
+  "metadata": {},
+  "source": {}
+}

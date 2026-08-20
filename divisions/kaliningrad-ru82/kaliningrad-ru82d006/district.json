@@ -1,0 +1,45 @@
+{
+  "id": "RU82D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kaliningrad",
+    "en": "Kaliningrad",
+    "slug": "kaliningrad-ru82d006"
+  },
+  "code": {
+    "id": "RU82D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU82",
+    "level": 1,
+    "name": {
+      "local": "Kaliningrad",
+      "en": "Kaliningrad",
+      "slug": "kaliningrad-ru82"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.721",
+    "lon": "20.466"
+  },
+  "metadata": {},
+  "source": {}
+}

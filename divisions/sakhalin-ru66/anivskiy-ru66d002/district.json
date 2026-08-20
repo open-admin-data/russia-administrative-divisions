@@ -1,0 +1,45 @@
+{
+  "id": "RU66D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Anivskiy",
+    "en": "Anivskiy",
+    "slug": "anivskiy-ru66d002"
+  },
+  "code": {
+    "id": "RU66D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU66",
+    "level": 1,
+    "name": {
+      "local": "Sakhalin",
+      "en": "Sakhalin",
+      "slug": "sakhalin-ru66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.657",
+    "lon": "142.248"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU58D091",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Silino",
+    "en": "Silino",
+    "slug": "silino-ru58d091"
+  },
+  "code": {
+    "id": "RU58D091",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56",
+    "lon": "37.174"
+  },
+  "metadata": {},
+  "source": {}
+}

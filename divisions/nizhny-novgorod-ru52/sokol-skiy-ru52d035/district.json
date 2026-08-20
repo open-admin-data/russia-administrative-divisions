@@ -1,0 +1,45 @@
+{
+  "id": "RU52D035",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sokol'skiy",
+    "en": "Sokol'skiy",
+    "slug": "sokol-skiy-ru52d035"
+  },
+  "code": {
+    "id": "RU52D035",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU52",
+    "level": 1,
+    "name": {
+      "local": "Nizhny Novgorod",
+      "en": "Nizhny Novgorod",
+      "slug": "nizhny-novgorod-ru52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.138",
+    "lon": "43.323"
+  },
+  "metadata": {},
+  "source": {}
+}

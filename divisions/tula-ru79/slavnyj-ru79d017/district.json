@@ -1,0 +1,45 @@
+{
+  "id": "RU79D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Slavnyj",
+    "en": "Slavnyj",
+    "slug": "slavnyj-ru79d017"
+  },
+  "code": {
+    "id": "RU79D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU79",
+    "level": 1,
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.547",
+    "lon": "36.474"
+  },
+  "metadata": {},
+  "source": {}
+}

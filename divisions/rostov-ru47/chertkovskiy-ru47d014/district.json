@@ -1,0 +1,45 @@
+{
+  "id": "RU47D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chertkovskiy",
+    "en": "Chertkovskiy",
+    "slug": "chertkovskiy-ru47d014"
+  },
+  "code": {
+    "id": "RU47D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.42",
+    "lon": "40.588"
+  },
+  "metadata": {},
+  "source": {}
+}

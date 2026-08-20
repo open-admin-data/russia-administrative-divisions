@@ -1,0 +1,45 @@
+{
+  "id": "RU51D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bogucharskiy",
+    "en": "Bogucharskiy",
+    "slug": "bogucharskiy-ru51d007"
+  },
+  "code": {
+    "id": "RU51D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.868",
+    "lon": "40.561"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU19D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dubenskiy",
+    "en": "Dubenskiy",
+    "slug": "dubenskiy-ru19d006"
+  },
+  "code": {
+    "id": "RU19D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.38",
+    "lon": "46.383"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU27D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shuryshkarskiy",
+    "en": "Shuryshkarskiy",
+    "slug": "shuryshkarskiy-ru27d012"
+  },
+  "code": {
+    "id": "RU27D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU27",
+    "level": 1,
+    "name": {
+      "local": "Yamalo-Nenets",
+      "en": "Yamalo-Nenets",
+      "slug": "yamalo-nenets-ru27"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "65.618",
+    "lon": "64.695"
+  },
+  "metadata": {},
+  "source": {}
+}

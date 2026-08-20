@@ -1,0 +1,69 @@
+# Astrakhan — Russia Administrative Divisions
+
+> 12 districts
+> Code: RU38
+> Coordinates: 46.899, 47.746
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Akhtubinskiy
+
+Code: RU38D001, Coordinates: 48.119, 46.545
+
+
+### Astrakhan&#39;
+
+Code: RU38D002, Coordinates: 46.353, 48.035
+
+
+### Chernojarskiy
+
+Code: RU38D003, Coordinates: 48.011, 45.97
+
+
+### Enotaevskiy
+
+Code: RU38D004, Coordinates: 46.921, 47.193
+
+
+### Ikrjaninskiy
+
+Code: RU38D005, Coordinates: 46.051, 47.662
+
+
+### Kamyzjakskiy
+
+Code: RU38D006, Coordinates: 45.928, 48.13
+
+
+### Kharabalinskiy
+
+Code: RU38D007, Coordinates: 47.409, 47.653
+
+
+### Krasnojarskiy
+
+Code: RU38D008, Coordinates: 46.945, 48.407
+
+
+### Limanskiy
+
+Code: RU38D009, Coordinates: 45.884, 46.996
+
+
+### Narimanovskiy
+
+Code: RU38D010, Coordinates: 46.407, 47.345
+
+
+### Volodarskiy
+
+Code: RU38D011, Coordinates: 46.226, 48.672
+
+
+### ZATO Znamensk
+
+Code: RU38D012, Coordinates: 48.679, 46.194
+
+

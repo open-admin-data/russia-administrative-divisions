@@ -1,0 +1,45 @@
+{
+  "id": "RU12D058",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'-Pristanskiy",
+    "en": "Ust'-Pristanskiy",
+    "slug": "ust-pristanskiy-ru12d058"
+  },
+  "code": {
+    "id": "RU12D058",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.374",
+    "lon": "83.627"
+  },
+  "metadata": {},
+  "source": {}
+}

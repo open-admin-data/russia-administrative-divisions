@@ -1,0 +1,45 @@
+{
+  "id": "RU58D051",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krjukovo",
+    "en": "Krjukovo",
+    "slug": "krjukovo-ru58d051"
+  },
+  "code": {
+    "id": "RU58D051",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.968",
+    "lon": "37.175"
+  },
+  "metadata": {},
+  "source": {}
+}

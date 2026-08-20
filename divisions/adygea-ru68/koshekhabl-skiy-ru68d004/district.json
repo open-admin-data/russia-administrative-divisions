@@ -1,0 +1,45 @@
+{
+  "id": "RU68D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Koshekhabl'skiy",
+    "en": "Koshekhabl'skiy",
+    "slug": "koshekhabl-skiy-ru68d004"
+  },
+  "code": {
+    "id": "RU68D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU68",
+    "level": 1,
+    "name": {
+      "local": "Adygea",
+      "en": "Adygea",
+      "slug": "adygea-ru68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU68",
+      "level": 1,
+      "name": {
+        "local": "Adygea",
+        "en": "Adygea",
+        "slug": "adygea-ru68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.83",
+    "lon": "40.515"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU78D035",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Karabudakhkentskiy",
+    "en": "Karabudakhkentskiy",
+    "slug": "karabudakhkentskiy-ru78d035"
+  },
+  "code": {
+    "id": "RU78D035",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU78",
+    "level": 1,
+    "name": {
+      "local": "Dagestan",
+      "en": "Dagestan",
+      "slug": "dagestan-ru78"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.658",
+    "lon": "47.548"
+  },
+  "metadata": {},
+  "source": {}
+}

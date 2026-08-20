@@ -1,0 +1,722 @@
+[
+  {
+    "id": "RU66D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aleksandrovsk-Sakhalinskiy",
+      "en": "Aleksandrovsk-Sakhalinskiy",
+      "slug": "aleksandrovsk-sakhalinskiy-ru66d005"
+    },
+    "code": {
+      "id": "RU66D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.698",
+      "lon": "142.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anivskiy",
+      "en": "Anivskiy",
+      "slug": "anivskiy-ru66d002"
+    },
+    "code": {
+      "id": "RU66D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.657",
+      "lon": "142.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dolinskiy",
+      "en": "Dolinskiy",
+      "slug": "dolinskiy-ru66d001"
+    },
+    "code": {
+      "id": "RU66D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.416",
+      "lon": "142.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Juzhno-Sakhalinsk",
+      "en": "Juzhno-Sakhalinsk",
+      "slug": "juzhno-sakhalinsk-ru66d006"
+    },
+    "code": {
+      "id": "RU66D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.059",
+      "lon": "142.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kuril'skiy",
+      "en": "Kuril'skiy",
+      "slug": "kuril-skiy-ru66d008"
+    },
+    "code": {
+      "id": "RU66D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.92",
+      "lon": "149.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Makarovskiy",
+      "en": "Makarovskiy",
+      "slug": "makarovskiy-ru66d009"
+    },
+    "code": {
+      "id": "RU66D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.69",
+      "lon": "142.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nevel'skiy",
+      "en": "Nevel'skiy",
+      "slug": "nevel-skiy-ru66d003"
+    },
+    "code": {
+      "id": "RU66D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.479",
+      "lon": "141.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Noglikskiy",
+      "en": "Noglikskiy",
+      "slug": "noglikskiy-ru66d004"
+    },
+    "code": {
+      "id": "RU66D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.854",
+      "lon": "142.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Okhinskiy",
+      "en": "Okhinskiy",
+      "slug": "okhinskiy-ru66d010"
+    },
+    "code": {
+      "id": "RU66D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.028",
+      "lon": "142.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Poronajskiy",
+      "en": "Poronajskiy",
+      "slug": "poronajskiy-ru66d011"
+    },
+    "code": {
+      "id": "RU66D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.511",
+      "lon": "143.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Severo-Kuril'skiy",
+      "en": "Severo-Kuril'skiy",
+      "slug": "severo-kuril-skiy-ru66d012"
+    },
+    "code": {
+      "id": "RU66D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.318",
+      "lon": "155.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Smirnykhovskiy",
+      "en": "Smirnykhovskiy",
+      "slug": "smirnykhovskiy-ru66d013"
+    },
+    "code": {
+      "id": "RU66D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.026",
+      "lon": "143.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tomarinskiy",
+      "en": "Tomarinskiy",
+      "slug": "tomarinskiy-ru66d014"
+    },
+    "code": {
+      "id": "RU66D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.51",
+      "lon": "142.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tymovskiy",
+      "en": "Tymovskiy",
+      "slug": "tymovskiy-ru66d015"
+    },
+    "code": {
+      "id": "RU66D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.776",
+      "lon": "142.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uglegorskiy",
+      "en": "Uglegorskiy",
+      "slug": "uglegorskiy-ru66d016"
+    },
+    "code": {
+      "id": "RU66D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.074",
+      "lon": "142.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU66D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vakhrushev",
+      "en": "Vakhrushev",
+      "slug": "vakhrushev-ru66d007"
+    },
+    "code": {
+      "id": "RU66D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU66",
+        "level": 1,
+        "name": {
+          "local": "Sakhalin",
+          "en": "Sakhalin",
+          "slug": "sakhalin-ru66"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.967",
+      "lon": "142.827"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

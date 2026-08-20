@@ -1,0 +1,45 @@
+{
+  "id": "RU29D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Majminskiy",
+    "en": "Majminskiy",
+    "slug": "majminskiy-ru29d008"
+  },
+  "code": {
+    "id": "RU29D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU29",
+    "level": 1,
+    "name": {
+      "local": "Gorno-Altay",
+      "en": "Gorno-Altay",
+      "slug": "gorno-altay-ru29"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.812",
+    "lon": "86.039"
+  },
+  "metadata": {},
+  "source": {}
+}

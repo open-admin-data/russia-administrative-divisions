@@ -1,0 +1,45 @@
+{
+  "id": "RU21D035",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Uninskiy",
+    "en": "Uninskiy",
+    "slug": "uninskiy-ru21d035"
+  },
+  "code": {
+    "id": "RU21D035",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU21",
+    "level": 1,
+    "name": {
+      "local": "Kirov",
+      "en": "Kirov",
+      "slug": "kirov-ru21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.657",
+    "lon": "51.412"
+  },
+  "metadata": {},
+  "source": {}
+}

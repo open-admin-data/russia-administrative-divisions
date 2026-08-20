@@ -1,0 +1,45 @@
+{
+  "id": "RU32D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'-Bol'shereckij",
+    "en": "Ust'-Bol'shereckij",
+    "slug": "ust-bol-shereckij-ru32d013"
+  },
+  "code": {
+    "id": "RU32D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU32",
+    "level": 1,
+    "name": {
+      "local": "Kamchatka",
+      "en": "Kamchatka",
+      "slug": "kamchatka-ru32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.473",
+    "lon": "157.048"
+  },
+  "metadata": {},
+  "source": {}
+}

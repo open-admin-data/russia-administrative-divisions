@@ -1,0 +1,45 @@
+{
+  "id": "RU10D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rasskazovo",
+    "en": "Rasskazovo",
+    "slug": "rasskazovo-ru10d011"
+  },
+  "code": {
+    "id": "RU10D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU10",
+    "level": 1,
+    "name": {
+      "local": "Tambov",
+      "en": "Tambov",
+      "slug": "tambov-ru10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.654",
+    "lon": "41.882"
+  },
+  "metadata": {},
+  "source": {}
+}

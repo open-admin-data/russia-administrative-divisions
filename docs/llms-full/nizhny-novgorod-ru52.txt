@@ -1,0 +1,229 @@
+# Nizhny Novgorod — Russia Administrative Divisions
+
+> 44 districts
+> Code: RU52
+> Coordinates: 56.056, 44.365
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Ardatovskiy
+
+Code: RU52D007, Coordinates: 55.304, 43.221
+
+
+### Arzamas
+
+Code: RU52D014, Coordinates: 55.393, 43.839
+
+
+### Arzamasskiy
+
+Code: RU52D004, Coordinates: 55.539, 43.64
+
+
+### Balakhninskiy
+
+Code: RU52D003, Coordinates: 56.475, 43.406
+
+
+### Bol&#39;sheboldinskiy
+
+Code: RU52D008, Coordinates: 55.012, 45.239
+
+
+### Bol&#39;shemurashkinskiy
+
+Code: RU52D009, Coordinates: 55.805, 44.72
+
+
+### Bor
+
+Code: RU52D015, Coordinates: 56.31, 44.55
+
+
+### Buturlinskiy
+
+Code: RU52D010, Coordinates: 55.518, 44.889
+
+
+### Chkalovskiy
+
+Code: RU52D011, Coordinates: 56.668, 43.075
+
+
+### Dal&#39;nekonstantinovskiy
+
+Code: RU52D012, Coordinates: 55.815, 44.094
+
+
+### Diveevskiy
+
+Code: RU52D006, Coordinates: 55.073, 43.39
+
+
+### Dzerzhinsk
+
+Code: RU52D016, Coordinates: 56.291, 43.499
+
+
+### eckij
+
+Code: RU52D020, Coordinates: 56.762, 43.601
+
+
+### Gaginskiy
+
+Code: RU52D013, Coordinates: 55.225, 44.993
+
+
+### Knjagininskiy
+
+Code: RU52D021, Coordinates: 55.783, 45.219
+
+
+### Koverninskiy
+
+Code: RU52D022, Coordinates: 57.147, 43.947
+
+
+### Krasnobakovskiy
+
+Code: RU52D023, Coordinates: 57.102, 45.091
+
+
+### Krasnooktjabr&#39;skiy
+
+Code: RU52D024, Coordinates: 55.313, 45.531
+
+
+### Kstovskiy
+
+Code: RU52D001, Coordinates: 56.085, 44.265
+
+
+### Kulebakskiy
+
+Code: RU52D025, Coordinates: 55.38, 42.504
+
+
+### Lukojanovskiy
+
+Code: RU52D026, Coordinates: 55.019, 44.563
+
+
+### Lyskovskiy
+
+Code: RU52D005, Coordinates: 56.174, 45.165
+
+
+### Navashinskiy
+
+Code: RU52D002, Coordinates: 55.613, 42.3
+
+
+### Nizhnij Nov
+
+Code: RU52D017, Coordinates: 56.291, 43.854
+
+
+### Perevozskiy
+
+Code: RU52D027, Coordinates: 55.573, 44.531
+
+
+### Pil&#39;ninskiy
+
+Code: RU52D028, Coordinates: 55.507, 45.966
+
+
+### Pochinkovskiy
+
+Code: RU52D029, Coordinates: 54.719, 44.815
+
+
+### Sechenovskiy
+
+Code: RU52D030, Coordinates: 55.211, 45.887
+
+
+### Semjonovskiy
+
+Code: RU52D031, Coordinates: 56.886, 44.554
+
+
+### Sergachskiy
+
+Code: RU52D032, Coordinates: 55.555, 45.385
+
+
+### Shakhunskiy
+
+Code: RU52D018, Coordinates: 57.742, 46.489
+
+
+### Sharangskiy
+
+Code: RU52D033, Coordinates: 57.125, 46.535
+
+
+### Shatkovskiy
+
+Code: RU52D034, Coordinates: 55.178, 44.206
+
+
+### Sokol&#39;skiy
+
+Code: RU52D035, Coordinates: 57.138, 43.323
+
+
+### Tonkinskiy
+
+Code: RU52D036, Coordinates: 57.277, 46.216
+
+
+### Tonshaevskiy
+
+Code: RU52D037, Coordinates: 57.779, 47.202
+
+
+### Urenskiy
+
+Code: RU52D038, Coordinates: 57.482, 45.843
+
+
+### Vachskiy
+
+Code: RU52D039, Coordinates: 55.816, 42.709
+
+
+### Vadskiy
+
+Code: RU52D040, Coordinates: 55.497, 44.208
+
+
+### Varnavinskiy
+
+Code: RU52D041, Coordinates: 57.503, 44.881
+
+
+### Vetluzhskiy
+
+Code: RU52D042, Coordinates: 57.828, 45.405
+
+
+### Vorotynskiy
+
+Code: RU52D043, Coordinates: 56.245, 45.715
+
+
+### Voznesenskiy
+
+Code: RU52D044, Coordinates: 54.922, 42.853
+
+
+### Vyksa
+
+Code: RU52D019, Coordinates: 55.175, 42.193
+
+

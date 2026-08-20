@@ -1,0 +1,45 @@
+{
+  "id": "RU40D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Lysogorskiy",
+    "en": "Lysogorskiy",
+    "slug": "lysogorskiy-ru40d023"
+  },
+  "code": {
+    "id": "RU40D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.385",
+    "lon": "44.997"
+  },
+  "metadata": {},
+  "source": {}
+}

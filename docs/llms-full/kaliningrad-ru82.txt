@@ -1,0 +1,109 @@
+# Kaliningrad — Russia Administrative Divisions
+
+> 20 districts
+> Code: RU82
+> Coordinates: 54.788, 21.265
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Bagrationovskiy
+
+Code: RU82D003, Coordinates: 54.486, 20.428
+
+
+### Baltijskiy
+
+Code: RU82D007, Coordinates: 54.525, 19.751
+
+
+### Chernjakhovskiy
+
+Code: RU82D008, Coordinates: 54.618, 21.695
+
+
+### Gur&#39;evskiy
+
+Code: RU82D009, Coordinates: 54.786, 20.718
+
+
+### Gusevskiy
+
+Code: RU82D004, Coordinates: 54.628, 22.166
+
+
+### Gvardejskiy
+
+Code: RU82D010, Coordinates: 54.68, 21.008
+
+
+### Jantarnyj
+
+Code: RU82D011, Coordinates: 54.88, 19.949
+
+
+### Kaliningrad
+
+Code: RU82D006, Coordinates: 54.721, 20.466
+
+
+### Krasnoznamenskiy
+
+Code: RU82D012, Coordinates: 54.895, 22.499
+
+
+### Ladushkinskiy
+
+Code: RU82D013, Coordinates: 54.584, 20.186
+
+
+### Mamonovskiy
+
+Code: RU82D014, Coordinates: 54.464, 19.97
+
+
+### Nemanskiy
+
+Code: RU82D015, Coordinates: 54.939, 22.035
+
+
+### Nesterovskiy
+
+Code: RU82D016, Coordinates: 54.513, 22.523
+
+
+### Ozjorskiy
+
+Code: RU82D017, Coordinates: 54.429, 21.91
+
+
+### Pionerskiy
+
+Code: RU82D018, Coordinates: 54.944, 20.226
+
+
+### Polesskiy
+
+Code: RU82D001, Coordinates: 54.863, 21.225
+
+
+### Pravdinskiy
+
+Code: RU82D005, Coordinates: 54.46, 21.096
+
+
+### Svetlogorskiy
+
+Code: RU82D019, Coordinates: 54.934, 20.123
+
+
+### Svetlovskiy
+
+Code: RU82D020, Coordinates: 54.72, 20.212
+
+
+### Zelenogradskiy
+
+Code: RU82D002, Coordinates: 54.848, 20.303
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "RU58D042",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Juzhnoe Tushino",
+    "en": "Juzhnoe Tushino",
+    "slug": "juzhnoe-tushino-ru58d042"
+  },
+  "code": {
+    "id": "RU58D042",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.845",
+    "lon": "37.434"
+  },
+  "metadata": {},
+  "source": {}
+}

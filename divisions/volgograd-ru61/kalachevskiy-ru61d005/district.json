@@ -1,0 +1,45 @@
+{
+  "id": "RU61D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kalachevskiy",
+    "en": "Kalachevskiy",
+    "slug": "kalachevskiy-ru61d005"
+  },
+  "code": {
+    "id": "RU61D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.615",
+    "lon": "43.672"
+  },
+  "metadata": {},
+  "source": {}
+}

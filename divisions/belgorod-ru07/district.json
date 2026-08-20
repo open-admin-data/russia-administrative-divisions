@@ -1,0 +1,902 @@
+[
+  {
+    "id": "RU07D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alekseevskiy",
+      "en": "Alekseevskiy",
+      "slug": "alekseevskiy-ru07d004"
+    },
+    "code": {
+      "id": "RU07D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.533",
+      "lon": "38.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bel",
+      "en": "Bel",
+      "slug": "bel-ru07d007"
+    },
+    "code": {
+      "id": "RU07D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.603",
+      "lon": "36.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belskiy",
+      "en": "Belskiy",
+      "slug": "belskiy-ru07d005"
+    },
+    "code": {
+      "id": "RU07D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.45",
+      "lon": "36.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Borisovskiy",
+      "en": "Borisovskiy",
+      "slug": "borisovskiy-ru07d001"
+    },
+    "code": {
+      "id": "RU07D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.595",
+      "lon": "35.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chernjanskiy",
+      "en": "Chernjanskiy",
+      "slug": "chernjanskiy-ru07d006"
+    },
+    "code": {
+      "id": "RU07D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.963",
+      "lon": "37.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Grajvoronskiy",
+      "en": "Grajvoronskiy",
+      "slug": "grajvoronskiy-ru07d008"
+    },
+    "code": {
+      "id": "RU07D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.534",
+      "lon": "35.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ivnjanskiy",
+      "en": "Ivnjanskiy",
+      "slug": "ivnjanskiy-ru07d009"
+    },
+    "code": {
+      "id": "RU07D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.009",
+      "lon": "36.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jakovlevskiy",
+      "en": "Jakovlevskiy",
+      "slug": "jakovlevskiy-ru07d010"
+    },
+    "code": {
+      "id": "RU07D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.76",
+      "lon": "36.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Korochanskiy",
+      "en": "Korochanskiy",
+      "slug": "korochanskiy-ru07d002"
+    },
+    "code": {
+      "id": "RU07D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.812",
+      "lon": "37.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnenskiy",
+      "en": "Krasnenskiy",
+      "slug": "krasnenskiy-ru07d011"
+    },
+    "code": {
+      "id": "RU07D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.916",
+      "lon": "38.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnojaruzhskiy",
+      "en": "Krasnojaruzhskiy",
+      "slug": "krasnojaruzhskiy-ru07d012"
+    },
+    "code": {
+      "id": "RU07D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.788",
+      "lon": "35.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novooskol'skiy",
+      "en": "Novooskol'skiy",
+      "slug": "novooskol-skiy-ru07d013"
+    },
+    "code": {
+      "id": "RU07D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.741",
+      "lon": "37.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Prokhorovskiy",
+      "en": "Prokhorovskiy",
+      "slug": "prokhorovskiy-ru07d014"
+    },
+    "code": {
+      "id": "RU07D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.006",
+      "lon": "36.82"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rakitjanskiy",
+      "en": "Rakitjanskiy",
+      "slug": "rakitjanskiy-ru07d015"
+    },
+    "code": {
+      "id": "RU07D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.831",
+      "lon": "35.875"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Roven'skoj",
+      "en": "Roven'skoj",
+      "slug": "roven-skoj-ru07d016"
+    },
+    "code": {
+      "id": "RU07D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.018",
+      "lon": "39.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shebekinskiy",
+      "en": "Shebekinskiy",
+      "slug": "shebekinskiy-ru07d017"
+    },
+    "code": {
+      "id": "RU07D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.524",
+      "lon": "37.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Starooskol'skiy",
+      "en": "Starooskol'skiy",
+      "slug": "starooskol-skiy-ru07d018"
+    },
+    "code": {
+      "id": "RU07D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.24",
+      "lon": "37.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Valujskiy",
+      "en": "Valujskiy",
+      "slug": "valujskiy-ru07d019"
+    },
+    "code": {
+      "id": "RU07D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.186",
+      "lon": "38.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vejdelevskiy",
+      "en": "Vejdelevskiy",
+      "slug": "vejdelevskiy-ru07d020"
+    },
+    "code": {
+      "id": "RU07D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.154",
+      "lon": "38.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU07D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Volokonovskiy",
+      "en": "Volokonovskiy",
+      "slug": "volokonovskiy-ru07d003"
+    },
+    "code": {
+      "id": "RU07D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU07",
+        "level": 1,
+        "name": {
+          "local": "Belgorod",
+          "en": "Belgorod",
+          "slug": "belgorod-ru07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.466",
+      "lon": "37.8"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

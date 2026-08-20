@@ -1,0 +1,45 @@
+{
+  "id": "RU69D050",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sukhobuzimskiy",
+    "en": "Sukhobuzimskiy",
+    "slug": "sukhobuzimskiy-ru69d050"
+  },
+  "code": {
+    "id": "RU69D050",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.614",
+    "lon": "93.93"
+  },
+  "metadata": {},
+  "source": {}
+}

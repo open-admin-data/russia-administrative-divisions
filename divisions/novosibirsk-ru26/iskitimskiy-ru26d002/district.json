@@ -1,0 +1,45 @@
+{
+  "id": "RU26D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Iskitimskiy",
+    "en": "Iskitimskiy",
+    "slug": "iskitimskiy-ru26d002"
+  },
+  "code": {
+    "id": "RU26D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU26",
+    "level": 1,
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.7",
+    "lon": "83.568"
+  },
+  "metadata": {},
+  "source": {}
+}

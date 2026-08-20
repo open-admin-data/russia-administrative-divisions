@@ -1,0 +1,45 @@
+{
+  "id": "RU56D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Izhemskiy",
+    "en": "Izhemskiy",
+    "slug": "izhemskiy-ru56d009"
+  },
+  "code": {
+    "id": "RU56D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU56",
+    "level": 1,
+    "name": {
+      "local": "Komi",
+      "en": "Komi",
+      "slug": "komi-ru56"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU56",
+      "level": 1,
+      "name": {
+        "local": "Komi",
+        "en": "Komi",
+        "slug": "komi-ru56"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "65.32",
+    "lon": "53.907"
+  },
+  "metadata": {},
+  "source": {}
+}

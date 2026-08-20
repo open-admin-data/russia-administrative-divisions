@@ -1,0 +1,632 @@
+[
+  {
+    "id": "RU32D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aleutskiy",
+      "en": "Aleutskiy",
+      "slug": "aleutskiy-ru32d003"
+    },
+    "code": {
+      "id": "RU32D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU32",
+        "level": 1,
+        "name": {
+          "local": "Kamchatka",
+          "en": "Kamchatka",
+          "slug": "kamchatka-ru32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.062",
+      "lon": "166.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU32D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bystrinskiy",
+      "en": "Bystrinskiy",
+      "slug": "bystrinskiy-ru32d004"
+    },
+    "code": {
+      "id": "RU32D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU32",
+        "level": 1,
+        "name": {
+          "local": "Kamchatka",
+          "en": "Kamchatka",
+          "slug": "kamchatka-ru32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.542",
+      "lon": "158.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU32D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Elizovskiy",
+      "en": "Elizovskiy",
+      "slug": "elizovskiy-ru32d005"
+    },
+    "code": {
+      "id": "RU32D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU32",
+        "level": 1,
+        "name": {
+          "local": "Kamchatka",
+          "en": "Kamchatka",
+          "slug": "kamchatka-ru32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.83",
+      "lon": "159.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU32D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karaginskiy",
+      "en": "Karaginskiy",
+      "slug": "karaginskiy-ru32d007"
+    },
+    "code": {
+      "id": "RU32D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU32",
+        "level": 1,
+        "name": {
+          "local": "Kamchatka",
+          "en": "Kamchatka",
+          "slug": "kamchatka-ru32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.913",
+      "lon": "162.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU32D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mil'kovskiy",
+      "en": "Mil'kovskiy",
+      "slug": "mil-kovskiy-ru32d001"
+    },
+    "code": {
+      "id": "RU32D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU32",
+        "level": 1,
+        "name": {
+          "local": "Kamchatka",
+          "en": "Kamchatka",
+          "slug": "kamchatka-ru32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.018",
+      "lon": "159.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU32D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oljutorskiy",
+      "en": "Oljutorskiy",
+      "slug": "oljutorskiy-ru32d008"
+    },
+    "code": {
+      "id": "RU32D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU32",
+        "level": 1,
+        "name": {
+          "local": "Kamchatka",
+          "en": "Kamchatka",
+          "slug": "kamchatka-ru32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.145",
+      "lon": "170.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU32D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Palana",
+      "en": "Palana",
+      "slug": "palana-ru32d006"
+    },
+    "code": {
+      "id": "RU32D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU32",
+        "level": 1,
+        "name": {
+          "local": "Kamchatka",
+          "en": "Kamchatka",
+          "slug": "kamchatka-ru32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.065",
+      "lon": "159.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU32D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Penzhinskiy",
+      "en": "Penzhinskiy",
+      "slug": "penzhinskiy-ru32d009"
+    },
+    "code": {
+      "id": "RU32D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU32",
+        "level": 1,
+        "name": {
+          "local": "Kamchatka",
+          "en": "Kamchatka",
+          "slug": "kamchatka-ru32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "63.067",
+      "lon": "166.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU32D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Petropavlovsk-Kamchatskiy",
+      "en": "Petropavlovsk-Kamchatskiy",
+      "slug": "petropavlovsk-kamchatskiy-ru32d010"
+    },
+    "code": {
+      "id": "RU32D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU32",
+        "level": 1,
+        "name": {
+          "local": "Kamchatka",
+          "en": "Kamchatka",
+          "slug": "kamchatka-ru32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.042",
+      "lon": "158.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU32D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sobolevskiy",
+      "en": "Sobolevskiy",
+      "slug": "sobolevskiy-ru32d011"
+    },
+    "code": {
+      "id": "RU32D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU32",
+        "level": 1,
+        "name": {
+          "local": "Kamchatka",
+          "en": "Kamchatka",
+          "slug": "kamchatka-ru32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.307",
+      "lon": "156.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU32D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tigil'skiy",
+      "en": "Tigil'skiy",
+      "slug": "tigil-skiy-ru32d012"
+    },
+    "code": {
+      "id": "RU32D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU32",
+        "level": 1,
+        "name": {
+          "local": "Kamchatka",
+          "en": "Kamchatka",
+          "slug": "kamchatka-ru32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.533",
+      "lon": "159.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU32D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Bol'shereckij",
+      "en": "Ust'-Bol'shereckij",
+      "slug": "ust-bol-shereckij-ru32d013"
+    },
+    "code": {
+      "id": "RU32D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU32",
+        "level": 1,
+        "name": {
+          "local": "Kamchatka",
+          "en": "Kamchatka",
+          "slug": "kamchatka-ru32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.473",
+      "lon": "157.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU32D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Kamchatskiy",
+      "en": "Ust'-Kamchatskiy",
+      "slug": "ust-kamchatskiy-ru32d002"
+    },
+    "code": {
+      "id": "RU32D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU32",
+        "level": 1,
+        "name": {
+          "local": "Kamchatka",
+          "en": "Kamchatka",
+          "slug": "kamchatka-ru32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.477",
+      "lon": "161.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU32D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Viljuchinskiy",
+      "en": "Viljuchinskiy",
+      "slug": "viljuchinskiy-ru32d014"
+    },
+    "code": {
+      "id": "RU32D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU32",
+        "level": 1,
+        "name": {
+          "local": "Kamchatka",
+          "en": "Kamchatka",
+          "slug": "kamchatka-ru32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.9",
+      "lon": "158.343"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

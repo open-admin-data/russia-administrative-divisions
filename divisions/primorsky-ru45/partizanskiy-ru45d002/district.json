@@ -1,0 +1,45 @@
+{
+  "id": "RU45D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Partizanskiy",
+    "en": "Partizanskiy",
+    "slug": "partizanskiy-ru45d002"
+  },
+  "code": {
+    "id": "RU45D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.291",
+    "lon": "133.469"
+  },
+  "metadata": {},
+  "source": {}
+}

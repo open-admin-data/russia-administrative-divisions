@@ -1,0 +1,45 @@
+{
+  "id": "RU35D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kargopol'skiy",
+    "en": "Kargopol'skiy",
+    "slug": "kargopol-skiy-ru35d002"
+  },
+  "code": {
+    "id": "RU35D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU35",
+    "level": 1,
+    "name": {
+      "local": "Arkhangelsk",
+      "en": "Arkhangelsk",
+      "slug": "arkhangelsk-ru35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.364",
+    "lon": "38.685"
+  },
+  "metadata": {},
+  "source": {}
+}

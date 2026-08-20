@@ -1,0 +1,45 @@
+{
+  "id": "RU08D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ugranskiy",
+    "en": "Ugranskiy",
+    "slug": "ugranskiy-ru08d022"
+  },
+  "code": {
+    "id": "RU08D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU08",
+    "level": 1,
+    "name": {
+      "local": "Smolensk",
+      "en": "Smolensk",
+      "slug": "smolensk-ru08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.692",
+    "lon": "34.249"
+  },
+  "metadata": {},
+  "source": {}
+}

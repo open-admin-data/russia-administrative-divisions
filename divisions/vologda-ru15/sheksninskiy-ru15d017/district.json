@@ -1,0 +1,45 @@
+{
+  "id": "RU15D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sheksninskiy",
+    "en": "Sheksninskiy",
+    "slug": "sheksninskiy-ru15d017"
+  },
+  "code": {
+    "id": "RU15D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU15",
+    "level": 1,
+    "name": {
+      "local": "Vologda",
+      "en": "Vologda",
+      "slug": "vologda-ru15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.292",
+    "lon": "38.537"
+  },
+  "metadata": {},
+  "source": {}
+}

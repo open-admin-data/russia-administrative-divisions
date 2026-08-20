@@ -1,0 +1,45 @@
+{
+  "id": "RU74D029",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sajansk",
+    "en": "Sajansk",
+    "slug": "sajansk-ru74d029"
+  },
+  "code": {
+    "id": "RU74D029",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.113",
+    "lon": "102.187"
+  },
+  "metadata": {},
+  "source": {}
+}

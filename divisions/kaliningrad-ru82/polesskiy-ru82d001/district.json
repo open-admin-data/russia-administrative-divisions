@@ -1,0 +1,45 @@
+{
+  "id": "RU82D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Polesskiy",
+    "en": "Polesskiy",
+    "slug": "polesskiy-ru82d001"
+  },
+  "code": {
+    "id": "RU82D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU82",
+    "level": 1,
+    "name": {
+      "local": "Kaliningrad",
+      "en": "Kaliningrad",
+      "slug": "kaliningrad-ru82"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.863",
+    "lon": "21.225"
+  },
+  "metadata": {},
+  "source": {}
+}

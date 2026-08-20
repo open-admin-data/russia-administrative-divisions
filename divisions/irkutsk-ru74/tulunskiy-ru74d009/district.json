@@ -1,0 +1,45 @@
+{
+  "id": "RU74D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tulunskiy",
+    "en": "Tulunskiy",
+    "slug": "tulunskiy-ru74d009"
+  },
+  "code": {
+    "id": "RU74D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.088",
+    "lon": "100.214"
+  },
+  "metadata": {},
+  "source": {}
+}

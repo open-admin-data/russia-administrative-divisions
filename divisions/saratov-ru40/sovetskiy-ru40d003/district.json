@@ -1,0 +1,45 @@
+{
+  "id": "RU40D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sovetskiy",
+    "en": "Sovetskiy",
+    "slug": "sovetskiy-ru40d003"
+  },
+  "code": {
+    "id": "RU40D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.306",
+    "lon": "46.899"
+  },
+  "metadata": {},
+  "source": {}
+}

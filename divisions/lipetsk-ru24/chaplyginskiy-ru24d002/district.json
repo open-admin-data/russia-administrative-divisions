@@ -1,0 +1,45 @@
+{
+  "id": "RU24D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chaplyginskiy",
+    "en": "Chaplyginskiy",
+    "slug": "chaplyginskiy-ru24d002"
+  },
+  "code": {
+    "id": "RU24D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU24",
+    "level": 1,
+    "name": {
+      "local": "Lipetsk",
+      "en": "Lipetsk",
+      "slug": "lipetsk-ru24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.217",
+    "lon": "39.934"
+  },
+  "metadata": {},
+  "source": {}
+}

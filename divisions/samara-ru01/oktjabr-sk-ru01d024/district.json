@@ -1,0 +1,45 @@
+{
+  "id": "RU01D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Oktjabr'sk",
+    "en": "Oktjabr'sk",
+    "slug": "oktjabr-sk-ru01d024"
+  },
+  "code": {
+    "id": "RU01D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU01",
+    "level": 1,
+    "name": {
+      "local": "Samara",
+      "en": "Samara",
+      "slug": "samara-ru01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.166",
+    "lon": "48.671"
+  },
+  "metadata": {},
+  "source": {}
+}

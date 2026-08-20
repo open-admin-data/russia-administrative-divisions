@@ -1,0 +1,45 @@
+{
+  "id": "RU65D030",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Unechskiy",
+    "en": "Unechskiy",
+    "slug": "unechskiy-ru65d030"
+  },
+  "code": {
+    "id": "RU65D030",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU65",
+    "level": 1,
+    "name": {
+      "local": "Bryansk",
+      "en": "Bryansk",
+      "slug": "bryansk-ru65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.842",
+    "lon": "32.792"
+  },
+  "metadata": {},
+  "source": {}
+}

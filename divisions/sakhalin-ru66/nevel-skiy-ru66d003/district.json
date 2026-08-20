@@ -1,0 +1,45 @@
+{
+  "id": "RU66D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nevel'skiy",
+    "en": "Nevel'skiy",
+    "slug": "nevel-skiy-ru66d003"
+  },
+  "code": {
+    "id": "RU66D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU66",
+    "level": 1,
+    "name": {
+      "local": "Sakhalin",
+      "en": "Sakhalin",
+      "slug": "sakhalin-ru66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.479",
+    "lon": "141.974"
+  },
+  "metadata": {},
+  "source": {}
+}

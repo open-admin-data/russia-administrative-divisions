@@ -1,0 +1,104 @@
+# Khabarovsk — Russia Administrative Divisions
+
+> 19 districts
+> Code: RU28
+> Coordinates: 50.72, 136.625
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Ajano-Majskiy
+
+Code: RU28D005, Coordinates: 57.409, 135.248
+
+
+### Amurskiy
+
+Code: RU28D006, Coordinates: 49.711, 135.459
+
+
+### Bikinskiy
+
+Code: RU28D001, Coordinates: 46.929, 134.249
+
+
+### Imeni Lazo
+
+Code: RU28D007, Coordinates: 47.509, 136.352
+
+
+### Imeni Poliny Osipenko
+
+Code: RU28D008, Coordinates: 52.452, 136.394
+
+
+### Khabarovsk
+
+Code: RU28D010, Coordinates: 48.483, 135.066
+
+
+### Khabarovskiy
+
+Code: RU28D009, Coordinates: 49.427, 133.867
+
+
+### Komsomol&#39;sk-na-Amure
+
+Code: RU28D011, Coordinates: 50.554, 136.962
+
+
+### Komsomol&#39;skiy
+
+Code: RU28D002, Coordinates: 50.484, 137.987
+
+
+### Nanajskiy
+
+Code: RU28D012, Coordinates: 49.337, 136.773
+
+
+### Nikolaevskiy
+
+Code: RU28D003, Coordinates: 53.711, 139.801
+
+
+### Okhotskiy
+
+Code: RU28D013, Coordinates: 60.436, 141.127
+
+
+### Solnechnyj
+
+Code: RU28D014, Coordinates: 51.247, 136.308
+
+
+### Sovetsko-Gavanskiy
+
+Code: RU28D015, Coordinates: 48.385, 139.312
+
+
+### Tuguro-CHumikanskiy
+
+Code: RU28D016, Coordinates: 54.607, 134.084
+
+
+### Ul&#39;chskiy
+
+Code: RU28D017, Coordinates: 51.785, 139.622
+
+
+### Vaninskiy
+
+Code: RU28D018, Coordinates: 50.253, 139.912
+
+
+### Verkhnebureinskiy
+
+Code: RU28D004, Coordinates: 50.925, 132.741
+
+
+### Vjazemskiy
+
+Code: RU28D019, Coordinates: 47.485, 135.054
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "RU71D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vargashinskiy",
+    "en": "Vargashinskiy",
+    "slug": "vargashinskiy-ru71d021"
+  },
+  "code": {
+    "id": "RU71D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.412",
+    "lon": "65.957"
+  },
+  "metadata": {},
+  "source": {}
+}

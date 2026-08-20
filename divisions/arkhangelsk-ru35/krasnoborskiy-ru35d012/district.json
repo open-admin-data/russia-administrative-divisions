@@ -1,0 +1,45 @@
+{
+  "id": "RU35D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnoborskiy",
+    "en": "Krasnoborskiy",
+    "slug": "krasnoborskiy-ru35d012"
+  },
+  "code": {
+    "id": "RU35D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU35",
+    "level": 1,
+    "name": {
+      "local": "Arkhangelsk",
+      "en": "Arkhangelsk",
+      "slug": "arkhangelsk-ru35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.828",
+    "lon": "46.731"
+  },
+  "metadata": {},
+  "source": {}
+}

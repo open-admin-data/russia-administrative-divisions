@@ -1,0 +1,45 @@
+{
+  "id": "RU51D028",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Verkhnemamonskiy",
+    "en": "Verkhnemamonskiy",
+    "slug": "verkhnemamonskiy-ru51d028"
+  },
+  "code": {
+    "id": "RU51D028",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.208",
+    "lon": "40.401"
+  },
+  "metadata": {},
+  "source": {}
+}

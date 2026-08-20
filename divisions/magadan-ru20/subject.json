@@ -1,0 +1,33 @@
+{
+  "id": "RU20",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Magadan",
+    "en": "Magadan",
+    "slug": "magadan-ru20"
+  },
+  "code": {
+    "id": "RU20",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "63.241",
+    "lon": "154.925"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/magadan-ru20/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

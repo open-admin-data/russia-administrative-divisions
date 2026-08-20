@@ -1,0 +1,45 @@
+{
+  "id": "RU14D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dolzhanskiy",
+    "en": "Dolzhanskiy",
+    "slug": "dolzhanskiy-ru14d003"
+  },
+  "code": {
+    "id": "RU14D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU14",
+    "level": 1,
+    "name": {
+      "local": "Oryol",
+      "en": "Oryol",
+      "slug": "oryol-ru14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.084",
+    "lon": "37.412"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,134 @@
+# Tyumen — Russia Administrative Divisions
+
+> 25 districts
+> Code: RU11
+> Coordinates: 57.501, 68.622
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Abatskiy
+
+Code: RU11D003, Coordinates: 56.236, 70.415
+
+
+### Armizonskiy
+
+Code: RU11D004, Coordinates: 55.913, 67.638
+
+
+### Aromashevskiy
+
+Code: RU11D005, Coordinates: 56.933, 68.969
+
+
+### Berdjuzhskiy
+
+Code: RU11D006, Coordinates: 55.774, 68.516
+
+
+### Golyshmanovskiy
+
+Code: RU11D007, Coordinates: 56.43, 68.424
+
+
+### Isetskiy
+
+Code: RU11D008, Coordinates: 56.548, 65.444
+
+
+### Ishim
+
+Code: RU11D010, Coordinates: 56.099, 69.488
+
+
+### Ishimskiy
+
+Code: RU11D009, Coordinates: 56.309, 69.234
+
+
+### Jalutorovsk
+
+Code: RU11D012, Coordinates: 56.651, 66.299
+
+
+### Jalutorovskiy
+
+Code: RU11D011, Coordinates: 56.879, 66.48
+
+
+### Jarkovskiy
+
+Code: RU11D013, Coordinates: 57.573, 67.189
+
+
+### Kazanskiy
+
+Code: RU11D014, Coordinates: 55.599, 69.27
+
+
+### Nizhnetavdinskiy
+
+Code: RU11D015, Coordinates: 57.631, 66.114
+
+
+### Omutinskiy
+
+Code: RU11D016, Coordinates: 56.419, 67.705
+
+
+### Sladkovskiy
+
+Code: RU11D017, Coordinates: 55.554, 70.116
+
+
+### Sorokinskiy
+
+Code: RU11D018, Coordinates: 56.699, 69.815
+
+
+### Tjumen&#39;
+
+Code: RU11D019, Coordinates: 57.184, 65.559
+
+
+### Tjumenskiy
+
+Code: RU11D020, Coordinates: 57.071, 65.978
+
+
+### Tobol&#39;sk
+
+Code: RU11D021, Coordinates: 58.235, 68.312
+
+
+### Tobol&#39;skiy
+
+Code: RU11D002, Coordinates: 58.471, 67.677
+
+
+### Uporovskiy
+
+Code: RU11D022, Coordinates: 56.238, 65.99
+
+
+### Uvatskiy
+
+Code: RU11D001, Coordinates: 59.139, 71.204
+
+
+### Vagajskiy
+
+Code: RU11D023, Coordinates: 57.727, 69.709
+
+
+### Vikulovskiy
+
+Code: RU11D024, Coordinates: 56.878, 70.768
+
+
+### Zavodoukovsk
+
+Code: RU11D025, Coordinates: 56.507, 66.8
+
+

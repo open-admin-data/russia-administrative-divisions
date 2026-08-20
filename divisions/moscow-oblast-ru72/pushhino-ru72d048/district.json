@@ -1,0 +1,45 @@
+{
+  "id": "RU72D048",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pushhino",
+    "en": "Pushhino",
+    "slug": "pushhino-ru72d048"
+  },
+  "code": {
+    "id": "RU72D048",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.827",
+    "lon": "37.612"
+  },
+  "metadata": {},
+  "source": {}
+}

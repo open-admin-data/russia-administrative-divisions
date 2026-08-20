@@ -1,0 +1,33 @@
+{
+  "id": "RU56",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Komi",
+    "en": "Komi",
+    "slug": "komi-ru56"
+  },
+  "code": {
+    "id": "RU56",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "63.997",
+    "lon": "54.101"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/komi-ru56/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

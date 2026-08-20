@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "RU73D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bezhanickij",
+      "en": "Bezhanickij",
+      "slug": "bezhanickij-ru73d006"
+    },
+    "code": {
+      "id": "RU73D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.121",
+      "lon": "30.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dedovichskiy",
+      "en": "Dedovichskiy",
+      "slug": "dedovichskiy-ru73d007"
+    },
+    "code": {
+      "id": "RU73D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.515",
+      "lon": "30.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dnovskiy",
+      "en": "Dnovskiy",
+      "slug": "dnovskiy-ru73d008"
+    },
+    "code": {
+      "id": "RU73D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.81",
+      "lon": "30.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gdovskiy",
+      "en": "Gdovskiy",
+      "slug": "gdovskiy-ru73d009"
+    },
+    "code": {
+      "id": "RU73D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.633",
+      "lon": "27.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnoskiy",
+      "en": "Krasnoskiy",
+      "slug": "krasnoskiy-ru73d010"
+    },
+    "code": {
+      "id": "RU73D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.764",
+      "lon": "28.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kun'inskiy",
+      "en": "Kun'inskiy",
+      "slug": "kun-inskiy-ru73d011"
+    },
+    "code": {
+      "id": "RU73D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.113",
+      "lon": "31.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Loknjanskiy",
+      "en": "Loknjanskiy",
+      "slug": "loknjanskiy-ru73d012"
+    },
+    "code": {
+      "id": "RU73D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.774",
+      "lon": "30.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novorzhevskiy",
+      "en": "Novorzhevskiy",
+      "slug": "novorzhevskiy-ru73d014"
+    },
+    "code": {
+      "id": "RU73D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.096",
+      "lon": "29.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novosokol'nicheskiy",
+      "en": "Novosokol'nicheskiy",
+      "slug": "novosokol-nicheskiy-ru73d015"
+    },
+    "code": {
+      "id": "RU73D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.425",
+      "lon": "29.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Opocheckij",
+      "en": "Opocheckij",
+      "slug": "opocheckij-ru73d016"
+    },
+    "code": {
+      "id": "RU73D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.642",
+      "lon": "28.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Palkinskiy",
+      "en": "Palkinskiy",
+      "slug": "palkinskiy-ru73d017"
+    },
+    "code": {
+      "id": "RU73D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.504",
+      "lon": "27.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pechorskiy",
+      "en": "Pechorskiy",
+      "slug": "pechorskiy-ru73d018"
+    },
+    "code": {
+      "id": "RU73D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.698",
+      "lon": "27.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pljusskiy",
+      "en": "Pljusskiy",
+      "slug": "pljusskiy-ru73d019"
+    },
+    "code": {
+      "id": "RU73D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.557",
+      "lon": "29.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Porkhovskiy",
+      "en": "Porkhovskiy",
+      "slug": "porkhovskiy-ru73d020"
+    },
+    "code": {
+      "id": "RU73D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.796",
+      "lon": "29.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pskov",
+      "en": "Pskov",
+      "slug": "pskov-ru73d001"
+    },
+    "code": {
+      "id": "RU73D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.814",
+      "lon": "28.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pskovskiy",
+      "en": "Pskovskiy",
+      "slug": "pskovskiy-ru73d004"
+    },
+    "code": {
+      "id": "RU73D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.055",
+      "lon": "28.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pushkinogorskiy",
+      "en": "Pushkinogorskiy",
+      "slug": "pushkinogorskiy-ru73d002"
+    },
+    "code": {
+      "id": "RU73D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.013",
+      "lon": "28.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pustoshkinskiy",
+      "en": "Pustoshkinskiy",
+      "slug": "pustoshkinskiy-ru73d021"
+    },
+    "code": {
+      "id": "RU73D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.391",
+      "lon": "29.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pytalovskiy",
+      "en": "Pytalovskiy",
+      "slug": "pytalovskiy-ru73d022"
+    },
+    "code": {
+      "id": "RU73D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.023",
+      "lon": "27.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sebezhskiy",
+      "en": "Sebezhskiy",
+      "slug": "sebezhskiy-ru73d005"
+    },
+    "code": {
+      "id": "RU73D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.244",
+      "lon": "28.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Strugo-Krasnenskiy",
+      "en": "Strugo-Krasnenskiy",
+      "slug": "strugo-krasnenskiy-ru73d013"
+    },
+    "code": {
+      "id": "RU73D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.2",
+      "lon": "28.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Usvjatskiy",
+      "en": "Usvjatskiy",
+      "slug": "usvjatskiy-ru73d023"
+    },
+    "code": {
+      "id": "RU73D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.793",
+      "lon": "30.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Velikie Luki",
+      "en": "Velikie Luki",
+      "slug": "velikie-luki-ru73d024"
+    },
+    "code": {
+      "id": "RU73D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.336",
+      "lon": "30.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU73D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Velikolukskiy",
+      "en": "Velikolukskiy",
+      "slug": "velikolukskiy-ru73d003"
+    },
+    "code": {
+      "id": "RU73D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU73",
+        "level": 1,
+        "name": {
+          "local": "Pskov",
+          "en": "Pskov",
+          "slug": "pskov-ru73"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.542",
+      "lon": "30.67"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

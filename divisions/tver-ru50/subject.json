@@ -1,0 +1,33 @@
+{
+  "id": "RU50",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Tver",
+    "en": "Tver",
+    "slug": "tver-ru50"
+  },
+  "code": {
+    "id": "RU50",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 42
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.071",
+    "lon": "34.449"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/tver-ru50/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

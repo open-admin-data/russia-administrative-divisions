@@ -1,0 +1,45 @@
+{
+  "id": "RU24D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Stanovljanskiy",
+    "en": "Stanovljanskiy",
+    "slug": "stanovljanskiy-ru24d016"
+  },
+  "code": {
+    "id": "RU24D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU24",
+    "level": 1,
+    "name": {
+      "local": "Lipetsk",
+      "en": "Lipetsk",
+      "slug": "lipetsk-ru24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.861",
+    "lon": "38.247"
+  },
+  "metadata": {},
+  "source": {}
+}

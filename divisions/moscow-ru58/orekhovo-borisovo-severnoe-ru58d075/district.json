@@ -1,0 +1,45 @@
+{
+  "id": "RU58D075",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Orekhovo-Borisovo Severnoe",
+    "en": "Orekhovo-Borisovo Severnoe",
+    "slug": "orekhovo-borisovo-severnoe-ru58d075"
+  },
+  "code": {
+    "id": "RU58D075",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.621",
+    "lon": "37.705"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,154 @@
+# Voronezh — Russia Administrative Divisions
+
+> 29 districts
+> Code: RU51
+> Coordinates: 50.911, 40.197
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Anninskiy
+
+Code: RU51D005, Coordinates: 51.503, 40.602
+
+
+### Bobrovskiy
+
+Code: RU51D006, Coordinates: 51.101, 40.083
+
+
+### Bogucharskiy
+
+Code: RU51D007, Coordinates: 49.868, 40.561
+
+
+### Buturlinovskiy
+
+Code: RU51D008, Coordinates: 50.781, 40.513
+
+
+### EHrtil&#39;skiy
+
+Code: RU51D009, Coordinates: 51.781, 40.7
+
+
+### Gribanovskiy
+
+Code: RU51D010, Coordinates: 51.373, 41.652
+
+
+### Kalacheevskiy
+
+Code: RU51D011, Coordinates: 50.401, 41.094
+
+
+### Kantemirovskiy
+
+Code: RU51D012, Coordinates: 49.746, 39.851
+
+
+### Khokhol&#39;skiy
+
+Code: RU51D013, Coordinates: 51.427, 38.92
+
+
+### Liskinskiy
+
+Code: RU51D002, Coordinates: 51.04, 39.546
+
+
+### Nizhnedevickij
+
+Code: RU51D014, Coordinates: 51.504, 38.445
+
+
+### Novokhoperskiy
+
+Code: RU51D015, Coordinates: 51.127, 41.385
+
+
+### Novousmanskiy
+
+Code: RU51D001, Coordinates: 51.615, 39.57
+
+
+### Novovoronezh
+
+Code: RU51D016, Coordinates: 51.307, 39.214
+
+
+### Ol&#39;khovatskiy
+
+Code: RU51D017, Coordinates: 50.319, 39.257
+
+
+### Ostrogozhskiy
+
+Code: RU51D018, Coordinates: 50.873, 39.057
+
+
+### Paninskiy
+
+Code: RU51D019, Coordinates: 51.621, 40.055
+
+
+### Podgorenskiy
+
+Code: RU51D020, Coordinates: 50.524, 39.723
+
+
+### Povorinskiy
+
+Code: RU51D021, Coordinates: 51.228, 42.519
+
+
+### Ramonskiy
+
+Code: RU51D004, Coordinates: 51.937, 39.211
+
+
+### Rep&#39;jovskiy
+
+Code: RU51D022, Coordinates: 51.176, 38.707
+
+
+### Rossoshanskiy
+
+Code: RU51D023, Coordinates: 50.183, 39.707
+
+
+### Semilukskiy
+
+Code: RU51D024, Coordinates: 51.821, 38.654
+
+
+### Talovskiy
+
+Code: RU51D025, Coordinates: 51.166, 40.666
+
+
+### Ternovskiy
+
+Code: RU51D026, Coordinates: 51.642, 41.46
+
+
+### Verkhnekhavskiy
+
+Code: RU51D027, Coordinates: 51.862, 39.949
+
+
+### Verkhnemamonskiy
+
+Code: RU51D028, Coordinates: 50.208, 40.401
+
+
+### Vorob&#39;jovskiy
+
+Code: RU51D029, Coordinates: 50.657, 40.998
+
+
+### Voronezh
+
+Code: RU51D003, Coordinates: 51.645, 39.197
+
+

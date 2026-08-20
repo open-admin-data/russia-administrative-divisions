@@ -1,0 +1,45 @@
+{
+  "id": "RU13D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Churapchinskiy",
+    "en": "Churapchinskiy",
+    "slug": "churapchinskiy-ru13d007"
+  },
+  "code": {
+    "id": "RU13D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.975",
+    "lon": "132.289"
+  },
+  "metadata": {},
+  "source": {}
+}

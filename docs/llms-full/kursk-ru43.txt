@@ -1,0 +1,149 @@
+# Kursk — Russia Administrative Divisions
+
+> 28 districts
+> Code: RU43
+> Coordinates: 51.727, 36.105
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Bol&#39;shesoldatskiy
+
+Code: RU43D003, Coordinates: 51.351, 35.612
+
+
+### Cheremisinovskiy
+
+Code: RU43D004, Coordinates: 51.891, 37.226
+
+
+### Dmitrievskiy
+
+Code: RU43D005, Coordinates: 52.171, 35.039
+
+
+### Fatezhskiy
+
+Code: RU43D006, Coordinates: 52.108, 35.874
+
+
+### Glushkovskiy
+
+Code: RU43D007, Coordinates: 51.341, 34.51
+
+
+### Gorshechenskiy
+
+Code: RU43D008, Coordinates: 51.496, 38.107
+
+
+### Kastorenskiy
+
+Code: RU43D009, Coordinates: 51.786, 38.125
+
+
+### Khomutovskiy
+
+Code: RU43D010, Coordinates: 51.854, 34.677
+
+
+### Konyshevskiy
+
+Code: RU43D011, Coordinates: 51.898, 35.156
+
+
+### Korenevskiy
+
+Code: RU43D012, Coordinates: 51.411, 34.967
+
+
+### Kurchatov
+
+Code: RU43D013, Coordinates: 51.68, 35.646
+
+
+### Kurchatovskiy
+
+Code: RU43D014, Coordinates: 51.598, 35.544
+
+
+### Kursk
+
+Code: RU43D002, Coordinates: 51.732, 36.161
+
+
+### Kurskiy
+
+Code: RU43D001, Coordinates: 51.736, 36.445
+
+
+### L&#39;gov
+
+Code: RU43D015, Coordinates: 51.66, 35.262
+
+
+### L&#39;govskiy
+
+Code: RU43D016, Coordinates: 51.556, 35.352
+
+
+### Medvenskiy
+
+Code: RU43D017, Coordinates: 51.447, 36.144
+
+
+### Obojanskiy
+
+Code: RU43D019, Coordinates: 51.231, 36.167
+
+
+### Ponyrovskiy
+
+Code: RU43D020, Coordinates: 52.254, 36.272
+
+
+### Pristenskiy
+
+Code: RU43D021, Coordinates: 51.218, 36.648
+
+
+### Ryl&#39;skiy
+
+Code: RU43D022, Coordinates: 51.582, 34.575
+
+
+### Shchigrovskiy
+
+Code: RU43D018, Coordinates: 51.723, 36.684
+
+
+### Shhigrovskiy
+
+Code: RU43D023, Coordinates: 51.921, 36.74
+
+
+### Solncevskiy
+
+Code: RU43D024, Coordinates: 51.467, 36.732
+
+
+### Sudzhanskiy
+
+Code: RU43D025, Coordinates: 51.223, 35.289
+
+
+### Timskiy
+
+Code: RU43D026, Coordinates: 51.67, 37.076
+
+
+### Zheleznogorskiy
+
+Code: RU43D027, Coordinates: 52.173, 35.533
+
+
+### Zolotukhinskiy
+
+Code: RU43D028, Coordinates: 52.028, 36.389
+
+

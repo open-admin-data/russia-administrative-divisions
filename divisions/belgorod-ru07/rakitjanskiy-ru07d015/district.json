@@ -1,0 +1,45 @@
+{
+  "id": "RU07D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rakitjanskiy",
+    "en": "Rakitjanskiy",
+    "slug": "rakitjanskiy-ru07d015"
+  },
+  "code": {
+    "id": "RU07D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU07",
+    "level": 1,
+    "name": {
+      "local": "Belgorod",
+      "en": "Belgorod",
+      "slug": "belgorod-ru07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.831",
+    "lon": "35.875"
+  },
+  "metadata": {},
+  "source": {}
+}

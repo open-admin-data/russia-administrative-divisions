@@ -1,0 +1,45 @@
+{
+  "id": "RU03D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kizil'skiy",
+    "en": "Kizil'skiy",
+    "slug": "kizil-skiy-ru03d019"
+  },
+  "code": {
+    "id": "RU03D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU03",
+    "level": 1,
+    "name": {
+      "local": "Chelyabinsk",
+      "en": "Chelyabinsk",
+      "slug": "chelyabinsk-ru03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.749",
+    "lon": "59.239"
+  },
+  "metadata": {},
+  "source": {}
+}

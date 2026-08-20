@@ -1,0 +1,45 @@
+{
+  "id": "RU78D049",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tarumovskiy",
+    "en": "Tarumovskiy",
+    "slug": "tarumovskiy-ru78d049"
+  },
+  "code": {
+    "id": "RU78D049",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU78",
+    "level": 1,
+    "name": {
+      "local": "Dagestan",
+      "en": "Dagestan",
+      "slug": "dagestan-ru78"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.301",
+    "lon": "46.597"
+  },
+  "metadata": {},
+  "source": {}
+}

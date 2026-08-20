@@ -1,0 +1,45 @@
+{
+  "id": "RU41D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bashmakovskiy",
+    "en": "Bashmakovskiy",
+    "slug": "bashmakovskiy-ru41d004"
+  },
+  "code": {
+    "id": "RU41D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.22",
+    "lon": "42.867"
+  },
+  "metadata": {},
+  "source": {}
+}

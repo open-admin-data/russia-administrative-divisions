@@ -1,0 +1,45 @@
+{
+  "id": "RU58D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Meshhanskiy",
+    "en": "Meshhanskiy",
+    "slug": "meshhanskiy-ru58d011"
+  },
+  "code": {
+    "id": "RU58D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.782",
+    "lon": "37.631"
+  },
+  "metadata": {},
+  "source": {}
+}

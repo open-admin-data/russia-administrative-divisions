@@ -1,0 +1,45 @@
+{
+  "id": "RU08D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Velizhskiy",
+    "en": "Velizhskiy",
+    "slug": "velizhskiy-ru08d023"
+  },
+  "code": {
+    "id": "RU08D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU08",
+    "level": 1,
+    "name": {
+      "local": "Smolensk",
+      "en": "Smolensk",
+      "slug": "smolensk-ru08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.579",
+    "lon": "31.271"
+  },
+  "metadata": {},
+  "source": {}
+}

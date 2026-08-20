@@ -1,0 +1,45 @@
+{
+  "id": "RU13D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Khangalasskiy",
+    "en": "Khangalasskiy",
+    "slug": "khangalasskiy-ru13d011"
+  },
+  "code": {
+    "id": "RU13D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.475",
+    "lon": "128.075"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU27D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Labytnangi",
+    "en": "Labytnangi",
+    "slug": "labytnangi-ru27d005"
+  },
+  "code": {
+    "id": "RU27D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU27",
+    "level": 1,
+    "name": {
+      "local": "Yamalo-Nenets",
+      "en": "Yamalo-Nenets",
+      "slug": "yamalo-nenets-ru27"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "66.653",
+    "lon": "66.332"
+  },
+  "metadata": {},
+  "source": {}
+}

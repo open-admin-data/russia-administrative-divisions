@@ -1,0 +1,45 @@
+{
+  "id": "RU24D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dobrovskiy",
+    "en": "Dobrovskiy",
+    "slug": "dobrovskiy-ru24d005"
+  },
+  "code": {
+    "id": "RU24D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU24",
+    "level": 1,
+    "name": {
+      "local": "Lipetsk",
+      "en": "Lipetsk",
+      "slug": "lipetsk-ru24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.904",
+    "lon": "39.827"
+  },
+  "metadata": {},
+  "source": {}
+}

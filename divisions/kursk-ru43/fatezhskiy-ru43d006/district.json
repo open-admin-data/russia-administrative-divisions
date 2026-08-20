@@ -1,0 +1,45 @@
+{
+  "id": "RU43D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Fatezhskiy",
+    "en": "Fatezhskiy",
+    "slug": "fatezhskiy-ru43d006"
+  },
+  "code": {
+    "id": "RU43D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU43",
+    "level": 1,
+    "name": {
+      "local": "Kursk",
+      "en": "Kursk",
+      "slug": "kursk-ru43"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.108",
+    "lon": "35.874"
+  },
+  "metadata": {},
+  "source": {}
+}

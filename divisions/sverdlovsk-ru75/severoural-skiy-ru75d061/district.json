@@ -1,0 +1,45 @@
+{
+  "id": "RU75D061",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Severoural'skiy",
+    "en": "Severoural'skiy",
+    "slug": "severoural-skiy-ru75d061"
+  },
+  "code": {
+    "id": "RU75D061",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.344",
+    "lon": "59.753"
+  },
+  "metadata": {},
+  "source": {}
+}

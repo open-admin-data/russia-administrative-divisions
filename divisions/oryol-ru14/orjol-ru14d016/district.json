@@ -1,0 +1,45 @@
+{
+  "id": "RU14D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Orjol",
+    "en": "Orjol",
+    "slug": "orjol-ru14d016"
+  },
+  "code": {
+    "id": "RU14D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU14",
+    "level": 1,
+    "name": {
+      "local": "Oryol",
+      "en": "Oryol",
+      "slug": "oryol-ru14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.959",
+    "lon": "36.087"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU82D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gur'evskiy",
+    "en": "Gur'evskiy",
+    "slug": "gur-evskiy-ru82d009"
+  },
+  "code": {
+    "id": "RU82D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU82",
+    "level": 1,
+    "name": {
+      "local": "Kaliningrad",
+      "en": "Kaliningrad",
+      "slug": "kaliningrad-ru82"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.786",
+    "lon": "20.718"
+  },
+  "metadata": {},
+  "source": {}
+}

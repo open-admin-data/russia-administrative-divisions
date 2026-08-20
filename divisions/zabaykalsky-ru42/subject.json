@@ -1,0 +1,33 @@
+{
+  "id": "RU42",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Zabaykalsky",
+    "en": "Zabaykalsky",
+    "slug": "zabaykalsky-ru42"
+  },
+  "code": {
+    "id": "RU42",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 32
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.224",
+    "lon": "116.804"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/zabaykalsky-ru42/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

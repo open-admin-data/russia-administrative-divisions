@@ -1,0 +1,45 @@
+{
+  "id": "RU11D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nizhnetavdinskiy",
+    "en": "Nizhnetavdinskiy",
+    "slug": "nizhnetavdinskiy-ru11d015"
+  },
+  "code": {
+    "id": "RU11D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.631",
+    "lon": "66.114"
+  },
+  "metadata": {},
+  "source": {}
+}

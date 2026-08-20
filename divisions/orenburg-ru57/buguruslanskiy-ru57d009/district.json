@@ -1,0 +1,45 @@
+{
+  "id": "RU57D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Buguruslanskiy",
+    "en": "Buguruslanskiy",
+    "slug": "buguruslanskiy-ru57d009"
+  },
+  "code": {
+    "id": "RU57D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU57",
+    "level": 1,
+    "name": {
+      "local": "Orenburg",
+      "en": "Orenburg",
+      "slug": "orenburg-ru57"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.756",
+    "lon": "52.607"
+  },
+  "metadata": {},
+  "source": {}
+}

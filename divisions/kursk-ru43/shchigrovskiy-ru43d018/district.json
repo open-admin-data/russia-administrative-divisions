@@ -1,0 +1,45 @@
+{
+  "id": "RU43D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shchigrovskiy",
+    "en": "Shchigrovskiy",
+    "slug": "shchigrovskiy-ru43d018"
+  },
+  "code": {
+    "id": "RU43D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU43",
+    "level": 1,
+    "name": {
+      "local": "Kursk",
+      "en": "Kursk",
+      "slug": "kursk-ru43"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.723",
+    "lon": "36.684"
+  },
+  "metadata": {},
+  "source": {}
+}

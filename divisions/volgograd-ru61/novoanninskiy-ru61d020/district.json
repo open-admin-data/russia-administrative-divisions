@@ -1,0 +1,45 @@
+{
+  "id": "RU61D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novoanninskiy",
+    "en": "Novoanninskiy",
+    "slug": "novoanninskiy-ru61d020"
+  },
+  "code": {
+    "id": "RU61D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.489",
+    "lon": "42.765"
+  },
+  "metadata": {},
+  "source": {}
+}

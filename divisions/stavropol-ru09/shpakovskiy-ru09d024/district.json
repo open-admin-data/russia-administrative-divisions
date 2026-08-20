@@ -1,0 +1,45 @@
+{
+  "id": "RU09D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shpakovskiy",
+    "en": "Shpakovskiy",
+    "slug": "shpakovskiy-ru09d024"
+  },
+  "code": {
+    "id": "RU09D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU09",
+    "level": 1,
+    "name": {
+      "local": "Stavropol",
+      "en": "Stavropol",
+      "slug": "stavropol-ru09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.914",
+    "lon": "42.128"
+  },
+  "metadata": {},
+  "source": {}
+}

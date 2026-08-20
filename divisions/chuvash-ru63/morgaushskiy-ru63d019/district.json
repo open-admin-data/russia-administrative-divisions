@@ -1,0 +1,45 @@
+{
+  "id": "RU63D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Morgaushskiy",
+    "en": "Morgaushskiy",
+    "slug": "morgaushskiy-ru63d019"
+  },
+  "code": {
+    "id": "RU63D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU63",
+    "level": 1,
+    "name": {
+      "local": "Chuvash",
+      "en": "Chuvash",
+      "slug": "chuvash-ru63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.984",
+    "lon": "46.755"
+  },
+  "metadata": {},
+  "source": {}
+}

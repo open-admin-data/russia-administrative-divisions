@@ -1,0 +1,45 @@
+{
+  "id": "RU57D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kurmanaevskiy",
+    "en": "Kurmanaevskiy",
+    "slug": "kurmanaevskiy-ru57d019"
+  },
+  "code": {
+    "id": "RU57D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU57",
+    "level": 1,
+    "name": {
+      "local": "Orenburg",
+      "en": "Orenburg",
+      "slug": "orenburg-ru57"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.363",
+    "lon": "51.874"
+  },
+  "metadata": {},
+  "source": {}
+}

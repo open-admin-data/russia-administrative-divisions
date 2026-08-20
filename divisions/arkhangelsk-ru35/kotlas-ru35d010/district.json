@@ -1,0 +1,45 @@
+{
+  "id": "RU35D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kotlas",
+    "en": "Kotlas",
+    "slug": "kotlas-ru35d010"
+  },
+  "code": {
+    "id": "RU35D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU35",
+    "level": 1,
+    "name": {
+      "local": "Arkhangelsk",
+      "en": "Arkhangelsk",
+      "slug": "arkhangelsk-ru35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.258",
+    "lon": "46.723"
+  },
+  "metadata": {},
+  "source": {}
+}

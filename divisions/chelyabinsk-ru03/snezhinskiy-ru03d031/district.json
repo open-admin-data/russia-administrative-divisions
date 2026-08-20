@@ -1,0 +1,45 @@
+{
+  "id": "RU03D031",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Snezhinskiy",
+    "en": "Snezhinskiy",
+    "slug": "snezhinskiy-ru03d031"
+  },
+  "code": {
+    "id": "RU03D031",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU03",
+    "level": 1,
+    "name": {
+      "local": "Chelyabinsk",
+      "en": "Chelyabinsk",
+      "slug": "chelyabinsk-ru03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.118",
+    "lon": "60.645"
+  },
+  "metadata": {},
+  "source": {}
+}

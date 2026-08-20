@@ -1,0 +1,45 @@
+{
+  "id": "RU16D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tikhvinskiy",
+    "en": "Tikhvinskiy",
+    "slug": "tikhvinskiy-ru16d006"
+  },
+  "code": {
+    "id": "RU16D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU16",
+    "level": 1,
+    "name": {
+      "local": "Leningrad",
+      "en": "Leningrad",
+      "slug": "leningrad-ru16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU16",
+      "level": 1,
+      "name": {
+        "local": "Leningrad",
+        "en": "Leningrad",
+        "slug": "leningrad-ru16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.816",
+    "lon": "33.419"
+  },
+  "metadata": {},
+  "source": {}
+}

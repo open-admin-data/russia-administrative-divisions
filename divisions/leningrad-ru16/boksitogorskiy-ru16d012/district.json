@@ -1,0 +1,45 @@
+{
+  "id": "RU16D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Boksitogorskiy",
+    "en": "Boksitogorskiy",
+    "slug": "boksitogorskiy-ru16d012"
+  },
+  "code": {
+    "id": "RU16D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU16",
+    "level": 1,
+    "name": {
+      "local": "Leningrad",
+      "en": "Leningrad",
+      "slug": "leningrad-ru16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU16",
+      "level": 1,
+      "name": {
+        "local": "Leningrad",
+        "en": "Leningrad",
+        "slug": "leningrad-ru16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.532",
+    "lon": "34.801"
+  },
+  "metadata": {},
+  "source": {}
+}

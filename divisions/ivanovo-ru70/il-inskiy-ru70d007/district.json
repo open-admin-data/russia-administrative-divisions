@@ -1,0 +1,45 @@
+{
+  "id": "RU70D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Il'inskiy",
+    "en": "Il'inskiy",
+    "slug": "il-inskiy-ru70d007"
+  },
+  "code": {
+    "id": "RU70D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU70",
+    "level": 1,
+    "name": {
+      "local": "Ivanovo",
+      "en": "Ivanovo",
+      "slug": "ivanovo-ru70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU70",
+      "level": 1,
+      "name": {
+        "local": "Ivanovo",
+        "en": "Ivanovo",
+        "slug": "ivanovo-ru70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.938",
+    "lon": "39.785"
+  },
+  "metadata": {},
+  "source": {}
+}

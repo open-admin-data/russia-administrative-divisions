@@ -1,0 +1,45 @@
+{
+  "id": "RU29D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ulaganskiy",
+    "en": "Ulaganskiy",
+    "slug": "ulaganskiy-ru29d004"
+  },
+  "code": {
+    "id": "RU29D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU29",
+    "level": 1,
+    "name": {
+      "local": "Gorno-Altay",
+      "en": "Gorno-Altay",
+      "slug": "gorno-altay-ru29"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.764",
+    "lon": "88.372"
+  },
+  "metadata": {},
+  "source": {}
+}

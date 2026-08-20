@@ -1,0 +1,45 @@
+{
+  "id": "RU57D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Beljaevskiy",
+    "en": "Beljaevskiy",
+    "slug": "beljaevskiy-ru57d007"
+  },
+  "code": {
+    "id": "RU57D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU57",
+    "level": 1,
+    "name": {
+      "local": "Orenburg",
+      "en": "Orenburg",
+      "slug": "orenburg-ru57"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.38",
+    "lon": "56.415"
+  },
+  "metadata": {},
+  "source": {}
+}

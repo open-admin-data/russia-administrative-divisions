@@ -1,0 +1,45 @@
+{
+  "id": "RU40D029",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Petrovskiy",
+    "en": "Petrovskiy",
+    "slug": "petrovskiy-ru40d029"
+  },
+  "code": {
+    "id": "RU40D029",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.195",
+    "lon": "45.365"
+  },
+  "metadata": {},
+  "source": {}
+}

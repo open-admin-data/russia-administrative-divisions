@@ -1,0 +1,45 @@
+{
+  "id": "RU12D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Khabarskiy",
+    "en": "Khabarskiy",
+    "slug": "khabarskiy-ru12d020"
+  },
+  "code": {
+    "id": "RU12D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.549",
+    "lon": "79.681"
+  },
+  "metadata": {},
+  "source": {}
+}

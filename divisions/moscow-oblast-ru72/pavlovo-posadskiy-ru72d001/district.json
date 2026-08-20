@@ -1,0 +1,45 @@
+{
+  "id": "RU72D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pavlovo-Posadskiy",
+    "en": "Pavlovo-Posadskiy",
+    "slug": "pavlovo-posadskiy-ru72d001"
+  },
+  "code": {
+    "id": "RU72D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.732",
+    "lon": "38.677"
+  },
+  "metadata": {},
+  "source": {}
+}

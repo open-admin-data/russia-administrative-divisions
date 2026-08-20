@@ -1,0 +1,45 @@
+{
+  "id": "RU58D058",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Lianozovo",
+    "en": "Lianozovo",
+    "slug": "lianozovo-ru58d058"
+  },
+  "code": {
+    "id": "RU58D058",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.901",
+    "lon": "37.574"
+  },
+  "metadata": {},
+  "source": {}
+}

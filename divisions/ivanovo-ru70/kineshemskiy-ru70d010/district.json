@@ -1,0 +1,45 @@
+{
+  "id": "RU70D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kineshemskiy",
+    "en": "Kineshemskiy",
+    "slug": "kineshemskiy-ru70d010"
+  },
+  "code": {
+    "id": "RU70D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU70",
+    "level": 1,
+    "name": {
+      "local": "Ivanovo",
+      "en": "Ivanovo",
+      "slug": "ivanovo-ru70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU70",
+      "level": 1,
+      "name": {
+        "local": "Ivanovo",
+        "en": "Ivanovo",
+        "slug": "ivanovo-ru70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.295",
+    "lon": "42.45"
+  },
+  "metadata": {},
+  "source": {}
+}

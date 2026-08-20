@@ -1,0 +1,45 @@
+{
+  "id": "RU44D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Urus-Martanovskiy",
+    "en": "Urus-Martanovskiy",
+    "slug": "urus-martanovskiy-ru44d011"
+  },
+  "code": {
+    "id": "RU44D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU44",
+    "level": 1,
+    "name": {
+      "local": "Chechnya",
+      "en": "Chechnya",
+      "slug": "chechnya-ru44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.1",
+    "lon": "45.535"
+  },
+  "metadata": {},
+  "source": {}
+}

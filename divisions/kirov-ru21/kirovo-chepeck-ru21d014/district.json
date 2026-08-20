@@ -1,0 +1,45 @@
+{
+  "id": "RU21D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kirovo-CHepeck",
+    "en": "Kirovo-CHepeck",
+    "slug": "kirovo-chepeck-ru21d014"
+  },
+  "code": {
+    "id": "RU21D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU21",
+    "level": 1,
+    "name": {
+      "local": "Kirov",
+      "en": "Kirov",
+      "slug": "kirov-ru21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.54",
+    "lon": "50.022"
+  },
+  "metadata": {},
+  "source": {}
+}

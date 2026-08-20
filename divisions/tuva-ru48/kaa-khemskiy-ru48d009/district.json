@@ -1,0 +1,45 @@
+{
+  "id": "RU48D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kaa-Khemskiy",
+    "en": "Kaa-Khemskiy",
+    "slug": "kaa-khemskiy-ru48d009"
+  },
+  "code": {
+    "id": "RU48D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU48",
+    "level": 1,
+    "name": {
+      "local": "Tuva",
+      "en": "Tuva",
+      "slug": "tuva-ru48"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.224",
+    "lon": "96.244"
+  },
+  "metadata": {},
+  "source": {}
+}

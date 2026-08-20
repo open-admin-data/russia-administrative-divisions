@@ -1,0 +1,45 @@
+{
+  "id": "RU58D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Golovinskiy",
+    "en": "Golovinskiy",
+    "slug": "golovinskiy-ru58d007"
+  },
+  "code": {
+    "id": "RU58D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.853",
+    "lon": "37.518"
+  },
+  "metadata": {},
+  "source": {}
+}

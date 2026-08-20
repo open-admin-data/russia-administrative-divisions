@@ -1,0 +1,45 @@
+{
+  "id": "RU11D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Uvatskiy",
+    "en": "Uvatskiy",
+    "slug": "uvatskiy-ru11d001"
+  },
+  "code": {
+    "id": "RU11D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.139",
+    "lon": "71.204"
+  },
+  "metadata": {},
+  "source": {}
+}

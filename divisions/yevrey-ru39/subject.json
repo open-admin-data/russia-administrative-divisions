@@ -1,0 +1,33 @@
+{
+  "id": "RU39",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Yevrey",
+    "en": "Yevrey",
+    "slug": "yevrey-ru39"
+  },
+  "code": {
+    "id": "RU39",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.475",
+    "lon": "131.892"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/yevrey-ru39/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU65D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rognedinskiy",
+    "en": "Rognedinskiy",
+    "slug": "rognedinskiy-ru65d023"
+  },
+  "code": {
+    "id": "RU65D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU65",
+    "level": 1,
+    "name": {
+      "local": "Bryansk",
+      "en": "Bryansk",
+      "slug": "bryansk-ru65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.873",
+    "lon": "33.609"
+  },
+  "metadata": {},
+  "source": {}
+}

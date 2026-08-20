@@ -1,0 +1,14 @@
+# Ingushetia — Russia Administrative Divisions
+
+> 1 districts
+> Code: RU83
+> Coordinates: 43.295, 44.926
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Sunzhenskiy
+
+Code: RU83D001, Coordinates: 43.287, 45.089
+
+

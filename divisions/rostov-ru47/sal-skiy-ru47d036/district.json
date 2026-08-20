@@ -1,0 +1,45 @@
+{
+  "id": "RU47D036",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sal'skiy",
+    "en": "Sal'skiy",
+    "slug": "sal-skiy-ru47d036"
+  },
+  "code": {
+    "id": "RU47D036",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.553",
+    "lon": "41.452"
+  },
+  "metadata": {},
+  "source": {}
+}

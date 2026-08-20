@@ -1,0 +1,45 @@
+{
+  "id": "RU54D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kazan'",
+    "en": "Kazan'",
+    "slug": "kazan-ru54d006"
+  },
+  "code": {
+    "id": "RU54D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.796",
+    "lon": "49.135"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU36D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Suksunskiy",
+    "en": "Suksunskiy",
+    "slug": "suksunskiy-ru36d005"
+  },
+  "code": {
+    "id": "RU36D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU36",
+    "level": 1,
+    "name": {
+      "local": "Perm",
+      "en": "Perm",
+      "slug": "perm-ru36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.067",
+    "lon": "57.547"
+  },
+  "metadata": {},
+  "source": {}
+}

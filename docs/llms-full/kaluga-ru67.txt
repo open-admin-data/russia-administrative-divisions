@@ -1,0 +1,129 @@
+# Kaluga — Russia Administrative Divisions
+
+> 24 districts
+> Code: RU67
+> Coordinates: 54.128, 35.258
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Babyninskiy
+
+Code: RU67D008, Coordinates: 54.421, 35.765
+
+
+### Barjatinskiy
+
+Code: RU67D009, Coordinates: 54.321, 34.576
+
+
+### Borovskiy
+
+Code: RU67D004, Coordinates: 55.184, 36.456
+
+
+### Duminichskiy
+
+Code: RU67D010, Coordinates: 53.952, 35.003
+
+
+### Dzerzhinskiy
+
+Code: RU67D005, Coordinates: 54.702, 35.87
+
+
+### Ferzikovskiy
+
+Code: RU67D003, Coordinates: 54.556, 36.682
+
+
+### Iznoskovskiy
+
+Code: RU67D011, Coordinates: 54.986, 35.342
+
+
+### Jukhnovskiy
+
+Code: RU67D012, Coordinates: 54.7, 35.321
+
+
+### Kaluga
+
+Code: RU67D007, Coordinates: 54.538, 36.231
+
+
+### Khvastovichskiy
+
+Code: RU67D013, Coordinates: 53.501, 35.129
+
+
+### Kozel&#39;skiy
+
+Code: RU67D014, Coordinates: 54.04, 35.819
+
+
+### Kujbyshevskiy
+
+Code: RU67D015, Coordinates: 54.102, 33.835
+
+
+### Ljudinovskiy
+
+Code: RU67D016, Coordinates: 53.895, 34.488
+
+
+### Malojaroslaveckij
+
+Code: RU67D017, Coordinates: 54.895, 36.399
+
+
+### Medynskiy
+
+Code: RU67D018, Coordinates: 55.074, 35.846
+
+
+### Meshhovskiy
+
+Code: RU67D019, Coordinates: 54.371, 35.333
+
+
+### Mosal&#39;skiy
+
+Code: RU67D002, Coordinates: 54.559, 34.865
+
+
+### Obninsk
+
+Code: RU67D006, Coordinates: 55.106, 36.6
+
+
+### Peremyshl&#39;skiy
+
+Code: RU67D020, Coordinates: 54.337, 36.32
+
+
+### Spas-Demenskiy
+
+Code: RU67D021, Coordinates: 54.399, 33.968
+
+
+### Sukhinichskiy
+
+Code: RU67D022, Coordinates: 54.062, 35.384
+
+
+### Tarusskiy
+
+Code: RU67D001, Coordinates: 54.695, 37.057
+
+
+### Ul&#39;janovskiy
+
+Code: RU67D023, Coordinates: 53.707, 35.597
+
+
+### Zhizdrinskiy
+
+Code: RU67D024, Coordinates: 53.68, 34.71
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "RU77D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kostomukshskiy",
+    "en": "Kostomukshskiy",
+    "slug": "kostomukshskiy-ru77d012"
+  },
+  "code": {
+    "id": "RU77D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU77",
+    "level": 1,
+    "name": {
+      "local": "Karelia",
+      "en": "Karelia",
+      "slug": "karelia-ru77"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "64.767",
+    "lon": "30.421"
+  },
+  "metadata": {},
+  "source": {}
+}

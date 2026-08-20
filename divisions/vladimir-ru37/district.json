@@ -1,0 +1,812 @@
+[
+  {
+    "id": "RU37D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gorokhoveckij",
+      "en": "Gorokhoveckij",
+      "slug": "gorokhoveckij-ru37d010"
+    },
+    "code": {
+      "id": "RU37D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.096",
+      "lon": "42.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gus'-Khrustal'nyj",
+      "en": "Gus'-Khrustal'nyj",
+      "slug": "gus-khrustal-nyj-ru37d009"
+    },
+    "code": {
+      "id": "RU37D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.612",
+      "lon": "40.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jur'ev-Pol'skiy",
+      "en": "Jur'ev-Pol'skiy",
+      "slug": "jur-ev-pol-skiy-ru37d011"
+    },
+    "code": {
+      "id": "RU37D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.597",
+      "lon": "39.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kameshkovskiy",
+      "en": "Kameshkovskiy",
+      "slug": "kameshkovskiy-ru37d012"
+    },
+    "code": {
+      "id": "RU37D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.335",
+      "lon": "40.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kirzhachskiy",
+      "en": "Kirzhachskiy",
+      "slug": "kirzhachskiy-ru37d003"
+    },
+    "code": {
+      "id": "RU37D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.138",
+      "lon": "38.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kol'chuginskiy",
+      "en": "Kol'chuginskiy",
+      "slug": "kol-chuginskiy-ru37d013"
+    },
+    "code": {
+      "id": "RU37D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.299",
+      "lon": "39.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kovrov",
+      "en": "Kovrov",
+      "slug": "kovrov-ru37d014"
+    },
+    "code": {
+      "id": "RU37D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.36",
+      "lon": "41.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kovrovskiy",
+      "en": "Kovrovskiy",
+      "slug": "kovrovskiy-ru37d001"
+    },
+    "code": {
+      "id": "RU37D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.177",
+      "lon": "41.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Melenkovskiy",
+      "en": "Melenkovskiy",
+      "slug": "melenkovskiy-ru37d015"
+    },
+    "code": {
+      "id": "RU37D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.381",
+      "lon": "41.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Murom",
+      "en": "Murom",
+      "slug": "murom-ru37d017"
+    },
+    "code": {
+      "id": "RU37D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.574",
+      "lon": "42.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Muromskiy",
+      "en": "Muromskiy",
+      "slug": "muromskiy-ru37d016"
+    },
+    "code": {
+      "id": "RU37D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.73",
+      "lon": "42.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Petushinskiy",
+      "en": "Petushinskiy",
+      "slug": "petushinskiy-ru37d004"
+    },
+    "code": {
+      "id": "RU37D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.961",
+      "lon": "39.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Selivanovskiy",
+      "en": "Selivanovskiy",
+      "slug": "selivanovskiy-ru37d008"
+    },
+    "code": {
+      "id": "RU37D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.843",
+      "lon": "41.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sobinskiy",
+      "en": "Sobinskiy",
+      "slug": "sobinskiy-ru37d002"
+    },
+    "code": {
+      "id": "RU37D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.982",
+      "lon": "40.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sudogodskiy",
+      "en": "Sudogodskiy",
+      "slug": "sudogodskiy-ru37d007"
+    },
+    "code": {
+      "id": "RU37D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.964",
+      "lon": "40.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Suzdal'skiy",
+      "en": "Suzdal'skiy",
+      "slug": "suzdal-skiy-ru37d005"
+    },
+    "code": {
+      "id": "RU37D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.354",
+      "lon": "40.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vjaznikovskiy",
+      "en": "Vjaznikovskiy",
+      "slug": "vjaznikovskiy-ru37d018"
+    },
+    "code": {
+      "id": "RU37D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.178",
+      "lon": "42.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU37D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vladimir",
+      "en": "Vladimir",
+      "slug": "vladimir-ru37d006"
+    },
+    "code": {
+      "id": "RU37D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU37",
+        "level": 1,
+        "name": {
+          "local": "Vladimir",
+          "en": "Vladimir",
+          "slug": "vladimir-ru37"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.127",
+      "lon": "40.398"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

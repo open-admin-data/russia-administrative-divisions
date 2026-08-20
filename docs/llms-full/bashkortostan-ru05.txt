@@ -1,0 +1,314 @@
+# Bashkortostan — Russia Administrative Divisions
+
+> 61 districts
+> Code: RU05
+> Coordinates: 54.698, 55.617
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Abzelilovskiy
+
+Code: RU05D003, Coordinates: 53.309, 58.555
+
+
+### Agidel&#39;
+
+Code: RU05D030, Coordinates: 55.884, 53.938
+
+
+### Al&#39;sheevskiy
+
+Code: RU05D006, Coordinates: 53.992, 54.887
+
+
+### Askinskiy
+
+Code: RU05D007, Coordinates: 56.117, 56.478
+
+
+### Aurgazinskiy
+
+Code: RU05D008, Coordinates: 54.048, 55.811
+
+
+### Bajmakskiy
+
+Code: RU05D009, Coordinates: 52.712, 58.263
+
+
+### Bakalinskiy
+
+Code: RU05D010, Coordinates: 55.174, 53.8
+
+
+### Baltachevskiy
+
+Code: RU05D011, Coordinates: 55.935, 56
+
+
+### Belebeevskiy
+
+Code: RU05D012, Coordinates: 54.144, 54.234
+
+
+### Belokatajskiy
+
+Code: RU05D013, Coordinates: 55.803, 58.922
+
+
+### Beloreckij
+
+Code: RU05D014, Coordinates: 53.956, 58.196
+
+
+### Birskiy
+
+Code: RU05D015, Coordinates: 55.349, 55.535
+
+
+### Bizhbuljakskiy
+
+Code: RU05D016, Coordinates: 53.687, 54.177
+
+
+### Blagovarskiy
+
+Code: RU05D017, Coordinates: 54.712, 54.905
+
+
+### Buraevskiy
+
+Code: RU05D018, Coordinates: 55.804, 55.382
+
+
+### Burzjanskiy
+
+Code: RU05D019, Coordinates: 53.131, 57.402
+
+
+### Buzdjakskiy
+
+Code: RU05D020, Coordinates: 54.56, 54.497
+
+
+### Chekmagushevskiy
+
+Code: RU05D021, Coordinates: 55.121, 54.621
+
+
+### Chishminskiy
+
+Code: RU05D022, Coordinates: 54.505, 55.396
+
+
+### Davlekanovskiy
+
+Code: RU05D023, Coordinates: 54.257, 55.047
+
+
+### Djurtjulinskiy
+
+Code: RU05D024, Coordinates: 55.497, 54.921
+
+
+### Duvanskiy
+
+Code: RU05D025, Coordinates: 55.722, 57.856
+
+
+### Ermekeevskiy
+
+Code: RU05D026, Coordinates: 54.039, 53.681
+
+
+### Fedorovskiy
+
+Code: RU05D027, Coordinates: 53.095, 55.249
+
+
+### Gafurijskiy
+
+Code: RU05D028, Coordinates: 54.026, 56.604
+
+
+### Iglinskiy
+
+Code: RU05D035, Coordinates: 54.792, 56.529
+
+
+### Ilishevskiy
+
+Code: RU05D036, Coordinates: 55.439, 54.281
+
+
+### Ishimbajskiy
+
+Code: RU05D037, Coordinates: 53.484, 56.57
+
+
+### Janaul&#39;skiy
+
+Code: RU05D038, Coordinates: 56.261, 54.769
+
+
+### Kaltasinskiy
+
+Code: RU05D039, Coordinates: 55.951, 54.81
+
+
+### Karaidel&#39;skiy
+
+Code: RU05D002, Coordinates: 55.74, 56.833
+
+
+### Karmaskalinskiy
+
+Code: RU05D040, Coordinates: 54.37, 56.196
+
+
+### Khajbullinskiy
+
+Code: RU05D041, Coordinates: 52.044, 58.347
+
+
+### Kiginskiy
+
+Code: RU05D042, Coordinates: 55.452, 58.709
+
+
+### Krasnokamskiy
+
+Code: RU05D001, Coordinates: 55.883, 54.266
+
+
+### Kugarchinskiy
+
+Code: RU05D043, Coordinates: 52.697, 56.666
+
+
+### Kujurgazinskiy
+
+Code: RU05D044, Coordinates: 52.533, 55.676
+
+
+### Kumertau
+
+Code: RU05D031, Coordinates: 52.776, 55.836
+
+
+### Kushnarenkovskiy
+
+Code: RU05D045, Coordinates: 55.039, 55.298
+
+
+### Mechetlinskiy
+
+Code: RU05D046, Coordinates: 55.946, 58.29
+
+
+### Meleuzovskiy
+
+Code: RU05D047, Coordinates: 53.052, 56.05
+
+
+### Mijakinskiy
+
+Code: RU05D048, Coordinates: 53.597, 54.819
+
+
+### Mishkinskiy
+
+Code: RU05D049, Coordinates: 55.528, 56.051
+
+
+### Neftekamsk
+
+Code: RU05D032, Coordinates: 56.071, 54.277
+
+
+### Nurimanovskiy
+
+Code: RU05D050, Coordinates: 55.286, 56.899
+
+
+### Oktjabr&#39;skiy
+
+Code: RU05D033, Coordinates: 54.482, 53.473
+
+
+### Salavat
+
+Code: RU05D029, Coordinates: 53.374, 55.916
+
+
+### Salavatskiy
+
+Code: RU05D051, Coordinates: 55.339, 58.109
+
+
+### Sharanskiy
+
+Code: RU05D052, Coordinates: 54.852, 53.997
+
+
+### Sibaj
+
+Code: RU05D034, Coordinates: 52.713, 58.657
+
+
+### Sterlibashevskiy
+
+Code: RU05D053, Coordinates: 53.459, 55.252
+
+
+### Sterlitamak
+
+Code: RU05D054, Coordinates: 53.636, 55.951
+
+
+### Sterlitamakskiy
+
+Code: RU05D055, Coordinates: 53.603, 55.709
+
+
+### Tatyshlinskiy
+
+Code: RU05D056, Coordinates: 56.275, 55.76
+
+
+### Tujmazinskiy
+
+Code: RU05D057, Coordinates: 54.502, 53.837
+
+
+### Uchalinskiy
+
+Code: RU05D058, Coordinates: 54.397, 59.288
+
+
+### Ufa
+
+Code: RU05D004, Coordinates: 54.73, 56.078
+
+
+### Ufimskiy
+
+Code: RU05D005, Coordinates: 54.798, 55.718
+
+
+### ZATO Mezhgor&#39;e
+
+Code: RU05D059, Coordinates: 54.2, 57.889
+
+
+### Zianchurinskiy
+
+Code: RU05D060, Coordinates: 51.985, 56.916
+
+
+### Zilairskiy
+
+Code: RU05D061, Coordinates: 52.336, 57.304
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "RU44D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kurchaloevskiy",
+    "en": "Kurchaloevskiy",
+    "slug": "kurchaloevskiy-ru44d007"
+  },
+  "code": {
+    "id": "RU44D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU44",
+    "level": 1,
+    "name": {
+      "local": "Chechnya",
+      "en": "Chechnya",
+      "slug": "chechnya-ru44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.192",
+    "lon": "46.151"
+  },
+  "metadata": {},
+  "source": {}
+}

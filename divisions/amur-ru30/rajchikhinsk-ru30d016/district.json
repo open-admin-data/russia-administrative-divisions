@@ -1,0 +1,45 @@
+{
+  "id": "RU30D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rajchikhinsk",
+    "en": "Rajchikhinsk",
+    "slug": "rajchikhinsk-ru30d016"
+  },
+  "code": {
+    "id": "RU30D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU30",
+    "level": 1,
+    "name": {
+      "local": "Amur",
+      "en": "Amur",
+      "slug": "amur-ru30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.783",
+    "lon": "129.44"
+  },
+  "metadata": {},
+  "source": {}
+}

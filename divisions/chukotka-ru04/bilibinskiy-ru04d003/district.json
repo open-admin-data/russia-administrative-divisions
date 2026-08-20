@@ -1,0 +1,45 @@
+{
+  "id": "RU04D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bilibinskiy",
+    "en": "Bilibinskiy",
+    "slug": "bilibinskiy-ru04d003"
+  },
+  "code": {
+    "id": "RU04D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU04",
+    "level": 1,
+    "name": {
+      "local": "Chukotka",
+      "en": "Chukotka",
+      "slug": "chukotka-ru04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU04",
+      "level": 1,
+      "name": {
+        "local": "Chukotka",
+        "en": "Chukotka",
+        "slug": "chukotka-ru04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "67.285",
+    "lon": "164.288"
+  },
+  "metadata": {},
+  "source": {}
+}

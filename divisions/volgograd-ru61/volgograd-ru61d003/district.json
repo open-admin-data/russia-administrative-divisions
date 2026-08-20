@@ -1,0 +1,45 @@
+{
+  "id": "RU61D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Volgograd",
+    "en": "Volgograd",
+    "slug": "volgograd-ru61d003"
+  },
+  "code": {
+    "id": "RU61D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.638",
+    "lon": "44.436"
+  },
+  "metadata": {},
+  "source": {}
+}

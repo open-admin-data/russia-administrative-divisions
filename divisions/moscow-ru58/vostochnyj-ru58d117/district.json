@@ -1,0 +1,45 @@
+{
+  "id": "RU58D117",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vostochnyj",
+    "en": "Vostochnyj",
+    "slug": "vostochnyj-ru58d117"
+  },
+  "code": {
+    "id": "RU58D117",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.814",
+    "lon": "37.871"
+  },
+  "metadata": {},
+  "source": {}
+}

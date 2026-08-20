@@ -1,0 +1,45 @@
+{
+  "id": "RU44D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shelkovskiy",
+    "en": "Shelkovskiy",
+    "slug": "shelkovskiy-ru44d010"
+  },
+  "code": {
+    "id": "RU44D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU44",
+    "level": 1,
+    "name": {
+      "local": "Chechnya",
+      "en": "Chechnya",
+      "slug": "chechnya-ru44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.653",
+    "lon": "46.198"
+  },
+  "metadata": {},
+  "source": {}
+}

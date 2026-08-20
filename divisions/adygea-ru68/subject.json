@@ -1,0 +1,33 @@
+{
+  "id": "RU68",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Adygea",
+    "en": "Adygea",
+    "slug": "adygea-ru68"
+  },
+  "code": {
+    "id": "RU68",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.491",
+    "lon": "40.154"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/adygea-ru68/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

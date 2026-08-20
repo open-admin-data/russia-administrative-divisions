@@ -1,0 +1,45 @@
+{
+  "id": "RU09D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Budennovskiy",
+    "en": "Budennovskiy",
+    "slug": "budennovskiy-ru09d006"
+  },
+  "code": {
+    "id": "RU09D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU09",
+    "level": 1,
+    "name": {
+      "local": "Stavropol",
+      "en": "Stavropol",
+      "slug": "stavropol-ru09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.654",
+    "lon": "44.291"
+  },
+  "metadata": {},
+  "source": {}
+}

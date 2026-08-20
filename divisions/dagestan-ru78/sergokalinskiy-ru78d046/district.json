@@ -1,0 +1,45 @@
+{
+  "id": "RU78D046",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sergokalinskiy",
+    "en": "Sergokalinskiy",
+    "slug": "sergokalinskiy-ru78d046"
+  },
+  "code": {
+    "id": "RU78D046",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU78",
+    "level": 1,
+    "name": {
+      "local": "Dagestan",
+      "en": "Dagestan",
+      "slug": "dagestan-ru78"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.359",
+    "lon": "47.618"
+  },
+  "metadata": {},
+  "source": {}
+}

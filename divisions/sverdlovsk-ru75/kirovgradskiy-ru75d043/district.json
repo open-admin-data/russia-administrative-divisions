@@ -1,0 +1,45 @@
+{
+  "id": "RU75D043",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kirovgradskiy",
+    "en": "Kirovgradskiy",
+    "slug": "kirovgradskiy-ru75d043"
+  },
+  "code": {
+    "id": "RU75D043",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.528",
+    "lon": "59.914"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU52D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Navashinskiy",
+    "en": "Navashinskiy",
+    "slug": "navashinskiy-ru52d002"
+  },
+  "code": {
+    "id": "RU52D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU52",
+    "level": 1,
+    "name": {
+      "local": "Nizhny Novgorod",
+      "en": "Nizhny Novgorod",
+      "slug": "nizhny-novgorod-ru52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.613",
+    "lon": "42.3"
+  },
+  "metadata": {},
+  "source": {}
+}

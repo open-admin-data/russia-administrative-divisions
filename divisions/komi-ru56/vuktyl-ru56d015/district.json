@@ -1,0 +1,45 @@
+{
+  "id": "RU56D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vuktyl",
+    "en": "Vuktyl",
+    "slug": "vuktyl-ru56d015"
+  },
+  "code": {
+    "id": "RU56D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU56",
+    "level": 1,
+    "name": {
+      "local": "Komi",
+      "en": "Komi",
+      "slug": "komi-ru56"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU56",
+      "level": 1,
+      "name": {
+        "local": "Komi",
+        "en": "Komi",
+        "slug": "komi-ru56"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "63.891",
+    "lon": "57.259"
+  },
+  "metadata": {},
+  "source": {}
+}

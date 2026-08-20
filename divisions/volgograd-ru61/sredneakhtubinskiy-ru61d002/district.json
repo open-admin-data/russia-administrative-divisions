@@ -1,0 +1,45 @@
+{
+  "id": "RU61D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sredneakhtubinskiy",
+    "en": "Sredneakhtubinskiy",
+    "slug": "sredneakhtubinskiy-ru61d002"
+  },
+  "code": {
+    "id": "RU61D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.016",
+    "lon": "45.152"
+  },
+  "metadata": {},
+  "source": {}
+}

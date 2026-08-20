@@ -1,0 +1,45 @@
+{
+  "id": "RU61D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kotel'nikovskiy",
+    "en": "Kotel'nikovskiy",
+    "slug": "kotel-nikovskiy-ru61d015"
+  },
+  "code": {
+    "id": "RU61D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.791",
+    "lon": "43.165"
+  },
+  "metadata": {},
+  "source": {}
+}

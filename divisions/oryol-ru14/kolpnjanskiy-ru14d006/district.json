@@ -1,0 +1,45 @@
+{
+  "id": "RU14D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kolpnjanskiy",
+    "en": "Kolpnjanskiy",
+    "slug": "kolpnjanskiy-ru14d006"
+  },
+  "code": {
+    "id": "RU14D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU14",
+    "level": 1,
+    "name": {
+      "local": "Oryol",
+      "en": "Oryol",
+      "slug": "oryol-ru14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.238",
+    "lon": "37.101"
+  },
+  "metadata": {},
+  "source": {}
+}

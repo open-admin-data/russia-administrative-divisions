@@ -1,0 +1,45 @@
+{
+  "id": "RU46D047",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Leninskyi",
+    "en": "Leninskyi",
+    "slug": "leninskyi-ru46d047"
+  },
+  "code": {
+    "id": "RU46D047",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.203",
+    "lon": "35.924"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU64D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shar'ja",
+    "en": "Shar'ja",
+    "slug": "shar-ja-ru64d010"
+  },
+  "code": {
+    "id": "RU64D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU64",
+    "level": 1,
+    "name": {
+      "local": "Kostroma",
+      "en": "Kostroma",
+      "slug": "kostroma-ru64"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.38",
+    "lon": "45.502"
+  },
+  "metadata": {},
+  "source": {}
+}

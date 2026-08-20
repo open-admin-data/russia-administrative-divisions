@@ -1,0 +1,45 @@
+{
+  "id": "RU39D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Obluchenskiy",
+    "en": "Obluchenskiy",
+    "slug": "obluchenskiy-ru39d002"
+  },
+  "code": {
+    "id": "RU39D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU39",
+    "level": 1,
+    "name": {
+      "local": "Yevrey",
+      "en": "Yevrey",
+      "slug": "yevrey-ru39"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU39",
+      "level": 1,
+      "name": {
+        "local": "Yevrey",
+        "en": "Yevrey",
+        "slug": "yevrey-ru39"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.912",
+    "lon": "131.866"
+  },
+  "metadata": {},
+  "source": {}
+}

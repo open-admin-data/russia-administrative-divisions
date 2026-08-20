@@ -1,0 +1,594 @@
+# Moscow — Russia Administrative Divisions
+
+> 117 districts
+> Code: RU58
+> Coordinates: 55.738, 37.603
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Aehroport
+
+Code: RU58D019, Coordinates: 55.804, 37.542
+
+
+### Akademicheskiy
+
+Code: RU58D001, Coordinates: 55.689, 37.577
+
+
+### Altuf&#39;evskiy
+
+Code: RU58D002, Coordinates: 55.879, 37.578
+
+
+### Arbat
+
+Code: RU58D020, Coordinates: 55.751, 37.591
+
+
+### Basmannyj
+
+Code: RU58D003, Coordinates: 55.765, 37.671
+
+
+### Begovoj
+
+Code: RU58D021, Coordinates: 55.782, 37.566
+
+
+### Beskudnikovskiy
+
+Code: RU58D004, Coordinates: 55.867, 37.553
+
+
+### Bibirevo
+
+Code: RU58D022, Coordinates: 55.891, 37.608
+
+
+### Birjuljovo Vostochnoe
+
+Code: RU58D023, Coordinates: 55.591, 37.677
+
+
+### Birjuljovo Zapadnoe
+
+Code: RU58D024, Coordinates: 55.588, 37.637
+
+
+### Boskoe
+
+Code: RU58D025, Coordinates: 55.815, 37.709
+
+
+### Brateevo
+
+Code: RU58D026, Coordinates: 55.633, 37.772
+
+
+### Butyrskiy
+
+Code: RU58D005, Coordinates: 55.814, 37.591
+
+
+### Caricyno
+
+Code: RU58D027, Coordinates: 55.626, 37.647
+
+
+### Cherjomushki
+
+Code: RU58D028, Coordinates: 55.665, 37.56
+
+
+### Chertanovo Central&#39;noe
+
+Code: RU58D029, Coordinates: 55.614, 37.604
+
+
+### Chertanovo JUzhnoe
+
+Code: RU58D030, Coordinates: 55.59, 37.597
+
+
+### Chertanovo Severnoe
+
+Code: RU58D031, Coordinates: 55.633, 37.603
+
+
+### Donskoj
+
+Code: RU58D006, Coordinates: 55.705, 37.6
+
+
+### Dorogomilovo
+
+Code: RU58D032, Coordinates: 55.738, 37.55
+
+
+### Fili-Davydkovo
+
+Code: RU58D033, Coordinates: 55.729, 37.463
+
+
+### Filjovskiy Park
+
+Code: RU58D034, Coordinates: 55.751, 37.495
+
+
+### Gol&#39;janovo
+
+Code: RU58D035, Coordinates: 55.829, 37.8
+
+
+### Golovinskiy
+
+Code: RU58D007, Coordinates: 55.853, 37.518
+
+
+### Ivanovskoe
+
+Code: RU58D036, Coordinates: 55.773, 37.824
+
+
+### Izmajlovo
+
+Code: RU58D037, Coordinates: 55.785, 37.772
+
+
+### Jakimanka
+
+Code: RU58D038, Coordinates: 55.733, 37.613
+
+
+### Jasenevo
+
+Code: RU58D039, Coordinates: 55.609, 37.551
+
+
+### Juzhnoe Butovo
+
+Code: RU58D040, Coordinates: 55.531, 37.549
+
+
+### Juzhnoe Medvedkovo
+
+Code: RU58D041, Coordinates: 55.877, 37.632
+
+
+### Juzhnoe Tushino
+
+Code: RU58D042, Coordinates: 55.845, 37.434
+
+
+### Juzhnoportovyj
+
+Code: RU58D008, Coordinates: 55.717, 37.675
+
+
+### Kapotnja
+
+Code: RU58D043, Coordinates: 55.645, 37.805
+
+
+### Khamovniki
+
+Code: RU58D044, Coordinates: 55.728, 37.58
+
+
+### Khoroshjovo-Mnjovniki
+
+Code: RU58D045, Coordinates: 55.775, 37.47
+
+
+### Khoroshjovskiy
+
+Code: RU58D009, Coordinates: 55.781, 37.527
+
+
+### Khovrino
+
+Code: RU58D046, Coordinates: 55.867, 37.489
+
+
+### Kon&#39;kovo
+
+Code: RU58D047, Coordinates: 55.642, 37.529
+
+
+### Koptevo
+
+Code: RU58D048, Coordinates: 55.831, 37.523
+
+
+### Kosino-Ukhtomskiy
+
+Code: RU58D049, Coordinates: 55.712, 37.867
+
+
+### Kotlovka
+
+Code: RU58D050, Coordinates: 55.677, 37.597
+
+
+### Krjukovo
+
+Code: RU58D051, Coordinates: 55.968, 37.175
+
+
+### Krylatskoe
+
+Code: RU58D052, Coordinates: 55.761, 37.426
+
+
+### Kuncevo
+
+Code: RU58D053, Coordinates: 55.808, 37.379
+
+
+### Kurkino
+
+Code: RU58D054, Coordinates: 55.891, 37.386
+
+
+### Kuz&#39;minki
+
+Code: RU58D055, Coordinates: 55.701, 37.77
+
+
+### Lefortovo
+
+Code: RU58D056, Coordinates: 55.757, 37.705
+
+
+### Levoberezhnyj
+
+Code: RU58D057, Coordinates: 55.866, 37.466
+
+
+### Lianozovo
+
+Code: RU58D058, Coordinates: 55.901, 37.574
+
+
+### Ljublino
+
+Code: RU58D059, Coordinates: 55.672, 37.792
+
+
+### Losinoostrovskiy
+
+Code: RU58D010, Coordinates: 55.884, 37.694
+
+
+### Mar&#39;ina Roshha
+
+Code: RU58D060, Coordinates: 55.798, 37.608
+
+
+### Mar&#39;ino
+
+Code: RU58D061, Coordinates: 55.65, 37.743
+
+
+### Marfino
+
+Code: RU58D062, Coordinates: 55.832, 37.587
+
+
+### Matushkino
+
+Code: RU58D063, Coordinates: 56.007, 37.202
+
+
+### Meshhanskiy
+
+Code: RU58D011, Coordinates: 55.782, 37.631
+
+
+### Metrook
+
+Code: RU58D064, Coordinates: 55.841, 37.747
+
+
+### Mitino
+
+Code: RU58D065, Coordinates: 55.846, 37.363
+
+
+### Molzhaninovskiy
+
+Code: RU58D012, Coordinates: 55.932, 37.384
+
+
+### Moskvorech&#39;e-Saburovo
+
+Code: RU58D066, Coordinates: 55.644, 37.663
+
+
+### Nagatino-Sadovniki
+
+Code: RU58D067, Coordinates: 55.671, 37.642
+
+
+### Nagatinskiy Zaton
+
+Code: RU58D068, Coordinates: 55.683, 37.68
+
+
+### Nagornyj
+
+Code: RU58D013, Coordinates: 55.67, 37.615
+
+
+### Nekrasovka
+
+Code: RU58D069, Coordinates: 55.691, 37.939
+
+
+### Nizheskiy
+
+Code: RU58D014, Coordinates: 55.726, 37.722
+
+
+### Novo-Peredelkino
+
+Code: RU58D070, Coordinates: 55.65, 37.359
+
+
+### Novogireevo
+
+Code: RU58D071, Coordinates: 55.751, 37.81
+
+
+### Novokosino
+
+Code: RU58D072, Coordinates: 55.738, 37.859
+
+
+### Obruchevskiy
+
+Code: RU58D016, Coordinates: 55.657, 37.514
+
+
+### Ochakovo-Matveevskoe
+
+Code: RU58D073, Coordinates: 55.69, 37.448
+
+
+### Orekhovo-Borisovo JUzhnoe
+
+Code: RU58D074, Coordinates: 55.601, 37.727
+
+
+### Orekhovo-Borisovo Severnoe
+
+Code: RU58D075, Coordinates: 55.621, 37.705
+
+
+### Ostankinskiy
+
+Code: RU58D017, Coordinates: 55.829, 37.618
+
+
+### Otradnoe
+
+Code: RU58D076, Coordinates: 55.864, 37.602
+
+
+### Pechatniki
+
+Code: RU58D077, Coordinates: 55.705, 37.714
+
+
+### Perovo
+
+Code: RU58D078, Coordinates: 55.749, 37.769
+
+
+### Podolsky
+
+Code: RU58D015, Coordinates: 55.394, 37.241
+
+
+### Pokrovskoe-Streshnevo
+
+Code: RU58D079, Coordinates: 55.823, 37.439
+
+
+### Preobrazhenskoe
+
+Code: RU58D080, Coordinates: 55.797, 37.721
+
+
+### Presnenskiy
+
+Code: RU58D018, Coordinates: 55.761, 37.553
+
+
+### Prospekt Vernadskogo
+
+Code: RU58D081, Coordinates: 55.677, 37.5
+
+
+### Ramenki
+
+Code: RU58D082, Coordinates: 55.708, 37.514
+
+
+### Rjazanskiy
+
+Code: RU58D111, Coordinates: 55.725, 37.767
+
+
+### Rostokino
+
+Code: RU58D083, Coordinates: 55.837, 37.65
+
+
+### Savjolki
+
+Code: RU58D084, Coordinates: 55.991, 37.238
+
+
+### Savjolovskiy
+
+Code: RU58D112, Coordinates: 55.799, 37.572
+
+
+### Severnoe Butovo
+
+Code: RU58D085, Coordinates: 55.567, 37.569
+
+
+### Severnoe Izmajlovo
+
+Code: RU58D086, Coordinates: 55.806, 37.798
+
+
+### Severnoe Medvedkovo
+
+Code: RU58D087, Coordinates: 55.886, 37.649
+
+
+### Severnoe Tushino
+
+Code: RU58D088, Coordinates: 55.866, 37.427
+
+
+### Severnyj
+
+Code: RU58D089, Coordinates: 55.932, 37.543
+
+
+### Shhukino
+
+Code: RU58D090, Coordinates: 55.801, 37.478
+
+
+### Silino
+
+Code: RU58D091, Coordinates: 56, 37.174
+
+
+### Sokol
+
+Code: RU58D094, Coordinates: 55.804, 37.509
+
+
+### Sokol&#39;niki
+
+Code: RU58D092, Coordinates: 55.8, 37.679
+
+
+### Sokolinaja Gora
+
+Code: RU58D093, Coordinates: 55.772, 37.732
+
+
+### Solncevo
+
+Code: RU58D095, Coordinates: 55.646, 37.4
+
+
+### Staroe Krjukovo
+
+Code: RU58D096, Coordinates: 55.982, 37.201
+
+
+### Strogino
+
+Code: RU58D097, Coordinates: 55.803, 37.404
+
+
+### Sviblovo
+
+Code: RU58D098, Coordinates: 55.855, 37.641
+
+
+### Taganskiy
+
+Code: RU58D113, Coordinates: 55.74, 37.669
+
+
+### Tekstil&#39;shhiki
+
+Code: RU58D099, Coordinates: 55.706, 37.739
+
+
+### Timirjazevskiy
+
+Code: RU58D114, Coordinates: 55.827, 37.555
+
+
+### Tjoplyj Stan
+
+Code: RU58D100, Coordinates: 55.632, 37.491
+
+
+### Troparjovo-Nikulino
+
+Code: RU58D101, Coordinates: 55.659, 37.468
+
+
+### Tverskoj
+
+Code: RU58D115, Coordinates: 55.771, 37.608
+
+
+### Veshnjaki
+
+Code: RU58D102, Coordinates: 55.729, 37.817
+
+
+### Vnukovo
+
+Code: RU58D103, Coordinates: 55.603, 37.273
+
+
+### Vojkovskiy
+
+Code: RU58D116, Coordinates: 55.825, 37.499
+
+
+### Vostochnoe Degunino
+
+Code: RU58D104, Coordinates: 55.885, 37.559
+
+
+### Vostochnoe Izmajlovo
+
+Code: RU58D105, Coordinates: 55.799, 37.823
+
+
+### Vostochnyj
+
+Code: RU58D117, Coordinates: 55.814, 37.871
+
+
+### Vykhino-ZHulebino
+
+Code: RU58D106, Coordinates: 55.697, 37.82
+
+
+### Zamoskvorech&#39;e
+
+Code: RU58D107, Coordinates: 55.735, 37.635
+
+
+### Zapadnoe Degunino
+
+Code: RU58D108, Coordinates: 55.881, 37.507
+
+
+### Zjablikovo
+
+Code: RU58D109, Coordinates: 55.621, 37.745
+
+
+### Zjuzino
+
+Code: RU58D110, Coordinates: 55.654, 37.59
+
+

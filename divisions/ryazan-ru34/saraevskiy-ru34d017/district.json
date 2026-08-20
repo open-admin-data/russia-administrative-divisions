@@ -1,0 +1,45 @@
+{
+  "id": "RU34D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Saraevskiy",
+    "en": "Saraevskiy",
+    "slug": "saraevskiy-ru34d017"
+  },
+  "code": {
+    "id": "RU34D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU34",
+    "level": 1,
+    "name": {
+      "local": "Ryazan",
+      "en": "Ryazan",
+      "slug": "ryazan-ru34"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.714",
+    "lon": "41.075"
+  },
+  "metadata": {},
+  "source": {}
+}

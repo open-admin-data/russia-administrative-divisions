@@ -1,0 +1,45 @@
+{
+  "id": "RU60D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Marjovskiy",
+    "en": "Marjovskiy",
+    "slug": "marjovskiy-ru60d011"
+  },
+  "code": {
+    "id": "RU60D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU60",
+    "level": 1,
+    "name": {
+      "local": "Novgorod",
+      "en": "Novgorod",
+      "slug": "novgorod-ru60"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.35",
+    "lon": "32.115"
+  },
+  "metadata": {},
+  "source": {}
+}

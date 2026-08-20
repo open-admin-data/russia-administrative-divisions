@@ -1,0 +1,45 @@
+{
+  "id": "RU79D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Uzlovskiy",
+    "en": "Uzlovskiy",
+    "slug": "uzlovskiy-ru79d020"
+  },
+  "code": {
+    "id": "RU79D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU79",
+    "level": 1,
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.94",
+    "lon": "38.17"
+  },
+  "metadata": {},
+  "source": {}
+}

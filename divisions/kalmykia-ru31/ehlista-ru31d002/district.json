@@ -1,0 +1,45 @@
+{
+  "id": "RU31D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ehlista",
+    "en": "Ehlista",
+    "slug": "ehlista-ru31d002"
+  },
+  "code": {
+    "id": "RU31D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU31",
+    "level": 1,
+    "name": {
+      "local": "Kalmykia",
+      "en": "Kalmykia",
+      "slug": "kalmykia-ru31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.317",
+    "lon": "44.241"
+  },
+  "metadata": {},
+  "source": {}
+}

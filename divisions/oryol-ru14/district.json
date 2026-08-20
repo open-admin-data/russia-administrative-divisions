@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "RU14D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bolkhovskiy",
+      "en": "Bolkhovskiy",
+      "slug": "bolkhovskiy-ru14d002"
+    },
+    "code": {
+      "id": "RU14D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.404",
+      "lon": "36.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dolzhanskiy",
+      "en": "Dolzhanskiy",
+      "slug": "dolzhanskiy-ru14d003"
+    },
+    "code": {
+      "id": "RU14D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.084",
+      "lon": "37.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Glazunovskiy",
+      "en": "Glazunovskiy",
+      "slug": "glazunovskiy-ru14d004"
+    },
+    "code": {
+      "id": "RU14D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.434",
+      "lon": "36.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khotyneckij",
+      "en": "Khotyneckij",
+      "slug": "khotyneckij-ru14d005"
+    },
+    "code": {
+      "id": "RU14D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.18",
+      "lon": "35.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kolpnjanskiy",
+      "en": "Kolpnjanskiy",
+      "slug": "kolpnjanskiy-ru14d006"
+    },
+    "code": {
+      "id": "RU14D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.238",
+      "lon": "37.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Korsakovskiy",
+      "en": "Korsakovskiy",
+      "slug": "korsakovskiy-ru14d007"
+    },
+    "code": {
+      "id": "RU14D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.18",
+      "lon": "37.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnozorenskiy",
+      "en": "Krasnozorenskiy",
+      "slug": "krasnozorenskiy-ru14d008"
+    },
+    "code": {
+      "id": "RU14D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.744",
+      "lon": "37.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kromskoj",
+      "en": "Kromskoj",
+      "slug": "kromskoj-ru14d009"
+    },
+    "code": {
+      "id": "RU14D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.656",
+      "lon": "35.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Livenskiy",
+      "en": "Livenskiy",
+      "slug": "livenskiy-ru14d010"
+    },
+    "code": {
+      "id": "RU14D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.342",
+      "lon": "37.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Maloarkhangel'skiy",
+      "en": "Maloarkhangel'skiy",
+      "slug": "maloarkhangel-skiy-ru14d011"
+    },
+    "code": {
+      "id": "RU14D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.367",
+      "lon": "36.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mcenskiy",
+      "en": "Mcenskiy",
+      "slug": "mcenskiy-ru14d012"
+    },
+    "code": {
+      "id": "RU14D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.273",
+      "lon": "36.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novodereven'kovskiy",
+      "en": "Novodereven'kovskiy",
+      "slug": "novodereven-kovskiy-ru14d014"
+    },
+    "code": {
+      "id": "RU14D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.973",
+      "lon": "37.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novosil'skiy",
+      "en": "Novosil'skiy",
+      "slug": "novosil-skiy-ru14d015"
+    },
+    "code": {
+      "id": "RU14D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.035",
+      "lon": "37.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Orjol",
+      "en": "Orjol",
+      "slug": "orjol-ru14d016"
+    },
+    "code": {
+      "id": "RU14D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.959",
+      "lon": "36.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Orlovskiy",
+      "en": "Orlovskiy",
+      "slug": "orlovskiy-ru14d001"
+    },
+    "code": {
+      "id": "RU14D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.132",
+      "lon": "35.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "OrlovskiyDistrict",
+      "en": "OrlovskiyDistrict",
+      "slug": "orlovskiydistrict-ru14d013"
+    },
+    "code": {
+      "id": "RU14D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.422",
+      "lon": "37.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pokrovskiy",
+      "en": "Pokrovskiy",
+      "slug": "pokrovskiy-ru14d017"
+    },
+    "code": {
+      "id": "RU14D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.563",
+      "lon": "36.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shablykinskiy",
+      "en": "Shablykinskiy",
+      "slug": "shablykinskiy-ru14d018"
+    },
+    "code": {
+      "id": "RU14D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.836",
+      "lon": "35.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Soskovskiy",
+      "en": "Soskovskiy",
+      "slug": "soskovskiy-ru14d019"
+    },
+    "code": {
+      "id": "RU14D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.702",
+      "lon": "35.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sverdlovskiy",
+      "en": "Sverdlovskiy",
+      "slug": "sverdlovskiy-ru14d020"
+    },
+    "code": {
+      "id": "RU14D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.694",
+      "lon": "36.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Trosnjanskiy",
+      "en": "Trosnjanskiy",
+      "slug": "trosnjanskiy-ru14d021"
+    },
+    "code": {
+      "id": "RU14D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.416",
+      "lon": "35.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Urickij",
+      "en": "Urickij",
+      "slug": "urickij-ru14d022"
+    },
+    "code": {
+      "id": "RU14D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.99",
+      "lon": "35.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhovskiy",
+      "en": "Verkhovskiy",
+      "slug": "verkhovskiy-ru14d023"
+    },
+    "code": {
+      "id": "RU14D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.733",
+      "lon": "37.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU14D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zalegoshhenskiy",
+      "en": "Zalegoshhenskiy",
+      "slug": "zalegoshhenskiy-ru14d024"
+    },
+    "code": {
+      "id": "RU14D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU14",
+        "level": 1,
+        "name": {
+          "local": "Oryol",
+          "en": "Oryol",
+          "slug": "oryol-ru14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.927",
+      "lon": "36.645"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

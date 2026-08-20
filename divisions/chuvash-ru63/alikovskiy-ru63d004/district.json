@@ -1,0 +1,45 @@
+{
+  "id": "RU63D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Alikovskiy",
+    "en": "Alikovskiy",
+    "slug": "alikovskiy-ru63d004"
+  },
+  "code": {
+    "id": "RU63D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU63",
+    "level": 1,
+    "name": {
+      "local": "Chuvash",
+      "en": "Chuvash",
+      "slug": "chuvash-ru63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.743",
+    "lon": "46.729"
+  },
+  "metadata": {},
+  "source": {}
+}

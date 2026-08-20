@@ -1,0 +1,45 @@
+{
+  "id": "RU20D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Susumanskiy",
+    "en": "Susumanskiy",
+    "slug": "susumanskiy-ru20d008"
+  },
+  "code": {
+    "id": "RU20D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU20",
+    "level": 1,
+    "name": {
+      "local": "Magadan",
+      "en": "Magadan",
+      "slug": "magadan-ru20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU20",
+      "level": 1,
+      "name": {
+        "local": "Magadan",
+        "en": "Magadan",
+        "slug": "magadan-ru20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "63.263",
+    "lon": "146.74"
+  },
+  "metadata": {},
+  "source": {}
+}

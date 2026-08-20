@@ -1,0 +1,33 @@
+{
+  "id": "RU72",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Moscow Oblast",
+    "en": "Moscow Oblast",
+    "slug": "moscow-oblast-ru72"
+  },
+  "code": {
+    "id": "RU72",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 69
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.313",
+    "lon": "38.463"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/moscow-oblast-ru72/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU49D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Volzhsk",
+    "en": "Volzhsk",
+    "slug": "volzhsk-ru49d014"
+  },
+  "code": {
+    "id": "RU49D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU49",
+    "level": 1,
+    "name": {
+      "local": "Mari El",
+      "en": "Mari El",
+      "slug": "mari-el-ru49"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.869",
+    "lon": "48.359"
+  },
+  "metadata": {},
+  "source": {}
+}

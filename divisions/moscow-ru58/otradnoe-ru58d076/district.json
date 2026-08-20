@@ -1,0 +1,45 @@
+{
+  "id": "RU58D076",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Otradnoe",
+    "en": "Otradnoe",
+    "slug": "otradnoe-ru58d076"
+  },
+  "code": {
+    "id": "RU58D076",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.864",
+    "lon": "37.602"
+  },
+  "metadata": {},
+  "source": {}
+}

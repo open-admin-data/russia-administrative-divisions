@@ -1,0 +1,33 @@
+{
+  "id": "RU82",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Kaliningrad",
+    "en": "Kaliningrad",
+    "slug": "kaliningrad-ru82"
+  },
+  "code": {
+    "id": "RU82",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.788",
+    "lon": "21.265"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/kaliningrad-ru82/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU44D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gudermesskiy",
+    "en": "Gudermesskiy",
+    "slug": "gudermesskiy-ru44d001"
+  },
+  "code": {
+    "id": "RU44D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU44",
+    "level": 1,
+    "name": {
+      "local": "Chechnya",
+      "en": "Chechnya",
+      "slug": "chechnya-ru44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.335",
+    "lon": "46.265"
+  },
+  "metadata": {},
+  "source": {}
+}

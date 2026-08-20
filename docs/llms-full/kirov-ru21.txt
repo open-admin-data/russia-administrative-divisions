@@ -1,0 +1,219 @@
+# Kirov — Russia Administrative Divisions
+
+> 42 districts
+> Code: RU21
+> Coordinates: 58.095, 50.089
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Afanas&#39;evskiy
+
+Code: RU21D003, Coordinates: 58.84, 53.269
+
+
+### Arbazhskiy
+
+Code: RU21D004, Coordinates: 57.767, 48.327
+
+
+### Belokholunickij
+
+Code: RU21D005, Coordinates: 58.985, 51.19
+
+
+### Boskiy
+
+Code: RU21D006, Coordinates: 57.811, 50.766
+
+
+### Darovskoj
+
+Code: RU21D007, Coordinates: 59.053, 47.884
+
+
+### Falenskiy
+
+Code: RU21D008, Coordinates: 58.277, 51.549
+
+
+### Jaranskiy
+
+Code: RU21D009, Coordinates: 57.225, 47.921
+
+
+### Jur&#39;janskiy
+
+Code: RU21D010, Coordinates: 59.056, 49.089
+
+
+### Kiknurskiy
+
+Code: RU21D011, Coordinates: 57.307, 47.135
+
+
+### Kil&#39;mezskiy
+
+Code: RU21D012, Coordinates: 57.04, 50.93
+
+
+### Kirov
+
+Code: RU21D002, Coordinates: 58.62, 49.49
+
+
+### Kirovo-CHepeck
+
+Code: RU21D014, Coordinates: 58.54, 50.022
+
+
+### Kirovo-CHepeckij
+
+Code: RU21D013, Coordinates: 58.314, 50.506
+
+
+### Kotel&#39;nich
+
+Code: RU21D015, Coordinates: 58.309, 48.318
+
+
+### Kotel&#39;nichskiy
+
+Code: RU21D016, Coordinates: 58.124, 48.097
+
+
+### Kumenskiy
+
+Code: RU21D017, Coordinates: 58.17, 50.022
+
+
+### Lebjazhskiy
+
+Code: RU21D018, Coordinates: 57.372, 49.524
+
+
+### Luzskiy
+
+Code: RU21D019, Coordinates: 60.6, 47.986
+
+
+### Malmyzhskiy
+
+Code: RU21D020, Coordinates: 56.565, 50.695
+
+
+### Murashinskiy
+
+Code: RU21D021, Coordinates: 59.443, 48.733
+
+
+### Nagorskiy
+
+Code: RU21D022, Coordinates: 59.547, 50.629
+
+
+### Nemskiy
+
+Code: RU21D023, Coordinates: 57.545, 50.448
+
+
+### Nolinskiy
+
+Code: RU21D024, Coordinates: 57.597, 49.816
+
+
+### Omutninskiy
+
+Code: RU21D025, Coordinates: 58.811, 52.289
+
+
+### Oparinskiy
+
+Code: RU21D026, Coordinates: 59.685, 47.873
+
+
+### Orichevskiy
+
+Code: RU21D001, Coordinates: 58.323, 48.922
+
+
+### Pizhanskiy
+
+Code: RU21D027, Coordinates: 57.428, 48.511
+
+
+### Podosinovskiy
+
+Code: RU21D028, Coordinates: 60.248, 47.339
+
+
+### Sanchurskiy
+
+Code: RU21D029, Coordinates: 57.021, 47.342
+
+
+### Shabalinskiy
+
+Code: RU21D030, Coordinates: 58.32, 46.949
+
+
+### Slobodskoj
+
+Code: RU21D031, Coordinates: 58.931, 49.982
+
+
+### Sunskiy
+
+Code: RU21D032, Coordinates: 57.883, 50.044
+
+
+### Svechinskiy
+
+Code: RU21D033, Coordinates: 58.36, 47.64
+
+
+### Tuzhinskiy
+
+Code: RU21D034, Coordinates: 57.621, 47.751
+
+
+### Uninskiy
+
+Code: RU21D035, Coordinates: 57.657, 51.412
+
+
+### Urzhumskiy
+
+Code: RU21D036, Coordinates: 57.025, 50.182
+
+
+### Verkhnekamskiy
+
+Code: RU21D037, Coordinates: 59.793, 52.464
+
+
+### Verkhoshizhemskiy
+
+Code: RU21D038, Coordinates: 57.984, 49.152
+
+
+### Vjatskie Poljany
+
+Code: RU21D039, Coordinates: 56.24, 51.049
+
+
+### Vjatskopoljanskiy
+
+Code: RU21D040, Coordinates: 56.24, 51.224
+
+
+### ZATO Pervomajskiy
+
+Code: RU21D041, Coordinates: 59.07, 49.292
+
+
+### Zuevskiy
+
+Code: RU21D042, Coordinates: 58.384, 51.089
+
+

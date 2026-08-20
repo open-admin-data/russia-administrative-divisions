@@ -1,0 +1,179 @@
+# Samara — Russia Administrative Divisions
+
+> 34 districts
+> Code: RU01
+> Coordinates: 53.061, 50.622
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Bezenchukskiy
+
+Code: RU01D007, Coordinates: 53.029, 49.295
+
+
+### Bogatovskiy
+
+Code: RU01D008, Coordinates: 53.036, 51.313
+
+
+### Bol&#39;shechernigovskiy
+
+Code: RU01D009, Coordinates: 52.049, 50.865
+
+
+### Bol&#39;sheglushickij
+
+Code: RU01D010, Coordinates: 52.477, 50.468
+
+
+### Borskiy
+
+Code: RU01D005, Coordinates: 53.073, 51.726
+
+
+### Chapaevsk
+
+Code: RU01D011, Coordinates: 52.981, 49.715
+
+
+### Chelno-Vershinskiy
+
+Code: RU01D012, Coordinates: 54.397, 51.117
+
+
+### Elkhovskiy
+
+Code: RU01D013, Coordinates: 53.905, 50.359
+
+
+### Isaklinskiy
+
+Code: RU01D017, Coordinates: 54.018, 51.627
+
+
+### Kamyshlinskiy
+
+Code: RU01D018, Coordinates: 54.069, 52.19
+
+
+### Khvorostjanskiy
+
+Code: RU01D019, Coordinates: 52.677, 49.082
+
+
+### Kinel&#39;
+
+Code: RU01D021, Coordinates: 53.22, 50.614
+
+
+### Kinel&#39;-CHerkasskiy
+
+Code: RU01D020, Coordinates: 53.439, 51.543
+
+
+### Kinel&#39;skiy
+
+Code: RU01D004, Coordinates: 53.176, 50.896
+
+
+### Kljavlinskiy
+
+Code: RU01D022, Coordinates: 54.263, 51.988
+
+
+### Koshkinskiy
+
+Code: RU01D023, Coordinates: 54.205, 50.418
+
+
+### Neftegorskiy
+
+Code: RU01D006, Coordinates: 52.787, 50.915
+
+
+### Novokujbyshevsk
+
+Code: RU01D014, Coordinates: 53.019, 49.852
+
+
+### Oktjabr&#39;sk
+
+Code: RU01D024, Coordinates: 53.166, 48.671
+
+
+### Otradnyj
+
+Code: RU01D015, Coordinates: 53.382, 51.334
+
+
+### Pestravskiy
+
+Code: RU01D025, Coordinates: 52.338, 49.939
+
+
+### Pokhvistnevo
+
+Code: RU01D026, Coordinates: 53.649, 52.14
+
+
+### Pokhvistnevskiy
+
+Code: RU01D027, Coordinates: 53.644, 51.883
+
+
+### Privolzhskiy
+
+Code: RU01D001, Coordinates: 53.002, 48.703
+
+
+### Samara
+
+Code: RU01D028, Coordinates: 53.237, 50.22
+
+
+### Sergievskiy
+
+Code: RU01D029, Coordinates: 53.91, 51.058
+
+
+### Shentalinskiy
+
+Code: RU01D030, Coordinates: 54.411, 51.538
+
+
+### Shigonskiy
+
+Code: RU01D031, Coordinates: 53.52, 48.789
+
+
+### Stavropol&#39;skiy
+
+Code: RU01D002, Coordinates: 53.721, 49.46
+
+
+### Syzran&#39;
+
+Code: RU01D032, Coordinates: 53.137, 48.4
+
+
+### Syzranskiy
+
+Code: RU01D033, Coordinates: 53.318, 48.324
+
+
+### Tol&#39;jatti
+
+Code: RU01D034, Coordinates: 53.503, 49.403
+
+
+### Volzhskiy
+
+Code: RU01D003, Coordinates: 52.976, 50.341
+
+
+### Zhigulevsk
+
+Code: RU01D016, Coordinates: 53.396, 49.48
+
+

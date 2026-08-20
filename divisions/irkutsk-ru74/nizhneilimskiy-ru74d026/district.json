@@ -1,0 +1,45 @@
+{
+  "id": "RU74D026",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nizhneilimskiy",
+    "en": "Nizhneilimskiy",
+    "slug": "nizhneilimskiy-ru74d026"
+  },
+  "code": {
+    "id": "RU74D026",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.946",
+    "lon": "103.774"
+  },
+  "metadata": {},
+  "source": {}
+}

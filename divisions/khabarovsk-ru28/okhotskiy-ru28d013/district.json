@@ -1,0 +1,45 @@
+{
+  "id": "RU28D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Okhotskiy",
+    "en": "Okhotskiy",
+    "slug": "okhotskiy-ru28d013"
+  },
+  "code": {
+    "id": "RU28D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU28",
+    "level": 1,
+    "name": {
+      "local": "Khabarovsk",
+      "en": "Khabarovsk",
+      "slug": "khabarovsk-ru28"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.436",
+    "lon": "141.127"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU01D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bezenchukskiy",
+    "en": "Bezenchukskiy",
+    "slug": "bezenchukskiy-ru01d007"
+  },
+  "code": {
+    "id": "RU01D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU01",
+    "level": 1,
+    "name": {
+      "local": "Samara",
+      "en": "Samara",
+      "slug": "samara-ru01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.029",
+    "lon": "49.295"
+  },
+  "metadata": {},
+  "source": {}
+}

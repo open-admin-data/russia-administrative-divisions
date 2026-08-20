@@ -1,0 +1,45 @@
+{
+  "id": "RU44D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Naurskiy",
+    "en": "Naurskiy",
+    "slug": "naurskiy-ru44d002"
+  },
+  "code": {
+    "id": "RU44D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU44",
+    "level": 1,
+    "name": {
+      "local": "Chechnya",
+      "en": "Chechnya",
+      "slug": "chechnya-ru44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.758",
+    "lon": "45.59"
+  },
+  "metadata": {},
+  "source": {}
+}

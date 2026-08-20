@@ -1,0 +1,45 @@
+{
+  "id": "RU05D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bakalinskiy",
+    "en": "Bakalinskiy",
+    "slug": "bakalinskiy-ru05d010"
+  },
+  "code": {
+    "id": "RU05D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.174",
+    "lon": "53.8"
+  },
+  "metadata": {},
+  "source": {}
+}

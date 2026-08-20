@@ -1,0 +1,45 @@
+{
+  "id": "RU58D045",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Khoroshjovo-Mnjovniki",
+    "en": "Khoroshjovo-Mnjovniki",
+    "slug": "khoroshjovo-mnjovniki-ru58d045"
+  },
+  "code": {
+    "id": "RU58D045",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.775",
+    "lon": "37.47"
+  },
+  "metadata": {},
+  "source": {}
+}

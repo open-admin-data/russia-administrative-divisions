@@ -1,0 +1,45 @@
+{
+  "id": "RU09D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Stepnovskiy",
+    "en": "Stepnovskiy",
+    "slug": "stepnovskiy-ru09d025"
+  },
+  "code": {
+    "id": "RU09D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU09",
+    "level": 1,
+    "name": {
+      "local": "Stavropol",
+      "en": "Stavropol",
+      "slug": "stavropol-ru09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.271",
+    "lon": "44.54"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU47D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kagal'nickij",
+    "en": "Kagal'nickij",
+    "slug": "kagal-nickij-ru47d019"
+  },
+  "code": {
+    "id": "RU47D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.913",
+    "lon": "40.057"
+  },
+  "metadata": {},
+  "source": {}
+}

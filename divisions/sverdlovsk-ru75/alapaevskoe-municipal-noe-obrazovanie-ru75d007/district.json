@@ -1,0 +1,45 @@
+{
+  "id": "RU75D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Alapaevskoe Municipal'noe Obrazovanie",
+    "en": "Alapaevskoe Municipal'noe Obrazovanie",
+    "slug": "alapaevskoe-municipal-noe-obrazovanie-ru75d007"
+  },
+  "code": {
+    "id": "RU75D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.923",
+    "lon": "62.113"
+  },
+  "metadata": {},
+  "source": {}
+}

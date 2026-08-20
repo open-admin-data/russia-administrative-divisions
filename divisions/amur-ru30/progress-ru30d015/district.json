@@ -1,0 +1,45 @@
+{
+  "id": "RU30D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Progress",
+    "en": "Progress",
+    "slug": "progress-ru30d015"
+  },
+  "code": {
+    "id": "RU30D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU30",
+    "level": 1,
+    "name": {
+      "local": "Amur",
+      "en": "Amur",
+      "slug": "amur-ru30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.743",
+    "lon": "129.663"
+  },
+  "metadata": {},
+  "source": {}
+}

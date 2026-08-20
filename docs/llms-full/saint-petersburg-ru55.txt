@@ -1,0 +1,14 @@
+# Saint Petersburg — Russia Administrative Divisions
+
+> 1 districts
+> Code: RU55
+> Coordinates: 59.821, 30.388
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Saint Petersburg
+
+Code: RU55D001, Coordinates: 59.821, 30.388
+
+

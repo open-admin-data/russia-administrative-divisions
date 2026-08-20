@@ -1,0 +1,45 @@
+{
+  "id": "RU58D057",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Levoberezhnyj",
+    "en": "Levoberezhnyj",
+    "slug": "levoberezhnyj-ru58d057"
+  },
+  "code": {
+    "id": "RU58D057",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.866",
+    "lon": "37.466"
+  },
+  "metadata": {},
+  "source": {}
+}

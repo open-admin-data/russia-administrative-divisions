@@ -1,0 +1,45 @@
+{
+  "id": "RU75D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kamyshlovskiy",
+    "en": "Kamyshlovskiy",
+    "slug": "kamyshlovskiy-ru75d004"
+  },
+  "code": {
+    "id": "RU75D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.835",
+    "lon": "62.714"
+  },
+  "metadata": {},
+  "source": {}
+}

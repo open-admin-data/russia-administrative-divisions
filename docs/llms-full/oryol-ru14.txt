@@ -1,0 +1,129 @@
+# Oryol — Russia Administrative Divisions
+
+> 24 districts
+> Code: RU14
+> Coordinates: 52.935, 36.127
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Bolkhovskiy
+
+Code: RU14D002, Coordinates: 53.404, 36.007
+
+
+### Dolzhanskiy
+
+Code: RU14D003, Coordinates: 52.084, 37.412
+
+
+### Glazunovskiy
+
+Code: RU14D004, Coordinates: 52.434, 36.168
+
+
+### Khotyneckij
+
+Code: RU14D005, Coordinates: 53.18, 35.359
+
+
+### Kolpnjanskiy
+
+Code: RU14D006, Coordinates: 52.238, 37.101
+
+
+### Korsakovskiy
+
+Code: RU14D007, Coordinates: 53.18, 37.339
+
+
+### Krasnozorenskiy
+
+Code: RU14D008, Coordinates: 52.744, 37.661
+
+
+### Kromskoj
+
+Code: RU14D009, Coordinates: 52.656, 35.775
+
+
+### Livenskiy
+
+Code: RU14D010, Coordinates: 52.342, 37.772
+
+
+### Maloarkhangel&#39;skiy
+
+Code: RU14D011, Coordinates: 52.367, 36.6
+
+
+### Mcenskiy
+
+Code: RU14D012, Coordinates: 53.273, 36.403
+
+
+### Novodereven&#39;kovskiy
+
+Code: RU14D014, Coordinates: 52.973, 37.566
+
+
+### Novosil&#39;skiy
+
+Code: RU14D015, Coordinates: 53.035, 37.062
+
+
+### Orjol
+
+Code: RU14D016, Coordinates: 52.959, 36.087
+
+
+### Orlovskiy
+
+Code: RU14D001, Coordinates: 53.132, 35.974
+
+
+### OrlovskiyDistrict
+
+Code: RU14D013, Coordinates: 52.422, 37.592
+
+
+### Pokrovskiy
+
+Code: RU14D017, Coordinates: 52.563, 36.903
+
+
+### Shablykinskiy
+
+Code: RU14D018, Coordinates: 52.836, 35.133
+
+
+### Soskovskiy
+
+Code: RU14D019, Coordinates: 52.702, 35.391
+
+
+### Sverdlovskiy
+
+Code: RU14D020, Coordinates: 52.694, 36.365
+
+
+### Trosnjanskiy
+
+Code: RU14D021, Coordinates: 52.416, 35.782
+
+
+### Urickij
+
+Code: RU14D022, Coordinates: 52.99, 35.677
+
+
+### Verkhovskiy
+
+Code: RU14D023, Coordinates: 52.733, 37.254
+
+
+### Zalegoshhenskiy
+
+Code: RU14D024, Coordinates: 52.927, 36.645
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "RU12D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krutikhinskiy",
+    "en": "Krutikhinskiy",
+    "slug": "krutikhinskiy-ru12d001"
+  },
+  "code": {
+    "id": "RU12D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.026",
+    "lon": "80.936"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU71D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shadrinskiy",
+    "en": "Shadrinskiy",
+    "slug": "shadrinskiy-ru71d005"
+  },
+  "code": {
+    "id": "RU71D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.131",
+    "lon": "63.7"
+  },
+  "metadata": {},
+  "source": {}
+}

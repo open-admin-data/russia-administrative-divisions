@@ -1,0 +1,992 @@
+[
+  {
+    "id": "RU71D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Al'menevskiy",
+      "en": "Al'menevskiy",
+      "slug": "al-menevskiy-ru71d002"
+    },
+    "code": {
+      "id": "RU71D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.876",
+      "lon": "63.364"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chastoozerskiy",
+      "en": "Chastoozerskiy",
+      "slug": "chastoozerskiy-ru71d003"
+    },
+    "code": {
+      "id": "RU71D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.504",
+      "lon": "67.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dalmatovskiy",
+      "en": "Dalmatovskiy",
+      "slug": "dalmatovskiy-ru71d004"
+    },
+    "code": {
+      "id": "RU71D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.168",
+      "lon": "62.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jurgamyshskiy",
+      "en": "Jurgamyshskiy",
+      "slug": "jurgamyshskiy-ru71d006"
+    },
+    "code": {
+      "id": "RU71D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.427",
+      "lon": "64.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kargapol'skiy",
+      "en": "Kargapol'skiy",
+      "slug": "kargapol-skiy-ru71d007"
+    },
+    "code": {
+      "id": "RU71D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.916",
+      "lon": "64.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Katajskiy",
+      "en": "Katajskiy",
+      "slug": "katajskiy-ru71d008"
+    },
+    "code": {
+      "id": "RU71D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.167",
+      "lon": "62.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ketovskiy",
+      "en": "Ketovskiy",
+      "slug": "ketovskiy-ru71d009"
+    },
+    "code": {
+      "id": "RU71D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.306",
+      "lon": "64.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71d001"
+    },
+    "code": {
+      "id": "RU71D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.441",
+      "lon": "65.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kurtamyshskiy",
+      "en": "Kurtamyshskiy",
+      "slug": "kurtamyshskiy-ru71d010"
+    },
+    "code": {
+      "id": "RU71D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.78",
+      "lon": "64.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lebjazh'evskiy",
+      "en": "Lebjazh'evskiy",
+      "slug": "lebjazh-evskiy-ru71d011"
+    },
+    "code": {
+      "id": "RU71D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.261",
+      "lon": "66.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Makushinskiy",
+      "en": "Makushinskiy",
+      "slug": "makushinskiy-ru71d012"
+    },
+    "code": {
+      "id": "RU71D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.181",
+      "lon": "67.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mokrousovskiy",
+      "en": "Mokrousovskiy",
+      "slug": "mokrousovskiy-ru71d013"
+    },
+    "code": {
+      "id": "RU71D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.767",
+      "lon": "66.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Petukhovskiy",
+      "en": "Petukhovskiy",
+      "slug": "petukhovskiy-ru71d014"
+    },
+    "code": {
+      "id": "RU71D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.155",
+      "lon": "67.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Polovinskiy",
+      "en": "Polovinskiy",
+      "slug": "polovinskiy-ru71d015"
+    },
+    "code": {
+      "id": "RU71D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.844",
+      "lon": "66.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pritobol'nyj",
+      "en": "Pritobol'nyj",
+      "slug": "pritobol-nyj-ru71d016"
+    },
+    "code": {
+      "id": "RU71D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.871",
+      "lon": "65.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Safakulevskiy",
+      "en": "Safakulevskiy",
+      "slug": "safakulevskiy-ru71d017"
+    },
+    "code": {
+      "id": "RU71D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.928",
+      "lon": "62.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shadrinskiy",
+      "en": "Shadrinskiy",
+      "slug": "shadrinskiy-ru71d005"
+    },
+    "code": {
+      "id": "RU71D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.131",
+      "lon": "63.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shatrovskiy",
+      "en": "Shatrovskiy",
+      "slug": "shatrovskiy-ru71d018"
+    },
+    "code": {
+      "id": "RU71D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.497",
+      "lon": "64.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shchuchanskiy",
+      "en": "Shchuchanskiy",
+      "slug": "shchuchanskiy-ru71d019"
+    },
+    "code": {
+      "id": "RU71D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.29",
+      "lon": "62.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shumikhinskiy",
+      "en": "Shumikhinskiy",
+      "slug": "shumikhinskiy-ru71d020"
+    },
+    "code": {
+      "id": "RU71D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.465",
+      "lon": "63.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vargashinskiy",
+      "en": "Vargashinskiy",
+      "slug": "vargashinskiy-ru71d021"
+    },
+    "code": {
+      "id": "RU71D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.412",
+      "lon": "65.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU71D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zverinogolovskiy",
+      "en": "Zverinogolovskiy",
+      "slug": "zverinogolovskiy-ru71d022"
+    },
+    "code": {
+      "id": "RU71D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU71",
+        "level": 1,
+        "name": {
+          "local": "Kurgan",
+          "en": "Kurgan",
+          "slug": "kurgan-ru71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.519",
+      "lon": "64.82"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

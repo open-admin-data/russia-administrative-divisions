@@ -1,0 +1,45 @@
+{
+  "id": "RU35D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'janskiy",
+    "en": "Ust'janskiy",
+    "slug": "ust-janskiy-ru35d025"
+  },
+  "code": {
+    "id": "RU35D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU35",
+    "level": 1,
+    "name": {
+      "local": "Arkhangelsk",
+      "en": "Arkhangelsk",
+      "slug": "arkhangelsk-ru35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.455",
+    "lon": "43.951"
+  },
+  "metadata": {},
+  "source": {}
+}

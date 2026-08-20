@@ -1,0 +1,45 @@
+{
+  "id": "RU11D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ishimskiy",
+    "en": "Ishimskiy",
+    "slug": "ishimskiy-ru11d009"
+  },
+  "code": {
+    "id": "RU11D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.309",
+    "lon": "69.234"
+  },
+  "metadata": {},
+  "source": {}
+}

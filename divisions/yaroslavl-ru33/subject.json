@@ -1,0 +1,33 @@
+{
+  "id": "RU33",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Yaroslavl",
+    "en": "Yaroslavl",
+    "slug": "yaroslavl-ru33"
+  },
+  "code": {
+    "id": "RU33",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.908",
+    "lon": "39.275"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/yaroslavl-ru33/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

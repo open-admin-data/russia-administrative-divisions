@@ -1,0 +1,45 @@
+{
+  "id": "RU34D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kadomskiy",
+    "en": "Kadomskiy",
+    "slug": "kadomskiy-ru34d007"
+  },
+  "code": {
+    "id": "RU34D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU34",
+    "level": 1,
+    "name": {
+      "local": "Ryazan",
+      "en": "Ryazan",
+      "slug": "ryazan-ru34"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.528",
+    "lon": "42.413"
+  },
+  "metadata": {},
+  "source": {}
+}

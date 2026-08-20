@@ -1,0 +1,45 @@
+{
+  "id": "RU57D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Orenburg",
+    "en": "Orenburg",
+    "slug": "orenburg-ru57d001"
+  },
+  "code": {
+    "id": "RU57D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU57",
+    "level": 1,
+    "name": {
+      "local": "Orenburg",
+      "en": "Orenburg",
+      "slug": "orenburg-ru57"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.818",
+    "lon": "55.165"
+  },
+  "metadata": {},
+  "source": {}
+}

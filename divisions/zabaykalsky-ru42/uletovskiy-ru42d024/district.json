@@ -1,0 +1,45 @@
+{
+  "id": "RU42D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Uletovskiy",
+    "en": "Uletovskiy",
+    "slug": "uletovskiy-ru42d024"
+  },
+  "code": {
+    "id": "RU42D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU42",
+    "level": 1,
+    "name": {
+      "local": "Zabaykalsky",
+      "en": "Zabaykalsky",
+      "slug": "zabaykalsky-ru42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.098",
+    "lon": "114.549"
+  },
+  "metadata": {},
+  "source": {}
+}

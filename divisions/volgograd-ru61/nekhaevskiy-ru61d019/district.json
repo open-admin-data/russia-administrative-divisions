@@ -1,0 +1,45 @@
+{
+  "id": "RU61D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nekhaevskiy",
+    "en": "Nekhaevskiy",
+    "slug": "nekhaevskiy-ru61d019"
+  },
+  "code": {
+    "id": "RU61D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.319",
+    "lon": "41.729"
+  },
+  "metadata": {},
+  "source": {}
+}

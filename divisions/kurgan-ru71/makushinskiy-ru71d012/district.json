@@ -1,0 +1,45 @@
+{
+  "id": "RU71D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Makushinskiy",
+    "en": "Makushinskiy",
+    "slug": "makushinskiy-ru71d012"
+  },
+  "code": {
+    "id": "RU71D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.181",
+    "lon": "67.19"
+  },
+  "metadata": {},
+  "source": {}
+}

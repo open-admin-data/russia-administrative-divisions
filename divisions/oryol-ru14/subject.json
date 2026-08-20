@@ -1,0 +1,33 @@
+{
+  "id": "RU14",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Oryol",
+    "en": "Oryol",
+    "slug": "oryol-ru14"
+  },
+  "code": {
+    "id": "RU14",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.935",
+    "lon": "36.127"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/oryol-ru14/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "RU38D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Akhtubinskiy",
+      "en": "Akhtubinskiy",
+      "slug": "akhtubinskiy-ru38d001"
+    },
+    "code": {
+      "id": "RU38D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU38",
+      "level": 1,
+      "name": {
+        "local": "Astrakhan",
+        "en": "Astrakhan",
+        "slug": "astrakhan-ru38"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU38",
+        "level": 1,
+        "name": {
+          "local": "Astrakhan",
+          "en": "Astrakhan",
+          "slug": "astrakhan-ru38"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.119",
+      "lon": "46.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU38D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Astrakhan'",
+      "en": "Astrakhan'",
+      "slug": "astrakhan-ru38d002"
+    },
+    "code": {
+      "id": "RU38D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU38",
+      "level": 1,
+      "name": {
+        "local": "Astrakhan",
+        "en": "Astrakhan",
+        "slug": "astrakhan-ru38"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU38",
+        "level": 1,
+        "name": {
+          "local": "Astrakhan",
+          "en": "Astrakhan",
+          "slug": "astrakhan-ru38"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.353",
+      "lon": "48.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU38D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chernojarskiy",
+      "en": "Chernojarskiy",
+      "slug": "chernojarskiy-ru38d003"
+    },
+    "code": {
+      "id": "RU38D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU38",
+      "level": 1,
+      "name": {
+        "local": "Astrakhan",
+        "en": "Astrakhan",
+        "slug": "astrakhan-ru38"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU38",
+        "level": 1,
+        "name": {
+          "local": "Astrakhan",
+          "en": "Astrakhan",
+          "slug": "astrakhan-ru38"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.011",
+      "lon": "45.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU38D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Enotaevskiy",
+      "en": "Enotaevskiy",
+      "slug": "enotaevskiy-ru38d004"
+    },
+    "code": {
+      "id": "RU38D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU38",
+      "level": 1,
+      "name": {
+        "local": "Astrakhan",
+        "en": "Astrakhan",
+        "slug": "astrakhan-ru38"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU38",
+        "level": 1,
+        "name": {
+          "local": "Astrakhan",
+          "en": "Astrakhan",
+          "slug": "astrakhan-ru38"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.921",
+      "lon": "47.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU38D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ikrjaninskiy",
+      "en": "Ikrjaninskiy",
+      "slug": "ikrjaninskiy-ru38d005"
+    },
+    "code": {
+      "id": "RU38D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU38",
+      "level": 1,
+      "name": {
+        "local": "Astrakhan",
+        "en": "Astrakhan",
+        "slug": "astrakhan-ru38"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU38",
+        "level": 1,
+        "name": {
+          "local": "Astrakhan",
+          "en": "Astrakhan",
+          "slug": "astrakhan-ru38"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.051",
+      "lon": "47.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU38D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kamyzjakskiy",
+      "en": "Kamyzjakskiy",
+      "slug": "kamyzjakskiy-ru38d006"
+    },
+    "code": {
+      "id": "RU38D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU38",
+      "level": 1,
+      "name": {
+        "local": "Astrakhan",
+        "en": "Astrakhan",
+        "slug": "astrakhan-ru38"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU38",
+        "level": 1,
+        "name": {
+          "local": "Astrakhan",
+          "en": "Astrakhan",
+          "slug": "astrakhan-ru38"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.928",
+      "lon": "48.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU38D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kharabalinskiy",
+      "en": "Kharabalinskiy",
+      "slug": "kharabalinskiy-ru38d007"
+    },
+    "code": {
+      "id": "RU38D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU38",
+      "level": 1,
+      "name": {
+        "local": "Astrakhan",
+        "en": "Astrakhan",
+        "slug": "astrakhan-ru38"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU38",
+        "level": 1,
+        "name": {
+          "local": "Astrakhan",
+          "en": "Astrakhan",
+          "slug": "astrakhan-ru38"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.409",
+      "lon": "47.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU38D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnojarskiy",
+      "en": "Krasnojarskiy",
+      "slug": "krasnojarskiy-ru38d008"
+    },
+    "code": {
+      "id": "RU38D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU38",
+      "level": 1,
+      "name": {
+        "local": "Astrakhan",
+        "en": "Astrakhan",
+        "slug": "astrakhan-ru38"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU38",
+        "level": 1,
+        "name": {
+          "local": "Astrakhan",
+          "en": "Astrakhan",
+          "slug": "astrakhan-ru38"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.945",
+      "lon": "48.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU38D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Limanskiy",
+      "en": "Limanskiy",
+      "slug": "limanskiy-ru38d009"
+    },
+    "code": {
+      "id": "RU38D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU38",
+      "level": 1,
+      "name": {
+        "local": "Astrakhan",
+        "en": "Astrakhan",
+        "slug": "astrakhan-ru38"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU38",
+        "level": 1,
+        "name": {
+          "local": "Astrakhan",
+          "en": "Astrakhan",
+          "slug": "astrakhan-ru38"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.884",
+      "lon": "46.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU38D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Narimanovskiy",
+      "en": "Narimanovskiy",
+      "slug": "narimanovskiy-ru38d010"
+    },
+    "code": {
+      "id": "RU38D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU38",
+      "level": 1,
+      "name": {
+        "local": "Astrakhan",
+        "en": "Astrakhan",
+        "slug": "astrakhan-ru38"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU38",
+        "level": 1,
+        "name": {
+          "local": "Astrakhan",
+          "en": "Astrakhan",
+          "slug": "astrakhan-ru38"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.407",
+      "lon": "47.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU38D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Volodarskiy",
+      "en": "Volodarskiy",
+      "slug": "volodarskiy-ru38d011"
+    },
+    "code": {
+      "id": "RU38D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU38",
+      "level": 1,
+      "name": {
+        "local": "Astrakhan",
+        "en": "Astrakhan",
+        "slug": "astrakhan-ru38"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU38",
+        "level": 1,
+        "name": {
+          "local": "Astrakhan",
+          "en": "Astrakhan",
+          "slug": "astrakhan-ru38"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.226",
+      "lon": "48.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU38D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "ZATO Znamensk",
+      "en": "ZATO Znamensk",
+      "slug": "zato-znamensk-ru38d012"
+    },
+    "code": {
+      "id": "RU38D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU38",
+      "level": 1,
+      "name": {
+        "local": "Astrakhan",
+        "en": "Astrakhan",
+        "slug": "astrakhan-ru38"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU38",
+        "level": 1,
+        "name": {
+          "local": "Astrakhan",
+          "en": "Astrakhan",
+          "slug": "astrakhan-ru38"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.679",
+      "lon": "46.194"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "RU79D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Suvorovskiy",
+    "en": "Suvorovskiy",
+    "slug": "suvorovskiy-ru79d018"
+  },
+  "code": {
+    "id": "RU79D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU79",
+    "level": 1,
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.092",
+    "lon": "36.407"
+  },
+  "metadata": {},
+  "source": {}
+}

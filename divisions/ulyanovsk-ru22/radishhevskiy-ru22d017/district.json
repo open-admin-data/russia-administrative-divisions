@@ -1,0 +1,45 @@
+{
+  "id": "RU22D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Radishhevskiy",
+    "en": "Radishhevskiy",
+    "slug": "radishhevskiy-ru22d017"
+  },
+  "code": {
+    "id": "RU22D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU22",
+    "level": 1,
+    "name": {
+      "local": "Ulyanovsk",
+      "en": "Ulyanovsk",
+      "slug": "ulyanovsk-ru22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.913",
+    "lon": "48.009"
+  },
+  "metadata": {},
+  "source": {}
+}

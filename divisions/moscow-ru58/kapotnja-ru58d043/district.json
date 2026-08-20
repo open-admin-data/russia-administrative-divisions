@@ -1,0 +1,45 @@
+{
+  "id": "RU58D043",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kapotnja",
+    "en": "Kapotnja",
+    "slug": "kapotnja-ru58d043"
+  },
+  "code": {
+    "id": "RU58D043",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.645",
+    "lon": "37.805"
+  },
+  "metadata": {},
+  "source": {}
+}

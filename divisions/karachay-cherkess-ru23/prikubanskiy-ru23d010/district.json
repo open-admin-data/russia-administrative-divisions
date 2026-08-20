@@ -1,0 +1,45 @@
+{
+  "id": "RU23D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Prikubanskiy",
+    "en": "Prikubanskiy",
+    "slug": "prikubanskiy-ru23d010"
+  },
+  "code": {
+    "id": "RU23D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU23",
+    "level": 1,
+    "name": {
+      "local": "Karachay-Cherkess",
+      "en": "Karachay-Cherkess",
+      "slug": "karachay-cherkess-ru23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.213",
+    "lon": "42.249"
+  },
+  "metadata": {},
+  "source": {}
+}

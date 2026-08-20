@@ -1,0 +1,33 @@
+{
+  "id": "RU65",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Bryansk",
+    "en": "Bryansk",
+    "slug": "bryansk-ru65"
+  },
+  "code": {
+    "id": "RU65",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 33
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.092",
+    "lon": "33.729"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/bryansk-ru65/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

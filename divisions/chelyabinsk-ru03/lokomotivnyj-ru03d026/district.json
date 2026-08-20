@@ -1,0 +1,45 @@
+{
+  "id": "RU03D026",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Lokomotivnyj",
+    "en": "Lokomotivnyj",
+    "slug": "lokomotivnyj-ru03d026"
+  },
+  "code": {
+    "id": "RU03D026",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU03",
+    "level": 1,
+    "name": {
+      "local": "Chelyabinsk",
+      "en": "Chelyabinsk",
+      "slug": "chelyabinsk-ru03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.041",
+    "lon": "60.583"
+  },
+  "metadata": {},
+  "source": {}
+}

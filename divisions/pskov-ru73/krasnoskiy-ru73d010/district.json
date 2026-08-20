@@ -1,0 +1,45 @@
+{
+  "id": "RU73D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnoskiy",
+    "en": "Krasnoskiy",
+    "slug": "krasnoskiy-ru73d010"
+  },
+  "code": {
+    "id": "RU73D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU73",
+    "level": 1,
+    "name": {
+      "local": "Pskov",
+      "en": "Pskov",
+      "slug": "pskov-ru73"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.764",
+    "lon": "28.194"
+  },
+  "metadata": {},
+  "source": {}
+}

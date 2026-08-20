@@ -1,0 +1,33 @@
+{
+  "id": "RU05",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Bashkortostan",
+    "en": "Bashkortostan",
+    "slug": "bashkortostan-ru05"
+  },
+  "code": {
+    "id": "RU05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 61
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.698",
+    "lon": "55.617"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/bashkortostan-ru05/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

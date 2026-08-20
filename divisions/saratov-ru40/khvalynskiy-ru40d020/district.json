@@ -1,0 +1,45 @@
+{
+  "id": "RU40D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Khvalynskiy",
+    "en": "Khvalynskiy",
+    "slug": "khvalynskiy-ru40d020"
+  },
+  "code": {
+    "id": "RU40D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.454",
+    "lon": "47.934"
+  },
+  "metadata": {},
+  "source": {}
+}

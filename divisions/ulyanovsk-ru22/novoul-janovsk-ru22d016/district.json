@@ -1,0 +1,45 @@
+{
+  "id": "RU22D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novoul'janovsk",
+    "en": "Novoul'janovsk",
+    "slug": "novoul-janovsk-ru22d016"
+  },
+  "code": {
+    "id": "RU22D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU22",
+    "level": 1,
+    "name": {
+      "local": "Ulyanovsk",
+      "en": "Ulyanovsk",
+      "slug": "ulyanovsk-ru22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.159",
+    "lon": "48.432"
+  },
+  "metadata": {},
+  "source": {}
+}

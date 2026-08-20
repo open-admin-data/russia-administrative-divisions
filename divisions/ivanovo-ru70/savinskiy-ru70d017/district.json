@@ -1,0 +1,45 @@
+{
+  "id": "RU70D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Savinskiy",
+    "en": "Savinskiy",
+    "slug": "savinskiy-ru70d017"
+  },
+  "code": {
+    "id": "RU70D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU70",
+    "level": 1,
+    "name": {
+      "local": "Ivanovo",
+      "en": "Ivanovo",
+      "slug": "ivanovo-ru70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU70",
+      "level": 1,
+      "name": {
+        "local": "Ivanovo",
+        "en": "Ivanovo",
+        "slug": "ivanovo-ru70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.575",
+    "lon": "41.295"
+  },
+  "metadata": {},
+  "source": {}
+}

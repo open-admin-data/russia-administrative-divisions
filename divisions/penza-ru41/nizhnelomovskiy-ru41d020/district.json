@@ -1,0 +1,45 @@
+{
+  "id": "RU41D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nizhnelomovskiy",
+    "en": "Nizhnelomovskiy",
+    "slug": "nizhnelomovskiy-ru41d020"
+  },
+  "code": {
+    "id": "RU41D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.544",
+    "lon": "43.723"
+  },
+  "metadata": {},
+  "source": {}
+}

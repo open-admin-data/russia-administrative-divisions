@@ -1,0 +1,45 @@
+{
+  "id": "RU43D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bol'shesoldatskiy",
+    "en": "Bol'shesoldatskiy",
+    "slug": "bol-shesoldatskiy-ru43d003"
+  },
+  "code": {
+    "id": "RU43D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU43",
+    "level": 1,
+    "name": {
+      "local": "Kursk",
+      "en": "Kursk",
+      "slug": "kursk-ru43"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.351",
+    "lon": "35.612"
+  },
+  "metadata": {},
+  "source": {}
+}

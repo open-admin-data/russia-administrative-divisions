@@ -1,0 +1,45 @@
+{
+  "id": "RU30D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Arkharinskiy",
+    "en": "Arkharinskiy",
+    "slug": "arkharinskiy-ru30d007"
+  },
+  "code": {
+    "id": "RU30D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU30",
+    "level": 1,
+    "name": {
+      "local": "Amur",
+      "en": "Amur",
+      "slug": "amur-ru30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.433",
+    "lon": "130.644"
+  },
+  "metadata": {},
+  "source": {}
+}

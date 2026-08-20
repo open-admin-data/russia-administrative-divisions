@@ -1,0 +1,45 @@
+{
+  "id": "RU40D037",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tatishhevskiy",
+    "en": "Tatishhevskiy",
+    "slug": "tatishhevskiy-ru40d037"
+  },
+  "code": {
+    "id": "RU40D037",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.855",
+    "lon": "45.685"
+  },
+  "metadata": {},
+  "source": {}
+}

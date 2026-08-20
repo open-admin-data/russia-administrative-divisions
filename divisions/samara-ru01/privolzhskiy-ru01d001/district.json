@@ -1,0 +1,45 @@
+{
+  "id": "RU01D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Privolzhskiy",
+    "en": "Privolzhskiy",
+    "slug": "privolzhskiy-ru01d001"
+  },
+  "code": {
+    "id": "RU01D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU01",
+    "level": 1,
+    "name": {
+      "local": "Samara",
+      "en": "Samara",
+      "slug": "samara-ru01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.002",
+    "lon": "48.703"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU07D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnojaruzhskiy",
+    "en": "Krasnojaruzhskiy",
+    "slug": "krasnojaruzhskiy-ru07d012"
+  },
+  "code": {
+    "id": "RU07D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU07",
+    "level": 1,
+    "name": {
+      "local": "Belgorod",
+      "en": "Belgorod",
+      "slug": "belgorod-ru07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.788",
+    "lon": "35.564"
+  },
+  "metadata": {},
+  "source": {}
+}

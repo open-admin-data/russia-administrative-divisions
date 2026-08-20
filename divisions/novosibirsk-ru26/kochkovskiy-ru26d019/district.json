@@ -1,0 +1,45 @@
+{
+  "id": "RU26D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kochkovskiy",
+    "en": "Kochkovskiy",
+    "slug": "kochkovskiy-ru26d019"
+  },
+  "code": {
+    "id": "RU26D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU26",
+    "level": 1,
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.272",
+    "lon": "80.363"
+  },
+  "metadata": {},
+  "source": {}
+}

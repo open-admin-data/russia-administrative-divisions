@@ -1,0 +1,45 @@
+{
+  "id": "RU41D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vadinskiy",
+    "en": "Vadinskiy",
+    "slug": "vadinskiy-ru41d025"
+  },
+  "code": {
+    "id": "RU41D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.657",
+    "lon": "43.014"
+  },
+  "metadata": {},
+  "source": {}
+}

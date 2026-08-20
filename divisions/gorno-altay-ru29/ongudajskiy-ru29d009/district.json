@@ -1,0 +1,45 @@
+{
+  "id": "RU29D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ongudajskiy",
+    "en": "Ongudajskiy",
+    "slug": "ongudajskiy-ru29d009"
+  },
+  "code": {
+    "id": "RU29D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU29",
+    "level": 1,
+    "name": {
+      "local": "Gorno-Altay",
+      "en": "Gorno-Altay",
+      "slug": "gorno-altay-ru29"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.721",
+    "lon": "86.825"
+  },
+  "metadata": {},
+  "source": {}
+}

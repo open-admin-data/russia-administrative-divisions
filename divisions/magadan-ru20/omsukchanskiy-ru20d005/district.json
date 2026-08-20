@@ -1,0 +1,45 @@
+{
+  "id": "RU20D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Omsukchanskiy",
+    "en": "Omsukchanskiy",
+    "slug": "omsukchanskiy-ru20d005"
+  },
+  "code": {
+    "id": "RU20D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU20",
+    "level": 1,
+    "name": {
+      "local": "Magadan",
+      "en": "Magadan",
+      "slug": "magadan-ru20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU20",
+      "level": 1,
+      "name": {
+        "local": "Magadan",
+        "en": "Magadan",
+        "slug": "magadan-ru20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "63.058",
+    "lon": "156.338"
+  },
+  "metadata": {},
+  "source": {}
+}

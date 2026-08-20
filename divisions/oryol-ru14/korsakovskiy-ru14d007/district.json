@@ -1,0 +1,45 @@
+{
+  "id": "RU14D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Korsakovskiy",
+    "en": "Korsakovskiy",
+    "slug": "korsakovskiy-ru14d007"
+  },
+  "code": {
+    "id": "RU14D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU14",
+    "level": 1,
+    "name": {
+      "local": "Oryol",
+      "en": "Oryol",
+      "slug": "oryol-ru14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.18",
+    "lon": "37.339"
+  },
+  "metadata": {},
+  "source": {}
+}

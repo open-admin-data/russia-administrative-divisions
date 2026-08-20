@@ -1,0 +1,45 @@
+{
+  "id": "RU48D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chedi-Khol'skiy",
+    "en": "Chedi-Khol'skiy",
+    "slug": "chedi-khol-skiy-ru48d006"
+  },
+  "code": {
+    "id": "RU48D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU48",
+    "level": 1,
+    "name": {
+      "local": "Tuva",
+      "en": "Tuva",
+      "slug": "tuva-ru48"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.173",
+    "lon": "93.716"
+  },
+  "metadata": {},
+  "source": {}
+}

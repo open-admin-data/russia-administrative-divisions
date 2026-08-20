@@ -1,0 +1,45 @@
+{
+  "id": "RU53D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ordzhonikidzevskiy",
+    "en": "Ordzhonikidzevskiy",
+    "slug": "ordzhonikidzevskiy-ru53d009"
+  },
+  "code": {
+    "id": "RU53D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU53",
+    "level": 1,
+    "name": {
+      "local": "Khakassia",
+      "en": "Khakassia",
+      "slug": "khakassia-ru53"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.886",
+    "lon": "89.004"
+  },
+  "metadata": {},
+  "source": {}
+}

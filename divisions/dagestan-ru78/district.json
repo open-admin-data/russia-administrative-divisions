@@ -1,0 +1,2297 @@
+[
+  {
+    "id": "RU78D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Agul'skiy",
+      "en": "Agul'skiy",
+      "slug": "agul-skiy-ru78d013"
+    },
+    "code": {
+      "id": "RU78D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.829",
+      "lon": "47.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Akhtynskiy",
+      "en": "Akhtynskiy",
+      "slug": "akhtynskiy-ru78d007"
+    },
+    "code": {
+      "id": "RU78D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.36",
+      "lon": "47.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Akhvakhskiy",
+      "en": "Akhvakhskiy",
+      "slug": "akhvakhskiy-ru78d002"
+    },
+    "code": {
+      "id": "RU78D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.549",
+      "lon": "46.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Akushinskiy",
+      "en": "Akushinskiy",
+      "slug": "akushinskiy-ru78d014"
+    },
+    "code": {
+      "id": "RU78D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.207",
+      "lon": "47.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Babajurtovskiy",
+      "en": "Babajurtovskiy",
+      "slug": "babajurtovskiy-ru78d015"
+    },
+    "code": {
+      "id": "RU78D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.577",
+      "lon": "47.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Botlikhskiy",
+      "en": "Botlikhskiy",
+      "slug": "botlikhskiy-ru78d012"
+    },
+    "code": {
+      "id": "RU78D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.729",
+      "lon": "46.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bujnaksk",
+      "en": "Bujnaksk",
+      "slug": "bujnaksk-ru78d024"
+    },
+    "code": {
+      "id": "RU78D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.819",
+      "lon": "47.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bujnakskiy",
+      "en": "Bujnakskiy",
+      "slug": "bujnakskiy-ru78d016"
+    },
+    "code": {
+      "id": "RU78D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.697",
+      "lon": "47.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Charodinskiy",
+      "en": "Charodinskiy",
+      "slug": "charodinskiy-ru78d017"
+    },
+    "code": {
+      "id": "RU78D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.111",
+      "lon": "46.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cumadinskiy",
+      "en": "Cumadinskiy",
+      "slug": "cumadinskiy-ru78d018"
+    },
+    "code": {
+      "id": "RU78D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.474",
+      "lon": "46.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cuntinskiy",
+      "en": "Cuntinskiy",
+      "slug": "cuntinskiy-ru78d019"
+    },
+    "code": {
+      "id": "RU78D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.197",
+      "lon": "45.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dagestanskie Ogni",
+      "en": "Dagestanskie Ogni",
+      "slug": "dagestanskie-ogni-ru78d025"
+    },
+    "code": {
+      "id": "RU78D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.114",
+      "lon": "48.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dakhadaevskiy",
+      "en": "Dakhadaevskiy",
+      "slug": "dakhadaevskiy-ru78d020"
+    },
+    "code": {
+      "id": "RU78D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.077",
+      "lon": "47.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Derbent",
+      "en": "Derbent",
+      "slug": "derbent-ru78d026"
+    },
+    "code": {
+      "id": "RU78D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.055",
+      "lon": "48.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Derbentskiy",
+      "en": "Derbentskiy",
+      "slug": "derbentskiy-ru78d021"
+    },
+    "code": {
+      "id": "RU78D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.029",
+      "lon": "48.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dokuzparinskiy",
+      "en": "Dokuzparinskiy",
+      "slug": "dokuzparinskiy-ru78d022"
+    },
+    "code": {
+      "id": "RU78D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.366",
+      "lon": "47.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gergebil'skiy",
+      "en": "Gergebil'skiy",
+      "slug": "gergebil-skiy-ru78d023"
+    },
+    "code": {
+      "id": "RU78D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.513",
+      "lon": "47.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gumbetovskiy",
+      "en": "Gumbetovskiy",
+      "slug": "gumbetovskiy-ru78d006"
+    },
+    "code": {
+      "id": "RU78D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.791",
+      "lon": "46.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gunibskiy",
+      "en": "Gunibskiy",
+      "slug": "gunibskiy-ru78d005"
+    },
+    "code": {
+      "id": "RU78D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.31",
+      "lon": "46.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Izberbash",
+      "en": "Izberbash",
+      "slug": "izberbash-ru78d027"
+    },
+    "code": {
+      "id": "RU78D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.553",
+      "lon": "47.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Juzhno-Sukhokumsk",
+      "en": "Juzhno-Sukhokumsk",
+      "slug": "juzhno-sukhokumsk-ru78d028"
+    },
+    "code": {
+      "id": "RU78D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.658",
+      "lon": "45.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kajakentskiy",
+      "en": "Kajakentskiy",
+      "slug": "kajakentskiy-ru78d033"
+    },
+    "code": {
+      "id": "RU78D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.342",
+      "lon": "47.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kajtagskiy",
+      "en": "Kajtagskiy",
+      "slug": "kajtagskiy-ru78d034"
+    },
+    "code": {
+      "id": "RU78D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.115",
+      "lon": "47.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karabudakhkentskiy",
+      "en": "Karabudakhkentskiy",
+      "slug": "karabudakhkentskiy-ru78d035"
+    },
+    "code": {
+      "id": "RU78D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.658",
+      "lon": "47.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kaspijsk",
+      "en": "Kaspijsk",
+      "slug": "kaspijsk-ru78d029"
+    },
+    "code": {
+      "id": "RU78D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.873",
+      "lon": "47.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kazbekovskiy",
+      "en": "Kazbekovskiy",
+      "slug": "kazbekovskiy-ru78d011"
+    },
+    "code": {
+      "id": "RU78D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.011",
+      "lon": "46.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khasavjurt",
+      "en": "Khasavjurt",
+      "slug": "khasavjurt-ru78d030"
+    },
+    "code": {
+      "id": "RU78D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.272",
+      "lon": "46.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khasavjurtovskiy",
+      "en": "Khasavjurtovskiy",
+      "slug": "khasavjurtovskiy-ru78d036"
+    },
+    "code": {
+      "id": "RU78D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.346",
+      "lon": "46.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khivskiy",
+      "en": "Khivskiy",
+      "slug": "khivskiy-ru78d037"
+    },
+    "code": {
+      "id": "RU78D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.761",
+      "lon": "47.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khunzakhskiy",
+      "en": "Khunzakhskiy",
+      "slug": "khunzakhskiy-ru78d038"
+    },
+    "code": {
+      "id": "RU78D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.584",
+      "lon": "46.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kiziljurt",
+      "en": "Kiziljurt",
+      "slug": "kiziljurt-ru78d031"
+    },
+    "code": {
+      "id": "RU78D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.205",
+      "lon": "46.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kiziljurtovskiy",
+      "en": "Kiziljurtovskiy",
+      "slug": "kiziljurtovskiy-ru78d039"
+    },
+    "code": {
+      "id": "RU78D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.172",
+      "lon": "46.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kizljar",
+      "en": "Kizljar",
+      "slug": "kizljar-ru78d032"
+    },
+    "code": {
+      "id": "RU78D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.846",
+      "lon": "46.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kizljarskiy",
+      "en": "Kizljarskiy",
+      "slug": "kizljarskiy-ru78d040"
+    },
+    "code": {
+      "id": "RU78D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.026",
+      "lon": "47.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kulinskiy",
+      "en": "Kulinskiy",
+      "slug": "kulinskiy-ru78d010"
+    },
+    "code": {
+      "id": "RU78D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.97",
+      "lon": "47.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kumtorkalinskiy",
+      "en": "Kumtorkalinskiy",
+      "slug": "kumtorkalinskiy-ru78d041"
+    },
+    "code": {
+      "id": "RU78D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.207",
+      "lon": "47.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kurakhskiy",
+      "en": "Kurakhskiy",
+      "slug": "kurakhskiy-ru78d004"
+    },
+    "code": {
+      "id": "RU78D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.605",
+      "lon": "47.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D042",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lakskiy",
+      "en": "Lakskiy",
+      "slug": "lakskiy-ru78d042"
+    },
+    "code": {
+      "id": "RU78D042",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.127",
+      "lon": "47.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D043",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Levashinskiy",
+      "en": "Levashinskiy",
+      "slug": "levashinskiy-ru78d043"
+    },
+    "code": {
+      "id": "RU78D043",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.439",
+      "lon": "47.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Magaramkentskiy",
+      "en": "Magaramkentskiy",
+      "slug": "magaramkentskiy-ru78d009"
+    },
+    "code": {
+      "id": "RU78D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.668",
+      "lon": "48.374"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Makhachkala",
+      "en": "Makhachkala",
+      "slug": "makhachkala-ru78d008"
+    },
+    "code": {
+      "id": "RU78D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.934",
+      "lon": "47.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D044",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nogajskiy",
+      "en": "Nogajskiy",
+      "slug": "nogajskiy-ru78d044"
+    },
+    "code": {
+      "id": "RU78D044",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.377",
+      "lon": "45.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novolakskiy",
+      "en": "Novolakskiy",
+      "slug": "novolakskiy-ru78d003"
+    },
+    "code": {
+      "id": "RU78D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.149",
+      "lon": "46.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D045",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rutul'skiy",
+      "en": "Rutul'skiy",
+      "slug": "rutul-skiy-ru78d045"
+    },
+    "code": {
+      "id": "RU78D045",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.623",
+      "lon": "47.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D046",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sergokalinskiy",
+      "en": "Sergokalinskiy",
+      "slug": "sergokalinskiy-ru78d046"
+    },
+    "code": {
+      "id": "RU78D046",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.359",
+      "lon": "47.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D047",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shamil'skiy",
+      "en": "Shamil'skiy",
+      "slug": "shamil-skiy-ru78d047"
+    },
+    "code": {
+      "id": "RU78D047",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.385",
+      "lon": "46.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D048",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sulejman-Stal'skiy",
+      "en": "Sulejman-Stal'skiy",
+      "slug": "sulejman-stal-skiy-ru78d048"
+    },
+    "code": {
+      "id": "RU78D048",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.648",
+      "lon": "48.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tabasaranskiy",
+      "en": "Tabasaranskiy",
+      "slug": "tabasaranskiy-ru78d001"
+    },
+    "code": {
+      "id": "RU78D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.937",
+      "lon": "48.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D049",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tarumovskiy",
+      "en": "Tarumovskiy",
+      "slug": "tarumovskiy-ru78d049"
+    },
+    "code": {
+      "id": "RU78D049",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.301",
+      "lon": "46.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D050",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tljaratinskiy",
+      "en": "Tljaratinskiy",
+      "slug": "tljaratinskiy-ru78d050"
+    },
+    "code": {
+      "id": "RU78D050",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.064",
+      "lon": "46.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU78D051",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uncukul'skiy",
+      "en": "Uncukul'skiy",
+      "slug": "uncukul-skiy-ru78d051"
+    },
+    "code": {
+      "id": "RU78D051",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU78",
+        "level": 1,
+        "name": {
+          "local": "Dagestan",
+          "en": "Dagestan",
+          "slug": "dagestan-ru78"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.699",
+      "lon": "46.832"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

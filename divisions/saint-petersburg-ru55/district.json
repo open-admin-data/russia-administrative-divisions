@@ -1,0 +1,47 @@
+[
+  {
+    "id": "RU55D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Saint Petersburg",
+      "en": "Saint Petersburg",
+      "slug": "saint-petersburg-ru55d001"
+    },
+    "code": {
+      "id": "RU55D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU55",
+      "level": 1,
+      "name": {
+        "local": "Saint Petersburg",
+        "en": "Saint Petersburg",
+        "slug": "saint-petersburg-ru55"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU55",
+        "level": 1,
+        "name": {
+          "local": "Saint Petersburg",
+          "en": "Saint Petersburg",
+          "slug": "saint-petersburg-ru55"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.821",
+      "lon": "30.388"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

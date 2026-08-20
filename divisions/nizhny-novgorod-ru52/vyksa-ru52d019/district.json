@@ -1,0 +1,45 @@
+{
+  "id": "RU52D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vyksa",
+    "en": "Vyksa",
+    "slug": "vyksa-ru52d019"
+  },
+  "code": {
+    "id": "RU52D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU52",
+    "level": 1,
+    "name": {
+      "local": "Nizhny Novgorod",
+      "en": "Nizhny Novgorod",
+      "slug": "nizhny-novgorod-ru52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.175",
+    "lon": "42.193"
+  },
+  "metadata": {},
+  "source": {}
+}

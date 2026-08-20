@@ -1,0 +1,45 @@
+{
+  "id": "RU35D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Konoshskiy",
+    "en": "Konoshskiy",
+    "slug": "konoshskiy-ru35d008"
+  },
+  "code": {
+    "id": "RU35D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU35",
+    "level": 1,
+    "name": {
+      "local": "Arkhangelsk",
+      "en": "Arkhangelsk",
+      "slug": "arkhangelsk-ru35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.046",
+    "lon": "40.204"
+  },
+  "metadata": {},
+  "source": {}
+}

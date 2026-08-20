@@ -1,0 +1,33 @@
+{
+  "id": "RU25",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Khanty-Mansi",
+    "en": "Khanty-Mansi",
+    "slug": "khanty-mansi-ru25"
+  },
+  "code": {
+    "id": "RU25",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.605",
+    "lon": "66.755"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/khanty-mansi-ru25/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

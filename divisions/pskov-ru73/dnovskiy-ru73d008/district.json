@@ -1,0 +1,45 @@
+{
+  "id": "RU73D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dnovskiy",
+    "en": "Dnovskiy",
+    "slug": "dnovskiy-ru73d008"
+  },
+  "code": {
+    "id": "RU73D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU73",
+    "level": 1,
+    "name": {
+      "local": "Pskov",
+      "en": "Pskov",
+      "slug": "pskov-ru73"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.81",
+    "lon": "30.053"
+  },
+  "metadata": {},
+  "source": {}
+}

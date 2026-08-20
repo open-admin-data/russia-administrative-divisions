@@ -1,0 +1,154 @@
+# Kostroma — Russia Administrative Divisions
+
+> 29 districts
+> Code: RU64
+> Coordinates: 58.35, 43.795
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Antropovskiy
+
+Code: RU64D004, Coordinates: 58.269, 42.989
+
+
+### Buj
+
+Code: RU64D007, Coordinates: 58.483, 41.543
+
+
+### Bujskiy
+
+Code: RU64D005, Coordinates: 58.703, 41.504
+
+
+### Chukhlomskiy
+
+Code: RU64D006, Coordinates: 58.944, 42.978
+
+
+### Galich
+
+Code: RU64D008, Coordinates: 58.374, 42.355
+
+
+### Galichskiy
+
+Code: RU64D002, Coordinates: 58.391, 42.12
+
+
+### Kadyjskiy
+
+Code: RU64D012, Coordinates: 57.781, 43.054
+
+
+### Kologrivskiy
+
+Code: RU64D013, Coordinates: 58.955, 44.197
+
+
+### Kostroma
+
+Code: RU64D014, Coordinates: 57.776, 40.951
+
+
+### Kostromskoj
+
+Code: RU64D015, Coordinates: 58, 41.054
+
+
+### Krasnosel&#39;skiy
+
+Code: RU64D003, Coordinates: 57.576, 41.299
+
+
+### Makar&#39;evskiy
+
+Code: RU64D016, Coordinates: 57.78, 44.041
+
+
+### Manturovo
+
+Code: RU64D009, Coordinates: 58.337, 44.76
+
+
+### Manturovskiy
+
+Code: RU64D017, Coordinates: 58.223, 44.524
+
+
+### Mezhevskoj
+
+Code: RU64D018, Coordinates: 58.865, 45.023
+
+
+### Nejskiy
+
+Code: RU64D019, Coordinates: 58.488, 44.115
+
+
+### Nerekhtskiy
+
+Code: RU64D020, Coordinates: 57.47, 40.74
+
+
+### Ostrovskiy
+
+Code: RU64D001, Coordinates: 57.843, 42.325
+
+
+### Parfen&#39;evskiy
+
+Code: RU64D021, Coordinates: 58.612, 43.467
+
+
+### Pavinskiy
+
+Code: RU64D022, Coordinates: 59.118, 46.148
+
+
+### Ponazyrevskiy
+
+Code: RU64D023, Coordinates: 58.529, 46.409
+
+
+### Pyshhugskiy
+
+Code: RU64D024, Coordinates: 58.906, 45.544
+
+
+### Shar&#39;inskiy
+
+Code: RU64D025, Coordinates: 58.212, 45.67
+
+
+### Shar&#39;ja
+
+Code: RU64D010, Coordinates: 58.38, 45.502
+
+
+### Soligalichskiy
+
+Code: RU64D026, Coordinates: 59.057, 42.264
+
+
+### Sudislavskiy
+
+Code: RU64D027, Coordinates: 57.858, 41.652
+
+
+### Susaninskiy
+
+Code: RU64D028, Coordinates: 58.148, 41.564
+
+
+### Vokhomskiy
+
+Code: RU64D029, Coordinates: 59.348, 46.73
+
+
+### Volgorechensk
+
+Code: RU64D011, Coordinates: 57.443, 41.166
+
+

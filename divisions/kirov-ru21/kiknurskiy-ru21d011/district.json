@@ -1,0 +1,45 @@
+{
+  "id": "RU21D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kiknurskiy",
+    "en": "Kiknurskiy",
+    "slug": "kiknurskiy-ru21d011"
+  },
+  "code": {
+    "id": "RU21D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU21",
+    "level": 1,
+    "name": {
+      "local": "Kirov",
+      "en": "Kirov",
+      "slug": "kirov-ru21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.307",
+    "lon": "47.135"
+  },
+  "metadata": {},
+  "source": {}
+}

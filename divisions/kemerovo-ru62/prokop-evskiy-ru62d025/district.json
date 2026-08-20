@@ -1,0 +1,45 @@
+{
+  "id": "RU62D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Prokop'evskiy",
+    "en": "Prokop'evskiy",
+    "slug": "prokop-evskiy-ru62d025"
+  },
+  "code": {
+    "id": "RU62D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU62",
+    "level": 1,
+    "name": {
+      "local": "Kemerovo",
+      "en": "Kemerovo",
+      "slug": "kemerovo-ru62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.19",
+    "lon": "86.906"
+  },
+  "metadata": {},
+  "source": {}
+}

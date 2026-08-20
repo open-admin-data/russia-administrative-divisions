@@ -1,0 +1,45 @@
+{
+  "id": "RU58D108",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zapadnoe Degunino",
+    "en": "Zapadnoe Degunino",
+    "slug": "zapadnoe-degunino-ru58d108"
+  },
+  "code": {
+    "id": "RU58D108",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.881",
+    "lon": "37.507"
+  },
+  "metadata": {},
+  "source": {}
+}

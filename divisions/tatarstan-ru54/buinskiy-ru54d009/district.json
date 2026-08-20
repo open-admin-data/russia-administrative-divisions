@@ -1,0 +1,45 @@
+{
+  "id": "RU54D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Buinskiy",
+    "en": "Buinskiy",
+    "slug": "buinskiy-ru54d009"
+  },
+  "code": {
+    "id": "RU54D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.922",
+    "lon": "48.251"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU45D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chernigovskiy",
+    "en": "Chernigovskiy",
+    "slug": "chernigovskiy-ru45d008"
+  },
+  "code": {
+    "id": "RU45D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.285",
+    "lon": "132.576"
+  },
+  "metadata": {},
+  "source": {}
+}

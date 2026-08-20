@@ -1,0 +1,45 @@
+{
+  "id": "RU33D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jaroslavl'",
+    "en": "Jaroslavl'",
+    "slug": "jaroslavl-ru33d013"
+  },
+  "code": {
+    "id": "RU33D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU33",
+    "level": 1,
+    "name": {
+      "local": "Yaroslavl",
+      "en": "Yaroslavl",
+      "slug": "yaroslavl-ru33"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU33",
+      "level": 1,
+      "name": {
+        "local": "Yaroslavl",
+        "en": "Yaroslavl",
+        "slug": "yaroslavl-ru33"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.63",
+    "lon": "39.855"
+  },
+  "metadata": {},
+  "source": {}
+}

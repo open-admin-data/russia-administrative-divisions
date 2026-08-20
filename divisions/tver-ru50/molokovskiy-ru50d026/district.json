@@ -1,0 +1,45 @@
+{
+  "id": "RU50D026",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Molokovskiy",
+    "en": "Molokovskiy",
+    "slug": "molokovskiy-ru50d026"
+  },
+  "code": {
+    "id": "RU50D026",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.132",
+    "lon": "36.653"
+  },
+  "metadata": {},
+  "source": {}
+}

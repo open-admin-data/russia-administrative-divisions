@@ -1,0 +1,45 @@
+{
+  "id": "RU31D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Iki-Burul'skiy",
+    "en": "Iki-Burul'skiy",
+    "slug": "iki-burul-skiy-ru31d004"
+  },
+  "code": {
+    "id": "RU31D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU31",
+    "level": 1,
+    "name": {
+      "local": "Kalmykia",
+      "en": "Kalmykia",
+      "slug": "kalmykia-ru31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.745",
+    "lon": "44.781"
+  },
+  "metadata": {},
+  "source": {}
+}

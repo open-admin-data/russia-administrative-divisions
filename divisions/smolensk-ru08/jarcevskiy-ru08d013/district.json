@@ -1,0 +1,45 @@
+{
+  "id": "RU08D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jarcevskiy",
+    "en": "Jarcevskiy",
+    "slug": "jarcevskiy-ru08d013"
+  },
+  "code": {
+    "id": "RU08D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU08",
+    "level": 1,
+    "name": {
+      "local": "Smolensk",
+      "en": "Smolensk",
+      "slug": "smolensk-ru08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.217",
+    "lon": "32.794"
+  },
+  "metadata": {},
+  "source": {}
+}

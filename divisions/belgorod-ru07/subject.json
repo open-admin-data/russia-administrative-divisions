@@ -1,0 +1,33 @@
+{
+  "id": "RU07",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Belgorod",
+    "en": "Belgorod",
+    "slug": "belgorod-ru07"
+  },
+  "code": {
+    "id": "RU07",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.682",
+    "lon": "38.013"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/belgorod-ru07/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

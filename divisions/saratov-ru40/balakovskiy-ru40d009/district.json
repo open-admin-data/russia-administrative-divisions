@@ -1,0 +1,45 @@
+{
+  "id": "RU40D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Balakovskiy",
+    "en": "Balakovskiy",
+    "slug": "balakovskiy-ru40d009"
+  },
+  "code": {
+    "id": "RU40D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.862",
+    "lon": "47.881"
+  },
+  "metadata": {},
+  "source": {}
+}

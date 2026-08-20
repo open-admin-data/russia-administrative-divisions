@@ -1,0 +1,45 @@
+{
+  "id": "RU24D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Volovskiy",
+    "en": "Volovskiy",
+    "slug": "volovskiy-ru24d019"
+  },
+  "code": {
+    "id": "RU24D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU24",
+    "level": 1,
+    "name": {
+      "local": "Lipetsk",
+      "en": "Lipetsk",
+      "slug": "lipetsk-ru24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.043",
+    "lon": "37.944"
+  },
+  "metadata": {},
+  "source": {}
+}

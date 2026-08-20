@@ -1,0 +1,45 @@
+{
+  "id": "RU75D033",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Verkhnee Dubrovo",
+    "en": "Verkhnee Dubrovo",
+    "slug": "verkhnee-dubrovo-ru75d033"
+  },
+  "code": {
+    "id": "RU75D033",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.803",
+    "lon": "61.108"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU37D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kameshkovskiy",
+    "en": "Kameshkovskiy",
+    "slug": "kameshkovskiy-ru37d012"
+  },
+  "code": {
+    "id": "RU37D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU37",
+    "level": 1,
+    "name": {
+      "local": "Vladimir",
+      "en": "Vladimir",
+      "slug": "vladimir-ru37"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.335",
+    "lon": "40.891"
+  },
+  "metadata": {},
+  "source": {}
+}

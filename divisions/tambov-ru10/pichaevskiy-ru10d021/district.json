@@ -1,0 +1,45 @@
+{
+  "id": "RU10D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pichaevskiy",
+    "en": "Pichaevskiy",
+    "slug": "pichaevskiy-ru10d021"
+  },
+  "code": {
+    "id": "RU10D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU10",
+    "level": 1,
+    "name": {
+      "local": "Tambov",
+      "en": "Tambov",
+      "slug": "tambov-ru10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.247",
+    "lon": "42.134"
+  },
+  "metadata": {},
+  "source": {}
+}

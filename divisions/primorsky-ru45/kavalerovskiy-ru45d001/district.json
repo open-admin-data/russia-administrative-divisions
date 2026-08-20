@@ -1,0 +1,45 @@
+{
+  "id": "RU45D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kavalerovskiy",
+    "en": "Kavalerovskiy",
+    "slug": "kavalerovskiy-ru45d001"
+  },
+  "code": {
+    "id": "RU45D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.381",
+    "lon": "135.064"
+  },
+  "metadata": {},
+  "source": {}
+}

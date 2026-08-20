@@ -1,0 +1,45 @@
+{
+  "id": "RU51D029",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vorob'jovskiy",
+    "en": "Vorob'jovskiy",
+    "slug": "vorob-jovskiy-ru51d029"
+  },
+  "code": {
+    "id": "RU51D029",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.657",
+    "lon": "40.998"
+  },
+  "metadata": {},
+  "source": {}
+}

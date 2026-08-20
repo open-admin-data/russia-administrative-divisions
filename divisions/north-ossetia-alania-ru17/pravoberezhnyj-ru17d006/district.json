@@ -1,0 +1,45 @@
+{
+  "id": "RU17D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pravoberezhnyj",
+    "en": "Pravoberezhnyj",
+    "slug": "pravoberezhnyj-ru17d006"
+  },
+  "code": {
+    "id": "RU17D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU17",
+    "level": 1,
+    "name": {
+      "local": "North Ossetia-Alania",
+      "en": "North Ossetia-Alania",
+      "slug": "north-ossetia-alania-ru17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU17",
+      "level": 1,
+      "name": {
+        "local": "North Ossetia-Alania",
+        "en": "North Ossetia-Alania",
+        "slug": "north-ossetia-alania-ru17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.292",
+    "lon": "44.52"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RU12",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Altai",
+    "en": "Altai",
+    "slug": "altai-ru12"
+  },
+  "code": {
+    "id": "RU12",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 64
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.166",
+    "lon": "82.234"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/altai-ru12/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

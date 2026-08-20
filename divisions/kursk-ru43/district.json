@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "RU43D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bol'shesoldatskiy",
+      "en": "Bol'shesoldatskiy",
+      "slug": "bol-shesoldatskiy-ru43d003"
+    },
+    "code": {
+      "id": "RU43D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.351",
+      "lon": "35.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cheremisinovskiy",
+      "en": "Cheremisinovskiy",
+      "slug": "cheremisinovskiy-ru43d004"
+    },
+    "code": {
+      "id": "RU43D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.891",
+      "lon": "37.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dmitrievskiy",
+      "en": "Dmitrievskiy",
+      "slug": "dmitrievskiy-ru43d005"
+    },
+    "code": {
+      "id": "RU43D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.171",
+      "lon": "35.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Fatezhskiy",
+      "en": "Fatezhskiy",
+      "slug": "fatezhskiy-ru43d006"
+    },
+    "code": {
+      "id": "RU43D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.108",
+      "lon": "35.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Glushkovskiy",
+      "en": "Glushkovskiy",
+      "slug": "glushkovskiy-ru43d007"
+    },
+    "code": {
+      "id": "RU43D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.341",
+      "lon": "34.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gorshechenskiy",
+      "en": "Gorshechenskiy",
+      "slug": "gorshechenskiy-ru43d008"
+    },
+    "code": {
+      "id": "RU43D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.496",
+      "lon": "38.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kastorenskiy",
+      "en": "Kastorenskiy",
+      "slug": "kastorenskiy-ru43d009"
+    },
+    "code": {
+      "id": "RU43D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.786",
+      "lon": "38.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khomutovskiy",
+      "en": "Khomutovskiy",
+      "slug": "khomutovskiy-ru43d010"
+    },
+    "code": {
+      "id": "RU43D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.854",
+      "lon": "34.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Konyshevskiy",
+      "en": "Konyshevskiy",
+      "slug": "konyshevskiy-ru43d011"
+    },
+    "code": {
+      "id": "RU43D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.898",
+      "lon": "35.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Korenevskiy",
+      "en": "Korenevskiy",
+      "slug": "korenevskiy-ru43d012"
+    },
+    "code": {
+      "id": "RU43D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.411",
+      "lon": "34.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kurchatov",
+      "en": "Kurchatov",
+      "slug": "kurchatov-ru43d013"
+    },
+    "code": {
+      "id": "RU43D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.68",
+      "lon": "35.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kurchatovskiy",
+      "en": "Kurchatovskiy",
+      "slug": "kurchatovskiy-ru43d014"
+    },
+    "code": {
+      "id": "RU43D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.598",
+      "lon": "35.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kursk",
+      "en": "Kursk",
+      "slug": "kursk-ru43d002"
+    },
+    "code": {
+      "id": "RU43D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.732",
+      "lon": "36.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kurskiy",
+      "en": "Kurskiy",
+      "slug": "kurskiy-ru43d001"
+    },
+    "code": {
+      "id": "RU43D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.736",
+      "lon": "36.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "L'gov",
+      "en": "L'gov",
+      "slug": "l-gov-ru43d015"
+    },
+    "code": {
+      "id": "RU43D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.66",
+      "lon": "35.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "L'govskiy",
+      "en": "L'govskiy",
+      "slug": "l-govskiy-ru43d016"
+    },
+    "code": {
+      "id": "RU43D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.556",
+      "lon": "35.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Medvenskiy",
+      "en": "Medvenskiy",
+      "slug": "medvenskiy-ru43d017"
+    },
+    "code": {
+      "id": "RU43D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.447",
+      "lon": "36.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Obojanskiy",
+      "en": "Obojanskiy",
+      "slug": "obojanskiy-ru43d019"
+    },
+    "code": {
+      "id": "RU43D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.231",
+      "lon": "36.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ponyrovskiy",
+      "en": "Ponyrovskiy",
+      "slug": "ponyrovskiy-ru43d020"
+    },
+    "code": {
+      "id": "RU43D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.254",
+      "lon": "36.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pristenskiy",
+      "en": "Pristenskiy",
+      "slug": "pristenskiy-ru43d021"
+    },
+    "code": {
+      "id": "RU43D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.218",
+      "lon": "36.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ryl'skiy",
+      "en": "Ryl'skiy",
+      "slug": "ryl-skiy-ru43d022"
+    },
+    "code": {
+      "id": "RU43D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.582",
+      "lon": "34.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shchigrovskiy",
+      "en": "Shchigrovskiy",
+      "slug": "shchigrovskiy-ru43d018"
+    },
+    "code": {
+      "id": "RU43D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.723",
+      "lon": "36.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shhigrovskiy",
+      "en": "Shhigrovskiy",
+      "slug": "shhigrovskiy-ru43d023"
+    },
+    "code": {
+      "id": "RU43D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.921",
+      "lon": "36.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Solncevskiy",
+      "en": "Solncevskiy",
+      "slug": "solncevskiy-ru43d024"
+    },
+    "code": {
+      "id": "RU43D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.467",
+      "lon": "36.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sudzhanskiy",
+      "en": "Sudzhanskiy",
+      "slug": "sudzhanskiy-ru43d025"
+    },
+    "code": {
+      "id": "RU43D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.223",
+      "lon": "35.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Timskiy",
+      "en": "Timskiy",
+      "slug": "timskiy-ru43d026"
+    },
+    "code": {
+      "id": "RU43D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.67",
+      "lon": "37.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zheleznogorskiy",
+      "en": "Zheleznogorskiy",
+      "slug": "zheleznogorskiy-ru43d027"
+    },
+    "code": {
+      "id": "RU43D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.173",
+      "lon": "35.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU43D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zolotukhinskiy",
+      "en": "Zolotukhinskiy",
+      "slug": "zolotukhinskiy-ru43d028"
+    },
+    "code": {
+      "id": "RU43D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU43",
+        "level": 1,
+        "name": {
+          "local": "Kursk",
+          "en": "Kursk",
+          "slug": "kursk-ru43"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.028",
+      "lon": "36.389"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

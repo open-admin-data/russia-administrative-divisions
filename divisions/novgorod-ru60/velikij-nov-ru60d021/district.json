@@ -1,0 +1,45 @@
+{
+  "id": "RU60D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Velikij Nov",
+    "en": "Velikij Nov",
+    "slug": "velikij-nov-ru60d021"
+  },
+  "code": {
+    "id": "RU60D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU60",
+    "level": 1,
+    "name": {
+      "local": "Novgorod",
+      "en": "Novgorod",
+      "slug": "novgorod-ru60"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.536",
+    "lon": "31.279"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU40D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vol'skiy",
+    "en": "Vol'skiy",
+    "slug": "vol-skiy-ru40d001"
+  },
+  "code": {
+    "id": "RU40D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.301",
+    "lon": "47.39"
+  },
+  "metadata": {},
+  "source": {}
+}

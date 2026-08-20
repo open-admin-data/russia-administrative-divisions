@@ -1,0 +1,45 @@
+{
+  "id": "RU50D027",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Oleninskiy",
+    "en": "Oleninskiy",
+    "slug": "oleninskiy-ru50d027"
+  },
+  "code": {
+    "id": "RU50D027",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.217",
+    "lon": "33.468"
+  },
+  "metadata": {},
+  "source": {}
+}

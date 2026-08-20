@@ -1,0 +1,857 @@
+[
+  {
+    "id": "RU24D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chaplyginskiy",
+      "en": "Chaplyginskiy",
+      "slug": "chaplyginskiy-ru24d002"
+    },
+    "code": {
+      "id": "RU24D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.217",
+      "lon": "39.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dankovskiy",
+      "en": "Dankovskiy",
+      "slug": "dankovskiy-ru24d003"
+    },
+    "code": {
+      "id": "RU24D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.319",
+      "lon": "38.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dobrinskiy",
+      "en": "Dobrinskiy",
+      "slug": "dobrinskiy-ru24d004"
+    },
+    "code": {
+      "id": "RU24D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.164",
+      "lon": "40.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dobrovskiy",
+      "en": "Dobrovskiy",
+      "slug": "dobrovskiy-ru24d005"
+    },
+    "code": {
+      "id": "RU24D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.904",
+      "lon": "39.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dolgorukovskiy",
+      "en": "Dolgorukovskiy",
+      "slug": "dolgorukovskiy-ru24d006"
+    },
+    "code": {
+      "id": "RU24D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.348",
+      "lon": "38.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Elec",
+      "en": "Elec",
+      "slug": "elec-ru24d008"
+    },
+    "code": {
+      "id": "RU24D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.618",
+      "lon": "38.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Eleckij",
+      "en": "Eleckij",
+      "slug": "eleckij-ru24d007"
+    },
+    "code": {
+      "id": "RU24D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.643",
+      "lon": "38.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Grjazinskiy",
+      "en": "Grjazinskiy",
+      "slug": "grjazinskiy-ru24d009"
+    },
+    "code": {
+      "id": "RU24D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.46",
+      "lon": "39.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Izmalkovskiy",
+      "en": "Izmalkovskiy",
+      "slug": "izmalkovskiy-ru24d010"
+    },
+    "code": {
+      "id": "RU24D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.62",
+      "lon": "37.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khlevenskiy",
+      "en": "Khlevenskiy",
+      "slug": "khlevenskiy-ru24d011"
+    },
+    "code": {
+      "id": "RU24D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.181",
+      "lon": "39.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasninskiy",
+      "en": "Krasninskiy",
+      "slug": "krasninskiy-ru24d012"
+    },
+    "code": {
+      "id": "RU24D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.927",
+      "lon": "38.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lebedjanskiy",
+      "en": "Lebedjanskiy",
+      "slug": "lebedjanskiy-ru24d013"
+    },
+    "code": {
+      "id": "RU24D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.959",
+      "lon": "39.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lev-Tolstovskiy",
+      "en": "Lev-Tolstovskiy",
+      "slug": "lev-tolstovskiy-ru24d014"
+    },
+    "code": {
+      "id": "RU24D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.274",
+      "lon": "39.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lipeckij",
+      "en": "Lipeckij",
+      "slug": "lipeckij-ru24d015"
+    },
+    "code": {
+      "id": "RU24D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.598",
+      "lon": "39.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Stanovljanskiy",
+      "en": "Stanovljanskiy",
+      "slug": "stanovljanskiy-ru24d016"
+    },
+    "code": {
+      "id": "RU24D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.861",
+      "lon": "38.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Terbunskiy",
+      "en": "Terbunskiy",
+      "slug": "terbunskiy-ru24d017"
+    },
+    "code": {
+      "id": "RU24D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.118",
+      "lon": "38.306"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Usmanskiy",
+      "en": "Usmanskiy",
+      "slug": "usmanskiy-ru24d018"
+    },
+    "code": {
+      "id": "RU24D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.137",
+      "lon": "39.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Volovskiy",
+      "en": "Volovskiy",
+      "slug": "volovskiy-ru24d019"
+    },
+    "code": {
+      "id": "RU24D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.043",
+      "lon": "37.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU24D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zadonskiy",
+      "en": "Zadonskiy",
+      "slug": "zadonskiy-ru24d001"
+    },
+    "code": {
+      "id": "RU24D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU24",
+        "level": 1,
+        "name": {
+          "local": "Lipetsk",
+          "en": "Lipetsk",
+          "slug": "lipetsk-ru24"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.452",
+      "lon": "38.977"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

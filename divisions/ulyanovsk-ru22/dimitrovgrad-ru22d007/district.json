@@ -1,0 +1,45 @@
+{
+  "id": "RU22D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dimitrovgrad",
+    "en": "Dimitrovgrad",
+    "slug": "dimitrovgrad-ru22d007"
+  },
+  "code": {
+    "id": "RU22D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU22",
+    "level": 1,
+    "name": {
+      "local": "Ulyanovsk",
+      "en": "Ulyanovsk",
+      "slug": "ulyanovsk-ru22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.215",
+    "lon": "49.578"
+  },
+  "metadata": {},
+  "source": {}
+}

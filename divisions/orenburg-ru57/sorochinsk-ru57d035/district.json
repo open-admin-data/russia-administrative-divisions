@@ -1,0 +1,45 @@
+{
+  "id": "RU57D035",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sorochinsk",
+    "en": "Sorochinsk",
+    "slug": "sorochinsk-ru57d035"
+  },
+  "code": {
+    "id": "RU57D035",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU57",
+    "level": 1,
+    "name": {
+      "local": "Orenburg",
+      "en": "Orenburg",
+      "slug": "orenburg-ru57"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.415",
+    "lon": "53.166"
+  },
+  "metadata": {},
+  "source": {}
+}

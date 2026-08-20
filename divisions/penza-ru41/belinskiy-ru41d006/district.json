@@ -1,0 +1,45 @@
+{
+  "id": "RU41D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Belinskiy",
+    "en": "Belinskiy",
+    "slug": "belinskiy-ru41d006"
+  },
+  "code": {
+    "id": "RU41D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.003",
+    "lon": "43.435"
+  },
+  "metadata": {},
+  "source": {}
+}

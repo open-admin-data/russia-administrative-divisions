@@ -1,0 +1,45 @@
+{
+  "id": "RU62D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chebulinskiy",
+    "en": "Chebulinskiy",
+    "slug": "chebulinskiy-ru62d006"
+  },
+  "code": {
+    "id": "RU62D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU62",
+    "level": 1,
+    "name": {
+      "local": "Kemerovo",
+      "en": "Kemerovo",
+      "slug": "kemerovo-ru62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.814",
+    "lon": "87.57"
+  },
+  "metadata": {},
+  "source": {}
+}

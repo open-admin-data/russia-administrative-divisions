@@ -1,0 +1,45 @@
+{
+  "id": "RU31D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sarpinskiy",
+    "en": "Sarpinskiy",
+    "slug": "sarpinskiy-ru31d012"
+  },
+  "code": {
+    "id": "RU31D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU31",
+    "level": 1,
+    "name": {
+      "local": "Kalmykia",
+      "en": "Kalmykia",
+      "slug": "kalmykia-ru31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.66",
+    "lon": "44.39"
+  },
+  "metadata": {},
+  "source": {}
+}

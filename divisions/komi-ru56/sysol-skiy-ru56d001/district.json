@@ -1,0 +1,45 @@
+{
+  "id": "RU56D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sysol'skiy",
+    "en": "Sysol'skiy",
+    "slug": "sysol-skiy-ru56d001"
+  },
+  "code": {
+    "id": "RU56D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU56",
+    "level": 1,
+    "name": {
+      "local": "Komi",
+      "en": "Komi",
+      "slug": "komi-ru56"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU56",
+      "level": 1,
+      "name": {
+        "local": "Komi",
+        "en": "Komi",
+        "slug": "komi-ru56"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.073",
+    "lon": "49.968"
+  },
+  "metadata": {},
+  "source": {}
+}

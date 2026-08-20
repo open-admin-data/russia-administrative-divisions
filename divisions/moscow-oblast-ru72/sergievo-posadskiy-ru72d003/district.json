@@ -1,0 +1,45 @@
+{
+  "id": "RU72D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sergievo-Posadskiy",
+    "en": "Sergievo-Posadskiy",
+    "slug": "sergievo-posadskiy-ru72d003"
+  },
+  "code": {
+    "id": "RU72D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.445",
+    "lon": "38.085"
+  },
+  "metadata": {},
+  "source": {}
+}

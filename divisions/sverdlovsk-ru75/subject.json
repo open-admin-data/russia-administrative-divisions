@@ -1,0 +1,33 @@
+{
+  "id": "RU75",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Sverdlovsk",
+    "en": "Sverdlovsk",
+    "slug": "sverdlovsk-ru75"
+  },
+  "code": {
+    "id": "RU75",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 71
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.72",
+    "lon": "61.603"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/sverdlovsk-ru75/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU71D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kurgan",
+    "en": "Kurgan",
+    "slug": "kurgan-ru71d001"
+  },
+  "code": {
+    "id": "RU71D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.441",
+    "lon": "65.313"
+  },
+  "metadata": {},
+  "source": {}
+}

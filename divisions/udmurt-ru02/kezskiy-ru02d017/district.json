@@ -1,0 +1,45 @@
+{
+  "id": "RU02D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kezskiy",
+    "en": "Kezskiy",
+    "slug": "kezskiy-ru02d017"
+  },
+  "code": {
+    "id": "RU02D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU02",
+    "level": 1,
+    "name": {
+      "local": "Udmurt",
+      "en": "Udmurt",
+      "slug": "udmurt-ru02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.997",
+    "lon": "53.716"
+  },
+  "metadata": {},
+  "source": {}
+}

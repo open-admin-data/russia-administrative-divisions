@@ -1,0 +1,45 @@
+{
+  "id": "RU12D055",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tret'jakovskiy",
+    "en": "Tret'jakovskiy",
+    "slug": "tret-jakovskiy-ru12d055"
+  },
+  "code": {
+    "id": "RU12D055",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.9",
+    "lon": "82.332"
+  },
+  "metadata": {},
+  "source": {}
+}

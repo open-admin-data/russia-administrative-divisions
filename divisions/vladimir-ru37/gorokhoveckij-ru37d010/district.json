@@ -1,0 +1,45 @@
+{
+  "id": "RU37D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gorokhoveckij",
+    "en": "Gorokhoveckij",
+    "slug": "gorokhoveckij-ru37d010"
+  },
+  "code": {
+    "id": "RU37D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU37",
+    "level": 1,
+    "name": {
+      "local": "Vladimir",
+      "en": "Vladimir",
+      "slug": "vladimir-ru37"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.096",
+    "lon": "42.538"
+  },
+  "metadata": {},
+  "source": {}
+}

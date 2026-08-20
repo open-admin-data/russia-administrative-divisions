@@ -1,0 +1,25 @@
+id,name.local,name.en,name.slug,code.id,geo.lat,geo.lon
+RU73D006,Bezhanickij,Bezhanickij,bezhanickij-ru73d006,RU73D006,57.121,30.032
+RU73D007,Dedovichskiy,Dedovichskiy,dedovichskiy-ru73d007,RU73D007,57.515,30.192
+RU73D008,Dnovskiy,Dnovskiy,dnovskiy-ru73d008,RU73D008,57.81,30.053
+RU73D009,Gdovskiy,Gdovskiy,gdovskiy-ru73d009,RU73D009,58.633,27.953
+RU73D010,Krasnoskiy,Krasnoskiy,krasnoskiy-ru73d010,RU73D010,56.764,28.194
+RU73D011,Kun'inskiy,Kun'inskiy,kun-inskiy-ru73d011,RU73D011,56.113,31.148
+RU73D012,Loknjanskiy,Loknjanskiy,loknjanskiy-ru73d012,RU73D012,56.774,30.339
+RU73D014,Novorzhevskiy,Novorzhevskiy,novorzhevskiy-ru73d014,RU73D014,57.096,29.341
+RU73D015,Novosokol'nicheskiy,Novosokol'nicheskiy,novosokol-nicheskiy-ru73d015,RU73D015,56.425,29.975
+RU73D016,Opocheckij,Opocheckij,opocheckij-ru73d016,RU73D016,56.642,28.819
+RU73D017,Palkinskiy,Palkinskiy,palkinskiy-ru73d017,RU73D017,57.504,27.961
+RU73D018,Pechorskiy,Pechorskiy,pechorskiy-ru73d018,RU73D018,57.698,27.687
+RU73D019,Pljusskiy,Pljusskiy,pljusskiy-ru73d019,RU73D019,58.557,29.102
+RU73D020,Porkhovskiy,Porkhovskiy,porkhovskiy-ru73d020,RU73D020,57.796,29.474
+RU73D001,Pskov,Pskov,pskov-ru73d001,RU73D001,57.814,28.366
+RU73D004,Pskovskiy,Pskovskiy,pskovskiy-ru73d004,RU73D004,58.055,28.222
+RU73D002,Pushkinogorskiy,Pushkinogorskiy,pushkinogorskiy-ru73d002,RU73D002,57.013,28.821
+RU73D021,Pustoshkinskiy,Pustoshkinskiy,pustoshkinskiy-ru73d021,RU73D021,56.391,29.394
+RU73D022,Pytalovskiy,Pytalovskiy,pytalovskiy-ru73d022,RU73D022,57.023,27.948
+RU73D005,Sebezhskiy,Sebezhskiy,sebezhskiy-ru73d005,RU73D005,56.244,28.874
+RU73D013,Strugo-Krasnenskiy,Strugo-Krasnenskiy,strugo-krasnenskiy-ru73d013,RU73D013,58.2,28.871
+RU73D023,Usvjatskiy,Usvjatskiy,usvjatskiy-ru73d023,RU73D023,55.793,30.821
+RU73D024,Velikie Luki,Velikie Luki,velikie-luki-ru73d024,RU73D024,56.336,30.538
+RU73D003,Velikolukskiy,Velikolukskiy,velikolukskiy-ru73d003,RU73D003,56.542,30.67

@@ -1,0 +1,45 @@
+{
+  "id": "RU07D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnenskiy",
+    "en": "Krasnenskiy",
+    "slug": "krasnenskiy-ru07d011"
+  },
+  "code": {
+    "id": "RU07D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU07",
+    "level": 1,
+    "name": {
+      "local": "Belgorod",
+      "en": "Belgorod",
+      "slug": "belgorod-ru07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.916",
+    "lon": "38.566"
+  },
+  "metadata": {},
+  "source": {}
+}

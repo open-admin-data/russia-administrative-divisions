@@ -1,0 +1,45 @@
+{
+  "id": "RU12D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kosikhinskiy",
+    "en": "Kosikhinskiy",
+    "slug": "kosikhinskiy-ru12d022"
+  },
+  "code": {
+    "id": "RU12D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.349",
+    "lon": "84.624"
+  },
+  "metadata": {},
+  "source": {}
+}

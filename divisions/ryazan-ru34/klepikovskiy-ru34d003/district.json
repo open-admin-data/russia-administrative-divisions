@@ -1,0 +1,45 @@
+{
+  "id": "RU34D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Klepikovskiy",
+    "en": "Klepikovskiy",
+    "slug": "klepikovskiy-ru34d003"
+  },
+  "code": {
+    "id": "RU34D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU34",
+    "level": 1,
+    "name": {
+      "local": "Ryazan",
+      "en": "Ryazan",
+      "slug": "ryazan-ru34"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.082",
+    "lon": "40.43"
+  },
+  "metadata": {},
+  "source": {}
+}

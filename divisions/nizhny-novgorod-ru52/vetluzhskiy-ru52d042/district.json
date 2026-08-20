@@ -1,0 +1,45 @@
+{
+  "id": "RU52D042",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vetluzhskiy",
+    "en": "Vetluzhskiy",
+    "slug": "vetluzhskiy-ru52d042"
+  },
+  "code": {
+    "id": "RU52D042",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU52",
+    "level": 1,
+    "name": {
+      "local": "Nizhny Novgorod",
+      "en": "Nizhny Novgorod",
+      "slug": "nizhny-novgorod-ru52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.828",
+    "lon": "45.405"
+  },
+  "metadata": {},
+  "source": {}
+}

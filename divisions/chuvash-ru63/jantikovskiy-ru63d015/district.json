@@ -1,0 +1,45 @@
+{
+  "id": "RU63D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jantikovskiy",
+    "en": "Jantikovskiy",
+    "slug": "jantikovskiy-ru63d015"
+  },
+  "code": {
+    "id": "RU63D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU63",
+    "level": 1,
+    "name": {
+      "local": "Chuvash",
+      "en": "Chuvash",
+      "slug": "chuvash-ru63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.484",
+    "lon": "47.798"
+  },
+  "metadata": {},
+  "source": {}
+}

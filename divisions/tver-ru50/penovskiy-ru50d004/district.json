@@ -1,0 +1,45 @@
+{
+  "id": "RU50D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Penovskiy",
+    "en": "Penovskiy",
+    "slug": "penovskiy-ru50d004"
+  },
+  "code": {
+    "id": "RU50D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.954",
+    "lon": "32.48"
+  },
+  "metadata": {},
+  "source": {}
+}

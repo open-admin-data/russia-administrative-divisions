@@ -1,0 +1,45 @@
+{
+  "id": "RU59D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chegemskiy",
+    "en": "Chegemskiy",
+    "slug": "chegemskiy-ru59d004"
+  },
+  "code": {
+    "id": "RU59D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU59",
+    "level": 1,
+    "name": {
+      "local": "Kabardino-Balkar",
+      "en": "Kabardino-Balkar",
+      "slug": "kabardino-balkar-ru59"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU59",
+      "level": 1,
+      "name": {
+        "local": "Kabardino-Balkar",
+        "en": "Kabardino-Balkar",
+        "slug": "kabardino-balkar-ru59"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.466",
+    "lon": "43.343"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU70D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Palekhskiy",
+    "en": "Palekhskiy",
+    "slug": "palekhskiy-ru70d014"
+  },
+  "code": {
+    "id": "RU70D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU70",
+    "level": 1,
+    "name": {
+      "local": "Ivanovo",
+      "en": "Ivanovo",
+      "slug": "ivanovo-ru70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU70",
+      "level": 1,
+      "name": {
+        "local": "Ivanovo",
+        "en": "Ivanovo",
+        "slug": "ivanovo-ru70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.821",
+    "lon": "41.95"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU03D035",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'-Katavskiy",
+    "en": "Ust'-Katavskiy",
+    "slug": "ust-katavskiy-ru03d035"
+  },
+  "code": {
+    "id": "RU03D035",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU03",
+    "level": 1,
+    "name": {
+      "local": "Chelyabinsk",
+      "en": "Chelyabinsk",
+      "slug": "chelyabinsk-ru03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.988",
+    "lon": "58.302"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU64D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shar'inskiy",
+    "en": "Shar'inskiy",
+    "slug": "shar-inskiy-ru64d025"
+  },
+  "code": {
+    "id": "RU64D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU64",
+    "level": 1,
+    "name": {
+      "local": "Kostroma",
+      "en": "Kostroma",
+      "slug": "kostroma-ru64"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.212",
+    "lon": "45.67"
+  },
+  "metadata": {},
+  "source": {}
+}

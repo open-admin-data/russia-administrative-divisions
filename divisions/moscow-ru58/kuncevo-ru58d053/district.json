@@ -1,0 +1,45 @@
+{
+  "id": "RU58D053",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kuncevo",
+    "en": "Kuncevo",
+    "slug": "kuncevo-ru58d053"
+  },
+  "code": {
+    "id": "RU58D053",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.808",
+    "lon": "37.379"
+  },
+  "metadata": {},
+  "source": {}
+}

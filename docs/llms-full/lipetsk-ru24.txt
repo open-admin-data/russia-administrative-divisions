@@ -1,0 +1,104 @@
+# Lipetsk — Russia Administrative Divisions
+
+> 19 districts
+> Code: RU24
+> Coordinates: 52.75, 39.27
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Chaplyginskiy
+
+Code: RU24D002, Coordinates: 53.217, 39.934
+
+
+### Dankovskiy
+
+Code: RU24D003, Coordinates: 53.319, 38.967
+
+
+### Dobrinskiy
+
+Code: RU24D004, Coordinates: 52.164, 40.365
+
+
+### Dobrovskiy
+
+Code: RU24D005, Coordinates: 52.904, 39.827
+
+
+### Dolgorukovskiy
+
+Code: RU24D006, Coordinates: 52.348, 38.331
+
+
+### Elec
+
+Code: RU24D008, Coordinates: 52.618, 38.506
+
+
+### Eleckij
+
+Code: RU24D007, Coordinates: 52.643, 38.709
+
+
+### Grjazinskiy
+
+Code: RU24D009, Coordinates: 52.46, 39.929
+
+
+### Izmalkovskiy
+
+Code: RU24D010, Coordinates: 52.62, 37.98
+
+
+### Khlevenskiy
+
+Code: RU24D011, Coordinates: 52.181, 39.095
+
+
+### Krasninskiy
+
+Code: RU24D012, Coordinates: 52.927, 38.735
+
+
+### Lebedjanskiy
+
+Code: RU24D013, Coordinates: 52.959, 39.207
+
+
+### Lev-Tolstovskiy
+
+Code: RU24D014, Coordinates: 53.274, 39.527
+
+
+### Lipeckij
+
+Code: RU24D015, Coordinates: 52.598, 39.618
+
+
+### Stanovljanskiy
+
+Code: RU24D016, Coordinates: 52.861, 38.247
+
+
+### Terbunskiy
+
+Code: RU24D017, Coordinates: 52.118, 38.306
+
+
+### Usmanskiy
+
+Code: RU24D018, Coordinates: 52.137, 39.742
+
+
+### Volovskiy
+
+Code: RU24D019, Coordinates: 52.043, 37.944
+
+
+### Zadonskiy
+
+Code: RU24D001, Coordinates: 52.452, 38.977
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "RU21D027",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pizhanskiy",
+    "en": "Pizhanskiy",
+    "slug": "pizhanskiy-ru21d027"
+  },
+  "code": {
+    "id": "RU21D027",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU21",
+    "level": 1,
+    "name": {
+      "local": "Kirov",
+      "en": "Kirov",
+      "slug": "kirov-ru21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.428",
+    "lon": "48.511"
+  },
+  "metadata": {},
+  "source": {}
+}

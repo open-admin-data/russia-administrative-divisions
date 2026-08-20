@@ -1,0 +1,33 @@
+{
+  "id": "RU62",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Kemerovo",
+    "en": "Kemerovo",
+    "slug": "kemerovo-ru62"
+  },
+  "code": {
+    "id": "RU62",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 30
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.085",
+    "lon": "87.04"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/kemerovo-ru62/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

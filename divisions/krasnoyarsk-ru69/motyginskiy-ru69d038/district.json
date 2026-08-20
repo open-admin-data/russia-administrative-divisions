@@ -1,0 +1,45 @@
+{
+  "id": "RU69D038",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Motyginskiy",
+    "en": "Motyginskiy",
+    "slug": "motyginskiy-ru69d038"
+  },
+  "code": {
+    "id": "RU69D038",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.524",
+    "lon": "94.656"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU56D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vorkuta",
+    "en": "Vorkuta",
+    "slug": "vorkuta-ru56d006"
+  },
+  "code": {
+    "id": "RU56D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU56",
+    "level": 1,
+    "name": {
+      "local": "Komi",
+      "en": "Komi",
+      "slug": "komi-ru56"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU56",
+      "level": 1,
+      "name": {
+        "local": "Komi",
+        "en": "Komi",
+        "slug": "komi-ru56"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "67.457",
+    "lon": "64.443"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU58D038",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jakimanka",
+    "en": "Jakimanka",
+    "slug": "jakimanka-ru58d038"
+  },
+  "code": {
+    "id": "RU58D038",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.733",
+    "lon": "37.613"
+  },
+  "metadata": {},
+  "source": {}
+}

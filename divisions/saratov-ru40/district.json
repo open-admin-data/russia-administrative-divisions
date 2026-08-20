@@ -1,0 +1,1712 @@
+[
+  {
+    "id": "RU40D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aleksandrovo-Gajskiy",
+      "en": "Aleksandrovo-Gajskiy",
+      "slug": "aleksandrovo-gajskiy-ru40d006"
+    },
+    "code": {
+      "id": "RU40D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.125",
+      "lon": "48.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arkadakskiy",
+      "en": "Arkadakskiy",
+      "slug": "arkadakskiy-ru40d007"
+    },
+    "code": {
+      "id": "RU40D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.945",
+      "lon": "43.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Atkarskiy",
+      "en": "Atkarskiy",
+      "slug": "atkarskiy-ru40d008"
+    },
+    "code": {
+      "id": "RU40D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.853",
+      "lon": "45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Balakovskiy",
+      "en": "Balakovskiy",
+      "slug": "balakovskiy-ru40d009"
+    },
+    "code": {
+      "id": "RU40D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.862",
+      "lon": "47.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Balashovskiy",
+      "en": "Balashovskiy",
+      "slug": "balashovskiy-ru40d010"
+    },
+    "code": {
+      "id": "RU40D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.565",
+      "lon": "43.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Baltajskiy",
+      "en": "Baltajskiy",
+      "slug": "baltajskiy-ru40d011"
+    },
+    "code": {
+      "id": "RU40D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.505",
+      "lon": "46.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bazarno-Karabulakskiy",
+      "en": "Bazarno-Karabulakskiy",
+      "slug": "bazarno-karabulakskiy-ru40d012"
+    },
+    "code": {
+      "id": "RU40D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.269",
+      "lon": "46.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dergachevskiy",
+      "en": "Dergachevskiy",
+      "slug": "dergachevskiy-ru40d013"
+    },
+    "code": {
+      "id": "RU40D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.083",
+      "lon": "48.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dukhovnickij",
+      "en": "Dukhovnickij",
+      "slug": "dukhovnickij-ru40d014"
+    },
+    "code": {
+      "id": "RU40D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.446",
+      "lon": "48.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "EHngel'sskiy",
+      "en": "EHngel'sskiy",
+      "slug": "ehngel-sskiy-ru40d015"
+    },
+    "code": {
+      "id": "RU40D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.358",
+      "lon": "46.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ekaterinovskiy",
+      "en": "Ekaterinovskiy",
+      "slug": "ekaterinovskiy-ru40d016"
+    },
+    "code": {
+      "id": "RU40D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.069",
+      "lon": "44.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ershovskiy",
+      "en": "Ershovskiy",
+      "slug": "ershovskiy-ru40d017"
+    },
+    "code": {
+      "id": "RU40D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.316",
+      "lon": "48.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Fjodorovskiy",
+      "en": "Fjodorovskiy",
+      "slug": "fjodorovskiy-ru40d018"
+    },
+    "code": {
+      "id": "RU40D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.214",
+      "lon": "47.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ivanteevskiy",
+      "en": "Ivanteevskiy",
+      "slug": "ivanteevskiy-ru40d019"
+    },
+    "code": {
+      "id": "RU40D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.238",
+      "lon": "49.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khvalynskiy",
+      "en": "Khvalynskiy",
+      "slug": "khvalynskiy-ru40d020"
+    },
+    "code": {
+      "id": "RU40D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.454",
+      "lon": "47.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnokutskiy",
+      "en": "Krasnokutskiy",
+      "slug": "krasnokutskiy-ru40d021"
+    },
+    "code": {
+      "id": "RU40D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.829",
+      "lon": "46.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnopartizanskiy",
+      "en": "Krasnopartizanskiy",
+      "slug": "krasnopartizanskiy-ru40d022"
+    },
+    "code": {
+      "id": "RU40D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.708",
+      "lon": "48.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lysogorskiy",
+      "en": "Lysogorskiy",
+      "slug": "lysogorskiy-ru40d023"
+    },
+    "code": {
+      "id": "RU40D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.385",
+      "lon": "44.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marksovskiy",
+      "en": "Marksovskiy",
+      "slug": "marksovskiy-ru40d024"
+    },
+    "code": {
+      "id": "RU40D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.699",
+      "lon": "47.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novoburasskiy",
+      "en": "Novoburasskiy",
+      "slug": "novoburasskiy-ru40d025"
+    },
+    "code": {
+      "id": "RU40D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.1",
+      "lon": "46.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novouzenskiy",
+      "en": "Novouzenskiy",
+      "slug": "novouzenskiy-ru40d026"
+    },
+    "code": {
+      "id": "RU40D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.498",
+      "lon": "48.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ozinskiy",
+      "en": "Ozinskiy",
+      "slug": "ozinskiy-ru40d027"
+    },
+    "code": {
+      "id": "RU40D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.399",
+      "lon": "49.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pereljubskiy",
+      "en": "Pereljubskiy",
+      "slug": "pereljubskiy-ru40d028"
+    },
+    "code": {
+      "id": "RU40D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.818",
+      "lon": "50.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Petrovskiy",
+      "en": "Petrovskiy",
+      "slug": "petrovskiy-ru40d029"
+    },
+    "code": {
+      "id": "RU40D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.195",
+      "lon": "45.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Piterskiy",
+      "en": "Piterskiy",
+      "slug": "piterskiy-ru40d030"
+    },
+    "code": {
+      "id": "RU40D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.669",
+      "lon": "47.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pugachjovskiy",
+      "en": "Pugachjovskiy",
+      "slug": "pugachjovskiy-ru40d031"
+    },
+    "code": {
+      "id": "RU40D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.999",
+      "lon": "49.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rovenskiy",
+      "en": "Rovenskiy",
+      "slug": "rovenskiy-ru40d032"
+    },
+    "code": {
+      "id": "RU40D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.77",
+      "lon": "46.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rtishhevskiy",
+      "en": "Rtishhevskiy",
+      "slug": "rtishhevskiy-ru40d033"
+    },
+    "code": {
+      "id": "RU40D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.275",
+      "lon": "43.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Samojlovskiy",
+      "en": "Samojlovskiy",
+      "slug": "samojlovskiy-ru40d034"
+    },
+    "code": {
+      "id": "RU40D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.274",
+      "lon": "43.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40d004"
+    },
+    "code": {
+      "id": "RU40D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.551",
+      "lon": "45.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Saratovskiy",
+      "en": "Saratovskiy",
+      "slug": "saratovskiy-ru40d002"
+    },
+    "code": {
+      "id": "RU40D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.361",
+      "lon": "45.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shikhany",
+      "en": "Shikhany",
+      "slug": "shikhany-ru40d035"
+    },
+    "code": {
+      "id": "RU40D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.12",
+      "lon": "47.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sovetskiy",
+      "en": "Sovetskiy",
+      "slug": "sovetskiy-ru40d003"
+    },
+    "code": {
+      "id": "RU40D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.306",
+      "lon": "46.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Svetlyj",
+      "en": "Svetlyj",
+      "slug": "svetlyj-ru40d036"
+    },
+    "code": {
+      "id": "RU40D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.674",
+      "lon": "45.623"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tatishhevskiy",
+      "en": "Tatishhevskiy",
+      "slug": "tatishhevskiy-ru40d037"
+    },
+    "code": {
+      "id": "RU40D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.855",
+      "lon": "45.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Turkovskiy",
+      "en": "Turkovskiy",
+      "slug": "turkovskiy-ru40d038"
+    },
+    "code": {
+      "id": "RU40D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.12",
+      "lon": "43.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vol'skiy",
+      "en": "Vol'skiy",
+      "slug": "vol-skiy-ru40d001"
+    },
+    "code": {
+      "id": "RU40D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.301",
+      "lon": "47.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU40D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Voskresenskiy",
+      "en": "Voskresenskiy",
+      "slug": "voskresenskiy-ru40d005"
+    },
+    "code": {
+      "id": "RU40D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU40",
+        "level": 1,
+        "name": {
+          "local": "Saratov",
+          "en": "Saratov",
+          "slug": "saratov-ru40"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.894",
+      "lon": "46.695"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

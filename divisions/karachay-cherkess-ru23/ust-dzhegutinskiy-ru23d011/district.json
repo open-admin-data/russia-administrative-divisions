@@ -1,0 +1,45 @@
+{
+  "id": "RU23D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'-Dzhegutinskiy",
+    "en": "Ust'-Dzhegutinskiy",
+    "slug": "ust-dzhegutinskiy-ru23d011"
+  },
+  "code": {
+    "id": "RU23D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU23",
+    "level": 1,
+    "name": {
+      "local": "Karachay-Cherkess",
+      "en": "Karachay-Cherkess",
+      "slug": "karachay-cherkess-ru23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.966",
+    "lon": "42.083"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU48D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kyzylskiy",
+    "en": "Kyzylskiy",
+    "slug": "kyzylskiy-ru48d010"
+  },
+  "code": {
+    "id": "RU48D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU48",
+    "level": 1,
+    "name": {
+      "local": "Tuva",
+      "en": "Tuva",
+      "slug": "tuva-ru48"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.064",
+    "lon": "94.889"
+  },
+  "metadata": {},
+  "source": {}
+}

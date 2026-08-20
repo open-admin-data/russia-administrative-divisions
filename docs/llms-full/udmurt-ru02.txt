@@ -1,0 +1,149 @@
+# Udmurt — Russia Administrative Divisions
+
+> 28 districts
+> Code: RU02
+> Coordinates: 57.467, 52.822
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Alnashskiy
+
+Code: RU02D006, Coordinates: 56.184, 52.467
+
+
+### Balezinskiy
+
+Code: RU02D007, Coordinates: 57.903, 53.091
+
+
+### Debjosskiy
+
+Code: RU02D008, Coordinates: 57.6, 53.775
+
+
+### Glazov
+
+Code: RU02D009, Coordinates: 58.155, 52.636
+
+
+### Glazovskiy
+
+Code: RU02D003, Coordinates: 58.248, 52.859
+
+
+### Grakhovskiy
+
+Code: RU02D011, Coordinates: 56.101, 52.058
+
+
+### Igrinskiy
+
+Code: RU02D012, Coordinates: 57.502, 53.059
+
+
+### Izhevsk
+
+Code: RU02D005, Coordinates: 56.868, 53.189
+
+
+### Jakshur-Bod&#39;inskiy
+
+Code: RU02D013, Coordinates: 57.151, 53.045
+
+
+### Jarskiy
+
+Code: RU02D014, Coordinates: 58.255, 52.075
+
+
+### Jukamenskiy
+
+Code: RU02D015, Coordinates: 57.934, 52.189
+
+
+### Kambarskiy
+
+Code: RU02D016, Coordinates: 56.324, 54.228
+
+
+### Karakulinskiy
+
+Code: RU02D002, Coordinates: 56.079, 53.692
+
+
+### Kezskiy
+
+Code: RU02D017, Coordinates: 57.997, 53.716
+
+
+### Kijasovskiy
+
+Code: RU02D018, Coordinates: 56.296, 53.149
+
+
+### Kiznerskiy
+
+Code: RU02D019, Coordinates: 56.397, 51.552
+
+
+### Malopurginskiy
+
+Code: RU02D001, Coordinates: 56.547, 52.763
+
+
+### Mozhga
+
+Code: RU02D020, Coordinates: 56.45, 52.241
+
+
+### Mozhginskiy
+
+Code: RU02D021, Coordinates: 56.469, 52.434
+
+
+### Sarapul
+
+Code: RU02D004, Coordinates: 56.478, 53.802
+
+
+### Sarapul&#39;skiy
+
+Code: RU02D022, Coordinates: 56.327, 53.771
+
+
+### Seltinskiy
+
+Code: RU02D023, Coordinates: 57.336, 51.945
+
+
+### Sharkanskiy
+
+Code: RU02D024, Coordinates: 57.32, 53.905
+
+
+### Sjumsinskiy
+
+Code: RU02D025, Coordinates: 57.111, 51.454
+
+
+### Uvinskiy
+
+Code: RU02D026, Coordinates: 56.994, 52.43
+
+
+### Vavozhskiy
+
+Code: RU02D027, Coordinates: 56.782, 51.794
+
+
+### Votkinsk
+
+Code: RU02D010, Coordinates: 57.051, 53.982
+
+
+### Votkinskiy
+
+Code: RU02D028, Coordinates: 56.926, 53.871
+
+

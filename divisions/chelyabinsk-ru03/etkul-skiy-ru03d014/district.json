@@ -1,0 +1,45 @@
+{
+  "id": "RU03D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Etkul'skiy",
+    "en": "Etkul'skiy",
+    "slug": "etkul-skiy-ru03d014"
+  },
+  "code": {
+    "id": "RU03D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU03",
+    "level": 1,
+    "name": {
+      "local": "Chelyabinsk",
+      "en": "Chelyabinsk",
+      "slug": "chelyabinsk-ru03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.776",
+    "lon": "61.693"
+  },
+  "metadata": {},
+  "source": {}
+}

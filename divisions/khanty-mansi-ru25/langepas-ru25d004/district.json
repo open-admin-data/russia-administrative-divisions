@@ -1,0 +1,45 @@
+{
+  "id": "RU25D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Langepas",
+    "en": "Langepas",
+    "slug": "langepas-ru25d004"
+  },
+  "code": {
+    "id": "RU25D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU25",
+    "level": 1,
+    "name": {
+      "local": "Khanty-Mansi",
+      "en": "Khanty-Mansi",
+      "slug": "khanty-mansi-ru25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU25",
+      "level": 1,
+      "name": {
+        "local": "Khanty-Mansi",
+        "en": "Khanty-Mansi",
+        "slug": "khanty-mansi-ru25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.259",
+    "lon": "75.186"
+  },
+  "metadata": {},
+  "source": {}
+}

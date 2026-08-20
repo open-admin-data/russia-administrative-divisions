@@ -1,0 +1,45 @@
+{
+  "id": "RU82D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Baltijskiy",
+    "en": "Baltijskiy",
+    "slug": "baltijskiy-ru82d007"
+  },
+  "code": {
+    "id": "RU82D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU82",
+    "level": 1,
+    "name": {
+      "local": "Kaliningrad",
+      "en": "Kaliningrad",
+      "slug": "kaliningrad-ru82"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.525",
+    "lon": "19.751"
+  },
+  "metadata": {},
+  "source": {}
+}

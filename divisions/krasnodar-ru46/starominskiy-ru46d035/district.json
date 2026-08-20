@@ -1,0 +1,45 @@
+{
+  "id": "RU46D035",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Starominskiy",
+    "en": "Starominskiy",
+    "slug": "starominskiy-ru46d035"
+  },
+  "code": {
+    "id": "RU46D035",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.461",
+    "lon": "39.019"
+  },
+  "metadata": {},
+  "source": {}
+}

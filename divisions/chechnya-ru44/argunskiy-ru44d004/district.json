@@ -1,0 +1,45 @@
+{
+  "id": "RU44D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Argunskiy",
+    "en": "Argunskiy",
+    "slug": "argunskiy-ru44d004"
+  },
+  "code": {
+    "id": "RU44D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU44",
+    "level": 1,
+    "name": {
+      "local": "Chechnya",
+      "en": "Chechnya",
+      "slug": "chechnya-ru44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.287",
+    "lon": "45.886"
+  },
+  "metadata": {},
+  "source": {}
+}

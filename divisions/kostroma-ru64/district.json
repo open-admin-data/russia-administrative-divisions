@@ -1,0 +1,1307 @@
+[
+  {
+    "id": "RU64D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Antropovskiy",
+      "en": "Antropovskiy",
+      "slug": "antropovskiy-ru64d004"
+    },
+    "code": {
+      "id": "RU64D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.269",
+      "lon": "42.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buj",
+      "en": "Buj",
+      "slug": "buj-ru64d007"
+    },
+    "code": {
+      "id": "RU64D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.483",
+      "lon": "41.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bujskiy",
+      "en": "Bujskiy",
+      "slug": "bujskiy-ru64d005"
+    },
+    "code": {
+      "id": "RU64D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.703",
+      "lon": "41.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chukhlomskiy",
+      "en": "Chukhlomskiy",
+      "slug": "chukhlomskiy-ru64d006"
+    },
+    "code": {
+      "id": "RU64D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.944",
+      "lon": "42.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Galich",
+      "en": "Galich",
+      "slug": "galich-ru64d008"
+    },
+    "code": {
+      "id": "RU64D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.374",
+      "lon": "42.355"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Galichskiy",
+      "en": "Galichskiy",
+      "slug": "galichskiy-ru64d002"
+    },
+    "code": {
+      "id": "RU64D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.391",
+      "lon": "42.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kadyjskiy",
+      "en": "Kadyjskiy",
+      "slug": "kadyjskiy-ru64d012"
+    },
+    "code": {
+      "id": "RU64D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.781",
+      "lon": "43.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kologrivskiy",
+      "en": "Kologrivskiy",
+      "slug": "kologrivskiy-ru64d013"
+    },
+    "code": {
+      "id": "RU64D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.955",
+      "lon": "44.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kostroma",
+      "en": "Kostroma",
+      "slug": "kostroma-ru64d014"
+    },
+    "code": {
+      "id": "RU64D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.776",
+      "lon": "40.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kostromskoj",
+      "en": "Kostromskoj",
+      "slug": "kostromskoj-ru64d015"
+    },
+    "code": {
+      "id": "RU64D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58",
+      "lon": "41.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnosel'skiy",
+      "en": "Krasnosel'skiy",
+      "slug": "krasnosel-skiy-ru64d003"
+    },
+    "code": {
+      "id": "RU64D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.576",
+      "lon": "41.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Makar'evskiy",
+      "en": "Makar'evskiy",
+      "slug": "makar-evskiy-ru64d016"
+    },
+    "code": {
+      "id": "RU64D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.78",
+      "lon": "44.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Manturovo",
+      "en": "Manturovo",
+      "slug": "manturovo-ru64d009"
+    },
+    "code": {
+      "id": "RU64D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.337",
+      "lon": "44.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Manturovskiy",
+      "en": "Manturovskiy",
+      "slug": "manturovskiy-ru64d017"
+    },
+    "code": {
+      "id": "RU64D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.223",
+      "lon": "44.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mezhevskoj",
+      "en": "Mezhevskoj",
+      "slug": "mezhevskoj-ru64d018"
+    },
+    "code": {
+      "id": "RU64D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.865",
+      "lon": "45.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nejskiy",
+      "en": "Nejskiy",
+      "slug": "nejskiy-ru64d019"
+    },
+    "code": {
+      "id": "RU64D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.488",
+      "lon": "44.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nerekhtskiy",
+      "en": "Nerekhtskiy",
+      "slug": "nerekhtskiy-ru64d020"
+    },
+    "code": {
+      "id": "RU64D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.47",
+      "lon": "40.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ostrovskiy",
+      "en": "Ostrovskiy",
+      "slug": "ostrovskiy-ru64d001"
+    },
+    "code": {
+      "id": "RU64D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.843",
+      "lon": "42.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Parfen'evskiy",
+      "en": "Parfen'evskiy",
+      "slug": "parfen-evskiy-ru64d021"
+    },
+    "code": {
+      "id": "RU64D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.612",
+      "lon": "43.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pavinskiy",
+      "en": "Pavinskiy",
+      "slug": "pavinskiy-ru64d022"
+    },
+    "code": {
+      "id": "RU64D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.118",
+      "lon": "46.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ponazyrevskiy",
+      "en": "Ponazyrevskiy",
+      "slug": "ponazyrevskiy-ru64d023"
+    },
+    "code": {
+      "id": "RU64D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.529",
+      "lon": "46.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pyshhugskiy",
+      "en": "Pyshhugskiy",
+      "slug": "pyshhugskiy-ru64d024"
+    },
+    "code": {
+      "id": "RU64D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.906",
+      "lon": "45.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shar'inskiy",
+      "en": "Shar'inskiy",
+      "slug": "shar-inskiy-ru64d025"
+    },
+    "code": {
+      "id": "RU64D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.212",
+      "lon": "45.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shar'ja",
+      "en": "Shar'ja",
+      "slug": "shar-ja-ru64d010"
+    },
+    "code": {
+      "id": "RU64D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.38",
+      "lon": "45.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Soligalichskiy",
+      "en": "Soligalichskiy",
+      "slug": "soligalichskiy-ru64d026"
+    },
+    "code": {
+      "id": "RU64D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.057",
+      "lon": "42.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sudislavskiy",
+      "en": "Sudislavskiy",
+      "slug": "sudislavskiy-ru64d027"
+    },
+    "code": {
+      "id": "RU64D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.858",
+      "lon": "41.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Susaninskiy",
+      "en": "Susaninskiy",
+      "slug": "susaninskiy-ru64d028"
+    },
+    "code": {
+      "id": "RU64D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.148",
+      "lon": "41.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vokhomskiy",
+      "en": "Vokhomskiy",
+      "slug": "vokhomskiy-ru64d029"
+    },
+    "code": {
+      "id": "RU64D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.348",
+      "lon": "46.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU64D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Volgorechensk",
+      "en": "Volgorechensk",
+      "slug": "volgorechensk-ru64d011"
+    },
+    "code": {
+      "id": "RU64D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU64",
+        "level": 1,
+        "name": {
+          "local": "Kostroma",
+          "en": "Kostroma",
+          "slug": "kostroma-ru64"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.443",
+      "lon": "41.166"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

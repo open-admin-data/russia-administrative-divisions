@@ -1,0 +1,45 @@
+{
+  "id": "RU01D034",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tol'jatti",
+    "en": "Tol'jatti",
+    "slug": "tol-jatti-ru01d034"
+  },
+  "code": {
+    "id": "RU01D034",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU01",
+    "level": 1,
+    "name": {
+      "local": "Samara",
+      "en": "Samara",
+      "slug": "samara-ru01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.503",
+    "lon": "49.403"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU70D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shujskiy",
+    "en": "Shujskiy",
+    "slug": "shujskiy-ru70d019"
+  },
+  "code": {
+    "id": "RU70D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU70",
+    "level": 1,
+    "name": {
+      "local": "Ivanovo",
+      "en": "Ivanovo",
+      "slug": "ivanovo-ru70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU70",
+      "level": 1,
+      "name": {
+        "local": "Ivanovo",
+        "en": "Ivanovo",
+        "slug": "ivanovo-ru70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.773",
+    "lon": "41.513"
+  },
+  "metadata": {},
+  "source": {}
+}

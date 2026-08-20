@@ -1,0 +1,45 @@
+{
+  "id": "RU34D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Starozhilovskiy",
+    "en": "Starozhilovskiy",
+    "slug": "starozhilovskiy-ru34d024"
+  },
+  "code": {
+    "id": "RU34D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU34",
+    "level": 1,
+    "name": {
+      "local": "Ryazan",
+      "en": "Ryazan",
+      "slug": "ryazan-ru34"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.236",
+    "lon": "40.028"
+  },
+  "metadata": {},
+  "source": {}
+}

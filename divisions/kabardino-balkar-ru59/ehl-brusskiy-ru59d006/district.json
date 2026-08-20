@@ -1,0 +1,45 @@
+{
+  "id": "RU59D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ehl'brusskiy",
+    "en": "Ehl'brusskiy",
+    "slug": "ehl-brusskiy-ru59d006"
+  },
+  "code": {
+    "id": "RU59D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU59",
+    "level": 1,
+    "name": {
+      "local": "Kabardino-Balkar",
+      "en": "Kabardino-Balkar",
+      "slug": "kabardino-balkar-ru59"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU59",
+      "level": 1,
+      "name": {
+        "local": "Kabardino-Balkar",
+        "en": "Kabardino-Balkar",
+        "slug": "kabardino-balkar-ru59"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.407",
+    "lon": "42.867"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,129 @@
+# Pskov — Russia Administrative Divisions
+
+> 24 districts
+> Code: RU73
+> Coordinates: 57.197, 29.059
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Bezhanickij
+
+Code: RU73D006, Coordinates: 57.121, 30.032
+
+
+### Dedovichskiy
+
+Code: RU73D007, Coordinates: 57.515, 30.192
+
+
+### Dnovskiy
+
+Code: RU73D008, Coordinates: 57.81, 30.053
+
+
+### Gdovskiy
+
+Code: RU73D009, Coordinates: 58.633, 27.953
+
+
+### Krasnoskiy
+
+Code: RU73D010, Coordinates: 56.764, 28.194
+
+
+### Kun&#39;inskiy
+
+Code: RU73D011, Coordinates: 56.113, 31.148
+
+
+### Loknjanskiy
+
+Code: RU73D012, Coordinates: 56.774, 30.339
+
+
+### Novorzhevskiy
+
+Code: RU73D014, Coordinates: 57.096, 29.341
+
+
+### Novosokol&#39;nicheskiy
+
+Code: RU73D015, Coordinates: 56.425, 29.975
+
+
+### Opocheckij
+
+Code: RU73D016, Coordinates: 56.642, 28.819
+
+
+### Palkinskiy
+
+Code: RU73D017, Coordinates: 57.504, 27.961
+
+
+### Pechorskiy
+
+Code: RU73D018, Coordinates: 57.698, 27.687
+
+
+### Pljusskiy
+
+Code: RU73D019, Coordinates: 58.557, 29.102
+
+
+### Porkhovskiy
+
+Code: RU73D020, Coordinates: 57.796, 29.474
+
+
+### Pskov
+
+Code: RU73D001, Coordinates: 57.814, 28.366
+
+
+### Pskovskiy
+
+Code: RU73D004, Coordinates: 58.055, 28.222
+
+
+### Pushkinogorskiy
+
+Code: RU73D002, Coordinates: 57.013, 28.821
+
+
+### Pustoshkinskiy
+
+Code: RU73D021, Coordinates: 56.391, 29.394
+
+
+### Pytalovskiy
+
+Code: RU73D022, Coordinates: 57.023, 27.948
+
+
+### Sebezhskiy
+
+Code: RU73D005, Coordinates: 56.244, 28.874
+
+
+### Strugo-Krasnenskiy
+
+Code: RU73D013, Coordinates: 58.2, 28.871
+
+
+### Usvjatskiy
+
+Code: RU73D023, Coordinates: 55.793, 30.821
+
+
+### Velikie Luki
+
+Code: RU73D024, Coordinates: 56.336, 30.538
+
+
+### Velikolukskiy
+
+Code: RU73D003, Coordinates: 56.542, 30.67
+
+

@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "RU15D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Babaevskiy",
+      "en": "Babaevskiy",
+      "slug": "babaevskiy-ru15d007"
+    },
+    "code": {
+      "id": "RU15D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.961",
+      "lon": "36.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Babushkinskiy",
+      "en": "Babushkinskiy",
+      "slug": "babushkinskiy-ru15d004"
+    },
+    "code": {
+      "id": "RU15D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.67",
+      "lon": "43.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belozerskiy",
+      "en": "Belozerskiy",
+      "slug": "belozerskiy-ru15d005"
+    },
+    "code": {
+      "id": "RU15D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.963",
+      "lon": "37.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chagodoshhenskiy",
+      "en": "Chagodoshhenskiy",
+      "slug": "chagodoshhenskiy-ru15d008"
+    },
+    "code": {
+      "id": "RU15D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.05",
+      "lon": "35.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cherepovec",
+      "en": "Cherepovec",
+      "slug": "cherepovec-ru15d010"
+    },
+    "code": {
+      "id": "RU15D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.11",
+      "lon": "37.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cherepoveckij",
+      "en": "Cherepoveckij",
+      "slug": "cherepoveckij-ru15d009"
+    },
+    "code": {
+      "id": "RU15D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.894",
+      "lon": "37.623"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Grjazoveckij",
+      "en": "Grjazoveckij",
+      "slug": "grjazoveckij-ru15d011"
+    },
+    "code": {
+      "id": "RU15D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.843",
+      "lon": "40.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kadujskiy",
+      "en": "Kadujskiy",
+      "slug": "kadujskiy-ru15d012"
+    },
+    "code": {
+      "id": "RU15D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.416",
+      "lon": "36.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kharovskiy",
+      "en": "Kharovskiy",
+      "slug": "kharovskiy-ru15d013"
+    },
+    "code": {
+      "id": "RU15D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.971",
+      "lon": "40.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kichmengsko-eckij",
+      "en": "Kichmengsko-eckij",
+      "slug": "kichmengsko-eckij-ru15d014"
+    },
+    "code": {
+      "id": "RU15D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.017",
+      "lon": "45.875"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kirillovskiy",
+      "en": "Kirillovskiy",
+      "slug": "kirillovskiy-ru15d001"
+    },
+    "code": {
+      "id": "RU15D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.992",
+      "lon": "38.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mezhdurechenskiy",
+      "en": "Mezhdurechenskiy",
+      "slug": "mezhdurechenskiy-ru15d015"
+    },
+    "code": {
+      "id": "RU15D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.276",
+      "lon": "41.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Njuksenskiy",
+      "en": "Njuksenskiy",
+      "slug": "njuksenskiy-ru15d016"
+    },
+    "code": {
+      "id": "RU15D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.419",
+      "lon": "44.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sheksninskiy",
+      "en": "Sheksninskiy",
+      "slug": "sheksninskiy-ru15d017"
+    },
+    "code": {
+      "id": "RU15D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.292",
+      "lon": "38.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sjamzhenskiy",
+      "en": "Sjamzhenskiy",
+      "slug": "sjamzhenskiy-ru15d018"
+    },
+    "code": {
+      "id": "RU15D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.043",
+      "lon": "41.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tarnogskiy",
+      "en": "Tarnogskiy",
+      "slug": "tarnogskiy-ru15d019"
+    },
+    "code": {
+      "id": "RU15D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.522",
+      "lon": "43.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Totemskiy",
+      "en": "Totemskiy",
+      "slug": "totemskiy-ru15d020"
+    },
+    "code": {
+      "id": "RU15D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.922",
+      "lon": "42.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Kubinskiy",
+      "en": "Ust'-Kubinskiy",
+      "slug": "ust-kubinskiy-ru15d021"
+    },
+    "code": {
+      "id": "RU15D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.928",
+      "lon": "39.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ustjuzhenskiy",
+      "en": "Ustjuzhenskiy",
+      "slug": "ustjuzhenskiy-ru15d022"
+    },
+    "code": {
+      "id": "RU15D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.864",
+      "lon": "36.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vashkinskiy",
+      "en": "Vashkinskiy",
+      "slug": "vashkinskiy-ru15d023"
+    },
+    "code": {
+      "id": "RU15D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.42",
+      "lon": "38.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Velikoustjugskiy",
+      "en": "Velikoustjugskiy",
+      "slug": "velikoustjugskiy-ru15d024"
+    },
+    "code": {
+      "id": "RU15D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.649",
+      "lon": "46.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhovazhskiy",
+      "en": "Verkhovazhskiy",
+      "slug": "verkhovazhskiy-ru15d025"
+    },
+    "code": {
+      "id": "RU15D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.61",
+      "lon": "42.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vologda",
+      "en": "Vologda",
+      "slug": "vologda-ru15d006"
+    },
+    "code": {
+      "id": "RU15D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.223",
+      "lon": "39.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vologodskiy",
+      "en": "Vologodskiy",
+      "slug": "vologodskiy-ru15d002"
+    },
+    "code": {
+      "id": "RU15D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.355",
+      "lon": "39.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vozhegodskiy",
+      "en": "Vozhegodskiy",
+      "slug": "vozhegodskiy-ru15d026"
+    },
+    "code": {
+      "id": "RU15D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.484",
+      "lon": "40.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU15D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vytegorskiy",
+      "en": "Vytegorskiy",
+      "slug": "vytegorskiy-ru15d003"
+    },
+    "code": {
+      "id": "RU15D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU15",
+        "level": 1,
+        "name": {
+          "local": "Vologda",
+          "en": "Vologda",
+          "slug": "vologda-ru15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.019",
+      "lon": "36.798"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

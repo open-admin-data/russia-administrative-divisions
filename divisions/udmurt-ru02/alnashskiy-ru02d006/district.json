@@ -1,0 +1,45 @@
+{
+  "id": "RU02D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Alnashskiy",
+    "en": "Alnashskiy",
+    "slug": "alnashskiy-ru02d006"
+  },
+  "code": {
+    "id": "RU02D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU02",
+    "level": 1,
+    "name": {
+      "local": "Udmurt",
+      "en": "Udmurt",
+      "slug": "udmurt-ru02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.184",
+    "lon": "52.467"
+  },
+  "metadata": {},
+  "source": {}
+}

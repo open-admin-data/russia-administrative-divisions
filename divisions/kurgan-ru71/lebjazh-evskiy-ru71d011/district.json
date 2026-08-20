@@ -1,0 +1,45 @@
+{
+  "id": "RU71D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Lebjazh'evskiy",
+    "en": "Lebjazh'evskiy",
+    "slug": "lebjazh-evskiy-ru71d011"
+  },
+  "code": {
+    "id": "RU71D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.261",
+    "lon": "66.499"
+  },
+  "metadata": {},
+  "source": {}
+}

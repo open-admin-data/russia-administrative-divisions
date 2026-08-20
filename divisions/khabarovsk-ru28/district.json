@@ -1,0 +1,857 @@
+[
+  {
+    "id": "RU28D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ajano-Majskiy",
+      "en": "Ajano-Majskiy",
+      "slug": "ajano-majskiy-ru28d005"
+    },
+    "code": {
+      "id": "RU28D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.409",
+      "lon": "135.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Amurskiy",
+      "en": "Amurskiy",
+      "slug": "amurskiy-ru28d006"
+    },
+    "code": {
+      "id": "RU28D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.711",
+      "lon": "135.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bikinskiy",
+      "en": "Bikinskiy",
+      "slug": "bikinskiy-ru28d001"
+    },
+    "code": {
+      "id": "RU28D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.929",
+      "lon": "134.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Imeni Lazo",
+      "en": "Imeni Lazo",
+      "slug": "imeni-lazo-ru28d007"
+    },
+    "code": {
+      "id": "RU28D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.509",
+      "lon": "136.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Imeni Poliny Osipenko",
+      "en": "Imeni Poliny Osipenko",
+      "slug": "imeni-poliny-osipenko-ru28d008"
+    },
+    "code": {
+      "id": "RU28D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.452",
+      "lon": "136.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khabarovsk",
+      "en": "Khabarovsk",
+      "slug": "khabarovsk-ru28d010"
+    },
+    "code": {
+      "id": "RU28D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.483",
+      "lon": "135.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khabarovskiy",
+      "en": "Khabarovskiy",
+      "slug": "khabarovskiy-ru28d009"
+    },
+    "code": {
+      "id": "RU28D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.427",
+      "lon": "133.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Komsomol'sk-na-Amure",
+      "en": "Komsomol'sk-na-Amure",
+      "slug": "komsomol-sk-na-amure-ru28d011"
+    },
+    "code": {
+      "id": "RU28D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.554",
+      "lon": "136.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Komsomol'skiy",
+      "en": "Komsomol'skiy",
+      "slug": "komsomol-skiy-ru28d002"
+    },
+    "code": {
+      "id": "RU28D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.484",
+      "lon": "137.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nanajskiy",
+      "en": "Nanajskiy",
+      "slug": "nanajskiy-ru28d012"
+    },
+    "code": {
+      "id": "RU28D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.337",
+      "lon": "136.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nikolaevskiy",
+      "en": "Nikolaevskiy",
+      "slug": "nikolaevskiy-ru28d003"
+    },
+    "code": {
+      "id": "RU28D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.711",
+      "lon": "139.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Okhotskiy",
+      "en": "Okhotskiy",
+      "slug": "okhotskiy-ru28d013"
+    },
+    "code": {
+      "id": "RU28D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.436",
+      "lon": "141.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Solnechnyj",
+      "en": "Solnechnyj",
+      "slug": "solnechnyj-ru28d014"
+    },
+    "code": {
+      "id": "RU28D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.247",
+      "lon": "136.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sovetsko-Gavanskiy",
+      "en": "Sovetsko-Gavanskiy",
+      "slug": "sovetsko-gavanskiy-ru28d015"
+    },
+    "code": {
+      "id": "RU28D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.385",
+      "lon": "139.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tuguro-CHumikanskiy",
+      "en": "Tuguro-CHumikanskiy",
+      "slug": "tuguro-chumikanskiy-ru28d016"
+    },
+    "code": {
+      "id": "RU28D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.607",
+      "lon": "134.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ul'chskiy",
+      "en": "Ul'chskiy",
+      "slug": "ul-chskiy-ru28d017"
+    },
+    "code": {
+      "id": "RU28D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.785",
+      "lon": "139.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vaninskiy",
+      "en": "Vaninskiy",
+      "slug": "vaninskiy-ru28d018"
+    },
+    "code": {
+      "id": "RU28D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.253",
+      "lon": "139.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhnebureinskiy",
+      "en": "Verkhnebureinskiy",
+      "slug": "verkhnebureinskiy-ru28d004"
+    },
+    "code": {
+      "id": "RU28D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.925",
+      "lon": "132.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU28D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vjazemskiy",
+      "en": "Vjazemskiy",
+      "slug": "vjazemskiy-ru28d019"
+    },
+    "code": {
+      "id": "RU28D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU28",
+        "level": 1,
+        "name": {
+          "local": "Khabarovsk",
+          "en": "Khabarovsk",
+          "slug": "khabarovsk-ru28"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.485",
+      "lon": "135.054"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

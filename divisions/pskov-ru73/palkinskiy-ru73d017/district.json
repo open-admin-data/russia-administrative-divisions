@@ -1,0 +1,45 @@
+{
+  "id": "RU73D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Palkinskiy",
+    "en": "Palkinskiy",
+    "slug": "palkinskiy-ru73d017"
+  },
+  "code": {
+    "id": "RU73D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU73",
+    "level": 1,
+    "name": {
+      "local": "Pskov",
+      "en": "Pskov",
+      "slug": "pskov-ru73"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.504",
+    "lon": "27.961"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RU54",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Tatarstan",
+    "en": "Tatarstan",
+    "slug": "tatarstan-ru54"
+  },
+  "code": {
+    "id": "RU54",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 44
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.371",
+    "lon": "50.573"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/tatarstan-ru54/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

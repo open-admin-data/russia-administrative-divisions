@@ -1,0 +1,45 @@
+{
+  "id": "RU26D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Cherepanovskiy",
+    "en": "Cherepanovskiy",
+    "slug": "cherepanovskiy-ru26d011"
+  },
+  "code": {
+    "id": "RU26D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU26",
+    "level": 1,
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.213",
+    "lon": "83.413"
+  },
+  "metadata": {},
+  "source": {}
+}

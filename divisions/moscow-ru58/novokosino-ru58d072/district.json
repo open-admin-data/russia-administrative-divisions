@@ -1,0 +1,45 @@
+{
+  "id": "RU58D072",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novokosino",
+    "en": "Novokosino",
+    "slug": "novokosino-ru58d072"
+  },
+  "code": {
+    "id": "RU58D072",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.738",
+    "lon": "37.859"
+  },
+  "metadata": {},
+  "source": {}
+}

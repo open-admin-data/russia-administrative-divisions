@@ -1,0 +1,45 @@
+{
+  "id": "RU75D060",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Serovskiy",
+    "en": "Serovskiy",
+    "slug": "serovskiy-ru75d060"
+  },
+  "code": {
+    "id": "RU75D060",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.714",
+    "lon": "60.911"
+  },
+  "metadata": {},
+  "source": {}
+}

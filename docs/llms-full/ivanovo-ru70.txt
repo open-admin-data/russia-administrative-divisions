@@ -1,0 +1,134 @@
+# Ivanovo — Russia Administrative Divisions
+
+> 25 districts
+> Code: RU70
+> Coordinates: 56.982, 41.525
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Furmanovskiy
+
+Code: RU70D005, Coordinates: 57.244, 41.085
+
+
+### Gavrilovo-Posadskiy
+
+Code: RU70D006, Coordinates: 56.624, 40.078
+
+
+### Il&#39;inskiy
+
+Code: RU70D007, Coordinates: 56.938, 39.785
+
+
+### Ivanovo
+
+Code: RU70D002, Coordinates: 57.01, 40.965
+
+
+### Ivanovskiy
+
+Code: RU70D004, Coordinates: 57.049, 41.146
+
+
+### Jur&#39;eveckij
+
+Code: RU70D008, Coordinates: 57.251, 42.961
+
+
+### Juzhskiy
+
+Code: RU70D009, Coordinates: 56.558, 42.076
+
+
+### Kineshemskiy
+
+Code: RU70D010, Coordinates: 57.295, 42.45
+
+
+### Kineshma
+
+Code: RU70D011, Coordinates: 57.438, 42.113
+
+
+### Kokhma
+
+Code: RU70D012, Coordinates: 56.931, 41.099
+
+
+### Lezhnevskiy
+
+Code: RU70D013, Coordinates: 56.72, 40.907
+
+
+### Lukhskiy
+
+Code: RU70D003, Coordinates: 57.006, 42.377
+
+
+### Palekhskiy
+
+Code: RU70D014, Coordinates: 56.821, 41.95
+
+
+### Pestjakovskiy
+
+Code: RU70D015, Coordinates: 56.603, 42.602
+
+
+### Puchezhskiy
+
+Code: RU70D016, Coordinates: 56.977, 42.99
+
+
+### Rodnikovskiy
+
+Code: RU70D001, Coordinates: 57.095, 41.716
+
+
+### Savinskiy
+
+Code: RU70D017, Coordinates: 56.575, 41.295
+
+
+### Shuja
+
+Code: RU70D018, Coordinates: 56.856, 41.351
+
+
+### Shujskiy
+
+Code: RU70D019, Coordinates: 56.773, 41.513
+
+
+### Tejkovo
+
+Code: RU70D020, Coordinates: 56.859, 40.529
+
+
+### Tejkovskiy
+
+Code: RU70D021, Coordinates: 56.737, 40.441
+
+
+### Verkhnelandekhovskiy
+
+Code: RU70D022, Coordinates: 56.835, 42.523
+
+
+### Vichuga
+
+Code: RU70D023, Coordinates: 57.204, 41.917
+
+
+### Vichugskiy
+
+Code: RU70D024, Coordinates: 57.298, 41.795
+
+
+### Zavolzhskiy
+
+Code: RU70D025, Coordinates: 57.557, 41.817
+
+

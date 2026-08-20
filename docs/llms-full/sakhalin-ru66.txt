@@ -1,0 +1,89 @@
+# Sakhalin — Russia Administrative Divisions
+
+> 16 districts
+> Code: RU66
+> Coordinates: 50.171, 142.988
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Aleksandrovsk-Sakhalinskiy
+
+Code: RU66D005, Coordinates: 51.698, 142.17
+
+
+### Anivskiy
+
+Code: RU66D002, Coordinates: 46.657, 142.248
+
+
+### Dolinskiy
+
+Code: RU66D001, Coordinates: 47.416, 142.531
+
+
+### Juzhno-Sakhalinsk
+
+Code: RU66D006, Coordinates: 47.059, 142.721
+
+
+### Kuril&#39;skiy
+
+Code: RU66D008, Coordinates: 45.92, 149.958
+
+
+### Makarovskiy
+
+Code: RU66D009, Coordinates: 48.69, 142.631
+
+
+### Nevel&#39;skiy
+
+Code: RU66D003, Coordinates: 46.479, 141.974
+
+
+### Noglikskiy
+
+Code: RU66D004, Coordinates: 51.854, 142.774
+
+
+### Okhinskiy
+
+Code: RU66D010, Coordinates: 53.028, 142.442
+
+
+### Poronajskiy
+
+Code: RU66D011, Coordinates: 49.511, 143.427
+
+
+### Severo-Kuril&#39;skiy
+
+Code: RU66D012, Coordinates: 50.318, 155.756
+
+
+### Smirnykhovskiy
+
+Code: RU66D013, Coordinates: 50.026, 143.161
+
+
+### Tomarinskiy
+
+Code: RU66D014, Coordinates: 48.51, 142.259
+
+
+### Tymovskiy
+
+Code: RU66D015, Coordinates: 50.776, 142.749
+
+
+### Uglegorskiy
+
+Code: RU66D016, Coordinates: 49.074, 142.266
+
+
+### Vakhrushev
+
+Code: RU66D007, Coordinates: 48.967, 142.827
+
+

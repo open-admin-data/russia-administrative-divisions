@@ -1,0 +1,45 @@
+{
+  "id": "RU26D026",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kuybyshevskiy",
+    "en": "Kuybyshevskiy",
+    "slug": "kuybyshevskiy-ru26d026"
+  },
+  "code": {
+    "id": "RU26D026",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU26",
+    "level": 1,
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.47",
+    "lon": "78.342"
+  },
+  "metadata": {},
+  "source": {}
+}

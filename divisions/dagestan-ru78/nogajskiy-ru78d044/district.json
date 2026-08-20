@@ -1,0 +1,45 @@
+{
+  "id": "RU78D044",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nogajskiy",
+    "en": "Nogajskiy",
+    "slug": "nogajskiy-ru78d044"
+  },
+  "code": {
+    "id": "RU78D044",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU78",
+    "level": 1,
+    "name": {
+      "local": "Dagestan",
+      "en": "Dagestan",
+      "slug": "dagestan-ru78"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.377",
+    "lon": "45.969"
+  },
+  "metadata": {},
+  "source": {}
+}

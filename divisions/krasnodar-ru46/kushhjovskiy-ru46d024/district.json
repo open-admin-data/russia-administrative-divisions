@@ -1,0 +1,45 @@
+{
+  "id": "RU46D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kushhjovskiy",
+    "en": "Kushhjovskiy",
+    "slug": "kushhjovskiy-ru46d024"
+  },
+  "code": {
+    "id": "RU46D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.623",
+    "lon": "39.568"
+  },
+  "metadata": {},
+  "source": {}
+}

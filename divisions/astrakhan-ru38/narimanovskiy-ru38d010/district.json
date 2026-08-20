@@ -1,0 +1,45 @@
+{
+  "id": "RU38D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Narimanovskiy",
+    "en": "Narimanovskiy",
+    "slug": "narimanovskiy-ru38d010"
+  },
+  "code": {
+    "id": "RU38D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU38",
+    "level": 1,
+    "name": {
+      "local": "Astrakhan",
+      "en": "Astrakhan",
+      "slug": "astrakhan-ru38"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU38",
+      "level": 1,
+      "name": {
+        "local": "Astrakhan",
+        "en": "Astrakhan",
+        "slug": "astrakhan-ru38"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.407",
+    "lon": "47.345"
+  },
+  "metadata": {},
+  "source": {}
+}

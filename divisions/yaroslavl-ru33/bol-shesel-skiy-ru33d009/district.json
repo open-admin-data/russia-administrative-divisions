@@ -1,0 +1,45 @@
+{
+  "id": "RU33D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bol'shesel'skiy",
+    "en": "Bol'shesel'skiy",
+    "slug": "bol-shesel-skiy-ru33d009"
+  },
+  "code": {
+    "id": "RU33D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU33",
+    "level": 1,
+    "name": {
+      "local": "Yaroslavl",
+      "en": "Yaroslavl",
+      "slug": "yaroslavl-ru33"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU33",
+      "level": 1,
+      "name": {
+        "local": "Yaroslavl",
+        "en": "Yaroslavl",
+        "slug": "yaroslavl-ru33"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.702",
+    "lon": "38.905"
+  },
+  "metadata": {},
+  "source": {}
+}

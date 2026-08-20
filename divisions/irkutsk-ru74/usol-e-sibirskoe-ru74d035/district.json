@@ -1,0 +1,45 @@
+{
+  "id": "RU74D035",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Usol'e Sibirskoe",
+    "en": "Usol'e Sibirskoe",
+    "slug": "usol-e-sibirskoe-ru74d035"
+  },
+  "code": {
+    "id": "RU74D035",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.767",
+    "lon": "103.632"
+  },
+  "metadata": {},
+  "source": {}
+}

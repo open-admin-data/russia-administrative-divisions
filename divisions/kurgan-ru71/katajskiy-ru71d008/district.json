@@ -1,0 +1,45 @@
+{
+  "id": "RU71D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Katajskiy",
+    "en": "Katajskiy",
+    "slug": "katajskiy-ru71d008"
+  },
+  "code": {
+    "id": "RU71D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.167",
+    "lon": "62.405"
+  },
+  "metadata": {},
+  "source": {}
+}

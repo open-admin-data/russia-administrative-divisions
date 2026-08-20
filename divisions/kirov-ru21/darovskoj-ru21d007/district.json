@@ -1,0 +1,45 @@
+{
+  "id": "RU21D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Darovskoj",
+    "en": "Darovskoj",
+    "slug": "darovskoj-ru21d007"
+  },
+  "code": {
+    "id": "RU21D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU21",
+    "level": 1,
+    "name": {
+      "local": "Kirov",
+      "en": "Kirov",
+      "slug": "kirov-ru21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.053",
+    "lon": "47.884"
+  },
+  "metadata": {},
+  "source": {}
+}

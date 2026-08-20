@@ -1,0 +1,129 @@
+# Chuvash — Russia Administrative Divisions
+
+> 24 districts
+> Code: RU63
+> Coordinates: 55.55, 47.067
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Alatyr&#39;
+
+Code: RU63D008, Coordinates: 54.846, 46.598
+
+
+### Alatyrskiy
+
+Code: RU63D003, Coordinates: 54.885, 46.821
+
+
+### Alikovskiy
+
+Code: RU63D004, Coordinates: 55.743, 46.729
+
+
+### Batyrevskiy
+
+Code: RU63D005, Coordinates: 55.02, 47.331
+
+
+### Cheboksarskiy
+
+Code: RU63D006, Coordinates: 55.986, 47.079
+
+
+### Cheboksary
+
+Code: RU63D002, Coordinates: 56.131, 47.257
+
+
+### Civil&#39;skiy
+
+Code: RU63D007, Coordinates: 55.833, 47.513
+
+
+### Ibresinskiy
+
+Code: RU63D012, Coordinates: 55.241, 47.064
+
+
+### Jadrinskiy
+
+Code: RU63D013, Coordinates: 55.933, 46.358
+
+
+### Jal&#39;chikskiy
+
+Code: RU63D014, Coordinates: 55.178, 47.904
+
+
+### Jantikovskiy
+
+Code: RU63D015, Coordinates: 55.484, 47.798
+
+
+### Kanash
+
+Code: RU63D009, Coordinates: 55.511, 47.503
+
+
+### Kanashskiy
+
+Code: RU63D016, Coordinates: 55.518, 47.339
+
+
+### Kozlovskiy
+
+Code: RU63D001, Coordinates: 55.838, 48.111
+
+
+### Krasnochetajskiy
+
+Code: RU63D017, Coordinates: 55.686, 46.18
+
+
+### Mariinsko-Posadskiy
+
+Code: RU63D018, Coordinates: 56.009, 47.8
+
+
+### Morgaushskiy
+
+Code: RU63D019, Coordinates: 55.984, 46.755
+
+
+### Novocheboksarsk
+
+Code: RU63D010, Coordinates: 56.101, 47.513
+
+
+### Poreckij
+
+Code: RU63D020, Coordinates: 55.163, 46.345
+
+
+### Shemurshinskiy
+
+Code: RU63D021, Coordinates: 54.758, 47.208
+
+
+### Shumerlinskiy
+
+Code: RU63D022, Coordinates: 55.398, 46.534
+
+
+### Shumerlja
+
+Code: RU63D011, Coordinates: 55.499, 46.413
+
+
+### Urmarskiy
+
+Code: RU63D023, Coordinates: 55.693, 47.931
+
+
+### Vurnarskiy
+
+Code: RU63D024, Coordinates: 55.532, 46.959
+
+

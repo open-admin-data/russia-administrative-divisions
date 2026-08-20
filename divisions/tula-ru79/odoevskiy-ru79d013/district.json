@@ -1,0 +1,45 @@
+{
+  "id": "RU79D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Odoevskiy",
+    "en": "Odoevskiy",
+    "slug": "odoevskiy-ru79d013"
+  },
+  "code": {
+    "id": "RU79D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU79",
+    "level": 1,
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.949",
+    "lon": "36.684"
+  },
+  "metadata": {},
+  "source": {}
+}

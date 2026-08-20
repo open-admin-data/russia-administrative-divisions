@@ -1,0 +1,45 @@
+{
+  "id": "RU58D054",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kurkino",
+    "en": "Kurkino",
+    "slug": "kurkino-ru58d054"
+  },
+  "code": {
+    "id": "RU58D054",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.891",
+    "lon": "37.386"
+  },
+  "metadata": {},
+  "source": {}
+}

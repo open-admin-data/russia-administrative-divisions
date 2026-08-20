@@ -1,0 +1,33 @@
+{
+  "id": "RU45",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Primorsky",
+    "en": "Primorsky",
+    "slug": "primorsky-ru45"
+  },
+  "code": {
+    "id": "RU45",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.237",
+    "lon": "134.786"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/primorsky-ru45/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

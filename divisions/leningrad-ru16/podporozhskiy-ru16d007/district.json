@@ -1,0 +1,45 @@
+{
+  "id": "RU16D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Podporozhskiy",
+    "en": "Podporozhskiy",
+    "slug": "podporozhskiy-ru16d007"
+  },
+  "code": {
+    "id": "RU16D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU16",
+    "level": 1,
+    "name": {
+      "local": "Leningrad",
+      "en": "Leningrad",
+      "slug": "leningrad-ru16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU16",
+      "level": 1,
+      "name": {
+        "local": "Leningrad",
+        "en": "Leningrad",
+        "slug": "leningrad-ru16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.821",
+    "lon": "34.713"
+  },
+  "metadata": {},
+  "source": {}
+}

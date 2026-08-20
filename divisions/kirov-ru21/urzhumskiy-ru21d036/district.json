@@ -1,0 +1,45 @@
+{
+  "id": "RU21D036",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Urzhumskiy",
+    "en": "Urzhumskiy",
+    "slug": "urzhumskiy-ru21d036"
+  },
+  "code": {
+    "id": "RU21D036",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU21",
+    "level": 1,
+    "name": {
+      "local": "Kirov",
+      "en": "Kirov",
+      "slug": "kirov-ru21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.025",
+    "lon": "50.182"
+  },
+  "metadata": {},
+  "source": {}
+}

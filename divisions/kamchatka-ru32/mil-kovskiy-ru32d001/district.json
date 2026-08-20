@@ -1,0 +1,45 @@
+{
+  "id": "RU32D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mil'kovskiy",
+    "en": "Mil'kovskiy",
+    "slug": "mil-kovskiy-ru32d001"
+  },
+  "code": {
+    "id": "RU32D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU32",
+    "level": 1,
+    "name": {
+      "local": "Kamchatka",
+      "en": "Kamchatka",
+      "slug": "kamchatka-ru32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.018",
+    "lon": "159.051"
+  },
+  "metadata": {},
+  "source": {}
+}

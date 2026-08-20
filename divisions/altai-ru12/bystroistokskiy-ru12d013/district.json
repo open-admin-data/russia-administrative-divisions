@@ -1,0 +1,45 @@
+{
+  "id": "RU12D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bystroistokskiy",
+    "en": "Bystroistokskiy",
+    "slug": "bystroistokskiy-ru12d013"
+  },
+  "code": {
+    "id": "RU12D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.361",
+    "lon": "84.491"
+  },
+  "metadata": {},
+  "source": {}
+}

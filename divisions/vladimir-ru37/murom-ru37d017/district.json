@@ -1,0 +1,45 @@
+{
+  "id": "RU37D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Murom",
+    "en": "Murom",
+    "slug": "murom-ru37d017"
+  },
+  "code": {
+    "id": "RU37D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU37",
+    "level": 1,
+    "name": {
+      "local": "Vladimir",
+      "en": "Vladimir",
+      "slug": "vladimir-ru37"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.574",
+    "lon": "42.019"
+  },
+  "metadata": {},
+  "source": {}
+}

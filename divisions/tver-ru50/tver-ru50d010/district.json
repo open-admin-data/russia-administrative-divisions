@@ -1,0 +1,45 @@
+{
+  "id": "RU50D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tver'",
+    "en": "Tver'",
+    "slug": "tver-ru50d010"
+  },
+  "code": {
+    "id": "RU50D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.849",
+    "lon": "35.914"
+  },
+  "metadata": {},
+  "source": {}
+}

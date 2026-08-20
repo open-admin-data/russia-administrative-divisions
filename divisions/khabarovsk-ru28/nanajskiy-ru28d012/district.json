@@ -1,0 +1,45 @@
+{
+  "id": "RU28D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nanajskiy",
+    "en": "Nanajskiy",
+    "slug": "nanajskiy-ru28d012"
+  },
+  "code": {
+    "id": "RU28D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU28",
+    "level": 1,
+    "name": {
+      "local": "Khabarovsk",
+      "en": "Khabarovsk",
+      "slug": "khabarovsk-ru28"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.337",
+    "lon": "136.773"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU58D112",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Savjolovskiy",
+    "en": "Savjolovskiy",
+    "slug": "savjolovskiy-ru58d112"
+  },
+  "code": {
+    "id": "RU58D112",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.799",
+    "lon": "37.572"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU20D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Severo-EHvenskiy",
+    "en": "Severo-EHvenskiy",
+    "slug": "severo-ehvenskiy-ru20d006"
+  },
+  "code": {
+    "id": "RU20D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU20",
+    "level": 1,
+    "name": {
+      "local": "Magadan",
+      "en": "Magadan",
+      "slug": "magadan-ru20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU20",
+      "level": 1,
+      "name": {
+        "local": "Magadan",
+        "en": "Magadan",
+        "slug": "magadan-ru20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "63.538",
+    "lon": "160.626"
+  },
+  "metadata": {},
+  "source": {}
+}

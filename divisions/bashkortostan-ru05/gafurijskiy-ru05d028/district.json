@@ -1,0 +1,45 @@
+{
+  "id": "RU05D028",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gafurijskiy",
+    "en": "Gafurijskiy",
+    "slug": "gafurijskiy-ru05d028"
+  },
+  "code": {
+    "id": "RU05D028",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.026",
+    "lon": "56.604"
+  },
+  "metadata": {},
+  "source": {}
+}

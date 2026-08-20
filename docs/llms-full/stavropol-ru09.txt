@@ -1,0 +1,149 @@
+# Stavropol — Russia Administrative Divisions
+
+> 28 districts
+> Code: RU09
+> Coordinates: 44.933, 43.392
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Andropovskiy
+
+Code: RU09D002, Coordinates: 44.57, 42.499
+
+
+### Apanasenkovskiy
+
+Code: RU09D003, Coordinates: 45.801, 43.52
+
+
+### Arzgirskiy
+
+Code: RU09D004, Coordinates: 45.31, 44.285
+
+
+### Blagodarnenskiy
+
+Code: RU09D005, Coordinates: 45.078, 43.531
+
+
+### Budennovskiy
+
+Code: RU09D006, Coordinates: 44.654, 44.291
+
+
+### Budjonnovsk
+
+Code: RU09D007, Coordinates: 44.799, 44.141
+
+
+### Essentuki
+
+Code: RU09D008, Coordinates: 44.048, 42.843
+
+
+### Georgievsk
+
+Code: RU09D010, Coordinates: 44.156, 43.469
+
+
+### Georgievskiy
+
+Code: RU09D009, Coordinates: 44.352, 43.479
+
+
+### Ipatovskiy
+
+Code: RU09D011, Coordinates: 45.795, 42.551
+
+
+### Izobil&#39;nenskiy
+
+Code: RU09D012, Coordinates: 45.377, 41.642
+
+
+### Kislovodsk
+
+Code: RU09D013, Coordinates: 43.899, 42.725
+
+
+### Kochubeevskiy
+
+Code: RU09D014, Coordinates: 44.653, 41.732
+
+
+### Lermontov
+
+Code: RU09D015, Coordinates: 44.096, 43.016
+
+
+### Levokumskiy
+
+Code: RU09D016, Coordinates: 45.058, 44.889
+
+
+### Mineralovodskiy
+
+Code: RU09D017, Coordinates: 44.369, 42.971
+
+
+### Neftekumskiy
+
+Code: RU09D018, Coordinates: 44.564, 45.04
+
+
+### Nevinnomyssk
+
+Code: RU09D019, Coordinates: 44.641, 41.942
+
+
+### Novoaleksandrovskiy
+
+Code: RU09D020, Coordinates: 45.453, 41.175
+
+
+### Novoselickij
+
+Code: RU09D021, Coordinates: 44.739, 43.471
+
+
+### Pjatigorsk
+
+Code: RU09D022, Coordinates: 44.043, 43.051
+
+
+### Predgornyj
+
+Code: RU09D023, Coordinates: 44.12, 42.65
+
+
+### Shpakovskiy
+
+Code: RU09D024, Coordinates: 44.914, 42.128
+
+
+### Stavropol&#39;
+
+Code: RU09D001, Coordinates: 45.034, 41.956
+
+
+### Stepnovskiy
+
+Code: RU09D025, Coordinates: 44.271, 44.54
+
+
+### Trunovskiy
+
+Code: RU09D026, Coordinates: 45.556, 42
+
+
+### Turkmenskiy
+
+Code: RU09D027, Coordinates: 45.466, 43.672
+
+
+### Zheleznovodsk
+
+Code: RU09D028, Coordinates: 44.108, 43.07
+
+

@@ -1,0 +1,84 @@
+# Mari El — Russia Administrative Divisions
+
+> 15 districts
+> Code: RU49
+> Coordinates: 56.502, 48.356
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Gornomarijskiy
+
+Code: RU49D001, Coordinates: 56.467, 46.467
+
+
+### Joshkar-Ola
+
+Code: RU49D002, Coordinates: 56.624, 47.922
+
+
+### Jurinskiy
+
+Code: RU49D003, Coordinates: 56.551, 46.111
+
+
+### Kilemarskiy
+
+Code: RU49D004, Coordinates: 56.649, 46.953
+
+
+### Koz&#39;modem&#39;jansk
+
+Code: RU49D005, Coordinates: 56.327, 46.555
+
+
+### Kuzhenerskiy
+
+Code: RU49D006, Coordinates: 56.793, 48.926
+
+
+### Mari-Turekskiy
+
+Code: RU49D007, Coordinates: 56.707, 49.848
+
+
+### Medvedevskiy
+
+Code: RU49D008, Coordinates: 56.645, 47.624
+
+
+### Morkinskiy
+
+Code: RU49D009, Coordinates: 56.424, 48.808
+
+
+### Novotor&#39;jal&#39;skiy
+
+Code: RU49D010, Coordinates: 57.027, 48.695
+
+
+### Orshanskiy
+
+Code: RU49D011, Coordinates: 56.884, 48.033
+
+
+### Paran&#39;ginskiy
+
+Code: RU49D012, Coordinates: 56.729, 49.443
+
+
+### Sernurskiy
+
+Code: RU49D013, Coordinates: 57.023, 49.093
+
+
+### Volzhsk
+
+Code: RU49D014, Coordinates: 55.869, 48.359
+
+
+### Zvenigovskiy
+
+Code: RU49D015, Coordinates: 56.166, 48.076
+
+

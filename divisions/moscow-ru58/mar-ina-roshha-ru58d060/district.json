@@ -1,0 +1,45 @@
+{
+  "id": "RU58D060",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mar'ina Roshha",
+    "en": "Mar'ina Roshha",
+    "slug": "mar-ina-roshha-ru58d060"
+  },
+  "code": {
+    "id": "RU58D060",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.798",
+    "lon": "37.608"
+  },
+  "metadata": {},
+  "source": {}
+}

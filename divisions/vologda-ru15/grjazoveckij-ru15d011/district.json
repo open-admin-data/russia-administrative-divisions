@@ -1,0 +1,45 @@
+{
+  "id": "RU15D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Grjazoveckij",
+    "en": "Grjazoveckij",
+    "slug": "grjazoveckij-ru15d011"
+  },
+  "code": {
+    "id": "RU15D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU15",
+    "level": 1,
+    "name": {
+      "local": "Vologda",
+      "en": "Vologda",
+      "slug": "vologda-ru15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.843",
+    "lon": "40.416"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU12D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "El'covskiy",
+    "en": "El'covskiy",
+    "slug": "el-covskiy-ru12d016"
+  },
+  "code": {
+    "id": "RU12D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.202",
+    "lon": "86.468"
+  },
+  "metadata": {},
+  "source": {}
+}

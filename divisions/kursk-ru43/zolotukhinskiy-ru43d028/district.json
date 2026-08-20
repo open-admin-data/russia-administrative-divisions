@@ -1,0 +1,45 @@
+{
+  "id": "RU43D028",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zolotukhinskiy",
+    "en": "Zolotukhinskiy",
+    "slug": "zolotukhinskiy-ru43d028"
+  },
+  "code": {
+    "id": "RU43D028",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU43",
+    "level": 1,
+    "name": {
+      "local": "Kursk",
+      "en": "Kursk",
+      "slug": "kursk-ru43"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.028",
+    "lon": "36.389"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU03D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Emanzhelinskiy",
+    "en": "Emanzhelinskiy",
+    "slug": "emanzhelinskiy-ru03d013"
+  },
+  "code": {
+    "id": "RU03D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU03",
+    "level": 1,
+    "name": {
+      "local": "Chelyabinsk",
+      "en": "Chelyabinsk",
+      "slug": "chelyabinsk-ru03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.754",
+    "lon": "61.345"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU58D049",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kosino-Ukhtomskiy",
+    "en": "Kosino-Ukhtomskiy",
+    "slug": "kosino-ukhtomskiy-ru58d049"
+  },
+  "code": {
+    "id": "RU58D049",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.712",
+    "lon": "37.867"
+  },
+  "metadata": {},
+  "source": {}
+}

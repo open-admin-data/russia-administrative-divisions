@@ -1,0 +1,45 @@
+{
+  "id": "RU16D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vsevolozhskiy",
+    "en": "Vsevolozhskiy",
+    "slug": "vsevolozhskiy-ru16d003"
+  },
+  "code": {
+    "id": "RU16D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU16",
+    "level": 1,
+    "name": {
+      "local": "Leningrad",
+      "en": "Leningrad",
+      "slug": "leningrad-ru16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU16",
+      "level": 1,
+      "name": {
+        "local": "Leningrad",
+        "en": "Leningrad",
+        "slug": "leningrad-ru16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.194",
+    "lon": "30.668"
+  },
+  "metadata": {},
+  "source": {}
+}

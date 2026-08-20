@@ -1,0 +1,45 @@
+{
+  "id": "RU51D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Talovskiy",
+    "en": "Talovskiy",
+    "slug": "talovskiy-ru51d025"
+  },
+  "code": {
+    "id": "RU51D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.166",
+    "lon": "40.666"
+  },
+  "metadata": {},
+  "source": {}
+}

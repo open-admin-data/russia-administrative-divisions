@@ -1,0 +1,677 @@
+[
+  {
+    "id": "RU18D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Apatitskiy",
+      "en": "Apatitskiy",
+      "slug": "apatitskiy-ru18d006"
+    },
+    "code": {
+      "id": "RU18D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "67.373",
+      "lon": "33.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU18D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kandalakshskiy",
+      "en": "Kandalakshskiy",
+      "slug": "kandalakshskiy-ru18d007"
+    },
+    "code": {
+      "id": "RU18D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "66.985",
+      "lon": "31.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU18D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kol'skiy",
+      "en": "Kol'skiy",
+      "slug": "kol-skiy-ru18d002"
+    },
+    "code": {
+      "id": "RU18D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "68.761",
+      "lon": "31.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU18D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kovdorskiy",
+      "en": "Kovdorskiy",
+      "slug": "kovdorskiy-ru18d008"
+    },
+    "code": {
+      "id": "RU18D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "67.55",
+      "lon": "31.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU18D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lovozerskiy",
+      "en": "Lovozerskiy",
+      "slug": "lovozerskiy-ru18d009"
+    },
+    "code": {
+      "id": "RU18D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "67.833",
+      "lon": "37.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU18D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Monchegorskiy",
+      "en": "Monchegorskiy",
+      "slug": "monchegorskiy-ru18d004"
+    },
+    "code": {
+      "id": "RU18D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "67.951",
+      "lon": "32.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU18D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Murmansk",
+      "en": "Murmansk",
+      "slug": "murmansk-ru18d001"
+    },
+    "code": {
+      "id": "RU18D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "68.953",
+      "lon": "33.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU18D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Olenegorskiy",
+      "en": "Olenegorskiy",
+      "slug": "olenegorskiy-ru18d010"
+    },
+    "code": {
+      "id": "RU18D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "68.054",
+      "lon": "33.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU18D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ostrovnoj",
+      "en": "Ostrovnoj",
+      "slug": "ostrovnoj-ru18d011"
+    },
+    "code": {
+      "id": "RU18D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "67.973",
+      "lon": "39.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU18D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pechengskiy",
+      "en": "Pechengskiy",
+      "slug": "pechengskiy-ru18d003"
+    },
+    "code": {
+      "id": "RU18D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "69.165",
+      "lon": "30.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU18D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Poljarnozorinskiy",
+      "en": "Poljarnozorinskiy",
+      "slug": "poljarnozorinskiy-ru18d012"
+    },
+    "code": {
+      "id": "RU18D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "67.453",
+      "lon": "32.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU18D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Severomorsk",
+      "en": "Severomorsk",
+      "slug": "severomorsk-ru18d005"
+    },
+    "code": {
+      "id": "RU18D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "69.051",
+      "lon": "33.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU18D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vidjaevo",
+      "en": "Vidjaevo",
+      "slug": "vidjaevo-ru18d013"
+    },
+    "code": {
+      "id": "RU18D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "69.34",
+      "lon": "32.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU18D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zaozersk",
+      "en": "Zaozersk",
+      "slug": "zaozersk-ru18d014"
+    },
+    "code": {
+      "id": "RU18D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "69.385",
+      "lon": "32.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU18D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "ZATO Aleksandrovsk",
+      "en": "ZATO Aleksandrovsk",
+      "slug": "zato-aleksandrovsk-ru18d015"
+    },
+    "code": {
+      "id": "RU18D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU18",
+        "level": 1,
+        "name": {
+          "local": "Murmansk",
+          "en": "Murmansk",
+          "slug": "murmansk-ru18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "69.167",
+      "lon": "33.183"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

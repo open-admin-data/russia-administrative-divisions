@@ -1,0 +1,45 @@
+{
+  "id": "RU37D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Suzdal'skiy",
+    "en": "Suzdal'skiy",
+    "slug": "suzdal-skiy-ru37d005"
+  },
+  "code": {
+    "id": "RU37D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU37",
+    "level": 1,
+    "name": {
+      "local": "Vladimir",
+      "en": "Vladimir",
+      "slug": "vladimir-ru37"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.354",
+    "lon": "40.407"
+  },
+  "metadata": {},
+  "source": {}
+}

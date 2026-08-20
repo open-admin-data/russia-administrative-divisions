@@ -1,0 +1,45 @@
+{
+  "id": "RU33D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gavrilov-JAmskiy",
+    "en": "Gavrilov-JAmskiy",
+    "slug": "gavrilov-jamskiy-ru33d012"
+  },
+  "code": {
+    "id": "RU33D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU33",
+    "level": 1,
+    "name": {
+      "local": "Yaroslavl",
+      "en": "Yaroslavl",
+      "slug": "yaroslavl-ru33"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU33",
+      "level": 1,
+      "name": {
+        "local": "Yaroslavl",
+        "en": "Yaroslavl",
+        "slug": "yaroslavl-ru33"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.316",
+    "lon": "39.887"
+  },
+  "metadata": {},
+  "source": {}
+}

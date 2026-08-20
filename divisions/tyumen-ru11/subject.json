@@ -1,0 +1,33 @@
+{
+  "id": "RU11",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Tyumen",
+    "en": "Tyumen",
+    "slug": "tyumen-ru11"
+  },
+  "code": {
+    "id": "RU11",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 25
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.501",
+    "lon": "68.622"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/tyumen-ru11/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

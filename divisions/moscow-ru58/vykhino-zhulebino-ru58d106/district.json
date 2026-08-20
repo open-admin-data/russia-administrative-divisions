@@ -1,0 +1,45 @@
+{
+  "id": "RU58D106",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vykhino-ZHulebino",
+    "en": "Vykhino-ZHulebino",
+    "slug": "vykhino-zhulebino-ru58d106"
+  },
+  "code": {
+    "id": "RU58D106",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.697",
+    "lon": "37.82"
+  },
+  "metadata": {},
+  "source": {}
+}

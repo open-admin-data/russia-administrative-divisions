@@ -1,0 +1,45 @@
+{
+  "id": "RU10D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bondarskiy",
+    "en": "Bondarskiy",
+    "slug": "bondarskiy-ru10d002"
+  },
+  "code": {
+    "id": "RU10D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU10",
+    "level": 1,
+    "name": {
+      "local": "Tambov",
+      "en": "Tambov",
+      "slug": "tambov-ru10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.97",
+    "lon": "42.126"
+  },
+  "metadata": {},
+  "source": {}
+}

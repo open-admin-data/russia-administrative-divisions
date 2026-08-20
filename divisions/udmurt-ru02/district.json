@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "RU02D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alnashskiy",
+      "en": "Alnashskiy",
+      "slug": "alnashskiy-ru02d006"
+    },
+    "code": {
+      "id": "RU02D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.184",
+      "lon": "52.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Balezinskiy",
+      "en": "Balezinskiy",
+      "slug": "balezinskiy-ru02d007"
+    },
+    "code": {
+      "id": "RU02D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.903",
+      "lon": "53.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Debjosskiy",
+      "en": "Debjosskiy",
+      "slug": "debjosskiy-ru02d008"
+    },
+    "code": {
+      "id": "RU02D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.6",
+      "lon": "53.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Glazov",
+      "en": "Glazov",
+      "slug": "glazov-ru02d009"
+    },
+    "code": {
+      "id": "RU02D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.155",
+      "lon": "52.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Glazovskiy",
+      "en": "Glazovskiy",
+      "slug": "glazovskiy-ru02d003"
+    },
+    "code": {
+      "id": "RU02D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.248",
+      "lon": "52.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Grakhovskiy",
+      "en": "Grakhovskiy",
+      "slug": "grakhovskiy-ru02d011"
+    },
+    "code": {
+      "id": "RU02D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.101",
+      "lon": "52.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Igrinskiy",
+      "en": "Igrinskiy",
+      "slug": "igrinskiy-ru02d012"
+    },
+    "code": {
+      "id": "RU02D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.502",
+      "lon": "53.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Izhevsk",
+      "en": "Izhevsk",
+      "slug": "izhevsk-ru02d005"
+    },
+    "code": {
+      "id": "RU02D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.868",
+      "lon": "53.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jakshur-Bod'inskiy",
+      "en": "Jakshur-Bod'inskiy",
+      "slug": "jakshur-bod-inskiy-ru02d013"
+    },
+    "code": {
+      "id": "RU02D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.151",
+      "lon": "53.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jarskiy",
+      "en": "Jarskiy",
+      "slug": "jarskiy-ru02d014"
+    },
+    "code": {
+      "id": "RU02D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.255",
+      "lon": "52.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jukamenskiy",
+      "en": "Jukamenskiy",
+      "slug": "jukamenskiy-ru02d015"
+    },
+    "code": {
+      "id": "RU02D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.934",
+      "lon": "52.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kambarskiy",
+      "en": "Kambarskiy",
+      "slug": "kambarskiy-ru02d016"
+    },
+    "code": {
+      "id": "RU02D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.324",
+      "lon": "54.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karakulinskiy",
+      "en": "Karakulinskiy",
+      "slug": "karakulinskiy-ru02d002"
+    },
+    "code": {
+      "id": "RU02D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.079",
+      "lon": "53.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kezskiy",
+      "en": "Kezskiy",
+      "slug": "kezskiy-ru02d017"
+    },
+    "code": {
+      "id": "RU02D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.997",
+      "lon": "53.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kijasovskiy",
+      "en": "Kijasovskiy",
+      "slug": "kijasovskiy-ru02d018"
+    },
+    "code": {
+      "id": "RU02D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.296",
+      "lon": "53.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kiznerskiy",
+      "en": "Kiznerskiy",
+      "slug": "kiznerskiy-ru02d019"
+    },
+    "code": {
+      "id": "RU02D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.397",
+      "lon": "51.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Malopurginskiy",
+      "en": "Malopurginskiy",
+      "slug": "malopurginskiy-ru02d001"
+    },
+    "code": {
+      "id": "RU02D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.547",
+      "lon": "52.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mozhga",
+      "en": "Mozhga",
+      "slug": "mozhga-ru02d020"
+    },
+    "code": {
+      "id": "RU02D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.45",
+      "lon": "52.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mozhginskiy",
+      "en": "Mozhginskiy",
+      "slug": "mozhginskiy-ru02d021"
+    },
+    "code": {
+      "id": "RU02D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.469",
+      "lon": "52.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sarapul",
+      "en": "Sarapul",
+      "slug": "sarapul-ru02d004"
+    },
+    "code": {
+      "id": "RU02D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.478",
+      "lon": "53.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sarapul'skiy",
+      "en": "Sarapul'skiy",
+      "slug": "sarapul-skiy-ru02d022"
+    },
+    "code": {
+      "id": "RU02D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.327",
+      "lon": "53.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Seltinskiy",
+      "en": "Seltinskiy",
+      "slug": "seltinskiy-ru02d023"
+    },
+    "code": {
+      "id": "RU02D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.336",
+      "lon": "51.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sharkanskiy",
+      "en": "Sharkanskiy",
+      "slug": "sharkanskiy-ru02d024"
+    },
+    "code": {
+      "id": "RU02D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.32",
+      "lon": "53.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sjumsinskiy",
+      "en": "Sjumsinskiy",
+      "slug": "sjumsinskiy-ru02d025"
+    },
+    "code": {
+      "id": "RU02D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.111",
+      "lon": "51.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uvinskiy",
+      "en": "Uvinskiy",
+      "slug": "uvinskiy-ru02d026"
+    },
+    "code": {
+      "id": "RU02D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.994",
+      "lon": "52.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vavozhskiy",
+      "en": "Vavozhskiy",
+      "slug": "vavozhskiy-ru02d027"
+    },
+    "code": {
+      "id": "RU02D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.782",
+      "lon": "51.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Votkinsk",
+      "en": "Votkinsk",
+      "slug": "votkinsk-ru02d010"
+    },
+    "code": {
+      "id": "RU02D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.051",
+      "lon": "53.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU02D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Votkinskiy",
+      "en": "Votkinskiy",
+      "slug": "votkinskiy-ru02d028"
+    },
+    "code": {
+      "id": "RU02D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU02",
+        "level": 1,
+        "name": {
+          "local": "Udmurt",
+          "en": "Udmurt",
+          "slug": "udmurt-ru02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.926",
+      "lon": "53.871"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

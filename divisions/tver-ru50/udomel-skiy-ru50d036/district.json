@@ -1,0 +1,45 @@
+{
+  "id": "RU50D036",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Udomel'skiy",
+    "en": "Udomel'skiy",
+    "slug": "udomel-skiy-ru50d036"
+  },
+  "code": {
+    "id": "RU50D036",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.036",
+    "lon": "34.891"
+  },
+  "metadata": {},
+  "source": {}
+}

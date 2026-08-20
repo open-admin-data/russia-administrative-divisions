@@ -1,0 +1,45 @@
+{
+  "id": "RU71D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Safakulevskiy",
+    "en": "Safakulevskiy",
+    "slug": "safakulevskiy-ru71d017"
+  },
+  "code": {
+    "id": "RU71D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.928",
+    "lon": "62.458"
+  },
+  "metadata": {},
+  "source": {}
+}

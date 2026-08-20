@@ -1,0 +1,45 @@
+{
+  "id": "RU53D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bogradskiy",
+    "en": "Bogradskiy",
+    "slug": "bogradskiy-ru53d007"
+  },
+  "code": {
+    "id": "RU53D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU53",
+    "level": 1,
+    "name": {
+      "local": "Khakassia",
+      "en": "Khakassia",
+      "slug": "khakassia-ru53"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.349",
+    "lon": "90.928"
+  },
+  "metadata": {},
+  "source": {}
+}

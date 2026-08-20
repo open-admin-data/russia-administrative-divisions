@@ -1,0 +1,45 @@
+{
+  "id": "RU45D026",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vladivostokskiy",
+    "en": "Vladivostokskiy",
+    "slug": "vladivostokskiy-ru45d026"
+  },
+  "code": {
+    "id": "RU45D026",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.179",
+    "lon": "132.006"
+  },
+  "metadata": {},
+  "source": {}
+}

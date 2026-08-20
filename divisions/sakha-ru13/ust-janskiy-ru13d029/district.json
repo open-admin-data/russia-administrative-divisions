@@ -1,0 +1,45 @@
+{
+  "id": "RU13D029",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'-JAnskiy",
+    "en": "Ust'-JAnskiy",
+    "slug": "ust-janskiy-ru13d029"
+  },
+  "code": {
+    "id": "RU13D029",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "69.787",
+    "lon": "139.17"
+  },
+  "metadata": {},
+  "source": {}
+}

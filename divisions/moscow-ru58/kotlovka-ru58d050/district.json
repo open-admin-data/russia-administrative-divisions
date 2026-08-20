@@ -1,0 +1,45 @@
+{
+  "id": "RU58D050",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kotlovka",
+    "en": "Kotlovka",
+    "slug": "kotlovka-ru58d050"
+  },
+  "code": {
+    "id": "RU58D050",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.677",
+    "lon": "37.597"
+  },
+  "metadata": {},
+  "source": {}
+}

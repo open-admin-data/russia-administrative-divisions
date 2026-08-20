@@ -1,0 +1,45 @@
+{
+  "id": "RU46D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kurganinskiy",
+    "en": "Kurganinskiy",
+    "slug": "kurganinskiy-ru46d023"
+  },
+  "code": {
+    "id": "RU46D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.008",
+    "lon": "40.611"
+  },
+  "metadata": {},
+  "source": {}
+}

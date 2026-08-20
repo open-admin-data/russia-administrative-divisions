@@ -1,0 +1,45 @@
+{
+  "id": "RU58D067",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nagatino-Sadovniki",
+    "en": "Nagatino-Sadovniki",
+    "slug": "nagatino-sadovniki-ru58d067"
+  },
+  "code": {
+    "id": "RU58D067",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.671",
+    "lon": "37.642"
+  },
+  "metadata": {},
+  "source": {}
+}

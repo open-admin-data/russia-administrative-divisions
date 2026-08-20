@@ -1,0 +1,45 @@
+{
+  "id": "RU11D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vikulovskiy",
+    "en": "Vikulovskiy",
+    "slug": "vikulovskiy-ru11d024"
+  },
+  "code": {
+    "id": "RU11D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.878",
+    "lon": "70.768"
+  },
+  "metadata": {},
+  "source": {}
+}

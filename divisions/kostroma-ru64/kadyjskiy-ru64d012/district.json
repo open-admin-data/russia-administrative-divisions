@@ -1,0 +1,45 @@
+{
+  "id": "RU64D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kadyjskiy",
+    "en": "Kadyjskiy",
+    "slug": "kadyjskiy-ru64d012"
+  },
+  "code": {
+    "id": "RU64D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU64",
+    "level": 1,
+    "name": {
+      "local": "Kostroma",
+      "en": "Kostroma",
+      "slug": "kostroma-ru64"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.781",
+    "lon": "43.054"
+  },
+  "metadata": {},
+  "source": {}
+}

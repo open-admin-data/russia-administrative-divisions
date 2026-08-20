@@ -1,0 +1,45 @@
+{
+  "id": "RU48D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kyzyl",
+    "en": "Kyzyl",
+    "slug": "kyzyl-ru48d001"
+  },
+  "code": {
+    "id": "RU48D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU48",
+    "level": 1,
+    "name": {
+      "local": "Tuva",
+      "en": "Tuva",
+      "slug": "tuva-ru48"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.682",
+    "lon": "94.392"
+  },
+  "metadata": {},
+  "source": {}
+}

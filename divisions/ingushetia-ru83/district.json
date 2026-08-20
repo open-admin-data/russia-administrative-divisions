@@ -1,0 +1,47 @@
+[
+  {
+    "id": "RU83D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sunzhenskiy",
+      "en": "Sunzhenskiy",
+      "slug": "sunzhenskiy-ru83d001"
+    },
+    "code": {
+      "id": "RU83D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU83",
+      "level": 1,
+      "name": {
+        "local": "Ingushetia",
+        "en": "Ingushetia",
+        "slug": "ingushetia-ru83"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU83",
+        "level": 1,
+        "name": {
+          "local": "Ingushetia",
+          "en": "Ingushetia",
+          "slug": "ingushetia-ru83"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.287",
+      "lon": "45.089"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

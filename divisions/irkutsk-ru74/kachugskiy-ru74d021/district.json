@@ -1,0 +1,45 @@
+{
+  "id": "RU74D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kachugskiy",
+    "en": "Kachugskiy",
+    "slug": "kachugskiy-ru74d021"
+  },
+  "code": {
+    "id": "RU74D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.123",
+    "lon": "106.659"
+  },
+  "metadata": {},
+  "source": {}
+}

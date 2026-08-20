@@ -1,0 +1,45 @@
+{
+  "id": "RU54D035",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novosheshminskiy",
+    "en": "Novosheshminskiy",
+    "slug": "novosheshminskiy-ru54d035"
+  },
+  "code": {
+    "id": "RU54D035",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.073",
+    "lon": "51.215"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU11D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Abatskiy",
+    "en": "Abatskiy",
+    "slug": "abatskiy-ru11d003"
+  },
+  "code": {
+    "id": "RU11D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.236",
+    "lon": "70.415"
+  },
+  "metadata": {},
+  "source": {}
+}

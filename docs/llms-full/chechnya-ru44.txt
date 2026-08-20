@@ -1,0 +1,69 @@
+# Chechnya — Russia Administrative Divisions
+
+> 12 districts
+> Code: RU44
+> Coordinates: 43.291, 45.673
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Achkhoj-Martanovskiy
+
+Code: RU44D003, Coordinates: 42.993, 45.231
+
+
+### Argunskiy
+
+Code: RU44D004, Coordinates: 43.287, 45.886
+
+
+### Groznenskiy
+
+Code: RU44D005, Coordinates: 43.301, 45.668
+
+
+### Gudermesskiy
+
+Code: RU44D001, Coordinates: 43.335, 46.265
+
+
+### Itum-Kalinskiy
+
+Code: RU44D006, Coordinates: 42.684, 45.393
+
+
+### Kurchaloevskiy
+
+Code: RU44D007, Coordinates: 43.192, 46.151
+
+
+### Nadterechnyj
+
+Code: RU44D008, Coordinates: 43.601, 45.029
+
+
+### Naurskiy
+
+Code: RU44D002, Coordinates: 43.758, 45.59
+
+
+### Nozhaj-Jurtovskiy
+
+Code: RU44D009, Coordinates: 43.021, 46.356
+
+
+### Shelkovskiy
+
+Code: RU44D010, Coordinates: 43.653, 46.198
+
+
+### Urus-Martanovskiy
+
+Code: RU44D011, Coordinates: 43.1, 45.535
+
+
+### Vedenskiy
+
+Code: RU44D012, Coordinates: 42.942, 46.084
+
+

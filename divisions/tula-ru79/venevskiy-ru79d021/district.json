@@ -1,0 +1,45 @@
+{
+  "id": "RU79D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Venevskiy",
+    "en": "Venevskiy",
+    "slug": "venevskiy-ru79d021"
+  },
+  "code": {
+    "id": "RU79D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU79",
+    "level": 1,
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.425",
+    "lon": "38.225"
+  },
+  "metadata": {},
+  "source": {}
+}

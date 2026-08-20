@@ -1,0 +1,45 @@
+{
+  "id": "RU57D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gajskiy",
+    "en": "Gajskiy",
+    "slug": "gajskiy-ru57d014"
+  },
+  "code": {
+    "id": "RU57D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU57",
+    "level": 1,
+    "name": {
+      "local": "Orenburg",
+      "en": "Orenburg",
+      "slug": "orenburg-ru57"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.641",
+    "lon": "58.433"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU58D083",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rostokino",
+    "en": "Rostokino",
+    "slug": "rostokino-ru58d083"
+  },
+  "code": {
+    "id": "RU58D083",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.837",
+    "lon": "37.65"
+  },
+  "metadata": {},
+  "source": {}
+}

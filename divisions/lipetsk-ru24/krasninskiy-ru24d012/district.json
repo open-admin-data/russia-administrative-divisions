@@ -1,0 +1,45 @@
+{
+  "id": "RU24D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasninskiy",
+    "en": "Krasninskiy",
+    "slug": "krasninskiy-ru24d012"
+  },
+  "code": {
+    "id": "RU24D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU24",
+    "level": 1,
+    "name": {
+      "local": "Lipetsk",
+      "en": "Lipetsk",
+      "slug": "lipetsk-ru24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.927",
+    "lon": "38.735"
+  },
+  "metadata": {},
+  "source": {}
+}

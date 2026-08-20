@@ -1,0 +1,45 @@
+{
+  "id": "RU40D036",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Svetlyj",
+    "en": "Svetlyj",
+    "slug": "svetlyj-ru40d036"
+  },
+  "code": {
+    "id": "RU40D036",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.674",
+    "lon": "45.623"
+  },
+  "metadata": {},
+  "source": {}
+}

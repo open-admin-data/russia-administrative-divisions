@@ -1,0 +1,45 @@
+{
+  "id": "RU60D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Starorusskiy",
+    "en": "Starorusskiy",
+    "slug": "starorusskiy-ru60d019"
+  },
+  "code": {
+    "id": "RU60D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU60",
+    "level": 1,
+    "name": {
+      "local": "Novgorod",
+      "en": "Novgorod",
+      "slug": "novgorod-ru60"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.974",
+    "lon": "31.264"
+  },
+  "metadata": {},
+  "source": {}
+}

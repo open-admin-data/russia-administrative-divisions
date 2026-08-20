@@ -1,0 +1,45 @@
+{
+  "id": "RU62D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jurginskiy",
+    "en": "Jurginskiy",
+    "slug": "jurginskiy-ru62d011"
+  },
+  "code": {
+    "id": "RU62D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU62",
+    "level": 1,
+    "name": {
+      "local": "Kemerovo",
+      "en": "Kemerovo",
+      "slug": "kemerovo-ru62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.913",
+    "lon": "84.76"
+  },
+  "metadata": {},
+  "source": {}
+}

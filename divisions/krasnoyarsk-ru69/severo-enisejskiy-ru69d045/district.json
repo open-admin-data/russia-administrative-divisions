@@ -1,0 +1,45 @@
+{
+  "id": "RU69D045",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Severo-Enisejskiy",
+    "en": "Severo-Enisejskiy",
+    "slug": "severo-enisejskiy-ru69d045"
+  },
+  "code": {
+    "id": "RU69D045",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.894",
+    "lon": "93.151"
+  },
+  "metadata": {},
+  "source": {}
+}

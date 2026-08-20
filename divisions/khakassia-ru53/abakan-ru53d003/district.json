@@ -1,0 +1,45 @@
+{
+  "id": "RU53D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Abakan",
+    "en": "Abakan",
+    "slug": "abakan-ru53d003"
+  },
+  "code": {
+    "id": "RU53D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU53",
+    "level": 1,
+    "name": {
+      "local": "Khakassia",
+      "en": "Khakassia",
+      "slug": "khakassia-ru53"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.716",
+    "lon": "91.423"
+  },
+  "metadata": {},
+  "source": {}
+}

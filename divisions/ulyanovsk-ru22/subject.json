@@ -1,0 +1,33 @@
+{
+  "id": "RU22",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Ulyanovsk",
+    "en": "Ulyanovsk",
+    "slug": "ulyanovsk-ru22"
+  },
+  "code": {
+    "id": "RU22",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.056",
+    "lon": "47.914"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/ulyanovsk-ru22/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

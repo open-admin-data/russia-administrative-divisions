@@ -1,0 +1,45 @@
+{
+  "id": "RU75D044",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kushvinskiy",
+    "en": "Kushvinskiy",
+    "slug": "kushvinskiy-ru75d044"
+  },
+  "code": {
+    "id": "RU75D044",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.207",
+    "lon": "59.468"
+  },
+  "metadata": {},
+  "source": {}
+}

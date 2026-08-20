@@ -1,0 +1,45 @@
+{
+  "id": "RU72D046",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Orekhovo-Zuevo",
+    "en": "Orekhovo-Zuevo",
+    "slug": "orekhovo-zuevo-ru72d046"
+  },
+  "code": {
+    "id": "RU72D046",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.809",
+    "lon": "38.988"
+  },
+  "metadata": {},
+  "source": {}
+}

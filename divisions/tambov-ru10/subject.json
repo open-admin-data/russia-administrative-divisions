@@ -1,0 +1,33 @@
+{
+  "id": "RU10",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Tambov",
+    "en": "Tambov",
+    "slug": "tambov-ru10"
+  },
+  "code": {
+    "id": "RU10",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.671",
+    "lon": "41.619"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/tambov-ru10/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

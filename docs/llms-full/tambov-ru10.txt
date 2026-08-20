@@ -1,0 +1,139 @@
+# Tambov — Russia Administrative Divisions
+
+> 26 districts
+> Code: RU10
+> Coordinates: 52.671, 41.619
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Bondarskiy
+
+Code: RU10D002, Coordinates: 52.97, 42.126
+
+
+### Gavrilovskiy
+
+Code: RU10D006, Coordinates: 52.91, 42.672
+
+
+### Inzhavinskiy
+
+Code: RU10D014, Coordinates: 52.306, 42.526
+
+
+### Kirsanov
+
+Code: RU10D007, Coordinates: 52.658, 42.723
+
+
+### Kirsanovskiy
+
+Code: RU10D015, Coordinates: 52.645, 42.574
+
+
+### Kotovsk
+
+Code: RU10D008, Coordinates: 52.59, 41.508
+
+
+### Michurinsk
+
+Code: RU10D009, Coordinates: 52.897, 40.496
+
+
+### Michurinskiy
+
+Code: RU10D016, Coordinates: 52.92, 40.305
+
+
+### Mordovskiy
+
+Code: RU10D017, Coordinates: 52.208, 40.894
+
+
+### Morshansk
+
+Code: RU10D010, Coordinates: 53.45, 41.809
+
+
+### Morshanskiy
+
+Code: RU10D018, Coordinates: 53.604, 41.667
+
+
+### Muchkapskiy
+
+Code: RU10D019, Coordinates: 51.876, 42.535
+
+
+### Nikiforovskiy
+
+Code: RU10D020, Coordinates: 52.871, 40.856
+
+
+### Pichaevskiy
+
+Code: RU10D021, Coordinates: 53.247, 42.134
+
+
+### Rasskazovo
+
+Code: RU10D011, Coordinates: 52.654, 41.882
+
+
+### Rasskazovskiy
+
+Code: RU10D005, Coordinates: 52.566, 42.034
+
+
+### Rzhaksinskiy
+
+Code: RU10D022, Coordinates: 52.189, 42.053
+
+
+### Sampurskiy
+
+Code: RU10D004, Coordinates: 52.26, 41.639
+
+
+### Starojur&#39;evskiy
+
+Code: RU10D023, Coordinates: 53.356, 40.705
+
+
+### Tambov
+
+Code: RU10D012, Coordinates: 52.723, 41.436
+
+
+### Tokarevskiy
+
+Code: RU10D001, Coordinates: 52.07, 41.204
+
+
+### Umetskiy
+
+Code: RU10D024, Coordinates: 52.681, 43.008
+
+
+### Uvarovo
+
+Code: RU10D013, Coordinates: 51.976, 42.26
+
+
+### Uvarovskiy
+
+Code: RU10D025, Coordinates: 51.882, 42.101
+
+
+### Zherdevskiy
+
+Code: RU10D026, Coordinates: 51.906, 41.567
+
+
+### Znamenskiy
+
+Code: RU10D003, Coordinates: 52.38, 41.351
+
+

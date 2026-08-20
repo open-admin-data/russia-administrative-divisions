@@ -1,0 +1,45 @@
+{
+  "id": "RU58D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Butyrskiy",
+    "en": "Butyrskiy",
+    "slug": "butyrskiy-ru58d005"
+  },
+  "code": {
+    "id": "RU58D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.814",
+    "lon": "37.591"
+  },
+  "metadata": {},
+  "source": {}
+}

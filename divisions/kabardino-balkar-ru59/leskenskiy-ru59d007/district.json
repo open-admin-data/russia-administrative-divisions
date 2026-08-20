@@ -1,0 +1,45 @@
+{
+  "id": "RU59D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Leskenskiy",
+    "en": "Leskenskiy",
+    "slug": "leskenskiy-ru59d007"
+  },
+  "code": {
+    "id": "RU59D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU59",
+    "level": 1,
+    "name": {
+      "local": "Kabardino-Balkar",
+      "en": "Kabardino-Balkar",
+      "slug": "kabardino-balkar-ru59"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU59",
+      "level": 1,
+      "name": {
+        "local": "Kabardino-Balkar",
+        "en": "Kabardino-Balkar",
+        "slug": "kabardino-balkar-ru59"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.368",
+    "lon": "43.954"
+  },
+  "metadata": {},
+  "source": {}
+}

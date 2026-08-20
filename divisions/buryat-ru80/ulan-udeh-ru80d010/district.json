@@ -1,0 +1,45 @@
+{
+  "id": "RU80D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ulan-Udeh",
+    "en": "Ulan-Udeh",
+    "slug": "ulan-udeh-ru80d010"
+  },
+  "code": {
+    "id": "RU80D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU80",
+    "level": 1,
+    "name": {
+      "local": "Buryat",
+      "en": "Buryat",
+      "slug": "buryat-ru80"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.823",
+    "lon": "107.615"
+  },
+  "metadata": {},
+  "source": {}
+}

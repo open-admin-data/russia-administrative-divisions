@@ -1,0 +1,45 @@
+{
+  "id": "RU74D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bokhanskiy",
+    "en": "Bokhanskiy",
+    "slug": "bokhanskiy-ru74d014"
+  },
+  "code": {
+    "id": "RU74D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.113",
+    "lon": "103.808"
+  },
+  "metadata": {},
+  "source": {}
+}

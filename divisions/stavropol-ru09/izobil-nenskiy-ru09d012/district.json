@@ -1,0 +1,45 @@
+{
+  "id": "RU09D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Izobil'nenskiy",
+    "en": "Izobil'nenskiy",
+    "slug": "izobil-nenskiy-ru09d012"
+  },
+  "code": {
+    "id": "RU09D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU09",
+    "level": 1,
+    "name": {
+      "local": "Stavropol",
+      "en": "Stavropol",
+      "slug": "stavropol-ru09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.377",
+    "lon": "41.642"
+  },
+  "metadata": {},
+  "source": {}
+}

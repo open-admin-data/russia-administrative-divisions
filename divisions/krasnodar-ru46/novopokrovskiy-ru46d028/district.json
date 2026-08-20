@@ -1,0 +1,45 @@
+{
+  "id": "RU46D028",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novopokrovskiy",
+    "en": "Novopokrovskiy",
+    "slug": "novopokrovskiy-ru46d028"
+  },
+  "code": {
+    "id": "RU46D028",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.871",
+    "lon": "40.68"
+  },
+  "metadata": {},
+  "source": {}
+}

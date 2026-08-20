@@ -1,0 +1,45 @@
+{
+  "id": "RU43D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Khomutovskiy",
+    "en": "Khomutovskiy",
+    "slug": "khomutovskiy-ru43d010"
+  },
+  "code": {
+    "id": "RU43D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU43",
+    "level": 1,
+    "name": {
+      "local": "Kursk",
+      "en": "Kursk",
+      "slug": "kursk-ru43"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.854",
+    "lon": "34.677"
+  },
+  "metadata": {},
+  "source": {}
+}

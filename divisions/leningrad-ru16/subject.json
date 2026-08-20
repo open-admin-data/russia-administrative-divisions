@@ -1,0 +1,33 @@
+{
+  "id": "RU16",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Leningrad",
+    "en": "Leningrad",
+    "slug": "leningrad-ru16"
+  },
+  "code": {
+    "id": "RU16",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.129",
+    "lon": "31.661"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/leningrad-ru16/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

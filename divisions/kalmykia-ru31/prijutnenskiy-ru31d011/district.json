@@ -1,0 +1,45 @@
+{
+  "id": "RU31D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Prijutnenskiy",
+    "en": "Prijutnenskiy",
+    "slug": "prijutnenskiy-ru31d011"
+  },
+  "code": {
+    "id": "RU31D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU31",
+    "level": 1,
+    "name": {
+      "local": "Kalmykia",
+      "en": "Kalmykia",
+      "slug": "kalmykia-ru31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.075",
+    "lon": "44.008"
+  },
+  "metadata": {},
+  "source": {}
+}

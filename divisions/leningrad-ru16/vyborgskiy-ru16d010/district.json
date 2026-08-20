@@ -1,0 +1,45 @@
+{
+  "id": "RU16D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vyborgskiy",
+    "en": "Vyborgskiy",
+    "slug": "vyborgskiy-ru16d010"
+  },
+  "code": {
+    "id": "RU16D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU16",
+    "level": 1,
+    "name": {
+      "local": "Leningrad",
+      "en": "Leningrad",
+      "slug": "leningrad-ru16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU16",
+      "level": 1,
+      "name": {
+        "local": "Leningrad",
+        "en": "Leningrad",
+        "slug": "leningrad-ru16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.596",
+    "lon": "29.164"
+  },
+  "metadata": {},
+  "source": {}
+}

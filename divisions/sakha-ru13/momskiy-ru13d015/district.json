@@ -1,0 +1,45 @@
+{
+  "id": "RU13D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Momskiy",
+    "en": "Momskiy",
+    "slug": "momskiy-ru13d015"
+  },
+  "code": {
+    "id": "RU13D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "65.816",
+    "lon": "145.866"
+  },
+  "metadata": {},
+  "source": {}
+}

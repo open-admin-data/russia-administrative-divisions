@@ -1,0 +1,45 @@
+{
+  "id": "RU19D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ljambirskiy",
+    "en": "Ljambirskiy",
+    "slug": "ljambirskiy-ru19d015"
+  },
+  "code": {
+    "id": "RU19D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.282",
+    "lon": "45.036"
+  },
+  "metadata": {},
+  "source": {}
+}

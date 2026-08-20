@@ -1,0 +1,45 @@
+{
+  "id": "RU40D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnopartizanskiy",
+    "en": "Krasnopartizanskiy",
+    "slug": "krasnopartizanskiy-ru40d022"
+  },
+  "code": {
+    "id": "RU40D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.708",
+    "lon": "48.723"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU47D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kamenskiy",
+    "en": "Kamenskiy",
+    "slug": "kamenskiy-ru47d005"
+  },
+  "code": {
+    "id": "RU47D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.398",
+    "lon": "40.474"
+  },
+  "metadata": {},
+  "source": {}
+}

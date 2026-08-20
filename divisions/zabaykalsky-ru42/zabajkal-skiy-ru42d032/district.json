@@ -1,0 +1,45 @@
+{
+  "id": "RU42D032",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zabajkal'skiy",
+    "en": "Zabajkal'skiy",
+    "slug": "zabajkal-skiy-ru42d032"
+  },
+  "code": {
+    "id": "RU42D032",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU42",
+    "level": 1,
+    "name": {
+      "local": "Zabaykalsky",
+      "en": "Zabaykalsky",
+      "slug": "zabaykalsky-ru42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.936",
+    "lon": "117.246"
+  },
+  "metadata": {},
+  "source": {}
+}

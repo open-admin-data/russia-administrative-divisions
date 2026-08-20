@@ -1,0 +1,45 @@
+{
+  "id": "RU65D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mglinskiy",
+    "en": "Mglinskiy",
+    "slug": "mglinskiy-ru65d017"
+  },
+  "code": {
+    "id": "RU65D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU65",
+    "level": 1,
+    "name": {
+      "local": "Bryansk",
+      "en": "Bryansk",
+      "slug": "bryansk-ru65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.099",
+    "lon": "32.894"
+  },
+  "metadata": {},
+  "source": {}
+}

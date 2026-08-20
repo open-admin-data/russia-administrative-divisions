@@ -1,0 +1,45 @@
+{
+  "id": "RU52D037",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tonshaevskiy",
+    "en": "Tonshaevskiy",
+    "slug": "tonshaevskiy-ru52d037"
+  },
+  "code": {
+    "id": "RU52D037",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU52",
+    "level": 1,
+    "name": {
+      "local": "Nizhny Novgorod",
+      "en": "Nizhny Novgorod",
+      "slug": "nizhny-novgorod-ru52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.779",
+    "lon": "47.202"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU67D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mosal'skiy",
+    "en": "Mosal'skiy",
+    "slug": "mosal-skiy-ru67d002"
+  },
+  "code": {
+    "id": "RU67D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU67",
+    "level": 1,
+    "name": {
+      "local": "Kaluga",
+      "en": "Kaluga",
+      "slug": "kaluga-ru67"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.559",
+    "lon": "34.865"
+  },
+  "metadata": {},
+  "source": {}
+}

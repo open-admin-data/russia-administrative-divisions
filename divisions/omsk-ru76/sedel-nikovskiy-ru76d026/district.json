@@ -1,0 +1,45 @@
+{
+  "id": "RU76D026",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sedel'nikovskiy",
+    "en": "Sedel'nikovskiy",
+    "slug": "sedel-nikovskiy-ru76d026"
+  },
+  "code": {
+    "id": "RU76D026",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU76",
+    "level": 1,
+    "name": {
+      "local": "Omsk",
+      "en": "Omsk",
+      "slug": "omsk-ru76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.024",
+    "lon": "75.59"
+  },
+  "metadata": {},
+  "source": {}
+}

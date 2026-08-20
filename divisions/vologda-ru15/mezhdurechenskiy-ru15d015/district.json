@@ -1,0 +1,45 @@
+{
+  "id": "RU15D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mezhdurechenskiy",
+    "en": "Mezhdurechenskiy",
+    "slug": "mezhdurechenskiy-ru15d015"
+  },
+  "code": {
+    "id": "RU15D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU15",
+    "level": 1,
+    "name": {
+      "local": "Vologda",
+      "en": "Vologda",
+      "slug": "vologda-ru15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.276",
+    "lon": "41.202"
+  },
+  "metadata": {},
+  "source": {}
+}

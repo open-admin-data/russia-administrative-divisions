@@ -1,0 +1,45 @@
+{
+  "id": "RU40D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Saratovskiy",
+    "en": "Saratovskiy",
+    "slug": "saratovskiy-ru40d002"
+  },
+  "code": {
+    "id": "RU40D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.361",
+    "lon": "45.676"
+  },
+  "metadata": {},
+  "source": {}
+}

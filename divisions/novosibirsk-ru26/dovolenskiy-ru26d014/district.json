@@ -1,0 +1,45 @@
+{
+  "id": "RU26D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dovolenskiy",
+    "en": "Dovolenskiy",
+    "slug": "dovolenskiy-ru26d014"
+  },
+  "code": {
+    "id": "RU26D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU26",
+    "level": 1,
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.515",
+    "lon": "79.784"
+  },
+  "metadata": {},
+  "source": {}
+}

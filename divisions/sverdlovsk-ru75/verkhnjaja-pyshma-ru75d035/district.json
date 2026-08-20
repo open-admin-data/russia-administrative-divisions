@@ -1,0 +1,45 @@
+{
+  "id": "RU75D035",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Verkhnjaja Pyshma",
+    "en": "Verkhnjaja Pyshma",
+    "slug": "verkhnjaja-pyshma-ru75d035"
+  },
+  "code": {
+    "id": "RU75D035",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.161",
+    "lon": "60.602"
+  },
+  "metadata": {},
+  "source": {}
+}

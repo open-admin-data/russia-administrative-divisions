@@ -1,0 +1,45 @@
+{
+  "id": "RU42D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Akshinskiy",
+    "en": "Akshinskiy",
+    "slug": "akshinskiy-ru42d007"
+  },
+  "code": {
+    "id": "RU42D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU42",
+    "level": 1,
+    "name": {
+      "local": "Zabaykalsky",
+      "en": "Zabaykalsky",
+      "slug": "zabaykalsky-ru42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.248",
+    "lon": "113.028"
+  },
+  "metadata": {},
+  "source": {}
+}

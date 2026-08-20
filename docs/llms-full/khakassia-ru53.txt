@@ -1,0 +1,69 @@
+# Khakassia — Russia Administrative Divisions
+
+> 12 districts
+> Code: RU53
+> Coordinates: 53.448, 90.232
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Abakan
+
+Code: RU53D003, Coordinates: 53.716, 91.423
+
+
+### Abaza
+
+Code: RU53D004, Coordinates: 52.627, 90.121
+
+
+### Askizskiy
+
+Code: RU53D005, Coordinates: 53.242, 89.76
+
+
+### Bejskiy
+
+Code: RU53D006, Coordinates: 52.989, 90.964
+
+
+### Bogradskiy
+
+Code: RU53D007, Coordinates: 54.349, 90.928
+
+
+### Chernogorsk
+
+Code: RU53D008, Coordinates: 53.825, 91.298
+
+
+### Ordzhonikidzevskiy
+
+Code: RU53D009, Coordinates: 54.886, 89.004
+
+
+### Sajanogorsk
+
+Code: RU53D010, Coordinates: 53.116, 91.402
+
+
+### Shirinskiy
+
+Code: RU53D011, Coordinates: 54.414, 89.813
+
+
+### Sorsk
+
+Code: RU53D012, Coordinates: 54.1, 89.978
+
+
+### Tashtypskiy
+
+Code: RU53D001, Coordinates: 52.153, 89.45
+
+
+### Ust&#39;-Abakanskiy
+
+Code: RU53D002, Coordinates: 53.721, 90.112
+
+

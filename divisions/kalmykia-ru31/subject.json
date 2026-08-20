@@ -1,0 +1,33 @@
+{
+  "id": "RU31",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Kalmykia",
+    "en": "Kalmykia",
+    "slug": "kalmykia-ru31"
+  },
+  "code": {
+    "id": "RU31",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.541",
+    "lon": "45.305"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/kalmykia-ru31/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

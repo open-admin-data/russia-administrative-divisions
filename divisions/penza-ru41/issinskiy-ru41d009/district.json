@@ -1,0 +1,45 @@
+{
+  "id": "RU41D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Issinskiy",
+    "en": "Issinskiy",
+    "slug": "issinskiy-ru41d009"
+  },
+  "code": {
+    "id": "RU41D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.858",
+    "lon": "44.886"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU69D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Boguchanskiy",
+    "en": "Boguchanskiy",
+    "slug": "boguchanskiy-ru69d013"
+  },
+  "code": {
+    "id": "RU69D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.418",
+    "lon": "97.098"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU80D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tarbagatajskiy",
+    "en": "Tarbagatajskiy",
+    "slug": "tarbagatajskiy-ru80d021"
+  },
+  "code": {
+    "id": "RU80D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU80",
+    "level": 1,
+    "name": {
+      "local": "Buryat",
+      "en": "Buryat",
+      "slug": "buryat-ru80"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.541",
+    "lon": "107.577"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU53D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Askizskiy",
+    "en": "Askizskiy",
+    "slug": "askizskiy-ru53d005"
+  },
+  "code": {
+    "id": "RU53D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU53",
+    "level": 1,
+    "name": {
+      "local": "Khakassia",
+      "en": "Khakassia",
+      "slug": "khakassia-ru53"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.242",
+    "lon": "89.76"
+  },
+  "metadata": {},
+  "source": {}
+}

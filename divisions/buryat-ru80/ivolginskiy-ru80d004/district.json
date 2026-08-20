@@ -1,0 +1,45 @@
+{
+  "id": "RU80D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ivolginskiy",
+    "en": "Ivolginskiy",
+    "slug": "ivolginskiy-ru80d004"
+  },
+  "code": {
+    "id": "RU80D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU80",
+    "level": 1,
+    "name": {
+      "local": "Buryat",
+      "en": "Buryat",
+      "slug": "buryat-ru80"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.65",
+    "lon": "106.998"
+  },
+  "metadata": {},
+  "source": {}
+}

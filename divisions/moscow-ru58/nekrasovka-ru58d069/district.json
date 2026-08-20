@@ -1,0 +1,45 @@
+{
+  "id": "RU58D069",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nekrasovka",
+    "en": "Nekrasovka",
+    "slug": "nekrasovka-ru58d069"
+  },
+  "code": {
+    "id": "RU58D069",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.691",
+    "lon": "37.939"
+  },
+  "metadata": {},
+  "source": {}
+}

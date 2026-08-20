@@ -1,0 +1,45 @@
+{
+  "id": "RU72D058",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mytishhinskiy",
+    "en": "Mytishhinskiy",
+    "slug": "mytishhinskiy-ru72d058"
+  },
+  "code": {
+    "id": "RU72D058",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.006",
+    "lon": "37.635"
+  },
+  "metadata": {},
+  "source": {}
+}

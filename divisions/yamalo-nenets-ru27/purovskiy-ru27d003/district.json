@@ -1,0 +1,45 @@
+{
+  "id": "RU27D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Purovskiy",
+    "en": "Purovskiy",
+    "slug": "purovskiy-ru27d003"
+  },
+  "code": {
+    "id": "RU27D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU27",
+    "level": 1,
+    "name": {
+      "local": "Yamalo-Nenets",
+      "en": "Yamalo-Nenets",
+      "slug": "yamalo-nenets-ru27"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "65.026",
+    "lon": "77.946"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU69D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Turukhanskiy",
+    "en": "Turukhanskiy",
+    "slug": "turukhanskiy-ru69d006"
+  },
+  "code": {
+    "id": "RU69D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "63.38",
+    "lon": "87.804"
+  },
+  "metadata": {},
+  "source": {}
+}

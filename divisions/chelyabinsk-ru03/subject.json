@@ -1,0 +1,33 @@
+{
+  "id": "RU03",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Chelyabinsk",
+    "en": "Chelyabinsk",
+    "slug": "chelyabinsk-ru03"
+  },
+  "code": {
+    "id": "RU03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 40
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.077",
+    "lon": "60.957"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/chelyabinsk-ru03/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

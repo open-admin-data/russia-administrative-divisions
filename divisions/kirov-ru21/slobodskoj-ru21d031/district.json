@@ -1,0 +1,45 @@
+{
+  "id": "RU21D031",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Slobodskoj",
+    "en": "Slobodskoj",
+    "slug": "slobodskoj-ru21d031"
+  },
+  "code": {
+    "id": "RU21D031",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU21",
+    "level": 1,
+    "name": {
+      "local": "Kirov",
+      "en": "Kirov",
+      "slug": "kirov-ru21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.931",
+    "lon": "49.982"
+  },
+  "metadata": {},
+  "source": {}
+}

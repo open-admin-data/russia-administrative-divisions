@@ -1,0 +1,45 @@
+{
+  "id": "RU47D043",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Verkhnedonskoj",
+    "en": "Verkhnedonskoj",
+    "slug": "verkhnedonskoj-ru47d043"
+  },
+  "code": {
+    "id": "RU47D043",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.797",
+    "lon": "41.245"
+  },
+  "metadata": {},
+  "source": {}
+}

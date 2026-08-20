@@ -1,0 +1,45 @@
+{
+  "id": "RU04D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Anadyr'",
+    "en": "Anadyr'",
+    "slug": "anadyr-ru04d006"
+  },
+  "code": {
+    "id": "RU04D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU04",
+    "level": 1,
+    "name": {
+      "local": "Chukotka",
+      "en": "Chukotka",
+      "slug": "chukotka-ru04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU04",
+      "level": 1,
+      "name": {
+        "local": "Chukotka",
+        "en": "Chukotka",
+        "slug": "chukotka-ru04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "64.718",
+    "lon": "177.449"
+  },
+  "metadata": {},
+  "source": {}
+}

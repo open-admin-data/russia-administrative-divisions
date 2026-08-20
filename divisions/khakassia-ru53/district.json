@@ -1,0 +1,542 @@
+[
+  {
+    "id": "RU53D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Abakan",
+      "en": "Abakan",
+      "slug": "abakan-ru53d003"
+    },
+    "code": {
+      "id": "RU53D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU53",
+        "level": 1,
+        "name": {
+          "local": "Khakassia",
+          "en": "Khakassia",
+          "slug": "khakassia-ru53"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.716",
+      "lon": "91.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU53D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Abaza",
+      "en": "Abaza",
+      "slug": "abaza-ru53d004"
+    },
+    "code": {
+      "id": "RU53D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU53",
+        "level": 1,
+        "name": {
+          "local": "Khakassia",
+          "en": "Khakassia",
+          "slug": "khakassia-ru53"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.627",
+      "lon": "90.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU53D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Askizskiy",
+      "en": "Askizskiy",
+      "slug": "askizskiy-ru53d005"
+    },
+    "code": {
+      "id": "RU53D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU53",
+        "level": 1,
+        "name": {
+          "local": "Khakassia",
+          "en": "Khakassia",
+          "slug": "khakassia-ru53"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.242",
+      "lon": "89.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU53D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bejskiy",
+      "en": "Bejskiy",
+      "slug": "bejskiy-ru53d006"
+    },
+    "code": {
+      "id": "RU53D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU53",
+        "level": 1,
+        "name": {
+          "local": "Khakassia",
+          "en": "Khakassia",
+          "slug": "khakassia-ru53"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.989",
+      "lon": "90.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU53D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bogradskiy",
+      "en": "Bogradskiy",
+      "slug": "bogradskiy-ru53d007"
+    },
+    "code": {
+      "id": "RU53D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU53",
+        "level": 1,
+        "name": {
+          "local": "Khakassia",
+          "en": "Khakassia",
+          "slug": "khakassia-ru53"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.349",
+      "lon": "90.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU53D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chernogorsk",
+      "en": "Chernogorsk",
+      "slug": "chernogorsk-ru53d008"
+    },
+    "code": {
+      "id": "RU53D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU53",
+        "level": 1,
+        "name": {
+          "local": "Khakassia",
+          "en": "Khakassia",
+          "slug": "khakassia-ru53"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.825",
+      "lon": "91.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU53D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ordzhonikidzevskiy",
+      "en": "Ordzhonikidzevskiy",
+      "slug": "ordzhonikidzevskiy-ru53d009"
+    },
+    "code": {
+      "id": "RU53D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU53",
+        "level": 1,
+        "name": {
+          "local": "Khakassia",
+          "en": "Khakassia",
+          "slug": "khakassia-ru53"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.886",
+      "lon": "89.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU53D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sajanogorsk",
+      "en": "Sajanogorsk",
+      "slug": "sajanogorsk-ru53d010"
+    },
+    "code": {
+      "id": "RU53D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU53",
+        "level": 1,
+        "name": {
+          "local": "Khakassia",
+          "en": "Khakassia",
+          "slug": "khakassia-ru53"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.116",
+      "lon": "91.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU53D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shirinskiy",
+      "en": "Shirinskiy",
+      "slug": "shirinskiy-ru53d011"
+    },
+    "code": {
+      "id": "RU53D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU53",
+        "level": 1,
+        "name": {
+          "local": "Khakassia",
+          "en": "Khakassia",
+          "slug": "khakassia-ru53"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.414",
+      "lon": "89.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU53D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sorsk",
+      "en": "Sorsk",
+      "slug": "sorsk-ru53d012"
+    },
+    "code": {
+      "id": "RU53D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU53",
+        "level": 1,
+        "name": {
+          "local": "Khakassia",
+          "en": "Khakassia",
+          "slug": "khakassia-ru53"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.1",
+      "lon": "89.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU53D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tashtypskiy",
+      "en": "Tashtypskiy",
+      "slug": "tashtypskiy-ru53d001"
+    },
+    "code": {
+      "id": "RU53D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU53",
+        "level": 1,
+        "name": {
+          "local": "Khakassia",
+          "en": "Khakassia",
+          "slug": "khakassia-ru53"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.153",
+      "lon": "89.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU53D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Abakanskiy",
+      "en": "Ust'-Abakanskiy",
+      "slug": "ust-abakanskiy-ru53d002"
+    },
+    "code": {
+      "id": "RU53D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU53",
+        "level": 1,
+        "name": {
+          "local": "Khakassia",
+          "en": "Khakassia",
+          "slug": "khakassia-ru53"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.721",
+      "lon": "90.112"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

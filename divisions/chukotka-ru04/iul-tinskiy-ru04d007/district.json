@@ -1,0 +1,45 @@
+{
+  "id": "RU04D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Iul'tinskiy",
+    "en": "Iul'tinskiy",
+    "slug": "iul-tinskiy-ru04d007"
+  },
+  "code": {
+    "id": "RU04D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU04",
+    "level": 1,
+    "name": {
+      "local": "Chukotka",
+      "en": "Chukotka",
+      "slug": "chukotka-ru04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU04",
+      "level": 1,
+      "name": {
+        "local": "Chukotka",
+        "en": "Chukotka",
+        "slug": "chukotka-ru04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "68.157",
+    "lon": "177.599"
+  },
+  "metadata": {},
+  "source": {}
+}

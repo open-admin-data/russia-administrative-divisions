@@ -1,0 +1,33 @@
+{
+  "id": "RU41",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Penza",
+    "en": "Penza",
+    "slug": "penza-ru41"
+  },
+  "code": {
+    "id": "RU41",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.187",
+    "lon": "45.169"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/penza-ru41/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

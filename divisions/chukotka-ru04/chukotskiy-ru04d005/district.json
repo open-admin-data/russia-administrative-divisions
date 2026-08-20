@@ -1,0 +1,45 @@
+{
+  "id": "RU04D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chukotskiy",
+    "en": "Chukotskiy",
+    "slug": "chukotskiy-ru04d005"
+  },
+  "code": {
+    "id": "RU04D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU04",
+    "level": 1,
+    "name": {
+      "local": "Chukotka",
+      "en": "Chukotka",
+      "slug": "chukotka-ru04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU04",
+      "level": 1,
+      "name": {
+        "local": "Chukotka",
+        "en": "Chukotka",
+        "slug": "chukotka-ru04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "66.372",
+    "lon": "-172.763"
+  },
+  "metadata": {},
+  "source": {}
+}

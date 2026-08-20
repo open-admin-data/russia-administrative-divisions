@@ -1,0 +1,45 @@
+{
+  "id": "RU40D034",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Samojlovskiy",
+    "en": "Samojlovskiy",
+    "slug": "samojlovskiy-ru40d034"
+  },
+  "code": {
+    "id": "RU40D034",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.274",
+    "lon": "43.571"
+  },
+  "metadata": {},
+  "source": {}
+}

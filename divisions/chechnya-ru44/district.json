@@ -1,0 +1,542 @@
+[
+  {
+    "id": "RU44D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Achkhoj-Martanovskiy",
+      "en": "Achkhoj-Martanovskiy",
+      "slug": "achkhoj-martanovskiy-ru44d003"
+    },
+    "code": {
+      "id": "RU44D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU44",
+        "level": 1,
+        "name": {
+          "local": "Chechnya",
+          "en": "Chechnya",
+          "slug": "chechnya-ru44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.993",
+      "lon": "45.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU44D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Argunskiy",
+      "en": "Argunskiy",
+      "slug": "argunskiy-ru44d004"
+    },
+    "code": {
+      "id": "RU44D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU44",
+        "level": 1,
+        "name": {
+          "local": "Chechnya",
+          "en": "Chechnya",
+          "slug": "chechnya-ru44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.287",
+      "lon": "45.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU44D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Groznenskiy",
+      "en": "Groznenskiy",
+      "slug": "groznenskiy-ru44d005"
+    },
+    "code": {
+      "id": "RU44D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU44",
+        "level": 1,
+        "name": {
+          "local": "Chechnya",
+          "en": "Chechnya",
+          "slug": "chechnya-ru44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.301",
+      "lon": "45.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU44D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gudermesskiy",
+      "en": "Gudermesskiy",
+      "slug": "gudermesskiy-ru44d001"
+    },
+    "code": {
+      "id": "RU44D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU44",
+        "level": 1,
+        "name": {
+          "local": "Chechnya",
+          "en": "Chechnya",
+          "slug": "chechnya-ru44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.335",
+      "lon": "46.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU44D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Itum-Kalinskiy",
+      "en": "Itum-Kalinskiy",
+      "slug": "itum-kalinskiy-ru44d006"
+    },
+    "code": {
+      "id": "RU44D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU44",
+        "level": 1,
+        "name": {
+          "local": "Chechnya",
+          "en": "Chechnya",
+          "slug": "chechnya-ru44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.684",
+      "lon": "45.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU44D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kurchaloevskiy",
+      "en": "Kurchaloevskiy",
+      "slug": "kurchaloevskiy-ru44d007"
+    },
+    "code": {
+      "id": "RU44D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU44",
+        "level": 1,
+        "name": {
+          "local": "Chechnya",
+          "en": "Chechnya",
+          "slug": "chechnya-ru44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.192",
+      "lon": "46.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU44D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nadterechnyj",
+      "en": "Nadterechnyj",
+      "slug": "nadterechnyj-ru44d008"
+    },
+    "code": {
+      "id": "RU44D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU44",
+        "level": 1,
+        "name": {
+          "local": "Chechnya",
+          "en": "Chechnya",
+          "slug": "chechnya-ru44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.601",
+      "lon": "45.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU44D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Naurskiy",
+      "en": "Naurskiy",
+      "slug": "naurskiy-ru44d002"
+    },
+    "code": {
+      "id": "RU44D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU44",
+        "level": 1,
+        "name": {
+          "local": "Chechnya",
+          "en": "Chechnya",
+          "slug": "chechnya-ru44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.758",
+      "lon": "45.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU44D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nozhaj-Jurtovskiy",
+      "en": "Nozhaj-Jurtovskiy",
+      "slug": "nozhaj-jurtovskiy-ru44d009"
+    },
+    "code": {
+      "id": "RU44D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU44",
+        "level": 1,
+        "name": {
+          "local": "Chechnya",
+          "en": "Chechnya",
+          "slug": "chechnya-ru44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.021",
+      "lon": "46.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU44D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shelkovskiy",
+      "en": "Shelkovskiy",
+      "slug": "shelkovskiy-ru44d010"
+    },
+    "code": {
+      "id": "RU44D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU44",
+        "level": 1,
+        "name": {
+          "local": "Chechnya",
+          "en": "Chechnya",
+          "slug": "chechnya-ru44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.653",
+      "lon": "46.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU44D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Urus-Martanovskiy",
+      "en": "Urus-Martanovskiy",
+      "slug": "urus-martanovskiy-ru44d011"
+    },
+    "code": {
+      "id": "RU44D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU44",
+        "level": 1,
+        "name": {
+          "local": "Chechnya",
+          "en": "Chechnya",
+          "slug": "chechnya-ru44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.1",
+      "lon": "45.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU44D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vedenskiy",
+      "en": "Vedenskiy",
+      "slug": "vedenskiy-ru44d012"
+    },
+    "code": {
+      "id": "RU44D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU44",
+        "level": 1,
+        "name": {
+          "local": "Chechnya",
+          "en": "Chechnya",
+          "slug": "chechnya-ru44"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.942",
+      "lon": "46.084"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

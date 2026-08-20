@@ -1,0 +1,45 @@
+{
+  "id": "RU43D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Korenevskiy",
+    "en": "Korenevskiy",
+    "slug": "korenevskiy-ru43d012"
+  },
+  "code": {
+    "id": "RU43D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU43",
+    "level": 1,
+    "name": {
+      "local": "Kursk",
+      "en": "Kursk",
+      "slug": "kursk-ru43"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.411",
+    "lon": "34.967"
+  },
+  "metadata": {},
+  "source": {}
+}

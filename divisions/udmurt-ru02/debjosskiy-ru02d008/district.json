@@ -1,0 +1,45 @@
+{
+  "id": "RU02D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Debjosskiy",
+    "en": "Debjosskiy",
+    "slug": "debjosskiy-ru02d008"
+  },
+  "code": {
+    "id": "RU02D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU02",
+    "level": 1,
+    "name": {
+      "local": "Udmurt",
+      "en": "Udmurt",
+      "slug": "udmurt-ru02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.6",
+    "lon": "53.775"
+  },
+  "metadata": {},
+  "source": {}
+}

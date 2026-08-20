@@ -1,0 +1,33 @@
+{
+  "id": "RU52",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Nizhny Novgorod",
+    "en": "Nizhny Novgorod",
+    "slug": "nizhny-novgorod-ru52"
+  },
+  "code": {
+    "id": "RU52",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 44
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.056",
+    "lon": "44.365"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/nizhny-novgorod-ru52/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

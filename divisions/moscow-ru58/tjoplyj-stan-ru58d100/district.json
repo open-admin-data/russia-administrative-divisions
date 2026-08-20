@@ -1,0 +1,45 @@
+{
+  "id": "RU58D100",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tjoplyj Stan",
+    "en": "Tjoplyj Stan",
+    "slug": "tjoplyj-stan-ru58d100"
+  },
+  "code": {
+    "id": "RU58D100",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.632",
+    "lon": "37.491"
+  },
+  "metadata": {},
+  "source": {}
+}

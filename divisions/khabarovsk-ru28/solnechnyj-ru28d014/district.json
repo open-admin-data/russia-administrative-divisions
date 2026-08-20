@@ -1,0 +1,45 @@
+{
+  "id": "RU28D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Solnechnyj",
+    "en": "Solnechnyj",
+    "slug": "solnechnyj-ru28d014"
+  },
+  "code": {
+    "id": "RU28D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU28",
+    "level": 1,
+    "name": {
+      "local": "Khabarovsk",
+      "en": "Khabarovsk",
+      "slug": "khabarovsk-ru28"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.247",
+    "lon": "136.308"
+  },
+  "metadata": {},
+  "source": {}
+}

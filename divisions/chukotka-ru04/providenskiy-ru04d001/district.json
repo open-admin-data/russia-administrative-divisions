@@ -1,0 +1,45 @@
+{
+  "id": "RU04D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Providenskiy",
+    "en": "Providenskiy",
+    "slug": "providenskiy-ru04d001"
+  },
+  "code": {
+    "id": "RU04D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU04",
+    "level": 1,
+    "name": {
+      "local": "Chukotka",
+      "en": "Chukotka",
+      "slug": "chukotka-ru04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU04",
+      "level": 1,
+      "name": {
+        "local": "Chukotka",
+        "en": "Chukotka",
+        "slug": "chukotka-ru04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "65.155",
+    "lon": "-174.275"
+  },
+  "metadata": {},
+  "source": {}
+}

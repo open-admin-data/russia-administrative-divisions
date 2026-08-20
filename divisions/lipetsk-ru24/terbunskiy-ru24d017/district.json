@@ -1,0 +1,45 @@
+{
+  "id": "RU24D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Terbunskiy",
+    "en": "Terbunskiy",
+    "slug": "terbunskiy-ru24d017"
+  },
+  "code": {
+    "id": "RU24D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU24",
+    "level": 1,
+    "name": {
+      "local": "Lipetsk",
+      "en": "Lipetsk",
+      "slug": "lipetsk-ru24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.118",
+    "lon": "38.306"
+  },
+  "metadata": {},
+  "source": {}
+}

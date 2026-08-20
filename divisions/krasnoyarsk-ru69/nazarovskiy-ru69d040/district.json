@@ -1,0 +1,45 @@
+{
+  "id": "RU69D040",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nazarovskiy",
+    "en": "Nazarovskiy",
+    "slug": "nazarovskiy-ru69d040"
+  },
+  "code": {
+    "id": "RU69D040",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.795",
+    "lon": "90.332"
+  },
+  "metadata": {},
+  "source": {}
+}

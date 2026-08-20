@@ -1,0 +1,45 @@
+{
+  "id": "RU58D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Beskudnikovskiy",
+    "en": "Beskudnikovskiy",
+    "slug": "beskudnikovskiy-ru58d004"
+  },
+  "code": {
+    "id": "RU58D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.867",
+    "lon": "37.553"
+  },
+  "metadata": {},
+  "source": {}
+}

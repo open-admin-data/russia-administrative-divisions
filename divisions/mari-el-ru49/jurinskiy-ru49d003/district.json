@@ -1,0 +1,45 @@
+{
+  "id": "RU49D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jurinskiy",
+    "en": "Jurinskiy",
+    "slug": "jurinskiy-ru49d003"
+  },
+  "code": {
+    "id": "RU49D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU49",
+    "level": 1,
+    "name": {
+      "local": "Mari El",
+      "en": "Mari El",
+      "slug": "mari-el-ru49"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.551",
+    "lon": "46.111"
+  },
+  "metadata": {},
+  "source": {}
+}

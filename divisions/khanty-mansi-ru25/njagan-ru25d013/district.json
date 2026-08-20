@@ -1,0 +1,45 @@
+{
+  "id": "RU25D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Njagan'",
+    "en": "Njagan'",
+    "slug": "njagan-ru25d013"
+  },
+  "code": {
+    "id": "RU25D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU25",
+    "level": 1,
+    "name": {
+      "local": "Khanty-Mansi",
+      "en": "Khanty-Mansi",
+      "slug": "khanty-mansi-ru25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU25",
+      "level": 1,
+      "name": {
+        "local": "Khanty-Mansi",
+        "en": "Khanty-Mansi",
+        "slug": "khanty-mansi-ru25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "62.134",
+    "lon": "65.559"
+  },
+  "metadata": {},
+  "source": {}
+}

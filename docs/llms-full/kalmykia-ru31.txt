@@ -1,0 +1,69 @@
+# Kalmykia — Russia Administrative Divisions
+
+> 12 districts
+> Code: RU31
+> Coordinates: 46.541, 45.305
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Chernozemel&#39;skiy
+
+Code: RU31D001, Coordinates: 45.47, 45.96
+
+
+### Ehlista
+
+Code: RU31D002, Coordinates: 46.317, 44.241
+
+
+### Iki-Burul&#39;skiy
+
+Code: RU31D004, Coordinates: 45.745, 44.781
+
+
+### Jashaltinskiy
+
+Code: RU31D005, Coordinates: 46.229, 42.488
+
+
+### Jashkul&#39;skiy
+
+Code: RU31D006, Coordinates: 46.406, 45.552
+
+
+### Justinskiy
+
+Code: RU31D007, Coordinates: 47.085, 46.313
+
+
+### Ketchenerovskiy
+
+Code: RU31D008, Coordinates: 47.154, 44.899
+
+
+### Laganskiy
+
+Code: RU31D009, Coordinates: 45.254, 47.054
+
+
+### Maloderbetovskiy
+
+Code: RU31D010, Coordinates: 47.878, 44.954
+
+
+### Ovikovskiy
+
+Code: RU31D003, Coordinates: 46.076, 41.95
+
+
+### Prijutnenskiy
+
+Code: RU31D011, Coordinates: 46.075, 44.008
+
+
+### Sarpinskiy
+
+Code: RU31D012, Coordinates: 47.66, 44.39
+
+

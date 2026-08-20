@@ -1,0 +1,45 @@
+{
+  "id": "RU40D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Voskresenskiy",
+    "en": "Voskresenskiy",
+    "slug": "voskresenskiy-ru40d005"
+  },
+  "code": {
+    "id": "RU40D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.894",
+    "lon": "46.695"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU45D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Artemovskiy",
+    "en": "Artemovskiy",
+    "slug": "artemovskiy-ru45d006"
+  },
+  "code": {
+    "id": "RU45D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.4",
+    "lon": "132.216"
+  },
+  "metadata": {},
+  "source": {}
+}

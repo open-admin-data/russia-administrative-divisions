@@ -1,0 +1,45 @@
+{
+  "id": "RU41D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tamalinskiy",
+    "en": "Tamalinskiy",
+    "slug": "tamalinskiy-ru41d024"
+  },
+  "code": {
+    "id": "RU41D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.662",
+    "lon": "43.378"
+  },
+  "metadata": {},
+  "source": {}
+}

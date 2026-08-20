@@ -1,0 +1,45 @@
+{
+  "id": "RU19D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Atjashevskiy",
+    "en": "Atjashevskiy",
+    "slug": "atjashevskiy-ru19d001"
+  },
+  "code": {
+    "id": "RU19D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.581",
+    "lon": "46.103"
+  },
+  "metadata": {},
+  "source": {}
+}

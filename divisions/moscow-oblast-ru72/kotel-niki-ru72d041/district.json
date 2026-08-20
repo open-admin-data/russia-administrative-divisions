@@ -1,0 +1,45 @@
+{
+  "id": "RU72D041",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kotel'niki",
+    "en": "Kotel'niki",
+    "slug": "kotel-niki-ru72d041"
+  },
+  "code": {
+    "id": "RU72D041",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.653",
+    "lon": "37.865"
+  },
+  "metadata": {},
+  "source": {}
+}

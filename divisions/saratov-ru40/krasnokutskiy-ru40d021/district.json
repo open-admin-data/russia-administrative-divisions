@@ -1,0 +1,45 @@
+{
+  "id": "RU40D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnokutskiy",
+    "en": "Krasnokutskiy",
+    "slug": "krasnokutskiy-ru40d021"
+  },
+  "code": {
+    "id": "RU40D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.829",
+    "lon": "46.973"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU30D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Belogorsk",
+    "en": "Belogorsk",
+    "slug": "belogorsk-ru30d010"
+  },
+  "code": {
+    "id": "RU30D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU30",
+    "level": 1,
+    "name": {
+      "local": "Amur",
+      "en": "Amur",
+      "slug": "amur-ru30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.891",
+    "lon": "128.466"
+  },
+  "metadata": {},
+  "source": {}
+}

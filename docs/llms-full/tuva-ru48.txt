@@ -1,0 +1,104 @@
+# Tuva — Russia Administrative Divisions
+
+> 19 districts
+> Code: RU48
+> Coordinates: 51.74, 95.743
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Ak-Dovurak
+
+Code: RU48D002, Coordinates: 51.185, 90.578
+
+
+### Baj-Tajginskiy
+
+Code: RU48D003, Coordinates: 50.972, 89.668
+
+
+### Barun-KHemchikskiy
+
+Code: RU48D004, Coordinates: 51.491, 90.185
+
+
+### Chaa-Khol&#39;skiy
+
+Code: RU48D005, Coordinates: 51.542, 92.177
+
+
+### Chedi-Khol&#39;skiy
+
+Code: RU48D006, Coordinates: 51.173, 93.716
+
+
+### Dzun-Khemchikskiy
+
+Code: RU48D007, Coordinates: 51.147, 91.631
+
+
+### EHrzinskiy
+
+Code: RU48D008, Coordinates: 50.301, 95.995
+
+
+### Kaa-Khemskiy
+
+Code: RU48D009, Coordinates: 51.224, 96.244
+
+
+### Kyzyl
+
+Code: RU48D001, Coordinates: 51.682, 94.392
+
+
+### Kyzylskiy
+
+Code: RU48D010, Coordinates: 52.064, 94.889
+
+
+### Mongun-Tajginskiy
+
+Code: RU48D011, Coordinates: 50.29, 90.066
+
+
+### Ovjurskiy
+
+Code: RU48D012, Coordinates: 50.96, 92.554
+
+
+### Pij-Khemskiy
+
+Code: RU48D013, Coordinates: 52.214, 94.057
+
+
+### Sut-Khol&#39;skiy
+
+Code: RU48D014, Coordinates: 51.611, 90.977
+
+
+### Tandinskiy
+
+Code: RU48D015, Coordinates: 51.17, 94.526
+
+
+### Tere-Khol&#39;skiy
+
+Code: RU48D016, Coordinates: 50.513, 97.485
+
+
+### Tes-Khemskiy
+
+Code: RU48D017, Coordinates: 50.56, 94.616
+
+
+### Todzhinskiy
+
+Code: RU48D018, Coordinates: 52.698, 96.965
+
+
+### Ulug-Khemskiy
+
+Code: RU48D019, Coordinates: 51.522, 92.9
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "RU63D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jal'chikskiy",
+    "en": "Jal'chikskiy",
+    "slug": "jal-chikskiy-ru63d014"
+  },
+  "code": {
+    "id": "RU63D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU63",
+    "level": 1,
+    "name": {
+      "local": "Chuvash",
+      "en": "Chuvash",
+      "slug": "chuvash-ru63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.178",
+    "lon": "47.904"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU07D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Prokhorovskiy",
+    "en": "Prokhorovskiy",
+    "slug": "prokhorovskiy-ru07d014"
+  },
+  "code": {
+    "id": "RU07D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU07",
+    "level": 1,
+    "name": {
+      "local": "Belgorod",
+      "en": "Belgorod",
+      "slug": "belgorod-ru07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.006",
+    "lon": "36.82"
+  },
+  "metadata": {},
+  "source": {}
+}

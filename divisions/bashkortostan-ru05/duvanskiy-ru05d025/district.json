@@ -1,0 +1,45 @@
+{
+  "id": "RU05D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Duvanskiy",
+    "en": "Duvanskiy",
+    "slug": "duvanskiy-ru05d025"
+  },
+  "code": {
+    "id": "RU05D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.722",
+    "lon": "57.856"
+  },
+  "metadata": {},
+  "source": {}
+}

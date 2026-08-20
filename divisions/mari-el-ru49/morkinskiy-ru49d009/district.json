@@ -1,0 +1,45 @@
+{
+  "id": "RU49D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Morkinskiy",
+    "en": "Morkinskiy",
+    "slug": "morkinskiy-ru49d009"
+  },
+  "code": {
+    "id": "RU49D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU49",
+    "level": 1,
+    "name": {
+      "local": "Mari El",
+      "en": "Mari El",
+      "slug": "mari-el-ru49"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.424",
+    "lon": "48.808"
+  },
+  "metadata": {},
+  "source": {}
+}

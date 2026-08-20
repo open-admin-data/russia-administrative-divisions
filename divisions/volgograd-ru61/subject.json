@@ -1,0 +1,33 @@
+{
+  "id": "RU61",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Volgograd",
+    "en": "Volgograd",
+    "slug": "volgograd-ru61"
+  },
+  "code": {
+    "id": "RU61",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 30
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.678",
+    "lon": "44.09"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/volgograd-ru61/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

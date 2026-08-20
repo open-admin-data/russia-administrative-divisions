@@ -1,0 +1,857 @@
+[
+  {
+    "id": "RU06D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aleksandrovskiy",
+      "en": "Aleksandrovskiy",
+      "slug": "aleksandrovskiy-ru06d003"
+    },
+    "code": {
+      "id": "RU06D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.035",
+      "lon": "79.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Asinovskiy",
+      "en": "Asinovskiy",
+      "slug": "asinovskiy-ru06d004"
+    },
+    "code": {
+      "id": "RU06D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.376",
+      "lon": "85.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bakcharskiy",
+      "en": "Bakcharskiy",
+      "slug": "bakcharskiy-ru06d005"
+    },
+    "code": {
+      "id": "RU06D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.952",
+      "lon": "81.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chainskiy",
+      "en": "Chainskiy",
+      "slug": "chainskiy-ru06d006"
+    },
+    "code": {
+      "id": "RU06D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.694",
+      "lon": "82.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kargasokskiy",
+      "en": "Kargasokskiy",
+      "slug": "kargasokskiy-ru06d007"
+    },
+    "code": {
+      "id": "RU06D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.178",
+      "lon": "80.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kolpashevskiy",
+      "en": "Kolpashevskiy",
+      "slug": "kolpashevskiy-ru06d008"
+    },
+    "code": {
+      "id": "RU06D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.494",
+      "lon": "82.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kozhevnikovskiy",
+      "en": "Kozhevnikovskiy",
+      "slug": "kozhevnikovskiy-ru06d009"
+    },
+    "code": {
+      "id": "RU06D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.128",
+      "lon": "83.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krivosheinskiy",
+      "en": "Krivosheinskiy",
+      "slug": "krivosheinskiy-ru06d010"
+    },
+    "code": {
+      "id": "RU06D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.228",
+      "lon": "83.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Molchanovskiy",
+      "en": "Molchanovskiy",
+      "slug": "molchanovskiy-ru06d011"
+    },
+    "code": {
+      "id": "RU06D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.739",
+      "lon": "84.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Parabel'skiy",
+      "en": "Parabel'skiy",
+      "slug": "parabel-skiy-ru06d012"
+    },
+    "code": {
+      "id": "RU06D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.151",
+      "lon": "80.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pudinskoe",
+      "en": "Pudinskoe",
+      "slug": "pudinskoe-ru06d013"
+    },
+    "code": {
+      "id": "RU06D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.517",
+      "lon": "79.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Seversk",
+      "en": "Seversk",
+      "slug": "seversk-ru06d014"
+    },
+    "code": {
+      "id": "RU06D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.662",
+      "lon": "84.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shegarskiy",
+      "en": "Shegarskiy",
+      "slug": "shegarskiy-ru06d015"
+    },
+    "code": {
+      "id": "RU06D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.703",
+      "lon": "83.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Strezhevoj",
+      "en": "Strezhevoj",
+      "slug": "strezhevoj-ru06d016"
+    },
+    "code": {
+      "id": "RU06D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.767",
+      "lon": "77.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tegul'detskiy",
+      "en": "Tegul'detskiy",
+      "slug": "tegul-detskiy-ru06d017"
+    },
+    "code": {
+      "id": "RU06D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.544",
+      "lon": "88.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tomsk",
+      "en": "Tomsk",
+      "slug": "tomsk-ru06d002"
+    },
+    "code": {
+      "id": "RU06D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.506",
+      "lon": "85.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tomskiy",
+      "en": "Tomskiy",
+      "slug": "tomskiy-ru06d001"
+    },
+    "code": {
+      "id": "RU06D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.642",
+      "lon": "85.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhneketskiy",
+      "en": "Verkhneketskiy",
+      "slug": "verkhneketskiy-ru06d018"
+    },
+    "code": {
+      "id": "RU06D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.967",
+      "lon": "85.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU06D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zyrjanskiy",
+      "en": "Zyrjanskiy",
+      "slug": "zyrjanskiy-ru06d019"
+    },
+    "code": {
+      "id": "RU06D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU06",
+        "level": 1,
+        "name": {
+          "local": "Tomsk",
+          "en": "Tomsk",
+          "slug": "tomsk-ru06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.781",
+      "lon": "86.945"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "RU51D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rep'jovskiy",
+    "en": "Rep'jovskiy",
+    "slug": "rep-jovskiy-ru51d022"
+  },
+  "code": {
+    "id": "RU51D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.176",
+    "lon": "38.707"
+  },
+  "metadata": {},
+  "source": {}
+}

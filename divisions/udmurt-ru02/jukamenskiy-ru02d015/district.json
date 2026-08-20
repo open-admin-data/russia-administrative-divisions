@@ -1,0 +1,45 @@
+{
+  "id": "RU02D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jukamenskiy",
+    "en": "Jukamenskiy",
+    "slug": "jukamenskiy-ru02d015"
+  },
+  "code": {
+    "id": "RU02D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU02",
+    "level": 1,
+    "name": {
+      "local": "Udmurt",
+      "en": "Udmurt",
+      "slug": "udmurt-ru02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.934",
+    "lon": "52.189"
+  },
+  "metadata": {},
+  "source": {}
+}

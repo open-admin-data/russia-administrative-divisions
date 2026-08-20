@@ -1,0 +1,45 @@
+{
+  "id": "RU45D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Arsen'evskiy",
+    "en": "Arsen'evskiy",
+    "slug": "arsen-evskiy-ru45d005"
+  },
+  "code": {
+    "id": "RU45D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.144",
+    "lon": "133.275"
+  },
+  "metadata": {},
+  "source": {}
+}

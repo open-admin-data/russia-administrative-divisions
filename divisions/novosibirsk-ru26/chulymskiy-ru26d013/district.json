@@ -1,0 +1,45 @@
+{
+  "id": "RU26D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chulymskiy",
+    "en": "Chulymskiy",
+    "slug": "chulymskiy-ru26d013"
+  },
+  "code": {
+    "id": "RU26D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU26",
+    "level": 1,
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.934",
+    "lon": "80.965"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU31D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jashaltinskiy",
+    "en": "Jashaltinskiy",
+    "slug": "jashaltinskiy-ru31d005"
+  },
+  "code": {
+    "id": "RU31D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU31",
+    "level": 1,
+    "name": {
+      "local": "Kalmykia",
+      "en": "Kalmykia",
+      "slug": "kalmykia-ru31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.229",
+    "lon": "42.488"
+  },
+  "metadata": {},
+  "source": {}
+}

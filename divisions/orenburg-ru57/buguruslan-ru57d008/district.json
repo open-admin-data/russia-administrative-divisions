@@ -1,0 +1,45 @@
+{
+  "id": "RU57D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Buguruslan",
+    "en": "Buguruslan",
+    "slug": "buguruslan-ru57d008"
+  },
+  "code": {
+    "id": "RU57D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU57",
+    "level": 1,
+    "name": {
+      "local": "Orenburg",
+      "en": "Orenburg",
+      "slug": "orenburg-ru57"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.627",
+    "lon": "52.418"
+  },
+  "metadata": {},
+  "source": {}
+}

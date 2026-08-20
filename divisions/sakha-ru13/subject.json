@@ -1,0 +1,33 @@
+{
+  "id": "RU13",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Sakha",
+    "en": "Sakha",
+    "slug": "sakha-ru13"
+  },
+  "code": {
+    "id": "RU13",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 36
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "64.813",
+    "lon": "124.71"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/sakha-ru13/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU13D036",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zhiganskiy",
+    "en": "Zhiganskiy",
+    "slug": "zhiganskiy-ru13d036"
+  },
+  "code": {
+    "id": "RU13D036",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "66.953",
+    "lon": "123.009"
+  },
+  "metadata": {},
+  "source": {}
+}

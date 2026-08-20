@@ -1,0 +1,45 @@
+{
+  "id": "RU58D040",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Juzhnoe Butovo",
+    "en": "Juzhnoe Butovo",
+    "slug": "juzhnoe-butovo-ru58d040"
+  },
+  "code": {
+    "id": "RU58D040",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.531",
+    "lon": "37.549"
+  },
+  "metadata": {},
+  "source": {}
+}

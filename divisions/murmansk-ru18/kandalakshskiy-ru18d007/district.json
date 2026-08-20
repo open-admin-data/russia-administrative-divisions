@@ -1,0 +1,45 @@
+{
+  "id": "RU18D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kandalakshskiy",
+    "en": "Kandalakshskiy",
+    "slug": "kandalakshskiy-ru18d007"
+  },
+  "code": {
+    "id": "RU18D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU18",
+    "level": 1,
+    "name": {
+      "local": "Murmansk",
+      "en": "Murmansk",
+      "slug": "murmansk-ru18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "66.985",
+    "lon": "31.423"
+  },
+  "metadata": {},
+  "source": {}
+}

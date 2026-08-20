@@ -1,0 +1,45 @@
+{
+  "id": "RU01D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Isaklinskiy",
+    "en": "Isaklinskiy",
+    "slug": "isaklinskiy-ru01d017"
+  },
+  "code": {
+    "id": "RU01D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU01",
+    "level": 1,
+    "name": {
+      "local": "Samara",
+      "en": "Samara",
+      "slug": "samara-ru01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.018",
+    "lon": "51.627"
+  },
+  "metadata": {},
+  "source": {}
+}

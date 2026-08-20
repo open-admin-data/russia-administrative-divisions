@@ -1,0 +1,45 @@
+{
+  "id": "RU11D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Berdjuzhskiy",
+    "en": "Berdjuzhskiy",
+    "slug": "berdjuzhskiy-ru11d006"
+  },
+  "code": {
+    "id": "RU11D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.774",
+    "lon": "68.516"
+  },
+  "metadata": {},
+  "source": {}
+}

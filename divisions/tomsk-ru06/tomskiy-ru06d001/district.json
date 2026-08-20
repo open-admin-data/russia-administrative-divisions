@@ -1,0 +1,45 @@
+{
+  "id": "RU06D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tomskiy",
+    "en": "Tomskiy",
+    "slug": "tomskiy-ru06d001"
+  },
+  "code": {
+    "id": "RU06D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU06",
+    "level": 1,
+    "name": {
+      "local": "Tomsk",
+      "en": "Tomsk",
+      "slug": "tomsk-ru06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.642",
+    "lon": "85.416"
+  },
+  "metadata": {},
+  "source": {}
+}

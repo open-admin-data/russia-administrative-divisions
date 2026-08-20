@@ -1,0 +1,45 @@
+{
+  "id": "RU14D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kromskoj",
+    "en": "Kromskoj",
+    "slug": "kromskoj-ru14d009"
+  },
+  "code": {
+    "id": "RU14D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU14",
+    "level": 1,
+    "name": {
+      "local": "Oryol",
+      "en": "Oryol",
+      "slug": "oryol-ru14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.656",
+    "lon": "35.775"
+  },
+  "metadata": {},
+  "source": {}
+}

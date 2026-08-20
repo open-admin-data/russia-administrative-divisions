@@ -1,0 +1,33 @@
+{
+  "id": "RU37",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Vladimir",
+    "en": "Vladimir",
+    "slug": "vladimir-ru37"
+  },
+  "code": {
+    "id": "RU37",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.891",
+    "lon": "40.836"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/vladimir-ru37/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

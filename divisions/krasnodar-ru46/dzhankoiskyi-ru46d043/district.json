@@ -1,0 +1,45 @@
+{
+  "id": "RU46D043",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dzhankoiskyi",
+    "en": "Dzhankoiskyi",
+    "slug": "dzhankoiskyi-ru46d043"
+  },
+  "code": {
+    "id": "RU46D043",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.826",
+    "lon": "34.277"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU40D027",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ozinskiy",
+    "en": "Ozinskiy",
+    "slug": "ozinskiy-ru40d027"
+  },
+  "code": {
+    "id": "RU40D027",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.399",
+    "lon": "49.747"
+  },
+  "metadata": {},
+  "source": {}
+}

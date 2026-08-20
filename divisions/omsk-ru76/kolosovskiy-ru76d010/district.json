@@ -1,0 +1,45 @@
+{
+  "id": "RU76D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kolosovskiy",
+    "en": "Kolosovskiy",
+    "slug": "kolosovskiy-ru76d010"
+  },
+  "code": {
+    "id": "RU76D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU76",
+    "level": 1,
+    "name": {
+      "local": "Omsk",
+      "en": "Omsk",
+      "slug": "omsk-ru76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.404",
+    "lon": "73.484"
+  },
+  "metadata": {},
+  "source": {}
+}

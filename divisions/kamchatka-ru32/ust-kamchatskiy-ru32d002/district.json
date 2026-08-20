@@ -1,0 +1,45 @@
+{
+  "id": "RU32D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'-Kamchatskiy",
+    "en": "Ust'-Kamchatskiy",
+    "slug": "ust-kamchatskiy-ru32d002"
+  },
+  "code": {
+    "id": "RU32D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU32",
+    "level": 1,
+    "name": {
+      "local": "Kamchatka",
+      "en": "Kamchatka",
+      "slug": "kamchatka-ru32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.477",
+    "lon": "161.226"
+  },
+  "metadata": {},
+  "source": {}
+}

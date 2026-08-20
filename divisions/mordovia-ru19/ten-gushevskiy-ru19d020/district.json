@@ -1,0 +1,45 @@
+{
+  "id": "RU19D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ten'gushevskiy",
+    "en": "Ten'gushevskiy",
+    "slug": "ten-gushevskiy-ru19d020"
+  },
+  "code": {
+    "id": "RU19D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.675",
+    "lon": "42.747"
+  },
+  "metadata": {},
+  "source": {}
+}

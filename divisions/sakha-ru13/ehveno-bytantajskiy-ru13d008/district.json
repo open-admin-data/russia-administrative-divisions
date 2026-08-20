@@ -1,0 +1,45 @@
+{
+  "id": "RU13D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ehveno-Bytantajskiy",
+    "en": "Ehveno-Bytantajskiy",
+    "slug": "ehveno-bytantajskiy-ru13d008"
+  },
+  "code": {
+    "id": "RU13D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "67.66",
+    "lon": "129.046"
+  },
+  "metadata": {},
+  "source": {}
+}

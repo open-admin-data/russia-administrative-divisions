@@ -1,0 +1,33 @@
+{
+  "id": "RU08",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Smolensk",
+    "en": "Smolensk",
+    "slug": "smolensk-ru08"
+  },
+  "code": {
+    "id": "RU08",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 23
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.759",
+    "lon": "32.771"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/smolensk-ru08/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

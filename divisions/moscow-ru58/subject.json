@@ -1,0 +1,33 @@
+{
+  "id": "RU58",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Moscow",
+    "en": "Moscow",
+    "slug": "moscow-ru58"
+  },
+  "code": {
+    "id": "RU58",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 117
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.738",
+    "lon": "37.603"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/moscow-ru58/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

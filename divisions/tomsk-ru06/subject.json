@@ -1,0 +1,33 @@
+{
+  "id": "RU06",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Tomsk",
+    "en": "Tomsk",
+    "slug": "tomsk-ru06"
+  },
+  "code": {
+    "id": "RU06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.449",
+    "lon": "82.022"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/tomsk-ru06/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

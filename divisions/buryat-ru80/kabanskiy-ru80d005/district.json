@@ -1,0 +1,45 @@
+{
+  "id": "RU80D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kabanskiy",
+    "en": "Kabanskiy",
+    "slug": "kabanskiy-ru80d005"
+  },
+  "code": {
+    "id": "RU80D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU80",
+    "level": 1,
+    "name": {
+      "local": "Buryat",
+      "en": "Buryat",
+      "slug": "buryat-ru80"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.052",
+    "lon": "106.398"
+  },
+  "metadata": {},
+  "source": {}
+}

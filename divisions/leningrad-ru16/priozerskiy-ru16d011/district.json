@@ -1,0 +1,45 @@
+{
+  "id": "RU16D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Priozerskiy",
+    "en": "Priozerskiy",
+    "slug": "priozerskiy-ru16d011"
+  },
+  "code": {
+    "id": "RU16D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU16",
+    "level": 1,
+    "name": {
+      "local": "Leningrad",
+      "en": "Leningrad",
+      "slug": "leningrad-ru16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU16",
+      "level": 1,
+      "name": {
+        "local": "Leningrad",
+        "en": "Leningrad",
+        "slug": "leningrad-ru16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.789",
+    "lon": "30.03"
+  },
+  "metadata": {},
+  "source": {}
+}

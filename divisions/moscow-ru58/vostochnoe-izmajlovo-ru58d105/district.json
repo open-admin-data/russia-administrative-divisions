@@ -1,0 +1,45 @@
+{
+  "id": "RU58D105",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vostochnoe Izmajlovo",
+    "en": "Vostochnoe Izmajlovo",
+    "slug": "vostochnoe-izmajlovo-ru58d105"
+  },
+  "code": {
+    "id": "RU58D105",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.799",
+    "lon": "37.823"
+  },
+  "metadata": {},
+  "source": {}
+}

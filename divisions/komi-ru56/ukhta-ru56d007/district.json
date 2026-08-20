@@ -1,0 +1,45 @@
+{
+  "id": "RU56D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ukhta",
+    "en": "Ukhta",
+    "slug": "ukhta-ru56d007"
+  },
+  "code": {
+    "id": "RU56D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU56",
+    "level": 1,
+    "name": {
+      "local": "Komi",
+      "en": "Komi",
+      "slug": "komi-ru56"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU56",
+      "level": 1,
+      "name": {
+        "local": "Komi",
+        "en": "Komi",
+        "slug": "komi-ru56"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "63.644",
+    "lon": "53.076"
+  },
+  "metadata": {},
+  "source": {}
+}

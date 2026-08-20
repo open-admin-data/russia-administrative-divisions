@@ -1,0 +1,33 @@
+{
+  "id": "RU66",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Sakhalin",
+    "en": "Sakhalin",
+    "slug": "sakhalin-ru66"
+  },
+  "code": {
+    "id": "RU66",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.171",
+    "lon": "142.988"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/sakhalin-ru66/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

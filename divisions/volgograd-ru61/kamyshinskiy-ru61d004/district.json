@@ -1,0 +1,45 @@
+{
+  "id": "RU61D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kamyshinskiy",
+    "en": "Kamyshinskiy",
+    "slug": "kamyshinskiy-ru61d004"
+  },
+  "code": {
+    "id": "RU61D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.347",
+    "lon": "45.42"
+  },
+  "metadata": {},
+  "source": {}
+}

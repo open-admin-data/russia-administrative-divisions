@@ -1,0 +1,204 @@
+# Orenburg — Russia Administrative Divisions
+
+> 39 districts
+> Code: RU57
+> Coordinates: 52.137, 54.356
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Abdulinskiy
+
+Code: RU57D003, Coordinates: 53.815, 53.431
+
+
+### Adamovskiy
+
+Code: RU57D004, Coordinates: 51.588, 59.766
+
+
+### Akbulakskiy
+
+Code: RU57D005, Coordinates: 50.926, 55.795
+
+
+### Asekeevskiy
+
+Code: RU57D006, Coordinates: 53.433, 52.959
+
+
+### Beljaevskiy
+
+Code: RU57D007, Coordinates: 51.38, 56.415
+
+
+### Buguruslan
+
+Code: RU57D008, Coordinates: 53.627, 52.418
+
+
+### Buguruslanskiy
+
+Code: RU57D009, Coordinates: 53.756, 52.607
+
+
+### Buzuluk
+
+Code: RU57D010, Coordinates: 52.788, 52.262
+
+
+### Buzulukskiy
+
+Code: RU57D011, Coordinates: 53.037, 52.404
+
+
+### Dombarovskiy
+
+Code: RU57D012, Coordinates: 50.835, 59.128
+
+
+### Gaj
+
+Code: RU57D013, Coordinates: 51.47, 58.495
+
+
+### Gajskiy
+
+Code: RU57D014, Coordinates: 51.641, 58.433
+
+
+### Grachevskiy
+
+Code: RU57D015, Coordinates: 52.963, 52.922
+
+
+### Ilekskiy
+
+Code: RU57D016, Coordinates: 51.474, 53.845
+
+
+### Jasnenskiy
+
+Code: RU57D017, Coordinates: 51.102, 60.112
+
+
+### Komarovskiy
+
+Code: RU57D018, Coordinates: 51.024, 59.834
+
+
+### Kurmanaevskiy
+
+Code: RU57D019, Coordinates: 52.363, 51.874
+
+
+### Kuvandykskiy
+
+Code: RU57D020, Coordinates: 51.317, 57.28
+
+
+### Kvarkenskiy
+
+Code: RU57D021, Coordinates: 52.217, 59.589
+
+
+### Matveevskiy
+
+Code: RU57D022, Coordinates: 53.333, 53.525
+
+
+### Mednogorsk
+
+Code: RU57D023, Coordinates: 51.451, 57.549
+
+
+### Novoorskiy
+
+Code: RU57D024, Coordinates: 51.451, 59.038
+
+
+### Novosergievskiy
+
+Code: RU57D025, Coordinates: 52.022, 53.746
+
+
+### Novotroick
+
+Code: RU57D026, Coordinates: 51.243, 58.276
+
+
+### Orenburg
+
+Code: RU57D001, Coordinates: 51.818, 55.165
+
+
+### Orenburgskiy
+
+Code: RU57D027, Coordinates: 51.507, 54.75
+
+
+### Orsk
+
+Code: RU57D002, Coordinates: 51.191, 58.64
+
+
+### Perevolockij
+
+Code: RU57D028, Coordinates: 51.914, 54.295
+
+
+### Ponomarevskiy
+
+Code: RU57D029, Coordinates: 53.194, 54.123
+
+
+### Sakmarskiy
+
+Code: RU57D030, Coordinates: 52.007, 55.303
+
+
+### Saraktashskiy
+
+Code: RU57D031, Coordinates: 51.857, 56.354
+
+
+### Sharlykskiy
+
+Code: RU57D032, Coordinates: 52.945, 54.781
+
+
+### Sol&#39;-Ileckij
+
+Code: RU57D033, Coordinates: 51.119, 55.029
+
+
+### Sorochinsk
+
+Code: RU57D035, Coordinates: 52.415, 53.166
+
+
+### Sorochinskiy
+
+Code: RU57D034, Coordinates: 52.392, 53.377
+
+
+### Svetlinskiy
+
+Code: RU57D036, Coordinates: 50.949, 60.896
+
+
+### Tashlinskiy
+
+Code: RU57D037, Coordinates: 51.761, 52.813
+
+
+### Tjul&#39;ganskiy
+
+Code: RU57D038, Coordinates: 52.356, 56.087
+
+
+### Tockij
+
+Code: RU57D039, Coordinates: 52.32, 52.547
+
+

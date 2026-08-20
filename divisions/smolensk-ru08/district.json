@@ -1,0 +1,1037 @@
+[
+  {
+    "id": "RU08D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Demidovskiy",
+      "en": "Demidovskiy",
+      "slug": "demidovskiy-ru08d006"
+    },
+    "code": {
+      "id": "RU08D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.375",
+      "lon": "31.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Desnogorsk",
+      "en": "Desnogorsk",
+      "slug": "desnogorsk-ru08d012"
+    },
+    "code": {
+      "id": "RU08D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.143",
+      "lon": "33.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dorogobuzhskiy",
+      "en": "Dorogobuzhskiy",
+      "slug": "dorogobuzhskiy-ru08d007"
+    },
+    "code": {
+      "id": "RU08D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.884",
+      "lon": "33.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dukhovshhinskiy",
+      "en": "Dukhovshhinskiy",
+      "slug": "dukhovshhinskiy-ru08d008"
+    },
+    "code": {
+      "id": "RU08D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.399",
+      "lon": "32.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "El'ninskiy",
+      "en": "El'ninskiy",
+      "slug": "el-ninskiy-ru08d009"
+    },
+    "code": {
+      "id": "RU08D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.548",
+      "lon": "33.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ershichskiy",
+      "en": "Ershichskiy",
+      "slug": "ershichskiy-ru08d010"
+    },
+    "code": {
+      "id": "RU08D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.628",
+      "lon": "32.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gagarinskiy",
+      "en": "Gagarinskiy",
+      "slug": "gagarinskiy-ru08d001"
+    },
+    "code": {
+      "id": "RU08D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.679",
+      "lon": "35.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Glinkovskiy",
+      "en": "Glinkovskiy",
+      "slug": "glinkovskiy-ru08d011"
+    },
+    "code": {
+      "id": "RU08D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.663",
+      "lon": "32.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jarcevskiy",
+      "en": "Jarcevskiy",
+      "slug": "jarcevskiy-ru08d013"
+    },
+    "code": {
+      "id": "RU08D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.217",
+      "lon": "32.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kardymovskiy",
+      "en": "Kardymovskiy",
+      "slug": "kardymovskiy-ru08d002"
+    },
+    "code": {
+      "id": "RU08D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.869",
+      "lon": "32.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khislavichskiy",
+      "en": "Khislavichskiy",
+      "slug": "khislavichskiy-ru08d014"
+    },
+    "code": {
+      "id": "RU08D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.135",
+      "lon": "32.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kholm-ZHirkovskiy",
+      "en": "Kholm-ZHirkovskiy",
+      "slug": "kholm-zhirkovskiy-ru08d015"
+    },
+    "code": {
+      "id": "RU08D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.55",
+      "lon": "33.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Monastyrshhinskiy",
+      "en": "Monastyrshhinskiy",
+      "slug": "monastyrshhinskiy-ru08d016"
+    },
+    "code": {
+      "id": "RU08D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.327",
+      "lon": "31.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novoduginskiy",
+      "en": "Novoduginskiy",
+      "slug": "novoduginskiy-ru08d017"
+    },
+    "code": {
+      "id": "RU08D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.573",
+      "lon": "34.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Roslavl'skiy",
+      "en": "Roslavl'skiy",
+      "slug": "roslavl-skiy-ru08d005"
+    },
+    "code": {
+      "id": "RU08D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.967",
+      "lon": "33.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rudnjanskiy",
+      "en": "Rudnjanskiy",
+      "slug": "rudnjanskiy-ru08d018"
+    },
+    "code": {
+      "id": "RU08D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.938",
+      "lon": "31.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Safonovskiy",
+      "en": "Safonovskiy",
+      "slug": "safonovskiy-ru08d003"
+    },
+    "code": {
+      "id": "RU08D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.214",
+      "lon": "33.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shumyachskiy",
+      "en": "Shumyachskiy",
+      "slug": "shumyachskiy-ru08d019"
+    },
+    "code": {
+      "id": "RU08D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.885",
+      "lon": "32.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Smolensk",
+      "en": "Smolensk",
+      "slug": "smolensk-ru08d020"
+    },
+    "code": {
+      "id": "RU08D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.792",
+      "lon": "32.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sychjovskiy",
+      "en": "Sychjovskiy",
+      "slug": "sychjovskiy-ru08d021"
+    },
+    "code": {
+      "id": "RU08D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.875",
+      "lon": "34.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Temkinskiy",
+      "en": "Temkinskiy",
+      "slug": "temkinskiy-ru08d004"
+    },
+    "code": {
+      "id": "RU08D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.116",
+      "lon": "34.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ugranskiy",
+      "en": "Ugranskiy",
+      "slug": "ugranskiy-ru08d022"
+    },
+    "code": {
+      "id": "RU08D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.692",
+      "lon": "34.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU08D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Velizhskiy",
+      "en": "Velizhskiy",
+      "slug": "velizhskiy-ru08d023"
+    },
+    "code": {
+      "id": "RU08D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU08",
+        "level": 1,
+        "name": {
+          "local": "Smolensk",
+          "en": "Smolensk",
+          "slug": "smolensk-ru08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.579",
+      "lon": "31.271"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

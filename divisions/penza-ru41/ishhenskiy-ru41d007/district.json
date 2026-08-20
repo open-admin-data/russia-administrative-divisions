@@ -1,0 +1,45 @@
+{
+  "id": "RU41D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ishhenskiy",
+    "en": "Ishhenskiy",
+    "slug": "ishhenskiy-ru41d007"
+  },
+  "code": {
+    "id": "RU41D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.205",
+    "lon": "45.752"
+  },
+  "metadata": {},
+  "source": {}
+}

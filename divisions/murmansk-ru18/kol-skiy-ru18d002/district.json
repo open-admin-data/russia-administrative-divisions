@@ -1,0 +1,45 @@
+{
+  "id": "RU18D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kol'skiy",
+    "en": "Kol'skiy",
+    "slug": "kol-skiy-ru18d002"
+  },
+  "code": {
+    "id": "RU18D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU18",
+    "level": 1,
+    "name": {
+      "local": "Murmansk",
+      "en": "Murmansk",
+      "slug": "murmansk-ru18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "68.761",
+    "lon": "31.905"
+  },
+  "metadata": {},
+  "source": {}
+}

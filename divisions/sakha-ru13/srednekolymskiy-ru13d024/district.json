@@ -1,0 +1,45 @@
+{
+  "id": "RU13D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Srednekolymskiy",
+    "en": "Srednekolymskiy",
+    "slug": "srednekolymskiy-ru13d024"
+  },
+  "code": {
+    "id": "RU13D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "67.694",
+    "lon": "153.42"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU58D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Boskoe",
+    "en": "Boskoe",
+    "slug": "boskoe-ru58d025"
+  },
+  "code": {
+    "id": "RU58D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.815",
+    "lon": "37.709"
+  },
+  "metadata": {},
+  "source": {}
+}

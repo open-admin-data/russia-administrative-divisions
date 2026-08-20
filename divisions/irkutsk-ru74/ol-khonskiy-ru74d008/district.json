@@ -1,0 +1,45 @@
+{
+  "id": "RU74D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ol'khonskiy",
+    "en": "Ol'khonskiy",
+    "slug": "ol-khonskiy-ru74d008"
+  },
+  "code": {
+    "id": "RU74D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.042",
+    "lon": "106.872"
+  },
+  "metadata": {},
+  "source": {}
+}

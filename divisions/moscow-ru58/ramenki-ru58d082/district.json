@@ -1,0 +1,45 @@
+{
+  "id": "RU58D082",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ramenki",
+    "en": "Ramenki",
+    "slug": "ramenki-ru58d082"
+  },
+  "code": {
+    "id": "RU58D082",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.708",
+    "lon": "37.514"
+  },
+  "metadata": {},
+  "source": {}
+}

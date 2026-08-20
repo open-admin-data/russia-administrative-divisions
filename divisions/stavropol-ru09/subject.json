@@ -1,0 +1,33 @@
+{
+  "id": "RU09",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Stavropol",
+    "en": "Stavropol",
+    "slug": "stavropol-ru09"
+  },
+  "code": {
+    "id": "RU09",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 28
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.933",
+    "lon": "43.392"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/stavropol-ru09/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

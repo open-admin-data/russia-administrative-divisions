@@ -1,0 +1,45 @@
+{
+  "id": "RU11D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kazanskiy",
+    "en": "Kazanskiy",
+    "slug": "kazanskiy-ru11d014"
+  },
+  "code": {
+    "id": "RU11D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.599",
+    "lon": "69.27"
+  },
+  "metadata": {},
+  "source": {}
+}

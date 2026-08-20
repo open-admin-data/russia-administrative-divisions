@@ -1,0 +1,2747 @@
+[
+  {
+    "id": "RU05D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Abzelilovskiy",
+      "en": "Abzelilovskiy",
+      "slug": "abzelilovskiy-ru05d003"
+    },
+    "code": {
+      "id": "RU05D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.309",
+      "lon": "58.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Agidel'",
+      "en": "Agidel'",
+      "slug": "agidel-ru05d030"
+    },
+    "code": {
+      "id": "RU05D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.884",
+      "lon": "53.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Al'sheevskiy",
+      "en": "Al'sheevskiy",
+      "slug": "al-sheevskiy-ru05d006"
+    },
+    "code": {
+      "id": "RU05D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.992",
+      "lon": "54.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Askinskiy",
+      "en": "Askinskiy",
+      "slug": "askinskiy-ru05d007"
+    },
+    "code": {
+      "id": "RU05D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.117",
+      "lon": "56.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aurgazinskiy",
+      "en": "Aurgazinskiy",
+      "slug": "aurgazinskiy-ru05d008"
+    },
+    "code": {
+      "id": "RU05D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.048",
+      "lon": "55.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bajmakskiy",
+      "en": "Bajmakskiy",
+      "slug": "bajmakskiy-ru05d009"
+    },
+    "code": {
+      "id": "RU05D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.712",
+      "lon": "58.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bakalinskiy",
+      "en": "Bakalinskiy",
+      "slug": "bakalinskiy-ru05d010"
+    },
+    "code": {
+      "id": "RU05D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.174",
+      "lon": "53.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Baltachevskiy",
+      "en": "Baltachevskiy",
+      "slug": "baltachevskiy-ru05d011"
+    },
+    "code": {
+      "id": "RU05D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.935",
+      "lon": "56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belebeevskiy",
+      "en": "Belebeevskiy",
+      "slug": "belebeevskiy-ru05d012"
+    },
+    "code": {
+      "id": "RU05D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.144",
+      "lon": "54.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belokatajskiy",
+      "en": "Belokatajskiy",
+      "slug": "belokatajskiy-ru05d013"
+    },
+    "code": {
+      "id": "RU05D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.803",
+      "lon": "58.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Beloreckij",
+      "en": "Beloreckij",
+      "slug": "beloreckij-ru05d014"
+    },
+    "code": {
+      "id": "RU05D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.956",
+      "lon": "58.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Birskiy",
+      "en": "Birskiy",
+      "slug": "birskiy-ru05d015"
+    },
+    "code": {
+      "id": "RU05D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.349",
+      "lon": "55.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bizhbuljakskiy",
+      "en": "Bizhbuljakskiy",
+      "slug": "bizhbuljakskiy-ru05d016"
+    },
+    "code": {
+      "id": "RU05D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.687",
+      "lon": "54.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Blagovarskiy",
+      "en": "Blagovarskiy",
+      "slug": "blagovarskiy-ru05d017"
+    },
+    "code": {
+      "id": "RU05D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.712",
+      "lon": "54.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buraevskiy",
+      "en": "Buraevskiy",
+      "slug": "buraevskiy-ru05d018"
+    },
+    "code": {
+      "id": "RU05D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.804",
+      "lon": "55.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Burzjanskiy",
+      "en": "Burzjanskiy",
+      "slug": "burzjanskiy-ru05d019"
+    },
+    "code": {
+      "id": "RU05D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.131",
+      "lon": "57.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buzdjakskiy",
+      "en": "Buzdjakskiy",
+      "slug": "buzdjakskiy-ru05d020"
+    },
+    "code": {
+      "id": "RU05D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.56",
+      "lon": "54.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chekmagushevskiy",
+      "en": "Chekmagushevskiy",
+      "slug": "chekmagushevskiy-ru05d021"
+    },
+    "code": {
+      "id": "RU05D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.121",
+      "lon": "54.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chishminskiy",
+      "en": "Chishminskiy",
+      "slug": "chishminskiy-ru05d022"
+    },
+    "code": {
+      "id": "RU05D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.505",
+      "lon": "55.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Davlekanovskiy",
+      "en": "Davlekanovskiy",
+      "slug": "davlekanovskiy-ru05d023"
+    },
+    "code": {
+      "id": "RU05D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.257",
+      "lon": "55.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Djurtjulinskiy",
+      "en": "Djurtjulinskiy",
+      "slug": "djurtjulinskiy-ru05d024"
+    },
+    "code": {
+      "id": "RU05D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.497",
+      "lon": "54.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Duvanskiy",
+      "en": "Duvanskiy",
+      "slug": "duvanskiy-ru05d025"
+    },
+    "code": {
+      "id": "RU05D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.722",
+      "lon": "57.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ermekeevskiy",
+      "en": "Ermekeevskiy",
+      "slug": "ermekeevskiy-ru05d026"
+    },
+    "code": {
+      "id": "RU05D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.039",
+      "lon": "53.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Fedorovskiy",
+      "en": "Fedorovskiy",
+      "slug": "fedorovskiy-ru05d027"
+    },
+    "code": {
+      "id": "RU05D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.095",
+      "lon": "55.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gafurijskiy",
+      "en": "Gafurijskiy",
+      "slug": "gafurijskiy-ru05d028"
+    },
+    "code": {
+      "id": "RU05D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.026",
+      "lon": "56.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Iglinskiy",
+      "en": "Iglinskiy",
+      "slug": "iglinskiy-ru05d035"
+    },
+    "code": {
+      "id": "RU05D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.792",
+      "lon": "56.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ilishevskiy",
+      "en": "Ilishevskiy",
+      "slug": "ilishevskiy-ru05d036"
+    },
+    "code": {
+      "id": "RU05D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.439",
+      "lon": "54.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ishimbajskiy",
+      "en": "Ishimbajskiy",
+      "slug": "ishimbajskiy-ru05d037"
+    },
+    "code": {
+      "id": "RU05D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.484",
+      "lon": "56.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Janaul'skiy",
+      "en": "Janaul'skiy",
+      "slug": "janaul-skiy-ru05d038"
+    },
+    "code": {
+      "id": "RU05D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.261",
+      "lon": "54.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kaltasinskiy",
+      "en": "Kaltasinskiy",
+      "slug": "kaltasinskiy-ru05d039"
+    },
+    "code": {
+      "id": "RU05D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.951",
+      "lon": "54.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karaidel'skiy",
+      "en": "Karaidel'skiy",
+      "slug": "karaidel-skiy-ru05d002"
+    },
+    "code": {
+      "id": "RU05D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.74",
+      "lon": "56.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karmaskalinskiy",
+      "en": "Karmaskalinskiy",
+      "slug": "karmaskalinskiy-ru05d040"
+    },
+    "code": {
+      "id": "RU05D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.37",
+      "lon": "56.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khajbullinskiy",
+      "en": "Khajbullinskiy",
+      "slug": "khajbullinskiy-ru05d041"
+    },
+    "code": {
+      "id": "RU05D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.044",
+      "lon": "58.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D042",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kiginskiy",
+      "en": "Kiginskiy",
+      "slug": "kiginskiy-ru05d042"
+    },
+    "code": {
+      "id": "RU05D042",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.452",
+      "lon": "58.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnokamskiy",
+      "en": "Krasnokamskiy",
+      "slug": "krasnokamskiy-ru05d001"
+    },
+    "code": {
+      "id": "RU05D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.883",
+      "lon": "54.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D043",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kugarchinskiy",
+      "en": "Kugarchinskiy",
+      "slug": "kugarchinskiy-ru05d043"
+    },
+    "code": {
+      "id": "RU05D043",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.697",
+      "lon": "56.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D044",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kujurgazinskiy",
+      "en": "Kujurgazinskiy",
+      "slug": "kujurgazinskiy-ru05d044"
+    },
+    "code": {
+      "id": "RU05D044",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.533",
+      "lon": "55.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kumertau",
+      "en": "Kumertau",
+      "slug": "kumertau-ru05d031"
+    },
+    "code": {
+      "id": "RU05D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.776",
+      "lon": "55.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D045",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kushnarenkovskiy",
+      "en": "Kushnarenkovskiy",
+      "slug": "kushnarenkovskiy-ru05d045"
+    },
+    "code": {
+      "id": "RU05D045",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.039",
+      "lon": "55.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D046",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mechetlinskiy",
+      "en": "Mechetlinskiy",
+      "slug": "mechetlinskiy-ru05d046"
+    },
+    "code": {
+      "id": "RU05D046",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.946",
+      "lon": "58.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D047",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Meleuzovskiy",
+      "en": "Meleuzovskiy",
+      "slug": "meleuzovskiy-ru05d047"
+    },
+    "code": {
+      "id": "RU05D047",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.052",
+      "lon": "56.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D048",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mijakinskiy",
+      "en": "Mijakinskiy",
+      "slug": "mijakinskiy-ru05d048"
+    },
+    "code": {
+      "id": "RU05D048",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.597",
+      "lon": "54.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D049",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mishkinskiy",
+      "en": "Mishkinskiy",
+      "slug": "mishkinskiy-ru05d049"
+    },
+    "code": {
+      "id": "RU05D049",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.528",
+      "lon": "56.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Neftekamsk",
+      "en": "Neftekamsk",
+      "slug": "neftekamsk-ru05d032"
+    },
+    "code": {
+      "id": "RU05D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.071",
+      "lon": "54.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D050",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nurimanovskiy",
+      "en": "Nurimanovskiy",
+      "slug": "nurimanovskiy-ru05d050"
+    },
+    "code": {
+      "id": "RU05D050",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.286",
+      "lon": "56.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oktjabr'skiy",
+      "en": "Oktjabr'skiy",
+      "slug": "oktjabr-skiy-ru05d033"
+    },
+    "code": {
+      "id": "RU05D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.482",
+      "lon": "53.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Salavat",
+      "en": "Salavat",
+      "slug": "salavat-ru05d029"
+    },
+    "code": {
+      "id": "RU05D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.374",
+      "lon": "55.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D051",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Salavatskiy",
+      "en": "Salavatskiy",
+      "slug": "salavatskiy-ru05d051"
+    },
+    "code": {
+      "id": "RU05D051",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.339",
+      "lon": "58.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D052",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sharanskiy",
+      "en": "Sharanskiy",
+      "slug": "sharanskiy-ru05d052"
+    },
+    "code": {
+      "id": "RU05D052",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.852",
+      "lon": "53.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sibaj",
+      "en": "Sibaj",
+      "slug": "sibaj-ru05d034"
+    },
+    "code": {
+      "id": "RU05D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.713",
+      "lon": "58.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D053",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sterlibashevskiy",
+      "en": "Sterlibashevskiy",
+      "slug": "sterlibashevskiy-ru05d053"
+    },
+    "code": {
+      "id": "RU05D053",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.459",
+      "lon": "55.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D054",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sterlitamak",
+      "en": "Sterlitamak",
+      "slug": "sterlitamak-ru05d054"
+    },
+    "code": {
+      "id": "RU05D054",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.636",
+      "lon": "55.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D055",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sterlitamakskiy",
+      "en": "Sterlitamakskiy",
+      "slug": "sterlitamakskiy-ru05d055"
+    },
+    "code": {
+      "id": "RU05D055",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.603",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D056",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tatyshlinskiy",
+      "en": "Tatyshlinskiy",
+      "slug": "tatyshlinskiy-ru05d056"
+    },
+    "code": {
+      "id": "RU05D056",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.275",
+      "lon": "55.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D057",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tujmazinskiy",
+      "en": "Tujmazinskiy",
+      "slug": "tujmazinskiy-ru05d057"
+    },
+    "code": {
+      "id": "RU05D057",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.502",
+      "lon": "53.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D058",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uchalinskiy",
+      "en": "Uchalinskiy",
+      "slug": "uchalinskiy-ru05d058"
+    },
+    "code": {
+      "id": "RU05D058",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.397",
+      "lon": "59.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ufa",
+      "en": "Ufa",
+      "slug": "ufa-ru05d004"
+    },
+    "code": {
+      "id": "RU05D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.73",
+      "lon": "56.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ufimskiy",
+      "en": "Ufimskiy",
+      "slug": "ufimskiy-ru05d005"
+    },
+    "code": {
+      "id": "RU05D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.798",
+      "lon": "55.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D059",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "ZATO Mezhgor'e",
+      "en": "ZATO Mezhgor'e",
+      "slug": "zato-mezhgor-e-ru05d059"
+    },
+    "code": {
+      "id": "RU05D059",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.2",
+      "lon": "57.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D060",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zianchurinskiy",
+      "en": "Zianchurinskiy",
+      "slug": "zianchurinskiy-ru05d060"
+    },
+    "code": {
+      "id": "RU05D060",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.985",
+      "lon": "56.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU05D061",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zilairskiy",
+      "en": "Zilairskiy",
+      "slug": "zilairskiy-ru05d061"
+    },
+    "code": {
+      "id": "RU05D061",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU05",
+        "level": 1,
+        "name": {
+          "local": "Bashkortostan",
+          "en": "Bashkortostan",
+          "slug": "bashkortostan-ru05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.336",
+      "lon": "57.304"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

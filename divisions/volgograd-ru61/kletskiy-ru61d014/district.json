@@ -1,0 +1,45 @@
+{
+  "id": "RU61D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kletskiy",
+    "en": "Kletskiy",
+    "slug": "kletskiy-ru61d014"
+  },
+  "code": {
+    "id": "RU61D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.157",
+    "lon": "42.961"
+  },
+  "metadata": {},
+  "source": {}
+}

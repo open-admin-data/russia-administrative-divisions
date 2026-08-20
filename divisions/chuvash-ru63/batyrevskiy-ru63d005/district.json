@@ -1,0 +1,45 @@
+{
+  "id": "RU63D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Batyrevskiy",
+    "en": "Batyrevskiy",
+    "slug": "batyrevskiy-ru63d005"
+  },
+  "code": {
+    "id": "RU63D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU63",
+    "level": 1,
+    "name": {
+      "local": "Chuvash",
+      "en": "Chuvash",
+      "slug": "chuvash-ru63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.02",
+    "lon": "47.331"
+  },
+  "metadata": {},
+  "source": {}
+}

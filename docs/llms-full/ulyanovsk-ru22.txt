@@ -1,0 +1,119 @@
+# Ulyanovsk — Russia Administrative Divisions
+
+> 22 districts
+> Code: RU22
+> Coordinates: 54.056, 47.914
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Baryshskiy
+
+Code: RU22D003, Coordinates: 53.631, 47.131
+
+
+### Bazarnosyzganskiy
+
+Code: RU22D004, Coordinates: 53.705, 46.718
+
+
+### Cherdaklinskiy
+
+Code: RU22D005, Coordinates: 54.213, 48.869
+
+
+### Cil&#39;ninskiy
+
+Code: RU22D006, Coordinates: 54.504, 47.761
+
+
+### Dimitrovgrad
+
+Code: RU22D007, Coordinates: 54.215, 49.578
+
+
+### Inzenskiy
+
+Code: RU22D009, Coordinates: 53.961, 46.371
+
+
+### Karsunskiy
+
+Code: RU22D010, Coordinates: 54.286, 46.931
+
+
+### Kuzovatovskiy
+
+Code: RU22D011, Coordinates: 53.511, 47.698
+
+
+### Majnskiy
+
+Code: RU22D012, Coordinates: 54.118, 47.695
+
+
+### Melekesskiy
+
+Code: RU22D013, Coordinates: 54.102, 49.521
+
+
+### Novomalyklinskiy
+
+Code: RU22D014, Coordinates: 54.193, 50.06
+
+
+### Novospasskiy
+
+Code: RU22D015, Coordinates: 53.179, 47.817
+
+
+### Novoul&#39;janovsk
+
+Code: RU22D016, Coordinates: 54.159, 48.432
+
+
+### Pavlovskiy
+
+Code: RU22D001, Coordinates: 52.725, 47.1
+
+
+### Radishhevskiy
+
+Code: RU22D017, Coordinates: 52.913, 48.009
+
+
+### Sengileevskiy
+
+Code: RU22D018, Coordinates: 53.892, 48.668
+
+
+### Starokulatkinskiy
+
+Code: RU22D002, Coordinates: 52.779, 47.475
+
+
+### Staromajnskiy
+
+Code: RU22D019, Coordinates: 54.612, 49.204
+
+
+### Surskiy
+
+Code: RU22D020, Coordinates: 54.563, 47.005
+
+
+### Teren&#39;gul&#39;skiy
+
+Code: RU22D021, Coordinates: 53.769, 48.201
+
+
+### Ul&#39;janovsk
+
+Code: RU22D008, Coordinates: 54.306, 48.365
+
+
+### Veshkajmskiy
+
+Code: RU22D022, Coordinates: 54.028, 47.175
+
+

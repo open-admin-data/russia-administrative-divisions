@@ -1,0 +1,45 @@
+{
+  "id": "RU27D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jamal'skiy",
+    "en": "Jamal'skiy",
+    "slug": "jamal-skiy-ru27d008"
+  },
+  "code": {
+    "id": "RU27D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU27",
+    "level": 1,
+    "name": {
+      "local": "Yamalo-Nenets",
+      "en": "Yamalo-Nenets",
+      "slug": "yamalo-nenets-ru27"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "70.135",
+    "lon": "70.589"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU18D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Severomorsk",
+    "en": "Severomorsk",
+    "slug": "severomorsk-ru18d005"
+  },
+  "code": {
+    "id": "RU18D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU18",
+    "level": 1,
+    "name": {
+      "local": "Murmansk",
+      "en": "Murmansk",
+      "slug": "murmansk-ru18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "69.051",
+    "lon": "33.546"
+  },
+  "metadata": {},
+  "source": {}
+}

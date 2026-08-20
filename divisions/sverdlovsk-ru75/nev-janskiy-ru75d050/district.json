@@ -1,0 +1,45 @@
+{
+  "id": "RU75D050",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nev'janskiy",
+    "en": "Nev'janskiy",
+    "slug": "nev-janskiy-ru75d050"
+  },
+  "code": {
+    "id": "RU75D050",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.444",
+    "lon": "60.408"
+  },
+  "metadata": {},
+  "source": {}
+}

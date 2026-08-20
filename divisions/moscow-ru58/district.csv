@@ -1,0 +1,118 @@
+id,name.local,name.en,name.slug,code.id,geo.lat,geo.lon
+RU58D019,Aehroport,Aehroport,aehroport-ru58d019,RU58D019,55.804,37.542
+RU58D001,Akademicheskiy,Akademicheskiy,akademicheskiy-ru58d001,RU58D001,55.689,37.577
+RU58D002,Altuf'evskiy,Altuf'evskiy,altuf-evskiy-ru58d002,RU58D002,55.879,37.578
+RU58D020,Arbat,Arbat,arbat-ru58d020,RU58D020,55.751,37.591
+RU58D003,Basmannyj,Basmannyj,basmannyj-ru58d003,RU58D003,55.765,37.671
+RU58D021,Begovoj,Begovoj,begovoj-ru58d021,RU58D021,55.782,37.566
+RU58D004,Beskudnikovskiy,Beskudnikovskiy,beskudnikovskiy-ru58d004,RU58D004,55.867,37.553
+RU58D022,Bibirevo,Bibirevo,bibirevo-ru58d022,RU58D022,55.891,37.608
+RU58D023,Birjuljovo Vostochnoe,Birjuljovo Vostochnoe,birjuljovo-vostochnoe-ru58d023,RU58D023,55.591,37.677
+RU58D024,Birjuljovo Zapadnoe,Birjuljovo Zapadnoe,birjuljovo-zapadnoe-ru58d024,RU58D024,55.588,37.637
+RU58D025,Boskoe,Boskoe,boskoe-ru58d025,RU58D025,55.815,37.709
+RU58D026,Brateevo,Brateevo,brateevo-ru58d026,RU58D026,55.633,37.772
+RU58D005,Butyrskiy,Butyrskiy,butyrskiy-ru58d005,RU58D005,55.814,37.591
+RU58D027,Caricyno,Caricyno,caricyno-ru58d027,RU58D027,55.626,37.647
+RU58D028,Cherjomushki,Cherjomushki,cherjomushki-ru58d028,RU58D028,55.665,37.56
+RU58D029,Chertanovo Central'noe,Chertanovo Central'noe,chertanovo-central-noe-ru58d029,RU58D029,55.614,37.604
+RU58D030,Chertanovo JUzhnoe,Chertanovo JUzhnoe,chertanovo-juzhnoe-ru58d030,RU58D030,55.59,37.597
+RU58D031,Chertanovo Severnoe,Chertanovo Severnoe,chertanovo-severnoe-ru58d031,RU58D031,55.633,37.603
+RU58D006,Donskoj,Donskoj,donskoj-ru58d006,RU58D006,55.705,37.6
+RU58D032,Dorogomilovo,Dorogomilovo,dorogomilovo-ru58d032,RU58D032,55.738,37.55
+RU58D033,Fili-Davydkovo,Fili-Davydkovo,fili-davydkovo-ru58d033,RU58D033,55.729,37.463
+RU58D034,Filjovskiy Park,Filjovskiy Park,filjovskiy-park-ru58d034,RU58D034,55.751,37.495
+RU58D035,Gol'janovo,Gol'janovo,gol-janovo-ru58d035,RU58D035,55.829,37.8
+RU58D007,Golovinskiy,Golovinskiy,golovinskiy-ru58d007,RU58D007,55.853,37.518
+RU58D036,Ivanovskoe,Ivanovskoe,ivanovskoe-ru58d036,RU58D036,55.773,37.824
+RU58D037,Izmajlovo,Izmajlovo,izmajlovo-ru58d037,RU58D037,55.785,37.772
+RU58D038,Jakimanka,Jakimanka,jakimanka-ru58d038,RU58D038,55.733,37.613
+RU58D039,Jasenevo,Jasenevo,jasenevo-ru58d039,RU58D039,55.609,37.551
+RU58D040,Juzhnoe Butovo,Juzhnoe Butovo,juzhnoe-butovo-ru58d040,RU58D040,55.531,37.549
+RU58D041,Juzhnoe Medvedkovo,Juzhnoe Medvedkovo,juzhnoe-medvedkovo-ru58d041,RU58D041,55.877,37.632
+RU58D042,Juzhnoe Tushino,Juzhnoe Tushino,juzhnoe-tushino-ru58d042,RU58D042,55.845,37.434
+RU58D008,Juzhnoportovyj,Juzhnoportovyj,juzhnoportovyj-ru58d008,RU58D008,55.717,37.675
+RU58D043,Kapotnja,Kapotnja,kapotnja-ru58d043,RU58D043,55.645,37.805
+RU58D044,Khamovniki,Khamovniki,khamovniki-ru58d044,RU58D044,55.728,37.58
+RU58D045,Khoroshjovo-Mnjovniki,Khoroshjovo-Mnjovniki,khoroshjovo-mnjovniki-ru58d045,RU58D045,55.775,37.47
+RU58D009,Khoroshjovskiy,Khoroshjovskiy,khoroshjovskiy-ru58d009,RU58D009,55.781,37.527
+RU58D046,Khovrino,Khovrino,khovrino-ru58d046,RU58D046,55.867,37.489
+RU58D047,Kon'kovo,Kon'kovo,kon-kovo-ru58d047,RU58D047,55.642,37.529
+RU58D048,Koptevo,Koptevo,koptevo-ru58d048,RU58D048,55.831,37.523
+RU58D049,Kosino-Ukhtomskiy,Kosino-Ukhtomskiy,kosino-ukhtomskiy-ru58d049,RU58D049,55.712,37.867
+RU58D050,Kotlovka,Kotlovka,kotlovka-ru58d050,RU58D050,55.677,37.597
+RU58D051,Krjukovo,Krjukovo,krjukovo-ru58d051,RU58D051,55.968,37.175
+RU58D052,Krylatskoe,Krylatskoe,krylatskoe-ru58d052,RU58D052,55.761,37.426
+RU58D053,Kuncevo,Kuncevo,kuncevo-ru58d053,RU58D053,55.808,37.379
+RU58D054,Kurkino,Kurkino,kurkino-ru58d054,RU58D054,55.891,37.386
+RU58D055,Kuz'minki,Kuz'minki,kuz-minki-ru58d055,RU58D055,55.701,37.77
+RU58D056,Lefortovo,Lefortovo,lefortovo-ru58d056,RU58D056,55.757,37.705
+RU58D057,Levoberezhnyj,Levoberezhnyj,levoberezhnyj-ru58d057,RU58D057,55.866,37.466
+RU58D058,Lianozovo,Lianozovo,lianozovo-ru58d058,RU58D058,55.901,37.574
+RU58D059,Ljublino,Ljublino,ljublino-ru58d059,RU58D059,55.672,37.792
+RU58D010,Losinoostrovskiy,Losinoostrovskiy,losinoostrovskiy-ru58d010,RU58D010,55.884,37.694
+RU58D060,Mar'ina Roshha,Mar'ina Roshha,mar-ina-roshha-ru58d060,RU58D060,55.798,37.608
+RU58D061,Mar'ino,Mar'ino,mar-ino-ru58d061,RU58D061,55.65,37.743
+RU58D062,Marfino,Marfino,marfino-ru58d062,RU58D062,55.832,37.587
+RU58D063,Matushkino,Matushkino,matushkino-ru58d063,RU58D063,56.007,37.202
+RU58D011,Meshhanskiy,Meshhanskiy,meshhanskiy-ru58d011,RU58D011,55.782,37.631
+RU58D064,Metrook,Metrook,metrook-ru58d064,RU58D064,55.841,37.747
+RU58D065,Mitino,Mitino,mitino-ru58d065,RU58D065,55.846,37.363
+RU58D012,Molzhaninovskiy,Molzhaninovskiy,molzhaninovskiy-ru58d012,RU58D012,55.932,37.384
+RU58D066,Moskvorech'e-Saburovo,Moskvorech'e-Saburovo,moskvorech-e-saburovo-ru58d066,RU58D066,55.644,37.663
+RU58D067,Nagatino-Sadovniki,Nagatino-Sadovniki,nagatino-sadovniki-ru58d067,RU58D067,55.671,37.642
+RU58D068,Nagatinskiy Zaton,Nagatinskiy Zaton,nagatinskiy-zaton-ru58d068,RU58D068,55.683,37.68
+RU58D013,Nagornyj,Nagornyj,nagornyj-ru58d013,RU58D013,55.67,37.615
+RU58D069,Nekrasovka,Nekrasovka,nekrasovka-ru58d069,RU58D069,55.691,37.939
+RU58D014,Nizheskiy,Nizheskiy,nizheskiy-ru58d014,RU58D014,55.726,37.722
+RU58D070,Novo-Peredelkino,Novo-Peredelkino,novo-peredelkino-ru58d070,RU58D070,55.65,37.359
+RU58D071,Novogireevo,Novogireevo,novogireevo-ru58d071,RU58D071,55.751,37.81
+RU58D072,Novokosino,Novokosino,novokosino-ru58d072,RU58D072,55.738,37.859
+RU58D016,Obruchevskiy,Obruchevskiy,obruchevskiy-ru58d016,RU58D016,55.657,37.514
+RU58D073,Ochakovo-Matveevskoe,Ochakovo-Matveevskoe,ochakovo-matveevskoe-ru58d073,RU58D073,55.69,37.448
+RU58D074,Orekhovo-Borisovo JUzhnoe,Orekhovo-Borisovo JUzhnoe,orekhovo-borisovo-juzhnoe-ru58d074,RU58D074,55.601,37.727
+RU58D075,Orekhovo-Borisovo Severnoe,Orekhovo-Borisovo Severnoe,orekhovo-borisovo-severnoe-ru58d075,RU58D075,55.621,37.705
+RU58D017,Ostankinskiy,Ostankinskiy,ostankinskiy-ru58d017,RU58D017,55.829,37.618
+RU58D076,Otradnoe,Otradnoe,otradnoe-ru58d076,RU58D076,55.864,37.602
+RU58D077,Pechatniki,Pechatniki,pechatniki-ru58d077,RU58D077,55.705,37.714
+RU58D078,Perovo,Perovo,perovo-ru58d078,RU58D078,55.749,37.769
+RU58D015,Podolsky,Podolsky,podolsky-ru58d015,RU58D015,55.394,37.241
+RU58D079,Pokrovskoe-Streshnevo,Pokrovskoe-Streshnevo,pokrovskoe-streshnevo-ru58d079,RU58D079,55.823,37.439
+RU58D080,Preobrazhenskoe,Preobrazhenskoe,preobrazhenskoe-ru58d080,RU58D080,55.797,37.721
+RU58D018,Presnenskiy,Presnenskiy,presnenskiy-ru58d018,RU58D018,55.761,37.553
+RU58D081,Prospekt Vernadskogo,Prospekt Vernadskogo,prospekt-vernadskogo-ru58d081,RU58D081,55.677,37.5
+RU58D082,Ramenki,Ramenki,ramenki-ru58d082,RU58D082,55.708,37.514
+RU58D111,Rjazanskiy,Rjazanskiy,rjazanskiy-ru58d111,RU58D111,55.725,37.767
+RU58D083,Rostokino,Rostokino,rostokino-ru58d083,RU58D083,55.837,37.65
+RU58D084,Savjolki,Savjolki,savjolki-ru58d084,RU58D084,55.991,37.238
+RU58D112,Savjolovskiy,Savjolovskiy,savjolovskiy-ru58d112,RU58D112,55.799,37.572
+RU58D085,Severnoe Butovo,Severnoe Butovo,severnoe-butovo-ru58d085,RU58D085,55.567,37.569
+RU58D086,Severnoe Izmajlovo,Severnoe Izmajlovo,severnoe-izmajlovo-ru58d086,RU58D086,55.806,37.798
+RU58D087,Severnoe Medvedkovo,Severnoe Medvedkovo,severnoe-medvedkovo-ru58d087,RU58D087,55.886,37.649
+RU58D088,Severnoe Tushino,Severnoe Tushino,severnoe-tushino-ru58d088,RU58D088,55.866,37.427
+RU58D089,Severnyj,Severnyj,severnyj-ru58d089,RU58D089,55.932,37.543
+RU58D090,Shhukino,Shhukino,shhukino-ru58d090,RU58D090,55.801,37.478
+RU58D091,Silino,Silino,silino-ru58d091,RU58D091,56,37.174
+RU58D094,Sokol,Sokol,sokol-ru58d094,RU58D094,55.804,37.509
+RU58D092,Sokol'niki,Sokol'niki,sokol-niki-ru58d092,RU58D092,55.8,37.679
+RU58D093,Sokolinaja Gora,Sokolinaja Gora,sokolinaja-gora-ru58d093,RU58D093,55.772,37.732
+RU58D095,Solncevo,Solncevo,solncevo-ru58d095,RU58D095,55.646,37.4
+RU58D096,Staroe Krjukovo,Staroe Krjukovo,staroe-krjukovo-ru58d096,RU58D096,55.982,37.201
+RU58D097,Strogino,Strogino,strogino-ru58d097,RU58D097,55.803,37.404
+RU58D098,Sviblovo,Sviblovo,sviblovo-ru58d098,RU58D098,55.855,37.641
+RU58D113,Taganskiy,Taganskiy,taganskiy-ru58d113,RU58D113,55.74,37.669
+RU58D099,Tekstil'shhiki,Tekstil'shhiki,tekstil-shhiki-ru58d099,RU58D099,55.706,37.739
+RU58D114,Timirjazevskiy,Timirjazevskiy,timirjazevskiy-ru58d114,RU58D114,55.827,37.555
+RU58D100,Tjoplyj Stan,Tjoplyj Stan,tjoplyj-stan-ru58d100,RU58D100,55.632,37.491
+RU58D101,Troparjovo-Nikulino,Troparjovo-Nikulino,troparjovo-nikulino-ru58d101,RU58D101,55.659,37.468
+RU58D115,Tverskoj,Tverskoj,tverskoj-ru58d115,RU58D115,55.771,37.608
+RU58D102,Veshnjaki,Veshnjaki,veshnjaki-ru58d102,RU58D102,55.729,37.817
+RU58D103,Vnukovo,Vnukovo,vnukovo-ru58d103,RU58D103,55.603,37.273
+RU58D116,Vojkovskiy,Vojkovskiy,vojkovskiy-ru58d116,RU58D116,55.825,37.499
+RU58D104,Vostochnoe Degunino,Vostochnoe Degunino,vostochnoe-degunino-ru58d104,RU58D104,55.885,37.559
+RU58D105,Vostochnoe Izmajlovo,Vostochnoe Izmajlovo,vostochnoe-izmajlovo-ru58d105,RU58D105,55.799,37.823
+RU58D117,Vostochnyj,Vostochnyj,vostochnyj-ru58d117,RU58D117,55.814,37.871
+RU58D106,Vykhino-ZHulebino,Vykhino-ZHulebino,vykhino-zhulebino-ru58d106,RU58D106,55.697,37.82
+RU58D107,Zamoskvorech'e,Zamoskvorech'e,zamoskvorech-e-ru58d107,RU58D107,55.735,37.635
+RU58D108,Zapadnoe Degunino,Zapadnoe Degunino,zapadnoe-degunino-ru58d108,RU58D108,55.881,37.507
+RU58D109,Zjablikovo,Zjablikovo,zjablikovo-ru58d109,RU58D109,55.621,37.745
+RU58D110,Zjuzino,Zjuzino,zjuzino-ru58d110,RU58D110,55.654,37.59

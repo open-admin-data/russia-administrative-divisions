@@ -1,0 +1,45 @@
+{
+  "id": "RU12D057",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'-Kalmanskiy",
+    "en": "Ust'-Kalmanskiy",
+    "slug": "ust-kalmanskiy-ru12d057"
+  },
+  "code": {
+    "id": "RU12D057",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.971",
+    "lon": "83.437"
+  },
+  "metadata": {},
+  "source": {}
+}

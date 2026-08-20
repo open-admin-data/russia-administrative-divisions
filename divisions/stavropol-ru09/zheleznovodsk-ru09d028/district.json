@@ -1,0 +1,45 @@
+{
+  "id": "RU09D028",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zheleznovodsk",
+    "en": "Zheleznovodsk",
+    "slug": "zheleznovodsk-ru09d028"
+  },
+  "code": {
+    "id": "RU09D028",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU09",
+    "level": 1,
+    "name": {
+      "local": "Stavropol",
+      "en": "Stavropol",
+      "slug": "stavropol-ru09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.108",
+    "lon": "43.07"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU32D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bystrinskiy",
+    "en": "Bystrinskiy",
+    "slug": "bystrinskiy-ru32d004"
+  },
+  "code": {
+    "id": "RU32D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU32",
+    "level": 1,
+    "name": {
+      "local": "Kamchatka",
+      "en": "Kamchatka",
+      "slug": "kamchatka-ru32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.542",
+    "lon": "158.144"
+  },
+  "metadata": {},
+  "source": {}
+}

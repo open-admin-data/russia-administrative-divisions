@@ -1,0 +1,45 @@
+{
+  "id": "RU58D094",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sokol",
+    "en": "Sokol",
+    "slug": "sokol-ru58d094"
+  },
+  "code": {
+    "id": "RU58D094",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.804",
+    "lon": "37.509"
+  },
+  "metadata": {},
+  "source": {}
+}

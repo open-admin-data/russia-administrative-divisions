@@ -1,0 +1,33 @@
+{
+  "id": "RU57",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Orenburg",
+    "en": "Orenburg",
+    "slug": "orenburg-ru57"
+  },
+  "code": {
+    "id": "RU57",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 39
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.137",
+    "lon": "54.356"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/orenburg-ru57/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

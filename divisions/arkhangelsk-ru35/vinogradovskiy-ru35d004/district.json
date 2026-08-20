@@ -1,0 +1,45 @@
+{
+  "id": "RU35D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vinogradovskiy",
+    "en": "Vinogradovskiy",
+    "slug": "vinogradovskiy-ru35d004"
+  },
+  "code": {
+    "id": "RU35D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU35",
+    "level": 1,
+    "name": {
+      "local": "Arkhangelsk",
+      "en": "Arkhangelsk",
+      "slug": "arkhangelsk-ru35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "62.831",
+    "lon": "43.402"
+  },
+  "metadata": {},
+  "source": {}
+}

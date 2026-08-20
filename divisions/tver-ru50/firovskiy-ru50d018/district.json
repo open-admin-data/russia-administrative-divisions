@@ -1,0 +1,45 @@
+{
+  "id": "RU50D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Firovskiy",
+    "en": "Firovskiy",
+    "slug": "firovskiy-ru50d018"
+  },
+  "code": {
+    "id": "RU50D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.484",
+    "lon": "33.71"
+  },
+  "metadata": {},
+  "source": {}
+}

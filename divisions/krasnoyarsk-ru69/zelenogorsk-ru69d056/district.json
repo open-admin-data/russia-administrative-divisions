@@ -1,0 +1,45 @@
+{
+  "id": "RU69D056",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zelenogorsk",
+    "en": "Zelenogorsk",
+    "slug": "zelenogorsk-ru69d056"
+  },
+  "code": {
+    "id": "RU69D056",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.09",
+    "lon": "94.563"
+  },
+  "metadata": {},
+  "source": {}
+}

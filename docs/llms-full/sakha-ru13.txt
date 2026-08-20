@@ -1,0 +1,189 @@
+# Sakha — Russia Administrative Divisions
+
+> 36 districts
+> Code: RU13
+> Coordinates: 64.813, 124.71
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Abyjskiy
+
+Code: RU13D001, Coordinates: 68.088, 144.479
+
+
+### Aldanskiy
+
+Code: RU13D002, Coordinates: 58.862, 127.772
+
+
+### Allaikhovskiy
+
+Code: RU13D003, Coordinates: 70.816, 147.388
+
+
+### Amginskiy
+
+Code: RU13D004, Coordinates: 60.762, 131.57
+
+
+### Anabarskiy
+
+Code: RU13D005, Coordinates: 73.689, 110.975
+
+
+### Bulunskiy
+
+Code: RU13D006, Coordinates: 71.109, 125.811
+
+
+### Churapchinskiy
+
+Code: RU13D007, Coordinates: 61.975, 132.289
+
+
+### Ehveno-Bytantajskiy
+
+Code: RU13D008, Coordinates: 67.66, 129.046
+
+
+### Gornyj
+
+Code: RU13D009, Coordinates: 62.299, 126.222
+
+
+### Jakutsk
+
+Code: RU13D010, Coordinates: 62.084, 129.117
+
+
+### Khangalasskiy
+
+Code: RU13D011, Coordinates: 61.475, 128.075
+
+
+### Kobjajskiy
+
+Code: RU13D012, Coordinates: 65.032, 128.817
+
+
+### Megino-Kangalasskiy
+
+Code: RU13D013, Coordinates: 61.821, 130.542
+
+
+### Mirninskiy
+
+Code: RU13D014, Coordinates: 64.6, 110.754
+
+
+### Momskiy
+
+Code: RU13D015, Coordinates: 65.816, 145.866
+
+
+### Namskiy
+
+Code: RU13D016, Coordinates: 62.929, 129.168
+
+
+### Nerjungrinskiy
+
+Code: RU13D017, Coordinates: 56.68, 125.77
+
+
+### New Siberia Islands
+
+Code: RU13D020, Coordinates: 75.427, 138.967
+
+
+### Nizhnekolymskiy
+
+Code: RU13D018, Coordinates: 69.651, 162.472
+
+
+### Njurbinskiy
+
+Code: RU13D019, Coordinates: 64.226, 117.35
+
+
+### Ojmjakonskiy
+
+Code: RU13D021, Coordinates: 63.621, 142.639
+
+
+### Olenjokskiy
+
+Code: RU13D022, Coordinates: 66.811, 106.006
+
+
+### Oljokminskiy
+
+Code: RU13D023, Coordinates: 59.784, 120.808
+
+
+### Srednekolymskiy
+
+Code: RU13D024, Coordinates: 67.694, 153.42
+
+
+### Suntarskiy
+
+Code: RU13D025, Coordinates: 62.368, 116.762
+
+
+### Tattinskiy
+
+Code: RU13D026, Coordinates: 62.677, 133.288
+
+
+### Tomponskiy
+
+Code: RU13D027, Coordinates: 64.178, 136.627
+
+
+### Ust&#39;-Aldanskiy
+
+Code: RU13D028, Coordinates: 63.017, 131.318
+
+
+### Ust&#39;-JAnskiy
+
+Code: RU13D029, Coordinates: 69.787, 139.17
+
+
+### Ust&#39;-Majskiy
+
+Code: RU13D030, Coordinates: 60.584, 136.209
+
+
+### Verkhnekolymskiy
+
+Code: RU13D031, Coordinates: 65.944, 150.081
+
+
+### Verkhneviljujskiy
+
+Code: RU13D032, Coordinates: 63.332, 120.387
+
+
+### Verkhojanskiy
+
+Code: RU13D033, Coordinates: 67.79, 135.329
+
+
+### Viljujskiy
+
+Code: RU13D034, Coordinates: 64.094, 122.373
+
+
+### Zhataj
+
+Code: RU13D035, Coordinates: 62.164, 129.825
+
+
+### Zhiganskiy
+
+Code: RU13D036, Coordinates: 66.953, 123.009
+
+

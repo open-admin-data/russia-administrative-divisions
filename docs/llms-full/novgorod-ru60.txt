@@ -1,0 +1,119 @@
+# Novgorod — Russia Administrative Divisions
+
+> 22 districts
+> Code: RU60
+> Coordinates: 58.267, 31.989
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Bateckij
+
+Code: RU60D003, Coordinates: 58.556, 30.396
+
+
+### Borovichskiy
+
+Code: RU60D001, Coordinates: 58.452, 34.031
+
+
+### Chudovskiy
+
+Code: RU60D004, Coordinates: 59.126, 31.747
+
+
+### Demjanskiy
+
+Code: RU60D005, Coordinates: 57.741, 32.402
+
+
+### Kholmskiy
+
+Code: RU60D006, Coordinates: 57.094, 31.186
+
+
+### Khvojninskiy
+
+Code: RU60D007, Coordinates: 58.939, 34.427
+
+
+### Kresteckij
+
+Code: RU60D008, Coordinates: 58.27, 32.478
+
+
+### Ljubytinskiy
+
+Code: RU60D009, Coordinates: 58.99, 33.406
+
+
+### Malovisherskiy
+
+Code: RU60D010, Coordinates: 58.797, 32.428
+
+
+### Marjovskiy
+
+Code: RU60D011, Coordinates: 57.35, 32.115
+
+
+### Moshenskoj
+
+Code: RU60D012, Coordinates: 58.464, 34.805
+
+
+### Novskiy
+
+Code: RU60D013, Coordinates: 58.522, 31.671
+
+
+### Okulovskiy
+
+Code: RU60D002, Coordinates: 58.434, 33.186
+
+
+### Parfinskiy
+
+Code: RU60D014, Coordinates: 57.992, 31.863
+
+
+### Pestovskiy
+
+Code: RU60D015, Coordinates: 58.636, 35.634
+
+
+### Poddorskiy
+
+Code: RU60D016, Coordinates: 57.551, 31.067
+
+
+### Shimskiy
+
+Code: RU60D017, Coordinates: 58.285, 30.57
+
+
+### Soleckij
+
+Code: RU60D018, Coordinates: 58.074, 30.166
+
+
+### Starorusskiy
+
+Code: RU60D019, Coordinates: 57.974, 31.264
+
+
+### Valdajskiy
+
+Code: RU60D020, Coordinates: 57.921, 33.179
+
+
+### Velikij Nov
+
+Code: RU60D021, Coordinates: 58.536, 31.279
+
+
+### Volotovskiy
+
+Code: RU60D022, Coordinates: 57.867, 30.766
+
+

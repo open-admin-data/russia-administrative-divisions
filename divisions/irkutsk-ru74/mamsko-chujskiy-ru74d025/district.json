@@ -1,0 +1,45 @@
+{
+  "id": "RU74D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mamsko-Chujskiy",
+    "en": "Mamsko-Chujskiy",
+    "slug": "mamsko-chujskiy-ru74d025"
+  },
+  "code": {
+    "id": "RU74D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.847",
+    "lon": "112.256"
+  },
+  "metadata": {},
+  "source": {}
+}

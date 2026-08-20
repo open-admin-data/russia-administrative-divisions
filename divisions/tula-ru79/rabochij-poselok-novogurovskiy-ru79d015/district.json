@@ -1,0 +1,45 @@
+{
+  "id": "RU79D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rabochij Poselok Novogurovskiy",
+    "en": "Rabochij Poselok Novogurovskiy",
+    "slug": "rabochij-poselok-novogurovskiy-ru79d015"
+  },
+  "code": {
+    "id": "RU79D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU79",
+    "level": 1,
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.478",
+    "lon": "37.333"
+  },
+  "metadata": {},
+  "source": {}
+}

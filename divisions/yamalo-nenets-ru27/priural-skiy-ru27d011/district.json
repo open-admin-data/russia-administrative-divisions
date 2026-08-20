@@ -1,0 +1,45 @@
+{
+  "id": "RU27D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Priural'skiy",
+    "en": "Priural'skiy",
+    "slug": "priural-skiy-ru27d011"
+  },
+  "code": {
+    "id": "RU27D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU27",
+    "level": 1,
+    "name": {
+      "local": "Yamalo-Nenets",
+      "en": "Yamalo-Nenets",
+      "slug": "yamalo-nenets-ru27"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "67.194",
+    "lon": "67.7"
+  },
+  "metadata": {},
+  "source": {}
+}

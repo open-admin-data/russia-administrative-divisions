@@ -1,0 +1,45 @@
+{
+  "id": "RU74D027",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nukutskiy",
+    "en": "Nukutskiy",
+    "slug": "nukutskiy-ru74d027"
+  },
+  "code": {
+    "id": "RU74D027",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.728",
+    "lon": "102.867"
+  },
+  "metadata": {},
+  "source": {}
+}

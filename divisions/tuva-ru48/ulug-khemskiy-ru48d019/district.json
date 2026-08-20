@@ -1,0 +1,45 @@
+{
+  "id": "RU48D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ulug-Khemskiy",
+    "en": "Ulug-Khemskiy",
+    "slug": "ulug-khemskiy-ru48d019"
+  },
+  "code": {
+    "id": "RU48D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU48",
+    "level": 1,
+    "name": {
+      "local": "Tuva",
+      "en": "Tuva",
+      "slug": "tuva-ru48"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.522",
+    "lon": "92.9"
+  },
+  "metadata": {},
+  "source": {}
+}

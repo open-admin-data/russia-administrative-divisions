@@ -1,0 +1,45 @@
+{
+  "id": "RU69D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bol'shemurtinskiy",
+    "en": "Bol'shemurtinskiy",
+    "slug": "bol-shemurtinskiy-ru69d014"
+  },
+  "code": {
+    "id": "RU69D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.982",
+    "lon": "93.061"
+  },
+  "metadata": {},
+  "source": {}
+}

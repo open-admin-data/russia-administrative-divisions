@@ -1,0 +1,45 @@
+{
+  "id": "RU06D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Verkhneketskiy",
+    "en": "Verkhneketskiy",
+    "slug": "verkhneketskiy-ru06d018"
+  },
+  "code": {
+    "id": "RU06D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU06",
+    "level": 1,
+    "name": {
+      "local": "Tomsk",
+      "en": "Tomsk",
+      "slug": "tomsk-ru06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.967",
+    "lon": "85.436"
+  },
+  "metadata": {},
+  "source": {}
+}

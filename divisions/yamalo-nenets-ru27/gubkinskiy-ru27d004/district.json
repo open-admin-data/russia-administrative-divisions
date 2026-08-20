@@ -1,0 +1,45 @@
+{
+  "id": "RU27D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gubkinskiy",
+    "en": "Gubkinskiy",
+    "slug": "gubkinskiy-ru27d004"
+  },
+  "code": {
+    "id": "RU27D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU27",
+    "level": 1,
+    "name": {
+      "local": "Yamalo-Nenets",
+      "en": "Yamalo-Nenets",
+      "slug": "yamalo-nenets-ru27"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "64.413",
+    "lon": "76.388"
+  },
+  "metadata": {},
+  "source": {}
+}

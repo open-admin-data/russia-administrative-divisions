@@ -1,0 +1,33 @@
+{
+  "id": "RU78",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Dagestan",
+    "en": "Dagestan",
+    "slug": "dagestan-ru78"
+  },
+  "code": {
+    "id": "RU78",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 51
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.465",
+    "lon": "47.041"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/dagestan-ru78/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

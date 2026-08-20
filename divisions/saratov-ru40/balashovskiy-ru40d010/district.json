@@ -1,0 +1,45 @@
+{
+  "id": "RU40D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Balashovskiy",
+    "en": "Balashovskiy",
+    "slug": "balashovskiy-ru40d010"
+  },
+  "code": {
+    "id": "RU40D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.565",
+    "lon": "43.227"
+  },
+  "metadata": {},
+  "source": {}
+}

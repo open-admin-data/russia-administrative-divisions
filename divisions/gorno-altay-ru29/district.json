@@ -1,0 +1,497 @@
+[
+  {
+    "id": "RU29D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chemal'skiy",
+      "en": "Chemal'skiy",
+      "slug": "chemal-skiy-ru29d005"
+    },
+    "code": {
+      "id": "RU29D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU29",
+        "level": 1,
+        "name": {
+          "local": "Gorno-Altay",
+          "en": "Gorno-Altay",
+          "slug": "gorno-altay-ru29"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.366",
+      "lon": "86.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU29D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chojskiy",
+      "en": "Chojskiy",
+      "slug": "chojskiy-ru29d006"
+    },
+    "code": {
+      "id": "RU29D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU29",
+        "level": 1,
+        "name": {
+          "local": "Gorno-Altay",
+          "en": "Gorno-Altay",
+          "slug": "gorno-altay-ru29"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.756",
+      "lon": "86.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU29D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gorno-Altajsk",
+      "en": "Gorno-Altajsk",
+      "slug": "gorno-altajsk-ru29d007"
+    },
+    "code": {
+      "id": "RU29D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU29",
+        "level": 1,
+        "name": {
+          "local": "Gorno-Altay",
+          "en": "Gorno-Altay",
+          "slug": "gorno-altay-ru29"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.945",
+      "lon": "85.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU29D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kosh-Agachskiy",
+      "en": "Kosh-Agachskiy",
+      "slug": "kosh-agachskiy-ru29d003"
+    },
+    "code": {
+      "id": "RU29D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU29",
+        "level": 1,
+        "name": {
+          "local": "Gorno-Altay",
+          "en": "Gorno-Altay",
+          "slug": "gorno-altay-ru29"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.679",
+      "lon": "87.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU29D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Majminskiy",
+      "en": "Majminskiy",
+      "slug": "majminskiy-ru29d008"
+    },
+    "code": {
+      "id": "RU29D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU29",
+        "level": 1,
+        "name": {
+          "local": "Gorno-Altay",
+          "en": "Gorno-Altay",
+          "slug": "gorno-altay-ru29"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.812",
+      "lon": "86.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU29D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ongudajskiy",
+      "en": "Ongudajskiy",
+      "slug": "ongudajskiy-ru29d009"
+    },
+    "code": {
+      "id": "RU29D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU29",
+        "level": 1,
+        "name": {
+          "local": "Gorno-Altay",
+          "en": "Gorno-Altay",
+          "slug": "gorno-altay-ru29"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.721",
+      "lon": "86.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU29D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shebalinskiy",
+      "en": "Shebalinskiy",
+      "slug": "shebalinskiy-ru29d010"
+    },
+    "code": {
+      "id": "RU29D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU29",
+        "level": 1,
+        "name": {
+          "local": "Gorno-Altay",
+          "en": "Gorno-Altay",
+          "slug": "gorno-altay-ru29"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.324",
+      "lon": "85.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU29D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Turochakskiy",
+      "en": "Turochakskiy",
+      "slug": "turochakskiy-ru29d002"
+    },
+    "code": {
+      "id": "RU29D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU29",
+        "level": 1,
+        "name": {
+          "local": "Gorno-Altay",
+          "en": "Gorno-Altay",
+          "slug": "gorno-altay-ru29"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.023",
+      "lon": "87.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU29D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ulaganskiy",
+      "en": "Ulaganskiy",
+      "slug": "ulaganskiy-ru29d004"
+    },
+    "code": {
+      "id": "RU29D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU29",
+        "level": 1,
+        "name": {
+          "local": "Gorno-Altay",
+          "en": "Gorno-Altay",
+          "slug": "gorno-altay-ru29"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.764",
+      "lon": "88.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU29D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Kanskiy",
+      "en": "Ust'-Kanskiy",
+      "slug": "ust-kanskiy-ru29d011"
+    },
+    "code": {
+      "id": "RU29D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU29",
+        "level": 1,
+        "name": {
+          "local": "Gorno-Altay",
+          "en": "Gorno-Altay",
+          "slug": "gorno-altay-ru29"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.022",
+      "lon": "84.807"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU29D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Koksinskiy",
+      "en": "Ust'-Koksinskiy",
+      "slug": "ust-koksinskiy-ru29d001"
+    },
+    "code": {
+      "id": "RU29D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU29",
+        "level": 1,
+        "name": {
+          "local": "Gorno-Altay",
+          "en": "Gorno-Altay",
+          "slug": "gorno-altay-ru29"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.065",
+      "lon": "85.538"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

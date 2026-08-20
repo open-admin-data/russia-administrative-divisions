@@ -1,0 +1,45 @@
+{
+  "id": "RU37D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sobinskiy",
+    "en": "Sobinskiy",
+    "slug": "sobinskiy-ru37d002"
+  },
+  "code": {
+    "id": "RU37D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU37",
+    "level": 1,
+    "name": {
+      "local": "Vladimir",
+      "en": "Vladimir",
+      "slug": "vladimir-ru37"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.982",
+    "lon": "40.026"
+  },
+  "metadata": {},
+  "source": {}
+}

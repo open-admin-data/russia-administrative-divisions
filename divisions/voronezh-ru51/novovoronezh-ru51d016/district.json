@@ -1,0 +1,45 @@
+{
+  "id": "RU51D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novovoronezh",
+    "en": "Novovoronezh",
+    "slug": "novovoronezh-ru51d016"
+  },
+  "code": {
+    "id": "RU51D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.307",
+    "lon": "39.214"
+  },
+  "metadata": {},
+  "source": {}
+}

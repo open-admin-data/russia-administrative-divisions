@@ -1,0 +1,45 @@
+{
+  "id": "RU58D056",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Lefortovo",
+    "en": "Lefortovo",
+    "slug": "lefortovo-ru58d056"
+  },
+  "code": {
+    "id": "RU58D056",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.757",
+    "lon": "37.705"
+  },
+  "metadata": {},
+  "source": {}
+}

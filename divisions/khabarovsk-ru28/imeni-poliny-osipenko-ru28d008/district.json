@@ -1,0 +1,45 @@
+{
+  "id": "RU28D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Imeni Poliny Osipenko",
+    "en": "Imeni Poliny Osipenko",
+    "slug": "imeni-poliny-osipenko-ru28d008"
+  },
+  "code": {
+    "id": "RU28D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU28",
+    "level": 1,
+    "name": {
+      "local": "Khabarovsk",
+      "en": "Khabarovsk",
+      "slug": "khabarovsk-ru28"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.452",
+    "lon": "136.394"
+  },
+  "metadata": {},
+  "source": {}
+}

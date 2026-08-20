@@ -1,0 +1,45 @@
+{
+  "id": "RU49D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Koz'modem'jansk",
+    "en": "Koz'modem'jansk",
+    "slug": "koz-modem-jansk-ru49d005"
+  },
+  "code": {
+    "id": "RU49D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU49",
+    "level": 1,
+    "name": {
+      "local": "Mari El",
+      "en": "Mari El",
+      "slug": "mari-el-ru49"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.327",
+    "lon": "46.555"
+  },
+  "metadata": {},
+  "source": {}
+}

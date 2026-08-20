@@ -1,0 +1,33 @@
+{
+  "id": "RU29",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Gorno-Altay",
+    "en": "Gorno-Altay",
+    "slug": "gorno-altay-ru29"
+  },
+  "code": {
+    "id": "RU29",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.939",
+    "lon": "86.813"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/gorno-altay-ru29/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

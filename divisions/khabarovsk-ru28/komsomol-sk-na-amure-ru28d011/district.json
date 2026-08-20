@@ -1,0 +1,45 @@
+{
+  "id": "RU28D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Komsomol'sk-na-Amure",
+    "en": "Komsomol'sk-na-Amure",
+    "slug": "komsomol-sk-na-amure-ru28d011"
+  },
+  "code": {
+    "id": "RU28D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU28",
+    "level": 1,
+    "name": {
+      "local": "Khabarovsk",
+      "en": "Khabarovsk",
+      "slug": "khabarovsk-ru28"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.554",
+    "lon": "136.962"
+  },
+  "metadata": {},
+  "source": {}
+}

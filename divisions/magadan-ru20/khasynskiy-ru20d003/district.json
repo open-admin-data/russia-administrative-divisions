@@ -1,0 +1,45 @@
+{
+  "id": "RU20D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Khasynskiy",
+    "en": "Khasynskiy",
+    "slug": "khasynskiy-ru20d003"
+  },
+  "code": {
+    "id": "RU20D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU20",
+    "level": 1,
+    "name": {
+      "local": "Magadan",
+      "en": "Magadan",
+      "slug": "magadan-ru20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU20",
+      "level": 1,
+      "name": {
+        "local": "Magadan",
+        "en": "Magadan",
+        "slug": "magadan-ru20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.353",
+    "lon": "152.032"
+  },
+  "metadata": {},
+  "source": {}
+}

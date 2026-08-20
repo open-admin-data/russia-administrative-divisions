@@ -1,0 +1,1847 @@
+[
+  {
+    "id": "RU36D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bardymskiy",
+      "en": "Bardymskiy",
+      "slug": "bardymskiy-ru36d006"
+    },
+    "code": {
+      "id": "RU36D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.842",
+      "lon": "55.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bereznikovskiy",
+      "en": "Bereznikovskiy",
+      "slug": "bereznikovskiy-ru36d007"
+    },
+    "code": {
+      "id": "RU36D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.416",
+      "lon": "56.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bol'shesosnovskiy",
+      "en": "Bol'shesosnovskiy",
+      "slug": "bol-shesosnovskiy-ru36d008"
+    },
+    "code": {
+      "id": "RU36D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.544",
+      "lon": "54.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chajkovskiy",
+      "en": "Chajkovskiy",
+      "slug": "chajkovskiy-ru36d009"
+    },
+    "code": {
+      "id": "RU36D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.68",
+      "lon": "54.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chastinskiy",
+      "en": "Chastinskiy",
+      "slug": "chastinskiy-ru36d010"
+    },
+    "code": {
+      "id": "RU36D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.219",
+      "lon": "54.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cherdynskiy",
+      "en": "Cherdynskiy",
+      "slug": "cherdynskiy-ru36d011"
+    },
+    "code": {
+      "id": "RU36D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.969",
+      "lon": "56.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chernushinskiy",
+      "en": "Chernushinskiy",
+      "slug": "chernushinskiy-ru36d012"
+    },
+    "code": {
+      "id": "RU36D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.523",
+      "lon": "56.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chusovskoj",
+      "en": "Chusovskoj",
+      "slug": "chusovskoj-ru36d013"
+    },
+    "code": {
+      "id": "RU36D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.391",
+      "lon": "57.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dobrjanskiy",
+      "en": "Dobrjanskiy",
+      "slug": "dobrjanskiy-ru36d014"
+    },
+    "code": {
+      "id": "RU36D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.613",
+      "lon": "56.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Elovskiy",
+      "en": "Elovskiy",
+      "slug": "elovskiy-ru36d015"
+    },
+    "code": {
+      "id": "RU36D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.909",
+      "lon": "54.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gajnskiy",
+      "en": "Gajnskiy",
+      "slug": "gajnskiy-ru36d016"
+    },
+    "code": {
+      "id": "RU36D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.464",
+      "lon": "54.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gornozavodskiy",
+      "en": "Gornozavodskiy",
+      "slug": "gornozavodskiy-ru36d017"
+    },
+    "code": {
+      "id": "RU36D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.573",
+      "lon": "58.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gremjachinskiy",
+      "en": "Gremjachinskiy",
+      "slug": "gremjachinskiy-ru36d018"
+    },
+    "code": {
+      "id": "RU36D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.669",
+      "lon": "57.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gubakhinskiy",
+      "en": "Gubakhinskiy",
+      "slug": "gubakhinskiy-ru36d019"
+    },
+    "code": {
+      "id": "RU36D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.874",
+      "lon": "57.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jurlinskiy",
+      "en": "Jurlinskiy",
+      "slug": "jurlinskiy-ru36d020"
+    },
+    "code": {
+      "id": "RU36D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.439",
+      "lon": "53.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jus'vinskiy",
+      "en": "Jus'vinskiy",
+      "slug": "jus-vinskiy-ru36d021"
+    },
+    "code": {
+      "id": "RU36D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.09",
+      "lon": "55.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karagajskiy",
+      "en": "Karagajskiy",
+      "slug": "karagajskiy-ru36d022"
+    },
+    "code": {
+      "id": "RU36D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.452",
+      "lon": "55.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kishertskiy",
+      "en": "Kishertskiy",
+      "slug": "kishertskiy-ru36d023"
+    },
+    "code": {
+      "id": "RU36D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.331",
+      "lon": "57.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kizelovskiy",
+      "en": "Kizelovskiy",
+      "slug": "kizelovskiy-ru36d024"
+    },
+    "code": {
+      "id": "RU36D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.141",
+      "lon": "58.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kochevskiy",
+      "en": "Kochevskiy",
+      "slug": "kochevskiy-ru36d025"
+    },
+    "code": {
+      "id": "RU36D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.749",
+      "lon": "54.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kosinskiy",
+      "en": "Kosinskiy",
+      "slug": "kosinskiy-ru36d026"
+    },
+    "code": {
+      "id": "RU36D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.918",
+      "lon": "55.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnovisherskiy",
+      "en": "Krasnovisherskiy",
+      "slug": "krasnovisherskiy-ru36d001"
+    },
+    "code": {
+      "id": "RU36D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.365",
+      "lon": "58.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kudymkar",
+      "en": "Kudymkar",
+      "slug": "kudymkar-ru36d027"
+    },
+    "code": {
+      "id": "RU36D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.017",
+      "lon": "54.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kudymkarskiy",
+      "en": "Kudymkarskiy",
+      "slug": "kudymkarskiy-ru36d028"
+    },
+    "code": {
+      "id": "RU36D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.945",
+      "lon": "54.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kuedinskiy",
+      "en": "Kuedinskiy",
+      "slug": "kuedinskiy-ru36d029"
+    },
+    "code": {
+      "id": "RU36D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.563",
+      "lon": "55.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kungur",
+      "en": "Kungur",
+      "slug": "kungur-ru36d030"
+    },
+    "code": {
+      "id": "RU36D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.418",
+      "lon": "56.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kungurskiy",
+      "en": "Kungurskiy",
+      "slug": "kungurskiy-ru36d031"
+    },
+    "code": {
+      "id": "RU36D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.402",
+      "lon": "56.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lys'venskiy",
+      "en": "Lys'venskiy",
+      "slug": "lys-venskiy-ru36d032"
+    },
+    "code": {
+      "id": "RU36D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.987",
+      "lon": "57.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nytvenskiy",
+      "en": "Nytvenskiy",
+      "slug": "nytvenskiy-ru36d033"
+    },
+    "code": {
+      "id": "RU36D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.201",
+      "lon": "55.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ocherskiy",
+      "en": "Ocherskiy",
+      "slug": "ocherskiy-ru36d034"
+    },
+    "code": {
+      "id": "RU36D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.892",
+      "lon": "54.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Okhanskiy",
+      "en": "Okhanskiy",
+      "slug": "okhanskiy-ru36d002"
+    },
+    "code": {
+      "id": "RU36D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.687",
+      "lon": "55.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ordinskiy",
+      "en": "Ordinskiy",
+      "slug": "ordinskiy-ru36d035"
+    },
+    "code": {
+      "id": "RU36D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.139",
+      "lon": "56.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Perm'",
+      "en": "Perm'",
+      "slug": "perm-ru36d004"
+    },
+    "code": {
+      "id": "RU36D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.06",
+      "lon": "56.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Permskiy",
+      "en": "Permskiy",
+      "slug": "permskiy-ru36d003"
+    },
+    "code": {
+      "id": "RU36D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.726",
+      "lon": "55.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sivinskiy",
+      "en": "Sivinskiy",
+      "slug": "sivinskiy-ru36d036"
+    },
+    "code": {
+      "id": "RU36D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.478",
+      "lon": "54.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Solikamsk",
+      "en": "Solikamsk",
+      "slug": "solikamsk-ru36d038"
+    },
+    "code": {
+      "id": "RU36D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.628",
+      "lon": "56.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Solikamskiy",
+      "en": "Solikamskiy",
+      "slug": "solikamskiy-ru36d037"
+    },
+    "code": {
+      "id": "RU36D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.892",
+      "lon": "56.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Suksunskiy",
+      "en": "Suksunskiy",
+      "slug": "suksunskiy-ru36d005"
+    },
+    "code": {
+      "id": "RU36D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.067",
+      "lon": "57.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uinskiy",
+      "en": "Uinskiy",
+      "slug": "uinskiy-ru36d039"
+    },
+    "code": {
+      "id": "RU36D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.834",
+      "lon": "56.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vereshhaginskiy",
+      "en": "Vereshhaginskiy",
+      "slug": "vereshhaginskiy-ru36d040"
+    },
+    "code": {
+      "id": "RU36D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.067",
+      "lon": "54.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU36D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zvezdnyj",
+      "en": "Zvezdnyj",
+      "slug": "zvezdnyj-ru36d041"
+    },
+    "code": {
+      "id": "RU36D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU36",
+        "level": 1,
+        "name": {
+          "local": "Perm",
+          "en": "Perm",
+          "slug": "perm-ru36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.72",
+      "lon": "56.29"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

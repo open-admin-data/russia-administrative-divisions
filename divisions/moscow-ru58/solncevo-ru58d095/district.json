@@ -1,0 +1,45 @@
+{
+  "id": "RU58D095",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Solncevo",
+    "en": "Solncevo",
+    "slug": "solncevo-ru58d095"
+  },
+  "code": {
+    "id": "RU58D095",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.646",
+    "lon": "37.4"
+  },
+  "metadata": {},
+  "source": {}
+}

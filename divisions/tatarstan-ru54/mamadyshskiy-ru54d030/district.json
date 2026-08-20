@@ -1,0 +1,45 @@
+{
+  "id": "RU54D030",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mamadyshskiy",
+    "en": "Mamadyshskiy",
+    "slug": "mamadyshskiy-ru54d030"
+  },
+  "code": {
+    "id": "RU54D030",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.726",
+    "lon": "51.144"
+  },
+  "metadata": {},
+  "source": {}
+}

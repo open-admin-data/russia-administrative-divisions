@@ -1,0 +1,45 @@
+{
+  "id": "RU50D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ves'egonskiy",
+    "en": "Ves'egonskiy",
+    "slug": "ves-egonskiy-ru50d007"
+  },
+  "code": {
+    "id": "RU50D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.578",
+    "lon": "37.046"
+  },
+  "metadata": {},
+  "source": {}
+}

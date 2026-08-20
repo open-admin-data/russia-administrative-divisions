@@ -1,0 +1,45 @@
+{
+  "id": "RU37D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vladimir",
+    "en": "Vladimir",
+    "slug": "vladimir-ru37d006"
+  },
+  "code": {
+    "id": "RU37D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU37",
+    "level": 1,
+    "name": {
+      "local": "Vladimir",
+      "en": "Vladimir",
+      "slug": "vladimir-ru37"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.127",
+    "lon": "40.398"
+  },
+  "metadata": {},
+  "source": {}
+}

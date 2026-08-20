@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "RU50D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Andreapol'skiy",
+      "en": "Andreapol'skiy",
+      "slug": "andreapol-skiy-ru50d006"
+    },
+    "code": {
+      "id": "RU50D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.812",
+      "lon": "31.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bel'skiy",
+      "en": "Bel'skiy",
+      "slug": "bel-skiy-ru50d016"
+    },
+    "code": {
+      "id": "RU50D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.827",
+      "lon": "33.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bezheckij",
+      "en": "Bezheckij",
+      "slug": "bezheckij-ru50d017"
+    },
+    "code": {
+      "id": "RU50D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.705",
+      "lon": "36.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bologovskiy",
+      "en": "Bologovskiy",
+      "slug": "bologovskiy-ru50d014"
+    },
+    "code": {
+      "id": "RU50D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.941",
+      "lon": "34.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Firovskiy",
+      "en": "Firovskiy",
+      "slug": "firovskiy-ru50d018"
+    },
+    "code": {
+      "id": "RU50D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.484",
+      "lon": "33.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kalininskiy",
+      "en": "Kalininskiy",
+      "slug": "kalininskiy-ru50d009"
+    },
+    "code": {
+      "id": "RU50D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.617",
+      "lon": "35.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kaljazinskiy",
+      "en": "Kaljazinskiy",
+      "slug": "kaljazinskiy-ru50d021"
+    },
+    "code": {
+      "id": "RU50D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.087",
+      "lon": "37.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kashinskiy",
+      "en": "Kashinskiy",
+      "slug": "kashinskiy-ru50d013"
+    },
+    "code": {
+      "id": "RU50D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.329",
+      "lon": "37.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kesovogorskiy",
+      "en": "Kesovogorskiy",
+      "slug": "kesovogorskiy-ru50d022"
+    },
+    "code": {
+      "id": "RU50D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.585",
+      "lon": "37.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kimrskiy",
+      "en": "Kimrskiy",
+      "slug": "kimrskiy-ru50d005"
+    },
+    "code": {
+      "id": "RU50D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.989",
+      "lon": "37.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kimry",
+      "en": "Kimry",
+      "slug": "kimry-ru50d019"
+    },
+    "code": {
+      "id": "RU50D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.863",
+      "lon": "37.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Konakovskiy",
+      "en": "Konakovskiy",
+      "slug": "konakovskiy-ru50d002"
+    },
+    "code": {
+      "id": "RU50D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.681",
+      "lon": "36.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnokholmskiy",
+      "en": "Krasnokholmskiy",
+      "slug": "krasnokholmskiy-ru50d023"
+    },
+    "code": {
+      "id": "RU50D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.128",
+      "lon": "37.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kuvshinovskiy",
+      "en": "Kuvshinovskiy",
+      "slug": "kuvshinovskiy-ru50d024"
+    },
+    "code": {
+      "id": "RU50D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.043",
+      "lon": "34.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Likhoslavl'skiy",
+      "en": "Likhoslavl'skiy",
+      "slug": "likhoslavl-skiy-ru50d011"
+    },
+    "code": {
+      "id": "RU50D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.26",
+      "lon": "35.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Maksatikhinskiy",
+      "en": "Maksatikhinskiy",
+      "slug": "maksatikhinskiy-ru50d025"
+    },
+    "code": {
+      "id": "RU50D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.822",
+      "lon": "35.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Molokovskiy",
+      "en": "Molokovskiy",
+      "slug": "molokovskiy-ru50d026"
+    },
+    "code": {
+      "id": "RU50D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.132",
+      "lon": "36.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nelidovskiy",
+      "en": "Nelidovskiy",
+      "slug": "nelidovskiy-ru50d003"
+    },
+    "code": {
+      "id": "RU50D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.225",
+      "lon": "32.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oleninskiy",
+      "en": "Oleninskiy",
+      "slug": "oleninskiy-ru50d027"
+    },
+    "code": {
+      "id": "RU50D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.217",
+      "lon": "33.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ostashkovskiy",
+      "en": "Ostashkovskiy",
+      "slug": "ostashkovskiy-ru50d001"
+    },
+    "code": {
+      "id": "RU50D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.209",
+      "lon": "33.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ozjornyj",
+      "en": "Ozjornyj",
+      "slug": "ozjornyj-ru50d028"
+    },
+    "code": {
+      "id": "RU50D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.712",
+      "lon": "33.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Penovskiy",
+      "en": "Penovskiy",
+      "slug": "penovskiy-ru50d004"
+    },
+    "code": {
+      "id": "RU50D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.954",
+      "lon": "32.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rameshkovskiy",
+      "en": "Rameshkovskiy",
+      "slug": "rameshkovskiy-ru50d029"
+    },
+    "code": {
+      "id": "RU50D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.262",
+      "lon": "36.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rzhev",
+      "en": "Rzhev",
+      "slug": "rzhev-ru50d030"
+    },
+    "code": {
+      "id": "RU50D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.257",
+      "lon": "34.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rzhevskiy",
+      "en": "Rzhevskiy",
+      "slug": "rzhevskiy-ru50d012"
+    },
+    "code": {
+      "id": "RU50D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.388",
+      "lon": "34.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sandovskiy",
+      "en": "Sandovskiy",
+      "slug": "sandovskiy-ru50d031"
+    },
+    "code": {
+      "id": "RU50D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.393",
+      "lon": "36.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Selizharovskiy",
+      "en": "Selizharovskiy",
+      "slug": "selizharovskiy-ru50d015"
+    },
+    "code": {
+      "id": "RU50D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.766",
+      "lon": "33.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sonkovskiy",
+      "en": "Sonkovskiy",
+      "slug": "sonkovskiy-ru50d032"
+    },
+    "code": {
+      "id": "RU50D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.769",
+      "lon": "37.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Spirovskiy",
+      "en": "Spirovskiy",
+      "slug": "spirovskiy-ru50d033"
+    },
+    "code": {
+      "id": "RU50D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.468",
+      "lon": "35.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Starickij",
+      "en": "Starickij",
+      "slug": "starickij-ru50d034"
+    },
+    "code": {
+      "id": "RU50D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.531",
+      "lon": "34.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Toropeckij",
+      "en": "Toropeckij",
+      "slug": "toropeckij-ru50d035"
+    },
+    "code": {
+      "id": "RU50D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.606",
+      "lon": "31.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Torzhok",
+      "en": "Torzhok",
+      "slug": "torzhok-ru50d020"
+    },
+    "code": {
+      "id": "RU50D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.048",
+      "lon": "34.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Torzhokskiy",
+      "en": "Torzhokskiy",
+      "slug": "torzhokskiy-ru50d008"
+    },
+    "code": {
+      "id": "RU50D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.807",
+      "lon": "34.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tver'",
+      "en": "Tver'",
+      "slug": "tver-ru50d010"
+    },
+    "code": {
+      "id": "RU50D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.849",
+      "lon": "35.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Udomel'skiy",
+      "en": "Udomel'skiy",
+      "slug": "udomel-skiy-ru50d036"
+    },
+    "code": {
+      "id": "RU50D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.036",
+      "lon": "34.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Udomlja",
+      "en": "Udomlja",
+      "slug": "udomlja-ru50d037"
+    },
+    "code": {
+      "id": "RU50D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.877",
+      "lon": "35.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ves'egonskiy",
+      "en": "Ves'egonskiy",
+      "slug": "ves-egonskiy-ru50d007"
+    },
+    "code": {
+      "id": "RU50D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.578",
+      "lon": "37.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vyshnevolockij",
+      "en": "Vyshnevolockij",
+      "slug": "vyshnevolockij-ru50d038"
+    },
+    "code": {
+      "id": "RU50D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.477",
+      "lon": "34.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vyshnij Volochek",
+      "en": "Vyshnij Volochek",
+      "slug": "vyshnij-volochek-ru50d039"
+    },
+    "code": {
+      "id": "RU50D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.572",
+      "lon": "34.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zapadnodvinskiy",
+      "en": "Zapadnodvinskiy",
+      "slug": "zapadnodvinskiy-ru50d040"
+    },
+    "code": {
+      "id": "RU50D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.13",
+      "lon": "31.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zharkovskiy",
+      "en": "Zharkovskiy",
+      "slug": "zharkovskiy-ru50d041"
+    },
+    "code": {
+      "id": "RU50D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.885",
+      "lon": "32.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU50D042",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zubcovskiy",
+      "en": "Zubcovskiy",
+      "slug": "zubcovskiy-ru50d042"
+    },
+    "code": {
+      "id": "RU50D042",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU50",
+        "level": 1,
+        "name": {
+          "local": "Tver",
+          "en": "Tver",
+          "slug": "tver-ru50"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.138",
+      "lon": "34.92"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

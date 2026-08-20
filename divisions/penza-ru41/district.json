@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "RU41D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bashmakovskiy",
+      "en": "Bashmakovskiy",
+      "slug": "bashmakovskiy-ru41d004"
+    },
+    "code": {
+      "id": "RU41D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.22",
+      "lon": "42.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bekovskiy",
+      "en": "Bekovskiy",
+      "slug": "bekovskiy-ru41d005"
+    },
+    "code": {
+      "id": "RU41D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.574",
+      "lon": "43.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belinskiy",
+      "en": "Belinskiy",
+      "slug": "belinskiy-ru41d006"
+    },
+    "code": {
+      "id": "RU41D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.003",
+      "lon": "43.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bessonovskiy",
+      "en": "Bessonovskiy",
+      "slug": "bessonovskiy-ru41d001"
+    },
+    "code": {
+      "id": "RU41D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.393",
+      "lon": "44.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ishhenskiy",
+      "en": "Ishhenskiy",
+      "slug": "ishhenskiy-ru41d007"
+    },
+    "code": {
+      "id": "RU41D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.205",
+      "lon": "45.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Issinskiy",
+      "en": "Issinskiy",
+      "slug": "issinskiy-ru41d009"
+    },
+    "code": {
+      "id": "RU41D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.858",
+      "lon": "44.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kameshkirskiy",
+      "en": "Kameshkirskiy",
+      "slug": "kameshkirskiy-ru41d010"
+    },
+    "code": {
+      "id": "RU41D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.806",
+      "lon": "46.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kolyshlejskiy",
+      "en": "Kolyshlejskiy",
+      "slug": "kolyshlejskiy-ru41d011"
+    },
+    "code": {
+      "id": "RU41D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.743",
+      "lon": "44.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kuzneck",
+      "en": "Kuzneck",
+      "slug": "kuzneck-ru41d008"
+    },
+    "code": {
+      "id": "RU41D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.117",
+      "lon": "46.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kuzneckij",
+      "en": "Kuzneckij",
+      "slug": "kuzneckij-ru41d012"
+    },
+    "code": {
+      "id": "RU41D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.086",
+      "lon": "46.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lopatinskiy",
+      "en": "Lopatinskiy",
+      "slug": "lopatinskiy-ru41d013"
+    },
+    "code": {
+      "id": "RU41D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.602",
+      "lon": "45.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Luninskiy",
+      "en": "Luninskiy",
+      "slug": "luninskiy-ru41d014"
+    },
+    "code": {
+      "id": "RU41D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.656",
+      "lon": "45.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Maloserdobinskiy",
+      "en": "Maloserdobinskiy",
+      "slug": "maloserdobinskiy-ru41d015"
+    },
+    "code": {
+      "id": "RU41D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.528",
+      "lon": "45.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mokshanskiy",
+      "en": "Mokshanskiy",
+      "slug": "mokshanskiy-ru41d016"
+    },
+    "code": {
+      "id": "RU41D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.453",
+      "lon": "44.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Narovchatskiy",
+      "en": "Narovchatskiy",
+      "slug": "narovchatskiy-ru41d017"
+    },
+    "code": {
+      "id": "RU41D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.816",
+      "lon": "43.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Neverkinskiy",
+      "en": "Neverkinskiy",
+      "slug": "neverkinskiy-ru41d018"
+    },
+    "code": {
+      "id": "RU41D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.768",
+      "lon": "46.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nikol'skiy",
+      "en": "Nikol'skiy",
+      "slug": "nikol-skiy-ru41d019"
+    },
+    "code": {
+      "id": "RU41D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.738",
+      "lon": "45.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizhnelomovskiy",
+      "en": "Nizhnelomovskiy",
+      "slug": "nizhnelomovskiy-ru41d020"
+    },
+    "code": {
+      "id": "RU41D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.544",
+      "lon": "43.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pachelmskiy",
+      "en": "Pachelmskiy",
+      "slug": "pachelmskiy-ru41d021"
+    },
+    "code": {
+      "id": "RU41D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.32",
+      "lon": "43.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41d002"
+    },
+    "code": {
+      "id": "RU41D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.208",
+      "lon": "45.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Penzenskiy",
+      "en": "Penzenskiy",
+      "slug": "penzenskiy-ru41d003"
+    },
+    "code": {
+      "id": "RU41D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.953",
+      "lon": "44.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Serdobskiy",
+      "en": "Serdobskiy",
+      "slug": "serdobskiy-ru41d022"
+    },
+    "code": {
+      "id": "RU41D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.522",
+      "lon": "44.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shemysheyskiy",
+      "en": "Shemysheyskiy",
+      "slug": "shemysheyskiy-ru41d023"
+    },
+    "code": {
+      "id": "RU41D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.867",
+      "lon": "45.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tamalinskiy",
+      "en": "Tamalinskiy",
+      "slug": "tamalinskiy-ru41d024"
+    },
+    "code": {
+      "id": "RU41D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.662",
+      "lon": "43.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vadinskiy",
+      "en": "Vadinskiy",
+      "slug": "vadinskiy-ru41d025"
+    },
+    "code": {
+      "id": "RU41D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.657",
+      "lon": "43.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU41D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zemetchinskiy",
+      "en": "Zemetchinskiy",
+      "slug": "zemetchinskiy-ru41d026"
+    },
+    "code": {
+      "id": "RU41D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU41",
+        "level": 1,
+        "name": {
+          "local": "Penza",
+          "en": "Penza",
+          "slug": "penza-ru41"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.547",
+      "lon": "42.482"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

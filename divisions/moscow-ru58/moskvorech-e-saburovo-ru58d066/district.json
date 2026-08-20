@@ -1,0 +1,45 @@
+{
+  "id": "RU58D066",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Moskvorech'e-Saburovo",
+    "en": "Moskvorech'e-Saburovo",
+    "slug": "moskvorech-e-saburovo-ru58d066"
+  },
+  "code": {
+    "id": "RU58D066",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.644",
+    "lon": "37.663"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,44 @@
+# Chukotka — Russia Administrative Divisions
+
+> 7 districts
+> Code: RU04
+> Coordinates: 66.196, 171.794
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Anadyr&#39;
+
+Code: RU04D006, Coordinates: 64.718, 177.449
+
+
+### Anadyrskiy
+
+Code: RU04D002, Coordinates: 65.131, 172.669
+
+
+### Bilibinskiy
+
+Code: RU04D003, Coordinates: 67.285, 164.288
+
+
+### Chaunskiy
+
+Code: RU04D004, Coordinates: 68.875, 172.395
+
+
+### Chukotskiy
+
+Code: RU04D005, Coordinates: 66.372, -172.763
+
+
+### Iul&#39;tinskiy
+
+Code: RU04D007, Coordinates: 68.157, 177.599
+
+
+### Providenskiy
+
+Code: RU04D001, Coordinates: 65.155, -174.275
+
+

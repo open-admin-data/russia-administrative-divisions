@@ -1,0 +1,45 @@
+{
+  "id": "RU74D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kirenskiy",
+    "en": "Kirenskiy",
+    "slug": "kirenskiy-ru74d023"
+  },
+  "code": {
+    "id": "RU74D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.077",
+    "lon": "109.649"
+  },
+  "metadata": {},
+  "source": {}
+}

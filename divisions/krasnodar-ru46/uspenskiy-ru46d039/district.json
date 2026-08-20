@@ -1,0 +1,45 @@
+{
+  "id": "RU46D039",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Uspenskiy",
+    "en": "Uspenskiy",
+    "slug": "uspenskiy-ru46d039"
+  },
+  "code": {
+    "id": "RU46D039",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.853",
+    "lon": "41.402"
+  },
+  "metadata": {},
+  "source": {}
+}

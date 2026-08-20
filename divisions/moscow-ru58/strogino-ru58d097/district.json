@@ -1,0 +1,45 @@
+{
+  "id": "RU58D097",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Strogino",
+    "en": "Strogino",
+    "slug": "strogino-ru58d097"
+  },
+  "code": {
+    "id": "RU58D097",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.803",
+    "lon": "37.404"
+  },
+  "metadata": {},
+  "source": {}
+}

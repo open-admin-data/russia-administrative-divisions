@@ -1,0 +1,45 @@
+{
+  "id": "RU68D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnogvardejskiy",
+    "en": "Krasnogvardejskiy",
+    "slug": "krasnogvardejskiy-ru68d005"
+  },
+  "code": {
+    "id": "RU68D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU68",
+    "level": 1,
+    "name": {
+      "local": "Adygea",
+      "en": "Adygea",
+      "slug": "adygea-ru68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU68",
+      "level": 1,
+      "name": {
+        "local": "Adygea",
+        "en": "Adygea",
+        "slug": "adygea-ru68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.055",
+    "lon": "39.726"
+  },
+  "metadata": {},
+  "source": {}
+}

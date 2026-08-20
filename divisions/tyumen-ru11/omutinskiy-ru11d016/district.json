@@ -1,0 +1,45 @@
+{
+  "id": "RU11D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Omutinskiy",
+    "en": "Omutinskiy",
+    "slug": "omutinskiy-ru11d016"
+  },
+  "code": {
+    "id": "RU11D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.419",
+    "lon": "67.705"
+  },
+  "metadata": {},
+  "source": {}
+}

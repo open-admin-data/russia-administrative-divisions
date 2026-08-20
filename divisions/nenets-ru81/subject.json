@@ -1,0 +1,33 @@
+{
+  "id": "RU81",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Nenets",
+    "en": "Nenets",
+    "slug": "nenets-ru81"
+  },
+  "code": {
+    "id": "RU81",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "67.82",
+    "lon": "56.139"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/nenets-ru81/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU28D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Khabarovsk",
+    "en": "Khabarovsk",
+    "slug": "khabarovsk-ru28d010"
+  },
+  "code": {
+    "id": "RU28D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU28",
+    "level": 1,
+    "name": {
+      "local": "Khabarovsk",
+      "en": "Khabarovsk",
+      "slug": "khabarovsk-ru28"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.483",
+    "lon": "135.066"
+  },
+  "metadata": {},
+  "source": {}
+}

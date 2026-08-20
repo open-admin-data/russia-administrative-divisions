@@ -1,0 +1,45 @@
+{
+  "id": "RU75D031",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sukhoj Log",
+    "en": "Sukhoj Log",
+    "slug": "sukhoj-log-ru75d031"
+  },
+  "code": {
+    "id": "RU75D031",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.029",
+    "lon": "62.052"
+  },
+  "metadata": {},
+  "source": {}
+}

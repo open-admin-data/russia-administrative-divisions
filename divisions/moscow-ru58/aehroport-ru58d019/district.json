@@ -1,0 +1,45 @@
+{
+  "id": "RU58D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Aehroport",
+    "en": "Aehroport",
+    "slug": "aehroport-ru58d019"
+  },
+  "code": {
+    "id": "RU58D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.804",
+    "lon": "37.542"
+  },
+  "metadata": {},
+  "source": {}
+}

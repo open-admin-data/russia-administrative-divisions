@@ -1,0 +1,45 @@
+{
+  "id": "RU51D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Buturlinovskiy",
+    "en": "Buturlinovskiy",
+    "slug": "buturlinovskiy-ru51d008"
+  },
+  "code": {
+    "id": "RU51D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.781",
+    "lon": "40.513"
+  },
+  "metadata": {},
+  "source": {}
+}

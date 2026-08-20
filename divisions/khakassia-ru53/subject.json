@@ -1,0 +1,33 @@
+{
+  "id": "RU53",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Khakassia",
+    "en": "Khakassia",
+    "slug": "khakassia-ru53"
+  },
+  "code": {
+    "id": "RU53",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.448",
+    "lon": "90.232"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/khakassia-ru53/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU63D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnochetajskiy",
+    "en": "Krasnochetajskiy",
+    "slug": "krasnochetajskiy-ru63d017"
+  },
+  "code": {
+    "id": "RU63D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU63",
+    "level": 1,
+    "name": {
+      "local": "Chuvash",
+      "en": "Chuvash",
+      "slug": "chuvash-ru63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.686",
+    "lon": "46.18"
+  },
+  "metadata": {},
+  "source": {}
+}

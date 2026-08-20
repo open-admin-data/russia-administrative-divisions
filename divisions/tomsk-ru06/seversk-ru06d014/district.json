@@ -1,0 +1,45 @@
+{
+  "id": "RU06D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Seversk",
+    "en": "Seversk",
+    "slug": "seversk-ru06d014"
+  },
+  "code": {
+    "id": "RU06D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU06",
+    "level": 1,
+    "name": {
+      "local": "Tomsk",
+      "en": "Tomsk",
+      "slug": "tomsk-ru06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.662",
+    "lon": "84.833"
+  },
+  "metadata": {},
+  "source": {}
+}

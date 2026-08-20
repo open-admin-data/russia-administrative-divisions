@@ -1,0 +1,45 @@
+{
+  "id": "RU32D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Oljutorskiy",
+    "en": "Oljutorskiy",
+    "slug": "oljutorskiy-ru32d008"
+  },
+  "code": {
+    "id": "RU32D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU32",
+    "level": 1,
+    "name": {
+      "local": "Kamchatka",
+      "en": "Kamchatka",
+      "slug": "kamchatka-ru32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.145",
+    "lon": "170.103"
+  },
+  "metadata": {},
+  "source": {}
+}

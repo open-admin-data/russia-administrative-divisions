@@ -1,0 +1,45 @@
+{
+  "id": "RU58D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Birjuljovo Vostochnoe",
+    "en": "Birjuljovo Vostochnoe",
+    "slug": "birjuljovo-vostochnoe-ru58d023"
+  },
+  "code": {
+    "id": "RU58D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.591",
+    "lon": "37.677"
+  },
+  "metadata": {},
+  "source": {}
+}

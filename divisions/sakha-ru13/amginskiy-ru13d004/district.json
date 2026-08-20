@@ -1,0 +1,45 @@
+{
+  "id": "RU13D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Amginskiy",
+    "en": "Amginskiy",
+    "slug": "amginskiy-ru13d004"
+  },
+  "code": {
+    "id": "RU13D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.762",
+    "lon": "131.57"
+  },
+  "metadata": {},
+  "source": {}
+}

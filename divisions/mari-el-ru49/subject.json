@@ -1,0 +1,33 @@
+{
+  "id": "RU49",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Mari El",
+    "en": "Mari El",
+    "slug": "mari-el-ru49"
+  },
+  "code": {
+    "id": "RU49",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.502",
+    "lon": "48.356"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/mari-el-ru49/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

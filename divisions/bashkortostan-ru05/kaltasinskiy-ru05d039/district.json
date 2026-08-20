@@ -1,0 +1,45 @@
+{
+  "id": "RU05D039",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kaltasinskiy",
+    "en": "Kaltasinskiy",
+    "slug": "kaltasinskiy-ru05d039"
+  },
+  "code": {
+    "id": "RU05D039",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.951",
+    "lon": "54.81"
+  },
+  "metadata": {},
+  "source": {}
+}

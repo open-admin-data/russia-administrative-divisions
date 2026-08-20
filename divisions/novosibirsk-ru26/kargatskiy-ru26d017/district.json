@@ -1,0 +1,45 @@
+{
+  "id": "RU26D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kargatskiy",
+    "en": "Kargatskiy",
+    "slug": "kargatskiy-ru26d017"
+  },
+  "code": {
+    "id": "RU26D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU26",
+    "level": 1,
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.209",
+    "lon": "80.289"
+  },
+  "metadata": {},
+  "source": {}
+}

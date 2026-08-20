@@ -1,0 +1,992 @@
+[
+  {
+    "id": "RU22D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Baryshskiy",
+      "en": "Baryshskiy",
+      "slug": "baryshskiy-ru22d003"
+    },
+    "code": {
+      "id": "RU22D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.631",
+      "lon": "47.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bazarnosyzganskiy",
+      "en": "Bazarnosyzganskiy",
+      "slug": "bazarnosyzganskiy-ru22d004"
+    },
+    "code": {
+      "id": "RU22D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.705",
+      "lon": "46.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cherdaklinskiy",
+      "en": "Cherdaklinskiy",
+      "slug": "cherdaklinskiy-ru22d005"
+    },
+    "code": {
+      "id": "RU22D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.213",
+      "lon": "48.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cil'ninskiy",
+      "en": "Cil'ninskiy",
+      "slug": "cil-ninskiy-ru22d006"
+    },
+    "code": {
+      "id": "RU22D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.504",
+      "lon": "47.761"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dimitrovgrad",
+      "en": "Dimitrovgrad",
+      "slug": "dimitrovgrad-ru22d007"
+    },
+    "code": {
+      "id": "RU22D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.215",
+      "lon": "49.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Inzenskiy",
+      "en": "Inzenskiy",
+      "slug": "inzenskiy-ru22d009"
+    },
+    "code": {
+      "id": "RU22D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.961",
+      "lon": "46.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karsunskiy",
+      "en": "Karsunskiy",
+      "slug": "karsunskiy-ru22d010"
+    },
+    "code": {
+      "id": "RU22D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.286",
+      "lon": "46.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kuzovatovskiy",
+      "en": "Kuzovatovskiy",
+      "slug": "kuzovatovskiy-ru22d011"
+    },
+    "code": {
+      "id": "RU22D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.511",
+      "lon": "47.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Majnskiy",
+      "en": "Majnskiy",
+      "slug": "majnskiy-ru22d012"
+    },
+    "code": {
+      "id": "RU22D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.118",
+      "lon": "47.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Melekesskiy",
+      "en": "Melekesskiy",
+      "slug": "melekesskiy-ru22d013"
+    },
+    "code": {
+      "id": "RU22D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.102",
+      "lon": "49.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novomalyklinskiy",
+      "en": "Novomalyklinskiy",
+      "slug": "novomalyklinskiy-ru22d014"
+    },
+    "code": {
+      "id": "RU22D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.193",
+      "lon": "50.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novospasskiy",
+      "en": "Novospasskiy",
+      "slug": "novospasskiy-ru22d015"
+    },
+    "code": {
+      "id": "RU22D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.179",
+      "lon": "47.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novoul'janovsk",
+      "en": "Novoul'janovsk",
+      "slug": "novoul-janovsk-ru22d016"
+    },
+    "code": {
+      "id": "RU22D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.159",
+      "lon": "48.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pavlovskiy",
+      "en": "Pavlovskiy",
+      "slug": "pavlovskiy-ru22d001"
+    },
+    "code": {
+      "id": "RU22D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.725",
+      "lon": "47.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Radishhevskiy",
+      "en": "Radishhevskiy",
+      "slug": "radishhevskiy-ru22d017"
+    },
+    "code": {
+      "id": "RU22D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.913",
+      "lon": "48.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sengileevskiy",
+      "en": "Sengileevskiy",
+      "slug": "sengileevskiy-ru22d018"
+    },
+    "code": {
+      "id": "RU22D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.892",
+      "lon": "48.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Starokulatkinskiy",
+      "en": "Starokulatkinskiy",
+      "slug": "starokulatkinskiy-ru22d002"
+    },
+    "code": {
+      "id": "RU22D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.779",
+      "lon": "47.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Staromajnskiy",
+      "en": "Staromajnskiy",
+      "slug": "staromajnskiy-ru22d019"
+    },
+    "code": {
+      "id": "RU22D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.612",
+      "lon": "49.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Surskiy",
+      "en": "Surskiy",
+      "slug": "surskiy-ru22d020"
+    },
+    "code": {
+      "id": "RU22D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.563",
+      "lon": "47.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Teren'gul'skiy",
+      "en": "Teren'gul'skiy",
+      "slug": "teren-gul-skiy-ru22d021"
+    },
+    "code": {
+      "id": "RU22D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.769",
+      "lon": "48.201"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ul'janovsk",
+      "en": "Ul'janovsk",
+      "slug": "ul-janovsk-ru22d008"
+    },
+    "code": {
+      "id": "RU22D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.306",
+      "lon": "48.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU22D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Veshkajmskiy",
+      "en": "Veshkajmskiy",
+      "slug": "veshkajmskiy-ru22d022"
+    },
+    "code": {
+      "id": "RU22D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU22",
+        "level": 1,
+        "name": {
+          "local": "Ulyanovsk",
+          "en": "Ulyanovsk",
+          "slug": "ulyanovsk-ru22"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.028",
+      "lon": "47.175"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

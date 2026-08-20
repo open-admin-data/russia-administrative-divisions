@@ -1,0 +1,45 @@
+{
+  "id": "RU71D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chastoozerskiy",
+    "en": "Chastoozerskiy",
+    "slug": "chastoozerskiy-ru71d003"
+  },
+  "code": {
+    "id": "RU71D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.504",
+    "lon": "67.919"
+  },
+  "metadata": {},
+  "source": {}
+}

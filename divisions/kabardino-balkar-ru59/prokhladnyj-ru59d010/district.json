@@ -1,0 +1,45 @@
+{
+  "id": "RU59D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Prokhladnyj",
+    "en": "Prokhladnyj",
+    "slug": "prokhladnyj-ru59d010"
+  },
+  "code": {
+    "id": "RU59D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU59",
+    "level": 1,
+    "name": {
+      "local": "Kabardino-Balkar",
+      "en": "Kabardino-Balkar",
+      "slug": "kabardino-balkar-ru59"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU59",
+      "level": 1,
+      "name": {
+        "local": "Kabardino-Balkar",
+        "en": "Kabardino-Balkar",
+        "slug": "kabardino-balkar-ru59"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.76",
+    "lon": "44.011"
+  },
+  "metadata": {},
+  "source": {}
+}

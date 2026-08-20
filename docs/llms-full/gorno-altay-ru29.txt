@@ -1,0 +1,64 @@
+# Gorno-Altay — Russia Administrative Divisions
+
+> 11 districts
+> Code: RU29
+> Coordinates: 50.939, 86.813
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Chemal&#39;skiy
+
+Code: RU29D005, Coordinates: 51.366, 86.21
+
+
+### Chojskiy
+
+Code: RU29D006, Coordinates: 51.756, 86.642
+
+
+### Gorno-Altajsk
+
+Code: RU29D007, Coordinates: 51.945, 85.96
+
+
+### Kosh-Agachskiy
+
+Code: RU29D003, Coordinates: 49.679, 87.704
+
+
+### Majminskiy
+
+Code: RU29D008, Coordinates: 51.812, 86.039
+
+
+### Ongudajskiy
+
+Code: RU29D009, Coordinates: 50.721, 86.825
+
+
+### Shebalinskiy
+
+Code: RU29D010, Coordinates: 51.324, 85.499
+
+
+### Turochakskiy
+
+Code: RU29D002, Coordinates: 52.023, 87.484
+
+
+### Ulaganskiy
+
+Code: RU29D004, Coordinates: 50.764, 88.372
+
+
+### Ust&#39;-Kanskiy
+
+Code: RU29D011, Coordinates: 51.022, 84.807
+
+
+### Ust&#39;-Koksinskiy
+
+Code: RU29D001, Coordinates: 50.065, 85.538
+
+

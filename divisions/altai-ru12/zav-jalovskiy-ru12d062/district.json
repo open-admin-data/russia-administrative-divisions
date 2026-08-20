@@ -1,0 +1,45 @@
+{
+  "id": "RU12D062",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zav'jalovskiy",
+    "en": "Zav'jalovskiy",
+    "slug": "zav-jalovskiy-ru12d062"
+  },
+  "code": {
+    "id": "RU12D062",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.897",
+    "lon": "80.786"
+  },
+  "metadata": {},
+  "source": {}
+}

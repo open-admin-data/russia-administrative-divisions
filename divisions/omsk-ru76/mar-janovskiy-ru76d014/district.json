@@ -1,0 +1,45 @@
+{
+  "id": "RU76D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mar'janovskiy",
+    "en": "Mar'janovskiy",
+    "slug": "mar-janovskiy-ru76d014"
+  },
+  "code": {
+    "id": "RU76D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU76",
+    "level": 1,
+    "name": {
+      "local": "Omsk",
+      "en": "Omsk",
+      "slug": "omsk-ru76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.914",
+    "lon": "72.602"
+  },
+  "metadata": {},
+  "source": {}
+}

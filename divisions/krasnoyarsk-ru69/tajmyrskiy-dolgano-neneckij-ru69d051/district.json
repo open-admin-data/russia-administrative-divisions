@@ -1,0 +1,45 @@
+{
+  "id": "RU69D051",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tajmyrskiy Dolgano-Neneckij",
+    "en": "Tajmyrskiy Dolgano-Neneckij",
+    "slug": "tajmyrskiy-dolgano-neneckij-ru69d051"
+  },
+  "code": {
+    "id": "RU69D051",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "72.276",
+    "lon": "78.543"
+  },
+  "metadata": {},
+  "source": {}
+}

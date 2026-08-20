@@ -1,0 +1,45 @@
+{
+  "id": "RU12D060",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zalesovskiy",
+    "en": "Zalesovskiy",
+    "slug": "zalesovskiy-ru12d060"
+  },
+  "code": {
+    "id": "RU12D060",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.107",
+    "lon": "84.745"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU26D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novosibirsk",
+    "en": "Novosibirsk",
+    "slug": "novosibirsk-ru26d003"
+  },
+  "code": {
+    "id": "RU26D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU26",
+    "level": 1,
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.028",
+    "lon": "82.928"
+  },
+  "metadata": {},
+  "source": {}
+}

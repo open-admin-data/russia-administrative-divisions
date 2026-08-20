@@ -1,0 +1,45 @@
+{
+  "id": "RU47D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Egorlykskiy",
+    "en": "Egorlykskiy",
+    "slug": "egorlykskiy-ru47d017"
+  },
+  "code": {
+    "id": "RU47D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.457",
+    "lon": "40.569"
+  },
+  "metadata": {},
+  "source": {}
+}

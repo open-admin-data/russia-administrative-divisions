@@ -1,0 +1,45 @@
+{
+  "id": "RU67D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tarusskiy",
+    "en": "Tarusskiy",
+    "slug": "tarusskiy-ru67d001"
+  },
+  "code": {
+    "id": "RU67D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU67",
+    "level": 1,
+    "name": {
+      "local": "Kaluga",
+      "en": "Kaluga",
+      "slug": "kaluga-ru67"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.695",
+    "lon": "37.057"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,94 @@
+# Yaroslavl — Russia Administrative Divisions
+
+> 17 districts
+> Code: RU33
+> Coordinates: 57.908, 39.275
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Bol&#39;shesel&#39;skiy
+
+Code: RU33D009, Coordinates: 57.702, 38.905
+
+
+### Borisoglebskiy
+
+Code: RU33D003, Coordinates: 57.352, 39.015
+
+
+### Brejtovskiy
+
+Code: RU33D010, Coordinates: 58.363, 37.878
+
+
+### Danilovskiy
+
+Code: RU33D011, Coordinates: 58.098, 40.204
+
+
+### Gavrilov-JAmskiy
+
+Code: RU33D012, Coordinates: 57.316, 39.887
+
+
+### Jaroslavl&#39;
+
+Code: RU33D013, Coordinates: 57.63, 39.855
+
+
+### Jaroslavskiy
+
+Code: RU33D014, Coordinates: 57.609, 39.636
+
+
+### Ljubimskiy
+
+Code: RU33D015, Coordinates: 58.358, 40.738
+
+
+### Myshkinskiy
+
+Code: RU33D005, Coordinates: 57.807, 38.374
+
+
+### Nekouzskiy
+
+Code: RU33D008, Coordinates: 57.941, 37.88
+
+
+### Nekrasovskiy
+
+Code: RU33D016, Coordinates: 57.735, 40.464
+
+
+### Pereslavskiy
+
+Code: RU33D007, Coordinates: 56.745, 38.875
+
+
+### Poshekhonskiy
+
+Code: RU33D002, Coordinates: 58.583, 39.12
+
+
+### Rostovskiy
+
+Code: RU33D017, Coordinates: 57.083, 39.356
+
+
+### Rybinskiy
+
+Code: RU33D001, Coordinates: 58.152, 38.784
+
+
+### Tutaevskiy
+
+Code: RU33D004, Coordinates: 57.954, 39.571
+
+
+### Uglichskiy
+
+Code: RU33D006, Coordinates: 57.476, 38.487
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "RU58D061",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mar'ino",
+    "en": "Mar'ino",
+    "slug": "mar-ino-ru58d061"
+  },
+  "code": {
+    "id": "RU58D061",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.65",
+    "lon": "37.743"
+  },
+  "metadata": {},
+  "source": {}
+}

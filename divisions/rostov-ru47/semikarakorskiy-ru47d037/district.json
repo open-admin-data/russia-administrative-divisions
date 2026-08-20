@@ -1,0 +1,45 @@
+{
+  "id": "RU47D037",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Semikarakorskiy",
+    "en": "Semikarakorskiy",
+    "slug": "semikarakorskiy-ru47d037"
+  },
+  "code": {
+    "id": "RU47D037",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.464",
+    "lon": "40.955"
+  },
+  "metadata": {},
+  "source": {}
+}

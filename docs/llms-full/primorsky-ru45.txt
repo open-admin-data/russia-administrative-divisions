@@ -1,0 +1,139 @@
+# Primorsky — Russia Administrative Divisions
+
+> 26 districts
+> Code: RU45
+> Coordinates: 45.237, 134.786
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Anuchinskiy
+
+Code: RU45D004, Coordinates: 43.947, 133.057
+
+
+### Arsen&#39;evskiy
+
+Code: RU45D005, Coordinates: 44.144, 133.275
+
+
+### Artemovskiy
+
+Code: RU45D006, Coordinates: 43.4, 132.216
+
+
+### Bol&#39;shoj Kamen&#39;
+
+Code: RU45D007, Coordinates: 43.1, 132.363
+
+
+### Chernigovskiy
+
+Code: RU45D008, Coordinates: 44.285, 132.576
+
+
+### Chuguevskiy
+
+Code: RU45D009, Coordinates: 44.314, 134.141
+
+
+### Dal&#39;negorskiy
+
+Code: RU45D010, Coordinates: 44.734, 135.579
+
+
+### Dal&#39;nerechenskiy
+
+Code: RU45D011, Coordinates: 45.906, 133.739
+
+
+### Fokino (ZATO)
+
+Code: RU45D012, Coordinates: 42.99, 132.42
+
+
+### Kavalerovskiy
+
+Code: RU45D001, Coordinates: 44.381, 135.064
+
+
+### Khankajskiy
+
+Code: RU45D013, Coordinates: 44.928, 131.857
+
+
+### Khasanskiy
+
+Code: RU45D014, Coordinates: 43.187, 131.417
+
+
+### Khorol&#39;skiy
+
+Code: RU45D015, Coordinates: 44.396, 132.115
+
+
+### Lazovskiy
+
+Code: RU45D016, Coordinates: 43.224, 133.977
+
+
+### Lesozavodskiy
+
+Code: RU45D017, Coordinates: 45.491, 133.653
+
+
+### Nadezhdinskiy
+
+Code: RU45D003, Coordinates: 43.508, 131.84
+
+
+### Nakhodkinskiy
+
+Code: RU45D018, Coordinates: 42.831, 132.874
+
+
+### Ol&#39;ginskiy
+
+Code: RU45D019, Coordinates: 43.723, 134.854
+
+
+### Partizanskiy
+
+Code: RU45D002, Coordinates: 43.291, 133.469
+
+
+### Pogranichnyj
+
+Code: RU45D020, Coordinates: 44.535, 131.445
+
+
+### Pozharskiy
+
+Code: RU45D021, Coordinates: 46.707, 135.024
+
+
+### Shkotovskiy
+
+Code: RU45D022, Coordinates: 43.351, 132.585
+
+
+### Spassk-Dal&#39;nij
+
+Code: RU45D023, Coordinates: 44.589, 132.825
+
+
+### Ternejskiy
+
+Code: RU45D024, Coordinates: 47.059, 138.134
+
+
+### Ussurijskiy okrug
+
+Code: RU45D025, Coordinates: 43.711, 131.494
+
+
+### Vladivostokskiy
+
+Code: RU45D026, Coordinates: 43.179, 132.006
+
+

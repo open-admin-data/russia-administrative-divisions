@@ -1,0 +1,45 @@
+{
+  "id": "RU71D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mokrousovskiy",
+    "en": "Mokrousovskiy",
+    "slug": "mokrousovskiy-ru71d013"
+  },
+  "code": {
+    "id": "RU71D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.767",
+    "lon": "66.93"
+  },
+  "metadata": {},
+  "source": {}
+}

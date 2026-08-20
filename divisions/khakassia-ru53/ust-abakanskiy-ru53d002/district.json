@@ -1,0 +1,45 @@
+{
+  "id": "RU53D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'-Abakanskiy",
+    "en": "Ust'-Abakanskiy",
+    "slug": "ust-abakanskiy-ru53d002"
+  },
+  "code": {
+    "id": "RU53D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU53",
+    "level": 1,
+    "name": {
+      "local": "Khakassia",
+      "en": "Khakassia",
+      "slug": "khakassia-ru53"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.721",
+    "lon": "90.112"
+  },
+  "metadata": {},
+  "source": {}
+}

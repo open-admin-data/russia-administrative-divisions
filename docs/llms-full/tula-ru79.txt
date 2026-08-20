@@ -1,0 +1,114 @@
+# Tula — Russia Administrative Divisions
+
+> 21 districts
+> Code: RU79
+> Coordinates: 53.963, 37.808
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Aleksinskiy
+
+Code: RU79D003, Coordinates: 54.418, 37.153
+
+
+### Belevskiy
+
+Code: RU79D004, Coordinates: 53.793, 36.193
+
+
+### Boickij
+
+Code: RU79D005, Coordinates: 53.695, 38.227
+
+
+### Chernskiy
+
+Code: RU79D006, Coordinates: 53.461, 36.939
+
+
+### Efremovskiy
+
+Code: RU79D007, Coordinates: 53.17, 38.259
+
+
+### Jasnogorskiy
+
+Code: RU79D008, Coordinates: 54.65, 37.894
+
+
+### Kimovskiy
+
+Code: RU79D009, Coordinates: 53.837, 38.668
+
+
+### Kireevskiy
+
+Code: RU79D010, Coordinates: 53.967, 37.855
+
+
+### Kurkinskiy
+
+Code: RU79D011, Coordinates: 53.479, 38.567
+
+
+### Novomoskovsk
+
+Code: RU79D012, Coordinates: 54.138, 38.471
+
+
+### Odoevskiy
+
+Code: RU79D013, Coordinates: 53.949, 36.684
+
+
+### Plavskiy
+
+Code: RU79D014, Coordinates: 53.609, 37.293
+
+
+### Rabochij Poselok Novogurovskiy
+
+Code: RU79D015, Coordinates: 54.478, 37.333
+
+
+### Shchekinskiy
+
+Code: RU79D016, Coordinates: 53.888, 37.489
+
+
+### Slavnyj
+
+Code: RU79D017, Coordinates: 53.547, 36.474
+
+
+### Suvorovskiy
+
+Code: RU79D018, Coordinates: 54.092, 36.407
+
+
+### Teplo-Ogarevskiy
+
+Code: RU79D019, Coordinates: 53.56, 37.646
+
+
+### Tula
+
+Code: RU79D001, Coordinates: 54.193, 37.605
+
+
+### Uzlovskiy
+
+Code: RU79D020, Coordinates: 53.94, 38.17
+
+
+### Venevskiy
+
+Code: RU79D021, Coordinates: 54.425, 38.225
+
+
+### Zaokskiy
+
+Code: RU79D002, Coordinates: 54.649, 37.457
+
+

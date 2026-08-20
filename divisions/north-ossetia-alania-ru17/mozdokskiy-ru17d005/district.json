@@ -1,0 +1,45 @@
+{
+  "id": "RU17D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mozdokskiy",
+    "en": "Mozdokskiy",
+    "slug": "mozdokskiy-ru17d005"
+  },
+  "code": {
+    "id": "RU17D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU17",
+    "level": 1,
+    "name": {
+      "local": "North Ossetia-Alania",
+      "en": "North Ossetia-Alania",
+      "slug": "north-ossetia-alania-ru17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU17",
+      "level": 1,
+      "name": {
+        "local": "North Ossetia-Alania",
+        "en": "North Ossetia-Alania",
+        "slug": "north-ossetia-alania-ru17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.649",
+    "lon": "44.628"
+  },
+  "metadata": {},
+  "source": {}
+}

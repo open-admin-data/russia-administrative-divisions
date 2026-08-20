@@ -1,0 +1,45 @@
+{
+  "id": "RU06D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kolpashevskiy",
+    "en": "Kolpashevskiy",
+    "slug": "kolpashevskiy-ru06d008"
+  },
+  "code": {
+    "id": "RU06D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU06",
+    "level": 1,
+    "name": {
+      "local": "Tomsk",
+      "en": "Tomsk",
+      "slug": "tomsk-ru06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.494",
+    "lon": "82.776"
+  },
+  "metadata": {},
+  "source": {}
+}

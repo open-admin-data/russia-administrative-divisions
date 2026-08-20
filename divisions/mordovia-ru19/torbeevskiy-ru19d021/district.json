@@ -1,0 +1,45 @@
+{
+  "id": "RU19D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Torbeevskiy",
+    "en": "Torbeevskiy",
+    "slug": "torbeevskiy-ru19d021"
+  },
+  "code": {
+    "id": "RU19D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.114",
+    "lon": "43.148"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "RU82D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bagrationovskiy",
+      "en": "Bagrationovskiy",
+      "slug": "bagrationovskiy-ru82d003"
+    },
+    "code": {
+      "id": "RU82D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.486",
+      "lon": "20.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Baltijskiy",
+      "en": "Baltijskiy",
+      "slug": "baltijskiy-ru82d007"
+    },
+    "code": {
+      "id": "RU82D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.525",
+      "lon": "19.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chernjakhovskiy",
+      "en": "Chernjakhovskiy",
+      "slug": "chernjakhovskiy-ru82d008"
+    },
+    "code": {
+      "id": "RU82D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.618",
+      "lon": "21.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gur'evskiy",
+      "en": "Gur'evskiy",
+      "slug": "gur-evskiy-ru82d009"
+    },
+    "code": {
+      "id": "RU82D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.786",
+      "lon": "20.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gusevskiy",
+      "en": "Gusevskiy",
+      "slug": "gusevskiy-ru82d004"
+    },
+    "code": {
+      "id": "RU82D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.628",
+      "lon": "22.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gvardejskiy",
+      "en": "Gvardejskiy",
+      "slug": "gvardejskiy-ru82d010"
+    },
+    "code": {
+      "id": "RU82D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.68",
+      "lon": "21.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jantarnyj",
+      "en": "Jantarnyj",
+      "slug": "jantarnyj-ru82d011"
+    },
+    "code": {
+      "id": "RU82D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.88",
+      "lon": "19.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kaliningrad",
+      "en": "Kaliningrad",
+      "slug": "kaliningrad-ru82d006"
+    },
+    "code": {
+      "id": "RU82D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.721",
+      "lon": "20.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnoznamenskiy",
+      "en": "Krasnoznamenskiy",
+      "slug": "krasnoznamenskiy-ru82d012"
+    },
+    "code": {
+      "id": "RU82D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.895",
+      "lon": "22.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ladushkinskiy",
+      "en": "Ladushkinskiy",
+      "slug": "ladushkinskiy-ru82d013"
+    },
+    "code": {
+      "id": "RU82D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.584",
+      "lon": "20.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mamonovskiy",
+      "en": "Mamonovskiy",
+      "slug": "mamonovskiy-ru82d014"
+    },
+    "code": {
+      "id": "RU82D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.464",
+      "lon": "19.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nemanskiy",
+      "en": "Nemanskiy",
+      "slug": "nemanskiy-ru82d015"
+    },
+    "code": {
+      "id": "RU82D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.939",
+      "lon": "22.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nesterovskiy",
+      "en": "Nesterovskiy",
+      "slug": "nesterovskiy-ru82d016"
+    },
+    "code": {
+      "id": "RU82D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.513",
+      "lon": "22.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ozjorskiy",
+      "en": "Ozjorskiy",
+      "slug": "ozjorskiy-ru82d017"
+    },
+    "code": {
+      "id": "RU82D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.429",
+      "lon": "21.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pionerskiy",
+      "en": "Pionerskiy",
+      "slug": "pionerskiy-ru82d018"
+    },
+    "code": {
+      "id": "RU82D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.944",
+      "lon": "20.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Polesskiy",
+      "en": "Polesskiy",
+      "slug": "polesskiy-ru82d001"
+    },
+    "code": {
+      "id": "RU82D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.863",
+      "lon": "21.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pravdinskiy",
+      "en": "Pravdinskiy",
+      "slug": "pravdinskiy-ru82d005"
+    },
+    "code": {
+      "id": "RU82D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.46",
+      "lon": "21.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Svetlogorskiy",
+      "en": "Svetlogorskiy",
+      "slug": "svetlogorskiy-ru82d019"
+    },
+    "code": {
+      "id": "RU82D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.934",
+      "lon": "20.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Svetlovskiy",
+      "en": "Svetlovskiy",
+      "slug": "svetlovskiy-ru82d020"
+    },
+    "code": {
+      "id": "RU82D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.72",
+      "lon": "20.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU82D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zelenogradskiy",
+      "en": "Zelenogradskiy",
+      "slug": "zelenogradskiy-ru82d002"
+    },
+    "code": {
+      "id": "RU82D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU82",
+        "level": 1,
+        "name": {
+          "local": "Kaliningrad",
+          "en": "Kaliningrad",
+          "slug": "kaliningrad-ru82"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.848",
+      "lon": "20.303"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "RU54D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Elabuzhskiy",
+    "en": "Elabuzhskiy",
+    "slug": "elabuzhskiy-ru54d024"
+  },
+  "code": {
+    "id": "RU54D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.801",
+    "lon": "51.624"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RU30",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Amur",
+    "en": "Amur",
+    "slug": "amur-ru30"
+  },
+  "code": {
+    "id": "RU30",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.291",
+    "lon": "128.368"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/amur-ru30/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

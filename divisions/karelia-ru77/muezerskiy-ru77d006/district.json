@@ -1,0 +1,45 @@
+{
+  "id": "RU77D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Muezerskiy",
+    "en": "Muezerskiy",
+    "slug": "muezerskiy-ru77d006"
+  },
+  "code": {
+    "id": "RU77D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU77",
+    "level": 1,
+    "name": {
+      "local": "Karelia",
+      "en": "Karelia",
+      "slug": "karelia-ru77"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "63.737",
+    "lon": "31.706"
+  },
+  "metadata": {},
+  "source": {}
+}

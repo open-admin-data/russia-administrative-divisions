@@ -1,0 +1,45 @@
+{
+  "id": "RU42D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Petrovsk-Zabajkal'skiy",
+    "en": "Petrovsk-Zabajkal'skiy",
+    "slug": "petrovsk-zabajkal-skiy-ru42d004"
+  },
+  "code": {
+    "id": "RU42D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU42",
+    "level": 1,
+    "name": {
+      "local": "Zabaykalsky",
+      "en": "Zabaykalsky",
+      "slug": "zabaykalsky-ru42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.292",
+    "lon": "108.851"
+  },
+  "metadata": {},
+  "source": {}
+}

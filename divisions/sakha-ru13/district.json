@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "RU13D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Abyjskiy",
+      "en": "Abyjskiy",
+      "slug": "abyjskiy-ru13d001"
+    },
+    "code": {
+      "id": "RU13D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "68.088",
+      "lon": "144.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aldanskiy",
+      "en": "Aldanskiy",
+      "slug": "aldanskiy-ru13d002"
+    },
+    "code": {
+      "id": "RU13D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.862",
+      "lon": "127.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Allaikhovskiy",
+      "en": "Allaikhovskiy",
+      "slug": "allaikhovskiy-ru13d003"
+    },
+    "code": {
+      "id": "RU13D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "70.816",
+      "lon": "147.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Amginskiy",
+      "en": "Amginskiy",
+      "slug": "amginskiy-ru13d004"
+    },
+    "code": {
+      "id": "RU13D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.762",
+      "lon": "131.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anabarskiy",
+      "en": "Anabarskiy",
+      "slug": "anabarskiy-ru13d005"
+    },
+    "code": {
+      "id": "RU13D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "73.689",
+      "lon": "110.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bulunskiy",
+      "en": "Bulunskiy",
+      "slug": "bulunskiy-ru13d006"
+    },
+    "code": {
+      "id": "RU13D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "71.109",
+      "lon": "125.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Churapchinskiy",
+      "en": "Churapchinskiy",
+      "slug": "churapchinskiy-ru13d007"
+    },
+    "code": {
+      "id": "RU13D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.975",
+      "lon": "132.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ehveno-Bytantajskiy",
+      "en": "Ehveno-Bytantajskiy",
+      "slug": "ehveno-bytantajskiy-ru13d008"
+    },
+    "code": {
+      "id": "RU13D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "67.66",
+      "lon": "129.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gornyj",
+      "en": "Gornyj",
+      "slug": "gornyj-ru13d009"
+    },
+    "code": {
+      "id": "RU13D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.299",
+      "lon": "126.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jakutsk",
+      "en": "Jakutsk",
+      "slug": "jakutsk-ru13d010"
+    },
+    "code": {
+      "id": "RU13D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.084",
+      "lon": "129.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khangalasskiy",
+      "en": "Khangalasskiy",
+      "slug": "khangalasskiy-ru13d011"
+    },
+    "code": {
+      "id": "RU13D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.475",
+      "lon": "128.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kobjajskiy",
+      "en": "Kobjajskiy",
+      "slug": "kobjajskiy-ru13d012"
+    },
+    "code": {
+      "id": "RU13D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "65.032",
+      "lon": "128.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Megino-Kangalasskiy",
+      "en": "Megino-Kangalasskiy",
+      "slug": "megino-kangalasskiy-ru13d013"
+    },
+    "code": {
+      "id": "RU13D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.821",
+      "lon": "130.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mirninskiy",
+      "en": "Mirninskiy",
+      "slug": "mirninskiy-ru13d014"
+    },
+    "code": {
+      "id": "RU13D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.6",
+      "lon": "110.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Momskiy",
+      "en": "Momskiy",
+      "slug": "momskiy-ru13d015"
+    },
+    "code": {
+      "id": "RU13D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "65.816",
+      "lon": "145.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Namskiy",
+      "en": "Namskiy",
+      "slug": "namskiy-ru13d016"
+    },
+    "code": {
+      "id": "RU13D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.929",
+      "lon": "129.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nerjungrinskiy",
+      "en": "Nerjungrinskiy",
+      "slug": "nerjungrinskiy-ru13d017"
+    },
+    "code": {
+      "id": "RU13D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.68",
+      "lon": "125.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "New Siberia Islands",
+      "en": "New Siberia Islands",
+      "slug": "new-siberia-islands-ru13d020"
+    },
+    "code": {
+      "id": "RU13D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "75.427",
+      "lon": "138.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizhnekolymskiy",
+      "en": "Nizhnekolymskiy",
+      "slug": "nizhnekolymskiy-ru13d018"
+    },
+    "code": {
+      "id": "RU13D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "69.651",
+      "lon": "162.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Njurbinskiy",
+      "en": "Njurbinskiy",
+      "slug": "njurbinskiy-ru13d019"
+    },
+    "code": {
+      "id": "RU13D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.226",
+      "lon": "117.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ojmjakonskiy",
+      "en": "Ojmjakonskiy",
+      "slug": "ojmjakonskiy-ru13d021"
+    },
+    "code": {
+      "id": "RU13D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "63.621",
+      "lon": "142.639"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Olenjokskiy",
+      "en": "Olenjokskiy",
+      "slug": "olenjokskiy-ru13d022"
+    },
+    "code": {
+      "id": "RU13D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "66.811",
+      "lon": "106.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oljokminskiy",
+      "en": "Oljokminskiy",
+      "slug": "oljokminskiy-ru13d023"
+    },
+    "code": {
+      "id": "RU13D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.784",
+      "lon": "120.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Srednekolymskiy",
+      "en": "Srednekolymskiy",
+      "slug": "srednekolymskiy-ru13d024"
+    },
+    "code": {
+      "id": "RU13D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "67.694",
+      "lon": "153.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Suntarskiy",
+      "en": "Suntarskiy",
+      "slug": "suntarskiy-ru13d025"
+    },
+    "code": {
+      "id": "RU13D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.368",
+      "lon": "116.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tattinskiy",
+      "en": "Tattinskiy",
+      "slug": "tattinskiy-ru13d026"
+    },
+    "code": {
+      "id": "RU13D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.677",
+      "lon": "133.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tomponskiy",
+      "en": "Tomponskiy",
+      "slug": "tomponskiy-ru13d027"
+    },
+    "code": {
+      "id": "RU13D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.178",
+      "lon": "136.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Aldanskiy",
+      "en": "Ust'-Aldanskiy",
+      "slug": "ust-aldanskiy-ru13d028"
+    },
+    "code": {
+      "id": "RU13D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "63.017",
+      "lon": "131.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-JAnskiy",
+      "en": "Ust'-JAnskiy",
+      "slug": "ust-janskiy-ru13d029"
+    },
+    "code": {
+      "id": "RU13D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "69.787",
+      "lon": "139.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Majskiy",
+      "en": "Ust'-Majskiy",
+      "slug": "ust-majskiy-ru13d030"
+    },
+    "code": {
+      "id": "RU13D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.584",
+      "lon": "136.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhnekolymskiy",
+      "en": "Verkhnekolymskiy",
+      "slug": "verkhnekolymskiy-ru13d031"
+    },
+    "code": {
+      "id": "RU13D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "65.944",
+      "lon": "150.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhneviljujskiy",
+      "en": "Verkhneviljujskiy",
+      "slug": "verkhneviljujskiy-ru13d032"
+    },
+    "code": {
+      "id": "RU13D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "63.332",
+      "lon": "120.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhojanskiy",
+      "en": "Verkhojanskiy",
+      "slug": "verkhojanskiy-ru13d033"
+    },
+    "code": {
+      "id": "RU13D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "67.79",
+      "lon": "135.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Viljujskiy",
+      "en": "Viljujskiy",
+      "slug": "viljujskiy-ru13d034"
+    },
+    "code": {
+      "id": "RU13D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.094",
+      "lon": "122.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zhataj",
+      "en": "Zhataj",
+      "slug": "zhataj-ru13d035"
+    },
+    "code": {
+      "id": "RU13D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.164",
+      "lon": "129.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU13D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zhiganskiy",
+      "en": "Zhiganskiy",
+      "slug": "zhiganskiy-ru13d036"
+    },
+    "code": {
+      "id": "RU13D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU13",
+        "level": 1,
+        "name": {
+          "local": "Sakha",
+          "en": "Sakha",
+          "slug": "sakha-ru13"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "66.953",
+      "lon": "123.009"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "RU24D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Lipeckij",
+    "en": "Lipeckij",
+    "slug": "lipeckij-ru24d015"
+  },
+  "code": {
+    "id": "RU24D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU24",
+    "level": 1,
+    "name": {
+      "local": "Lipetsk",
+      "en": "Lipetsk",
+      "slug": "lipetsk-ru24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.598",
+    "lon": "39.618"
+  },
+  "metadata": {},
+  "source": {}
+}

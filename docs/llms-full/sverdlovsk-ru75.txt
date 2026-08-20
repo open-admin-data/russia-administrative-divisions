@@ -1,0 +1,364 @@
+# Sverdlovsk — Russia Administrative Divisions
+
+> 71 districts
+> Code: RU75
+> Coordinates: 58.72, 61.603
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Achitskiy
+
+Code: RU75D006, Coordinates: 56.868, 58.229
+
+
+### Alapaevsk
+
+Code: RU75D045, Coordinates: 57.818, 61.515
+
+
+### Alapaevskiy
+
+Code: RU75D053, Coordinates: 58.761, 62.801
+
+
+### Alapaevskoe Municipal&#39;noe Obrazovanie
+
+Code: RU75D007, Coordinates: 57.923, 62.113
+
+
+### Aramil&#39;skiy
+
+Code: RU75D008, Coordinates: 56.688, 60.857
+
+
+### Artinskiy
+
+Code: RU75D009, Coordinates: 56.371, 58.574
+
+
+### Artjomovskiy
+
+Code: RU75D010, Coordinates: 57.369, 62.014
+
+
+### Asbestovskiy
+
+Code: RU75D011, Coordinates: 57.02, 61.543
+
+
+### Bajkalovskiy
+
+Code: RU75D012, Coordinates: 57.478, 63.78
+
+
+### Belojarskiy
+
+Code: RU75D013, Coordinates: 56.594, 61.263
+
+
+### Berjozovskiy
+
+Code: RU75D014, Coordinates: 57.017, 61.003
+
+
+### Bisertskiy
+
+Code: RU75D015, Coordinates: 56.882, 59.008
+
+
+### Bogdanovich
+
+Code: RU75D018, Coordinates: 56.726, 62.046
+
+
+### Degtjarsk
+
+Code: RU75D019, Coordinates: 56.724, 60.093
+
+
+### Ekaterinburg
+
+Code: RU75D046, Coordinates: 56.784, 60.539
+
+
+### Garinskiy
+
+Code: RU75D016, Coordinates: 59.727, 62.743
+
+
+### Gornoural&#39;skiy
+
+Code: RU75D017, Coordinates: 57.715, 60.62
+
+
+### Irbit
+
+Code: RU75D047, Coordinates: 57.643, 63.025
+
+
+### Irbitskoe municipal&#39;noe obrazovanie
+
+Code: RU75D040, Coordinates: 57.583, 62.686
+
+
+### Ivdel&#39;skiy
+
+Code: RU75D041, Coordinates: 61.393, 61.964
+
+
+### Kachkanarskiy
+
+Code: RU75D042, Coordinates: 58.731, 59.473
+
+
+### Kamensk-Ural&#39;skiy
+
+Code: RU75D003, Coordinates: 56.403, 61.938
+
+
+### Kamyshlovskiy
+
+Code: RU75D004, Coordinates: 56.835, 62.714
+
+
+### Karpinsk
+
+Code: RU75D021, Coordinates: 59.846, 59.264
+
+
+### Kirovgradskiy
+
+Code: RU75D043, Coordinates: 57.528, 59.914
+
+
+### Krasnotur&#39;insk
+
+Code: RU75D022, Coordinates: 59.748, 60.235
+
+
+### Krasnoufimsk
+
+Code: RU75D023, Coordinates: 56.54, 57.663
+
+
+### Krasnoufimskiy
+
+Code: RU75D048, Coordinates: 56.368, 57.827
+
+
+### Krasnoural&#39;sk
+
+Code: RU75D024, Coordinates: 58.344, 60.255
+
+
+### Kushvinskiy
+
+Code: RU75D044, Coordinates: 58.207, 59.468
+
+
+### Lesnoj
+
+Code: RU75D020, Coordinates: 58.625, 59.66
+
+
+### Malysheva
+
+Code: RU75D025, Coordinates: 57.106, 61.4
+
+
+### Nev&#39;janskiy
+
+Code: RU75D050, Coordinates: 57.444, 60.408
+
+
+### Nizhneserginskiy
+
+Code: RU75D051, Coordinates: 56.531, 59.338
+
+
+### Nizhneturinskiy
+
+Code: RU75D052, Coordinates: 58.869, 59.791
+
+
+### Nizhnij Tagil
+
+Code: RU75D026, Coordinates: 57.679, 59.232
+
+
+### Nizhnjaja Salda
+
+Code: RU75D027, Coordinates: 58.093, 60.952
+
+
+### Novoljalinskiy
+
+Code: RU75D054, Coordinates: 59.174, 60.148
+
+
+### Novoural&#39;skiy
+
+Code: RU75D055, Coordinates: 57.175, 60.031
+
+
+### Pelym
+
+Code: RU75D028, Coordinates: 61.059, 62.242
+
+
+### Pervoural&#39;sk
+
+Code: RU75D005, Coordinates: 56.976, 59.689
+
+
+### Polevskoj
+
+Code: RU75D056, Coordinates: 56.41, 60.174
+
+
+### Pyshminskiy
+
+Code: RU75D057, Coordinates: 56.78, 63.225
+
+
+### Reftinskiy
+
+Code: RU75D058, Coordinates: 57.084, 61.666
+
+
+### Revda
+
+Code: RU75D002, Coordinates: 56.605, 59.88
+
+
+### Rezhevskoj
+
+Code: RU75D059, Coordinates: 57.372, 61.241
+
+
+### Serovskiy
+
+Code: RU75D060, Coordinates: 59.714, 60.911
+
+
+### Severoural&#39;skiy
+
+Code: RU75D061, Coordinates: 60.344, 59.753
+
+
+### Shalinskiy
+
+Code: RU75D062, Coordinates: 57.32, 58.587
+
+
+### Slobodo-Turinskiy
+
+Code: RU75D063, Coordinates: 57.603, 64.445
+
+
+### Sos&#39;vinskiy
+
+Code: RU75D064, Coordinates: 59.064, 61.734
+
+
+### Sredneural&#39;sk
+
+Code: RU75D029, Coordinates: 57.003, 60.456
+
+
+### Staroutkinsk
+
+Code: RU75D030, Coordinates: 57.265, 59.439
+
+
+### Sukhoj Log
+
+Code: RU75D031, Coordinates: 57.029, 62.052
+
+
+### Sysertskiy
+
+Code: RU75D001, Coordinates: 56.442, 60.853
+
+
+### Taborinskiy
+
+Code: RU75D065, Coordinates: 58.806, 64.549
+
+
+### Talickij
+
+Code: RU75D066, Coordinates: 56.936, 63.794
+
+
+### Tavdinskiy
+
+Code: RU75D067, Coordinates: 58.21, 65.446
+
+
+### Tugulymskiy
+
+Code: RU75D068, Coordinates: 57.063, 64.602
+
+
+### Turinskiy
+
+Code: RU75D069, Coordinates: 58.264, 63.415
+
+
+### Ural&#39;skiy
+
+Code: RU75D049, Coordinates: 56.68, 61.091
+
+
+### Verkh-Nejvinskiy
+
+Code: RU75D032, Coordinates: 57.283, 60.192
+
+
+### Verkhnee Dubrovo
+
+Code: RU75D033, Coordinates: 56.803, 61.108
+
+
+### Verkhnesaldinskiy
+
+Code: RU75D070, Coordinates: 58.324, 60.862
+
+
+### Verkhnij Tagil
+
+Code: RU75D034, Coordinates: 57.336, 59.922
+
+
+### Verkhnjaja Pyshma
+
+Code: RU75D035, Coordinates: 57.161, 60.602
+
+
+### Verkhnjaja Tura
+
+Code: RU75D036, Coordinates: 58.411, 59.703
+
+
+### Verkhoturskiy
+
+Code: RU75D037, Coordinates: 58.72, 61.04
+
+
+### Volchanskiy
+
+Code: RU75D071, Coordinates: 59.95, 60.039
+
+
+### Zarechnyj
+
+Code: RU75D038, Coordinates: 56.827, 61.267
+
+
+### ZATO Svobodnyj
+
+Code: RU75D039, Coordinates: 58.119, 60.477
+
+

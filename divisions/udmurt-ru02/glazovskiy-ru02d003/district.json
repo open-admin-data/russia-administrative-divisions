@@ -1,0 +1,45 @@
+{
+  "id": "RU02D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Glazovskiy",
+    "en": "Glazovskiy",
+    "slug": "glazovskiy-ru02d003"
+  },
+  "code": {
+    "id": "RU02D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU02",
+    "level": 1,
+    "name": {
+      "local": "Udmurt",
+      "en": "Udmurt",
+      "slug": "udmurt-ru02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.248",
+    "lon": "52.859"
+  },
+  "metadata": {},
+  "source": {}
+}

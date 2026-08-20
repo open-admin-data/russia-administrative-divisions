@@ -1,0 +1,45 @@
+{
+  "id": "RU28D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ajano-Majskiy",
+    "en": "Ajano-Majskiy",
+    "slug": "ajano-majskiy-ru28d005"
+  },
+  "code": {
+    "id": "RU28D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU28",
+    "level": 1,
+    "name": {
+      "local": "Khabarovsk",
+      "en": "Khabarovsk",
+      "slug": "khabarovsk-ru28"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.409",
+    "lon": "135.248"
+  },
+  "metadata": {},
+  "source": {}
+}

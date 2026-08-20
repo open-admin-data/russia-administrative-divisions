@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "RU67D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Babyninskiy",
+      "en": "Babyninskiy",
+      "slug": "babyninskiy-ru67d008"
+    },
+    "code": {
+      "id": "RU67D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.421",
+      "lon": "35.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Barjatinskiy",
+      "en": "Barjatinskiy",
+      "slug": "barjatinskiy-ru67d009"
+    },
+    "code": {
+      "id": "RU67D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.321",
+      "lon": "34.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Borovskiy",
+      "en": "Borovskiy",
+      "slug": "borovskiy-ru67d004"
+    },
+    "code": {
+      "id": "RU67D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.184",
+      "lon": "36.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Duminichskiy",
+      "en": "Duminichskiy",
+      "slug": "duminichskiy-ru67d010"
+    },
+    "code": {
+      "id": "RU67D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.952",
+      "lon": "35.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dzerzhinskiy",
+      "en": "Dzerzhinskiy",
+      "slug": "dzerzhinskiy-ru67d005"
+    },
+    "code": {
+      "id": "RU67D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.702",
+      "lon": "35.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ferzikovskiy",
+      "en": "Ferzikovskiy",
+      "slug": "ferzikovskiy-ru67d003"
+    },
+    "code": {
+      "id": "RU67D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.556",
+      "lon": "36.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Iznoskovskiy",
+      "en": "Iznoskovskiy",
+      "slug": "iznoskovskiy-ru67d011"
+    },
+    "code": {
+      "id": "RU67D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.986",
+      "lon": "35.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jukhnovskiy",
+      "en": "Jukhnovskiy",
+      "slug": "jukhnovskiy-ru67d012"
+    },
+    "code": {
+      "id": "RU67D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.7",
+      "lon": "35.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kaluga",
+      "en": "Kaluga",
+      "slug": "kaluga-ru67d007"
+    },
+    "code": {
+      "id": "RU67D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.538",
+      "lon": "36.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khvastovichskiy",
+      "en": "Khvastovichskiy",
+      "slug": "khvastovichskiy-ru67d013"
+    },
+    "code": {
+      "id": "RU67D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.501",
+      "lon": "35.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kozel'skiy",
+      "en": "Kozel'skiy",
+      "slug": "kozel-skiy-ru67d014"
+    },
+    "code": {
+      "id": "RU67D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.04",
+      "lon": "35.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kujbyshevskiy",
+      "en": "Kujbyshevskiy",
+      "slug": "kujbyshevskiy-ru67d015"
+    },
+    "code": {
+      "id": "RU67D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.102",
+      "lon": "33.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ljudinovskiy",
+      "en": "Ljudinovskiy",
+      "slug": "ljudinovskiy-ru67d016"
+    },
+    "code": {
+      "id": "RU67D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.895",
+      "lon": "34.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Malojaroslaveckij",
+      "en": "Malojaroslaveckij",
+      "slug": "malojaroslaveckij-ru67d017"
+    },
+    "code": {
+      "id": "RU67D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.895",
+      "lon": "36.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Medynskiy",
+      "en": "Medynskiy",
+      "slug": "medynskiy-ru67d018"
+    },
+    "code": {
+      "id": "RU67D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.074",
+      "lon": "35.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Meshhovskiy",
+      "en": "Meshhovskiy",
+      "slug": "meshhovskiy-ru67d019"
+    },
+    "code": {
+      "id": "RU67D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.371",
+      "lon": "35.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mosal'skiy",
+      "en": "Mosal'skiy",
+      "slug": "mosal-skiy-ru67d002"
+    },
+    "code": {
+      "id": "RU67D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.559",
+      "lon": "34.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Obninsk",
+      "en": "Obninsk",
+      "slug": "obninsk-ru67d006"
+    },
+    "code": {
+      "id": "RU67D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.106",
+      "lon": "36.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Peremyshl'skiy",
+      "en": "Peremyshl'skiy",
+      "slug": "peremyshl-skiy-ru67d020"
+    },
+    "code": {
+      "id": "RU67D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.337",
+      "lon": "36.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Spas-Demenskiy",
+      "en": "Spas-Demenskiy",
+      "slug": "spas-demenskiy-ru67d021"
+    },
+    "code": {
+      "id": "RU67D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.399",
+      "lon": "33.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sukhinichskiy",
+      "en": "Sukhinichskiy",
+      "slug": "sukhinichskiy-ru67d022"
+    },
+    "code": {
+      "id": "RU67D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.062",
+      "lon": "35.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tarusskiy",
+      "en": "Tarusskiy",
+      "slug": "tarusskiy-ru67d001"
+    },
+    "code": {
+      "id": "RU67D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.695",
+      "lon": "37.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ul'janovskiy",
+      "en": "Ul'janovskiy",
+      "slug": "ul-janovskiy-ru67d023"
+    },
+    "code": {
+      "id": "RU67D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.707",
+      "lon": "35.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU67D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zhizdrinskiy",
+      "en": "Zhizdrinskiy",
+      "slug": "zhizdrinskiy-ru67d024"
+    },
+    "code": {
+      "id": "RU67D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU67",
+        "level": 1,
+        "name": {
+          "local": "Kaluga",
+          "en": "Kaluga",
+          "slug": "kaluga-ru67"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.68",
+      "lon": "34.71"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

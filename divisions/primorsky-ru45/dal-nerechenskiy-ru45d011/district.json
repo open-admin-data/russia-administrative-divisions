@@ -1,0 +1,45 @@
+{
+  "id": "RU45D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dal'nerechenskiy",
+    "en": "Dal'nerechenskiy",
+    "slug": "dal-nerechenskiy-ru45d011"
+  },
+  "code": {
+    "id": "RU45D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.906",
+    "lon": "133.739"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,124 @@
+# Buryat — Russia Administrative Divisions
+
+> 23 districts
+> Code: RU80
+> Coordinates: 54.468, 111.655
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Barguzinskiy
+
+Code: RU80D003, Coordinates: 53.77, 109.13
+
+
+### Bauntovskiy
+
+Code: RU80D007, Coordinates: 54.69, 113.71
+
+
+### Bichurskiy
+
+Code: RU80D008, Coordinates: 50.539, 107.61
+
+
+### Dzhidinskiy
+
+Code: RU80D001, Coordinates: 50.76, 104.99
+
+
+### Eravninskiy
+
+Code: RU80D009, Coordinates: 52.888, 112.354
+
+
+### Ivolginskiy
+
+Code: RU80D004, Coordinates: 51.65, 106.998
+
+
+### Kabanskiy
+
+Code: RU80D005, Coordinates: 52.052, 106.398
+
+
+### Khorinskiy
+
+Code: RU80D011, Coordinates: 52.478, 109.613
+
+
+### Kizhinginskiy
+
+Code: RU80D012, Coordinates: 51.752, 110.568
+
+
+### Kjakhtinskiy
+
+Code: RU80D013, Coordinates: 50.524, 106.55
+
+
+### Kurumkanskiy
+
+Code: RU80D014, Coordinates: 54.707, 111.043
+
+
+### Mujskiy
+
+Code: RU80D015, Coordinates: 56.218, 114.317
+
+
+### Mukhorshibirskiy
+
+Code: RU80D016, Coordinates: 51.164, 108.007
+
+
+### Okinskiy
+
+Code: RU80D017, Coordinates: 52.461, 100.196
+
+
+### Pribajkal&#39;skiy
+
+Code: RU80D018, Coordinates: 52.68, 108.034
+
+
+### Selenginskiy
+
+Code: RU80D002, Coordinates: 51.064, 106.287
+
+
+### Severo-Bajkal&#39;skiy
+
+Code: RU80D019, Coordinates: 55.973, 110.26
+
+
+### Severobajkal&#39;sk
+
+Code: RU80D020, Coordinates: 55.648, 109.313
+
+
+### Tarbagatajskiy
+
+Code: RU80D021, Coordinates: 51.541, 107.577
+
+
+### Tunkinskiy
+
+Code: RU80D006, Coordinates: 51.52, 102.541
+
+
+### Ulan-Udeh
+
+Code: RU80D010, Coordinates: 51.823, 107.615
+
+
+### Zaigraevskiy
+
+Code: RU80D022, Coordinates: 51.834, 108.293
+
+
+### Zakamenskiy
+
+Code: RU80D023, Coordinates: 50.652, 103.536
+
+

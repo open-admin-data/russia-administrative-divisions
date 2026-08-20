@@ -1,0 +1,45 @@
+{
+  "id": "RU74D040",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zhigalovskiy",
+    "en": "Zhigalovskiy",
+    "slug": "zhigalovskiy-ru74d040"
+  },
+  "code": {
+    "id": "RU74D040",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.132",
+    "lon": "105.576"
+  },
+  "metadata": {},
+  "source": {}
+}

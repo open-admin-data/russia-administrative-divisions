@@ -1,0 +1,45 @@
+{
+  "id": "RU76D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gor'kovskiy",
+    "en": "Gor'kovskiy",
+    "slug": "gor-kovskiy-ru76d007"
+  },
+  "code": {
+    "id": "RU76D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU76",
+    "level": 1,
+    "name": {
+      "local": "Omsk",
+      "en": "Omsk",
+      "slug": "omsk-ru76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.486",
+    "lon": "74.141"
+  },
+  "metadata": {},
+  "source": {}
+}

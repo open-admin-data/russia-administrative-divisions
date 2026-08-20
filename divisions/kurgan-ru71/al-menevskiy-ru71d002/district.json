@@ -1,0 +1,45 @@
+{
+  "id": "RU71D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Al'menevskiy",
+    "en": "Al'menevskiy",
+    "slug": "al-menevskiy-ru71d002"
+  },
+  "code": {
+    "id": "RU71D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.876",
+    "lon": "63.364"
+  },
+  "metadata": {},
+  "source": {}
+}

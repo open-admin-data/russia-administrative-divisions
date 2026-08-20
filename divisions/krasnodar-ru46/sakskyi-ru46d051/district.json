@@ -1,0 +1,45 @@
+{
+  "id": "RU46D051",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sakskyi",
+    "en": "Sakskyi",
+    "slug": "sakskyi-ru46d051"
+  },
+  "code": {
+    "id": "RU46D051",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.295",
+    "lon": "33.518"
+  },
+  "metadata": {},
+  "source": {}
+}

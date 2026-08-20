@@ -1,0 +1,15 @@
+id,name.local,name.en,name.slug,code.id,geo.lat,geo.lon
+RU32D003,Aleutskiy,Aleutskiy,aleutskiy-ru32d003,RU32D003,55.062,166.214
+RU32D004,Bystrinskiy,Bystrinskiy,bystrinskiy-ru32d004,RU32D004,55.542,158.144
+RU32D005,Elizovskiy,Elizovskiy,elizovskiy-ru32d005,RU32D005,53.83,159.24
+RU32D007,Karaginskiy,Karaginskiy,karaginskiy-ru32d007,RU32D007,59.913,162.649
+RU32D001,Mil'kovskiy,Mil'kovskiy,mil-kovskiy-ru32d001,RU32D001,55.018,159.051
+RU32D008,Oljutorskiy,Oljutorskiy,oljutorskiy-ru32d008,RU32D008,61.145,170.103
+RU32D006,Palana,Palana,palana-ru32d006,RU32D006,59.065,159.969
+RU32D009,Penzhinskiy,Penzhinskiy,penzhinskiy-ru32d009,RU32D009,63.067,166.687
+RU32D010,Petropavlovsk-Kamchatskiy,Petropavlovsk-Kamchatskiy,petropavlovsk-kamchatskiy-ru32d010,RU32D010,53.042,158.738
+RU32D011,Sobolevskiy,Sobolevskiy,sobolevskiy-ru32d011,RU32D011,54.307,156.577
+RU32D012,Tigil'skiy,Tigil'skiy,tigil-skiy-ru32d012,RU32D012,57.533,159.046
+RU32D013,Ust'-Bol'shereckij,Ust'-Bol'shereckij,ust-bol-shereckij-ru32d013,RU32D013,52.473,157.048
+RU32D002,Ust'-Kamchatskiy,Ust'-Kamchatskiy,ust-kamchatskiy-ru32d002,RU32D002,56.477,161.226
+RU32D014,Viljuchinskiy,Viljuchinskiy,viljuchinskiy-ru32d014,RU32D014,52.9,158.343

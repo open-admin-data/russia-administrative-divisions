@@ -1,0 +1,45 @@
+{
+  "id": "RU62D030",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Topkinskiy",
+    "en": "Topkinskiy",
+    "slug": "topkinskiy-ru62d030"
+  },
+  "code": {
+    "id": "RU62D030",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU62",
+    "level": 1,
+    "name": {
+      "local": "Kemerovo",
+      "en": "Kemerovo",
+      "slug": "kemerovo-ru62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.323",
+    "lon": "85.411"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU42D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mogojtujskiy",
+    "en": "Mogojtujskiy",
+    "slug": "mogojtujskiy-ru42d021"
+  },
+  "code": {
+    "id": "RU42D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU42",
+    "level": 1,
+    "name": {
+      "local": "Zabaykalsky",
+      "en": "Zabaykalsky",
+      "slug": "zabaykalsky-ru42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.273",
+    "lon": "115.199"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "RU30D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arkharinskiy",
+      "en": "Arkharinskiy",
+      "slug": "arkharinskiy-ru30d007"
+    },
+    "code": {
+      "id": "RU30D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.433",
+      "lon": "130.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belogorsk",
+      "en": "Belogorsk",
+      "slug": "belogorsk-ru30d010"
+    },
+    "code": {
+      "id": "RU30D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.891",
+      "lon": "128.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belogorskiy",
+      "en": "Belogorskiy",
+      "slug": "belogorskiy-ru30d005"
+    },
+    "code": {
+      "id": "RU30D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.792",
+      "lon": "128.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Blagoveshhensk",
+      "en": "Blagoveshhensk",
+      "slug": "blagoveshhensk-ru30d011"
+    },
+    "code": {
+      "id": "RU30D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.391",
+      "lon": "127.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Blagoveshhenskiy",
+      "en": "Blagoveshhenskiy",
+      "slug": "blagoveshhenskiy-ru30d008"
+    },
+    "code": {
+      "id": "RU30D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.753",
+      "lon": "127.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Burejskiy",
+      "en": "Burejskiy",
+      "slug": "burejskiy-ru30d012"
+    },
+    "code": {
+      "id": "RU30D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.097",
+      "lon": "130.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Konstantinovskiy",
+      "en": "Konstantinovskiy",
+      "slug": "konstantinovskiy-ru30d013"
+    },
+    "code": {
+      "id": "RU30D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.707",
+      "lon": "128.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Magdagachinskiy",
+      "en": "Magdagachinskiy",
+      "slug": "magdagachinskiy-ru30d006"
+    },
+    "code": {
+      "id": "RU30D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.46",
+      "lon": "125.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mazanovskiy",
+      "en": "Mazanovskiy",
+      "slug": "mazanovskiy-ru30d014"
+    },
+    "code": {
+      "id": "RU30D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.938",
+      "lon": "129.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Progress",
+      "en": "Progress",
+      "slug": "progress-ru30d015"
+    },
+    "code": {
+      "id": "RU30D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.743",
+      "lon": "129.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rajchikhinsk",
+      "en": "Rajchikhinsk",
+      "slug": "rajchikhinsk-ru30d016"
+    },
+    "code": {
+      "id": "RU30D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.783",
+      "lon": "129.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Romnenskiy",
+      "en": "Romnenskiy",
+      "slug": "romnenskiy-ru30d009"
+    },
+    "code": {
+      "id": "RU30D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.936",
+      "lon": "130.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Selemdzhinskiy",
+      "en": "Selemdzhinskiy",
+      "slug": "selemdzhinskiy-ru30d017"
+    },
+    "code": {
+      "id": "RU30D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.448",
+      "lon": "131.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Seryshevskiy",
+      "en": "Seryshevskiy",
+      "slug": "seryshevskiy-ru30d004"
+    },
+    "code": {
+      "id": "RU30D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.104",
+      "lon": "128.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shimanovsk",
+      "en": "Shimanovsk",
+      "slug": "shimanovsk-ru30d018"
+    },
+    "code": {
+      "id": "RU30D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.999",
+      "lon": "127.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shimanovskiy",
+      "en": "Shimanovskiy",
+      "slug": "shimanovskiy-ru30d019"
+    },
+    "code": {
+      "id": "RU30D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.145",
+      "lon": "127.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Skovorodinskiy",
+      "en": "Skovorodinskiy",
+      "slug": "skovorodinskiy-ru30d002"
+    },
+    "code": {
+      "id": "RU30D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.913",
+      "lon": "123.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Svobodnenskiy",
+      "en": "Svobodnenskiy",
+      "slug": "svobodnenskiy-ru30d020"
+    },
+    "code": {
+      "id": "RU30D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.405",
+      "lon": "127.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Svobodnyj",
+      "en": "Svobodnyj",
+      "slug": "svobodnyj-ru30d021"
+    },
+    "code": {
+      "id": "RU30D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.38",
+      "lon": "128.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tambovskiy",
+      "en": "Tambovskiy",
+      "slug": "tambovskiy-ru30d003"
+    },
+    "code": {
+      "id": "RU30D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.064",
+      "lon": "128.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tynda",
+      "en": "Tynda",
+      "slug": "tynda-ru30d022"
+    },
+    "code": {
+      "id": "RU30D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.145",
+      "lon": "124.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tyndinskiy",
+      "en": "Tyndinskiy",
+      "slug": "tyndinskiy-ru30d023"
+    },
+    "code": {
+      "id": "RU30D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.429",
+      "lon": "123.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uglegorsk (ZATO)",
+      "en": "Uglegorsk (ZATO)",
+      "slug": "uglegorsk-zato-ru30d024"
+    },
+    "code": {
+      "id": "RU30D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.787",
+      "lon": "128.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zavitinskiy",
+      "en": "Zavitinskiy",
+      "slug": "zavitinskiy-ru30d001"
+    },
+    "code": {
+      "id": "RU30D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.391",
+      "lon": "129.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zeja",
+      "en": "Zeja",
+      "slug": "zeja-ru30d025"
+    },
+    "code": {
+      "id": "RU30D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.746",
+      "lon": "127.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU30D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zejskiy",
+      "en": "Zejskiy",
+      "slug": "zejskiy-ru30d026"
+    },
+    "code": {
+      "id": "RU30D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU30",
+        "level": 1,
+        "name": {
+          "local": "Amur",
+          "en": "Amur",
+          "slug": "amur-ru30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.47",
+      "lon": "129.041"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "RU15D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ustjuzhenskiy",
+    "en": "Ustjuzhenskiy",
+    "slug": "ustjuzhenskiy-ru15d022"
+  },
+  "code": {
+    "id": "RU15D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU15",
+    "level": 1,
+    "name": {
+      "local": "Vologda",
+      "en": "Vologda",
+      "slug": "vologda-ru15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.864",
+    "lon": "36.443"
+  },
+  "metadata": {},
+  "source": {}
+}

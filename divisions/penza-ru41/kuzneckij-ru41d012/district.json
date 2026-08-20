@@ -1,0 +1,45 @@
+{
+  "id": "RU41D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kuzneckij",
+    "en": "Kuzneckij",
+    "slug": "kuzneckij-ru41d012"
+  },
+  "code": {
+    "id": "RU41D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.086",
+    "lon": "46.427"
+  },
+  "metadata": {},
+  "source": {}
+}

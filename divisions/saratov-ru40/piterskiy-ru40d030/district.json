@@ -1,0 +1,45 @@
+{
+  "id": "RU40D030",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Piterskiy",
+    "en": "Piterskiy",
+    "slug": "piterskiy-ru40d030"
+  },
+  "code": {
+    "id": "RU40D030",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.669",
+    "lon": "47.473"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RU15",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Vologda",
+    "en": "Vologda",
+    "slug": "vologda-ru15"
+  },
+  "code": {
+    "id": "RU15",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.654",
+    "lon": "40.384"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/vologda-ru15/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

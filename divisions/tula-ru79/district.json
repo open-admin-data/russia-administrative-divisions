@@ -1,0 +1,947 @@
+[
+  {
+    "id": "RU79D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aleksinskiy",
+      "en": "Aleksinskiy",
+      "slug": "aleksinskiy-ru79d003"
+    },
+    "code": {
+      "id": "RU79D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.418",
+      "lon": "37.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belevskiy",
+      "en": "Belevskiy",
+      "slug": "belevskiy-ru79d004"
+    },
+    "code": {
+      "id": "RU79D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.793",
+      "lon": "36.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Boickij",
+      "en": "Boickij",
+      "slug": "boickij-ru79d005"
+    },
+    "code": {
+      "id": "RU79D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.695",
+      "lon": "38.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chernskiy",
+      "en": "Chernskiy",
+      "slug": "chernskiy-ru79d006"
+    },
+    "code": {
+      "id": "RU79D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.461",
+      "lon": "36.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Efremovskiy",
+      "en": "Efremovskiy",
+      "slug": "efremovskiy-ru79d007"
+    },
+    "code": {
+      "id": "RU79D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.17",
+      "lon": "38.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jasnogorskiy",
+      "en": "Jasnogorskiy",
+      "slug": "jasnogorskiy-ru79d008"
+    },
+    "code": {
+      "id": "RU79D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.65",
+      "lon": "37.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kimovskiy",
+      "en": "Kimovskiy",
+      "slug": "kimovskiy-ru79d009"
+    },
+    "code": {
+      "id": "RU79D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.837",
+      "lon": "38.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kireevskiy",
+      "en": "Kireevskiy",
+      "slug": "kireevskiy-ru79d010"
+    },
+    "code": {
+      "id": "RU79D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.967",
+      "lon": "37.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kurkinskiy",
+      "en": "Kurkinskiy",
+      "slug": "kurkinskiy-ru79d011"
+    },
+    "code": {
+      "id": "RU79D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.479",
+      "lon": "38.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novomoskovsk",
+      "en": "Novomoskovsk",
+      "slug": "novomoskovsk-ru79d012"
+    },
+    "code": {
+      "id": "RU79D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.138",
+      "lon": "38.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Odoevskiy",
+      "en": "Odoevskiy",
+      "slug": "odoevskiy-ru79d013"
+    },
+    "code": {
+      "id": "RU79D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.949",
+      "lon": "36.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Plavskiy",
+      "en": "Plavskiy",
+      "slug": "plavskiy-ru79d014"
+    },
+    "code": {
+      "id": "RU79D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.609",
+      "lon": "37.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rabochij Poselok Novogurovskiy",
+      "en": "Rabochij Poselok Novogurovskiy",
+      "slug": "rabochij-poselok-novogurovskiy-ru79d015"
+    },
+    "code": {
+      "id": "RU79D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.478",
+      "lon": "37.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shchekinskiy",
+      "en": "Shchekinskiy",
+      "slug": "shchekinskiy-ru79d016"
+    },
+    "code": {
+      "id": "RU79D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.888",
+      "lon": "37.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Slavnyj",
+      "en": "Slavnyj",
+      "slug": "slavnyj-ru79d017"
+    },
+    "code": {
+      "id": "RU79D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.547",
+      "lon": "36.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Suvorovskiy",
+      "en": "Suvorovskiy",
+      "slug": "suvorovskiy-ru79d018"
+    },
+    "code": {
+      "id": "RU79D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.092",
+      "lon": "36.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Teplo-Ogarevskiy",
+      "en": "Teplo-Ogarevskiy",
+      "slug": "teplo-ogarevskiy-ru79d019"
+    },
+    "code": {
+      "id": "RU79D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.56",
+      "lon": "37.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79d001"
+    },
+    "code": {
+      "id": "RU79D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.193",
+      "lon": "37.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uzlovskiy",
+      "en": "Uzlovskiy",
+      "slug": "uzlovskiy-ru79d020"
+    },
+    "code": {
+      "id": "RU79D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.94",
+      "lon": "38.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Venevskiy",
+      "en": "Venevskiy",
+      "slug": "venevskiy-ru79d021"
+    },
+    "code": {
+      "id": "RU79D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.425",
+      "lon": "38.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU79D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zaokskiy",
+      "en": "Zaokskiy",
+      "slug": "zaokskiy-ru79d002"
+    },
+    "code": {
+      "id": "RU79D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU79",
+        "level": 1,
+        "name": {
+          "local": "Tula",
+          "en": "Tula",
+          "slug": "tula-ru79"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.649",
+      "lon": "37.457"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

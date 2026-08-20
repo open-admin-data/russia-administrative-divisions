@@ -1,0 +1,45 @@
+{
+  "id": "RU21D042",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zuevskiy",
+    "en": "Zuevskiy",
+    "slug": "zuevskiy-ru21d042"
+  },
+  "code": {
+    "id": "RU21D042",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU21",
+    "level": 1,
+    "name": {
+      "local": "Kirov",
+      "en": "Kirov",
+      "slug": "kirov-ru21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.384",
+    "lon": "51.089"
+  },
+  "metadata": {},
+  "source": {}
+}

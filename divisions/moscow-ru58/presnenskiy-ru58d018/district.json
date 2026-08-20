@@ -1,0 +1,45 @@
+{
+  "id": "RU58D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Presnenskiy",
+    "en": "Presnenskiy",
+    "slug": "presnenskiy-ru58d018"
+  },
+  "code": {
+    "id": "RU58D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.761",
+    "lon": "37.553"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU58D068",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nagatinskiy Zaton",
+    "en": "Nagatinskiy Zaton",
+    "slug": "nagatinskiy-zaton-ru58d068"
+  },
+  "code": {
+    "id": "RU58D068",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.683",
+    "lon": "37.68"
+  },
+  "metadata": {},
+  "source": {}
+}

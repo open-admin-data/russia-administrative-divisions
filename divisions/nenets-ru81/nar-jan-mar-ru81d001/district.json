@@ -1,0 +1,45 @@
+{
+  "id": "RU81D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nar'jan-Mar",
+    "en": "Nar'jan-Mar",
+    "slug": "nar-jan-mar-ru81d001"
+  },
+  "code": {
+    "id": "RU81D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU81",
+    "level": 1,
+    "name": {
+      "local": "Nenets",
+      "en": "Nenets",
+      "slug": "nenets-ru81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU81",
+      "level": 1,
+      "name": {
+        "local": "Nenets",
+        "en": "Nenets",
+        "slug": "nenets-ru81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "67.643",
+    "lon": "53.049"
+  },
+  "metadata": {},
+  "source": {}
+}

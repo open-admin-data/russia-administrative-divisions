@@ -1,0 +1,45 @@
+{
+  "id": "RU22D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Melekesskiy",
+    "en": "Melekesskiy",
+    "slug": "melekesskiy-ru22d013"
+  },
+  "code": {
+    "id": "RU22D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU22",
+    "level": 1,
+    "name": {
+      "local": "Ulyanovsk",
+      "en": "Ulyanovsk",
+      "slug": "ulyanovsk-ru22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.102",
+    "lon": "49.521"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU52D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bol'shemurashkinskiy",
+    "en": "Bol'shemurashkinskiy",
+    "slug": "bol-shemurashkinskiy-ru52d009"
+  },
+  "code": {
+    "id": "RU52D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU52",
+    "level": 1,
+    "name": {
+      "local": "Nizhny Novgorod",
+      "en": "Nizhny Novgorod",
+      "slug": "nizhny-novgorod-ru52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.805",
+    "lon": "44.72"
+  },
+  "metadata": {},
+  "source": {}
+}

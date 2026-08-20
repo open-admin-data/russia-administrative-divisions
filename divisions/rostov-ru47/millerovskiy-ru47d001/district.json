@@ -1,0 +1,45 @@
+{
+  "id": "RU47D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Millerovskiy",
+    "en": "Millerovskiy",
+    "slug": "millerovskiy-ru47d001"
+  },
+  "code": {
+    "id": "RU47D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.983",
+    "lon": "40.432"
+  },
+  "metadata": {},
+  "source": {}
+}

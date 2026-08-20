@@ -1,0 +1,45 @@
+{
+  "id": "RU74D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zalarinskiy",
+    "en": "Zalarinskiy",
+    "slug": "zalarinskiy-ru74d001"
+  },
+  "code": {
+    "id": "RU74D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.254",
+    "lon": "101.584"
+  },
+  "metadata": {},
+  "source": {}
+}

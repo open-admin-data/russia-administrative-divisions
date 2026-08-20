@@ -1,0 +1,45 @@
+{
+  "id": "RU80D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kjakhtinskiy",
+    "en": "Kjakhtinskiy",
+    "slug": "kjakhtinskiy-ru80d013"
+  },
+  "code": {
+    "id": "RU80D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU80",
+    "level": 1,
+    "name": {
+      "local": "Buryat",
+      "en": "Buryat",
+      "slug": "buryat-ru80"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.524",
+    "lon": "106.55"
+  },
+  "metadata": {},
+  "source": {}
+}

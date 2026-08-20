@@ -1,0 +1,45 @@
+{
+  "id": "RU12D049",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Suetskiy",
+    "en": "Suetskiy",
+    "slug": "suetskiy-ru12d049"
+  },
+  "code": {
+    "id": "RU12D049",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.3",
+    "lon": "79.981"
+  },
+  "metadata": {},
+  "source": {}
+}

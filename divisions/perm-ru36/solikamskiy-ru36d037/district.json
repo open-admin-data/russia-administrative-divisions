@@ -1,0 +1,45 @@
+{
+  "id": "RU36D037",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Solikamskiy",
+    "en": "Solikamskiy",
+    "slug": "solikamskiy-ru36d037"
+  },
+  "code": {
+    "id": "RU36D037",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU36",
+    "level": 1,
+    "name": {
+      "local": "Perm",
+      "en": "Perm",
+      "slug": "perm-ru36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.892",
+    "lon": "56.817"
+  },
+  "metadata": {},
+  "source": {}
+}

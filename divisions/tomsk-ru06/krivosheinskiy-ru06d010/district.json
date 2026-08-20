@@ -1,0 +1,45 @@
+{
+  "id": "RU06D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krivosheinskiy",
+    "en": "Krivosheinskiy",
+    "slug": "krivosheinskiy-ru06d010"
+  },
+  "code": {
+    "id": "RU06D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU06",
+    "level": 1,
+    "name": {
+      "local": "Tomsk",
+      "en": "Tomsk",
+      "slug": "tomsk-ru06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU06",
+      "level": 1,
+      "name": {
+        "local": "Tomsk",
+        "en": "Tomsk",
+        "slug": "tomsk-ru06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.228",
+    "lon": "83.924"
+  },
+  "metadata": {},
+  "source": {}
+}

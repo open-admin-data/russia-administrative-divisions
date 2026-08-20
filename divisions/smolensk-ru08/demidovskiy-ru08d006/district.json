@@ -1,0 +1,45 @@
+{
+  "id": "RU08D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Demidovskiy",
+    "en": "Demidovskiy",
+    "slug": "demidovskiy-ru08d006"
+  },
+  "code": {
+    "id": "RU08D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU08",
+    "level": 1,
+    "name": {
+      "local": "Smolensk",
+      "en": "Smolensk",
+      "slug": "smolensk-ru08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.375",
+    "lon": "31.738"
+  },
+  "metadata": {},
+  "source": {}
+}

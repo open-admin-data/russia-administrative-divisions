@@ -1,0 +1,45 @@
+{
+  "id": "RU11D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jarkovskiy",
+    "en": "Jarkovskiy",
+    "slug": "jarkovskiy-ru11d013"
+  },
+  "code": {
+    "id": "RU11D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.573",
+    "lon": "67.189"
+  },
+  "metadata": {},
+  "source": {}
+}

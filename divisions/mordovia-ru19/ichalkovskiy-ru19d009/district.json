@@ -1,0 +1,45 @@
+{
+  "id": "RU19D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ichalkovskiy",
+    "en": "Ichalkovskiy",
+    "slug": "ichalkovskiy-ru19d009"
+  },
+  "code": {
+    "id": "RU19D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.709",
+    "lon": "45.342"
+  },
+  "metadata": {},
+  "source": {}
+}

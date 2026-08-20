@@ -1,0 +1,45 @@
+{
+  "id": "RU47D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tarasovskiy",
+    "en": "Tarasovskiy",
+    "slug": "tarasovskiy-ru47d004"
+  },
+  "code": {
+    "id": "RU47D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.705",
+    "lon": "40.581"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU25D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nizhnevartovskiy",
+    "en": "Nizhnevartovskiy",
+    "slug": "nizhnevartovskiy-ru25d018"
+  },
+  "code": {
+    "id": "RU25D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU25",
+    "level": 1,
+    "name": {
+      "local": "Khanty-Mansi",
+      "en": "Khanty-Mansi",
+      "slug": "khanty-mansi-ru25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU25",
+      "level": 1,
+      "name": {
+        "local": "Khanty-Mansi",
+        "en": "Khanty-Mansi",
+        "slug": "khanty-mansi-ru25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.885",
+    "lon": "80.583"
+  },
+  "metadata": {},
+  "source": {}
+}

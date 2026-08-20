@@ -1,0 +1,45 @@
+{
+  "id": "RU30D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Skovorodinskiy",
+    "en": "Skovorodinskiy",
+    "slug": "skovorodinskiy-ru30d002"
+  },
+  "code": {
+    "id": "RU30D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU30",
+    "level": 1,
+    "name": {
+      "local": "Amur",
+      "en": "Amur",
+      "slug": "amur-ru30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.913",
+    "lon": "123.022"
+  },
+  "metadata": {},
+  "source": {}
+}

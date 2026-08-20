@@ -1,0 +1,45 @@
+{
+  "id": "RU58D102",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Veshnjaki",
+    "en": "Veshnjaki",
+    "slug": "veshnjaki-ru58d102"
+  },
+  "code": {
+    "id": "RU58D102",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.729",
+    "lon": "37.817"
+  },
+  "metadata": {},
+  "source": {}
+}

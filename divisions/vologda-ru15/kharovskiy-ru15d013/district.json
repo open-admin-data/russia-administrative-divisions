@@ -1,0 +1,45 @@
+{
+  "id": "RU15D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kharovskiy",
+    "en": "Kharovskiy",
+    "slug": "kharovskiy-ru15d013"
+  },
+  "code": {
+    "id": "RU15D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU15",
+    "level": 1,
+    "name": {
+      "local": "Vologda",
+      "en": "Vologda",
+      "slug": "vologda-ru15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.971",
+    "lon": "40.24"
+  },
+  "metadata": {},
+  "source": {}
+}

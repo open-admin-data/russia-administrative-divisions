@@ -1,0 +1,812 @@
+[
+  {
+    "id": "RU77D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belomorskiy",
+      "en": "Belomorskiy",
+      "slug": "belomorskiy-ru77d007"
+    },
+    "code": {
+      "id": "RU77D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.503",
+      "lon": "34.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kaleval'skiy",
+      "en": "Kaleval'skiy",
+      "slug": "kaleval-skiy-ru77d003"
+    },
+    "code": {
+      "id": "RU77D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.95",
+      "lon": "31.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kemskiy",
+      "en": "Kemskiy",
+      "slug": "kemskiy-ru77d004"
+    },
+    "code": {
+      "id": "RU77D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "65.182",
+      "lon": "33.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kondopozhskiy",
+      "en": "Kondopozhskiy",
+      "slug": "kondopozhskiy-ru77d008"
+    },
+    "code": {
+      "id": "RU77D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.433",
+      "lon": "34.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kostomukshskiy",
+      "en": "Kostomukshskiy",
+      "slug": "kostomukshskiy-ru77d012"
+    },
+    "code": {
+      "id": "RU77D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.767",
+      "lon": "30.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lakhdenpokhskiy",
+      "en": "Lakhdenpokhskiy",
+      "slug": "lakhdenpokhskiy-ru77d005"
+    },
+    "code": {
+      "id": "RU77D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.424",
+      "lon": "30.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Loukhskiy",
+      "en": "Loukhskiy",
+      "slug": "loukhskiy-ru77d009"
+    },
+    "code": {
+      "id": "RU77D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "66.101",
+      "lon": "31.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Medvezh'egorskiy",
+      "en": "Medvezh'egorskiy",
+      "slug": "medvezh-egorskiy-ru77d011"
+    },
+    "code": {
+      "id": "RU77D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.689",
+      "lon": "35.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Muezerskiy",
+      "en": "Muezerskiy",
+      "slug": "muezerskiy-ru77d006"
+    },
+    "code": {
+      "id": "RU77D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "63.737",
+      "lon": "31.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oloneckij",
+      "en": "Oloneckij",
+      "slug": "oloneckij-ru77d013"
+    },
+    "code": {
+      "id": "RU77D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.028",
+      "lon": "32.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Petrozavodskiy",
+      "en": "Petrozavodskiy",
+      "slug": "petrozavodskiy-ru77d001"
+    },
+    "code": {
+      "id": "RU77D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.777",
+      "lon": "34.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pitkjarantskiy",
+      "en": "Pitkjarantskiy",
+      "slug": "pitkjarantskiy-ru77d014"
+    },
+    "code": {
+      "id": "RU77D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.258",
+      "lon": "31.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Prionezhskiy",
+      "en": "Prionezhskiy",
+      "slug": "prionezhskiy-ru77d002"
+    },
+    "code": {
+      "id": "RU77D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.575",
+      "lon": "34.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Prjazhinskiy",
+      "en": "Prjazhinskiy",
+      "slug": "prjazhinskiy-ru77d015"
+    },
+    "code": {
+      "id": "RU77D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.831",
+      "lon": "33.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pudozhskiy",
+      "en": "Pudozhskiy",
+      "slug": "pudozhskiy-ru77d010"
+    },
+    "code": {
+      "id": "RU77D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.153",
+      "lon": "36.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Segezhskiy",
+      "en": "Segezhskiy",
+      "slug": "segezhskiy-ru77d016"
+    },
+    "code": {
+      "id": "RU77D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "63.658",
+      "lon": "34.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sortaval'skiy",
+      "en": "Sortaval'skiy",
+      "slug": "sortaval-skiy-ru77d017"
+    },
+    "code": {
+      "id": "RU77D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.792",
+      "lon": "30.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU77D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Suojarvskiy",
+      "en": "Suojarvskiy",
+      "slug": "suojarvskiy-ru77d018"
+    },
+    "code": {
+      "id": "RU77D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU77",
+        "level": 1,
+        "name": {
+          "local": "Karelia",
+          "en": "Karelia",
+          "slug": "karelia-ru77"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.43",
+      "lon": "32.088"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

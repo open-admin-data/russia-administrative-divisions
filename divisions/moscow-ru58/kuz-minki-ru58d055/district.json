@@ -1,0 +1,45 @@
+{
+  "id": "RU58D055",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kuz'minki",
+    "en": "Kuz'minki",
+    "slug": "kuz-minki-ru58d055"
+  },
+  "code": {
+    "id": "RU58D055",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.701",
+    "lon": "37.77"
+  },
+  "metadata": {},
+  "source": {}
+}

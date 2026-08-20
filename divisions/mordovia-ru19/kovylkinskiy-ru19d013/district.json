@@ -1,0 +1,45 @@
+{
+  "id": "RU19D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kovylkinskiy",
+    "en": "Kovylkinskiy",
+    "slug": "kovylkinskiy-ru19d013"
+  },
+  "code": {
+    "id": "RU19D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.109",
+    "lon": "43.907"
+  },
+  "metadata": {},
+  "source": {}
+}

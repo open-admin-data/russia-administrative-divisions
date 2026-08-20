@@ -1,0 +1,45 @@
+{
+  "id": "RU54D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Agryzskiy",
+    "en": "Agryzskiy",
+    "slug": "agryzskiy-ru54d010"
+  },
+  "code": {
+    "id": "RU54D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.03",
+    "lon": "52.997"
+  },
+  "metadata": {},
+  "source": {}
+}

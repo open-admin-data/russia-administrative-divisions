@@ -1,0 +1,45 @@
+{
+  "id": "RU42D030",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tungiro-Olekminskiy",
+    "en": "Tungiro-Olekminskiy",
+    "slug": "tungiro-olekminskiy-ru42d030"
+  },
+  "code": {
+    "id": "RU42D030",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU42",
+    "level": 1,
+    "name": {
+      "local": "Zabaykalsky",
+      "en": "Zabaykalsky",
+      "slug": "zabaykalsky-ru42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.982",
+    "lon": "119.914"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RU35",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Arkhangelsk",
+    "en": "Arkhangelsk",
+    "slug": "arkhangelsk-ru35"
+  },
+  "code": {
+    "id": "RU35",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 27
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "63.574",
+    "lon": "43.053"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/arkhangelsk-ru35/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

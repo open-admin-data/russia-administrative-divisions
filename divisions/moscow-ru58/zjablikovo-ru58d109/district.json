@@ -1,0 +1,45 @@
+{
+  "id": "RU58D109",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zjablikovo",
+    "en": "Zjablikovo",
+    "slug": "zjablikovo-ru58d109"
+  },
+  "code": {
+    "id": "RU58D109",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.621",
+    "lon": "37.745"
+  },
+  "metadata": {},
+  "source": {}
+}

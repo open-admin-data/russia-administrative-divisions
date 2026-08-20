@@ -1,0 +1,33 @@
+{
+  "id": "RU18",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Murmansk",
+    "en": "Murmansk",
+    "slug": "murmansk-ru18"
+  },
+  "code": {
+    "id": "RU18",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "67.879",
+    "lon": "35.019"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/murmansk-ru18/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

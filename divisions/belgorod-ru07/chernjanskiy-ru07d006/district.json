@@ -1,0 +1,45 @@
+{
+  "id": "RU07D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chernjanskiy",
+    "en": "Chernjanskiy",
+    "slug": "chernjanskiy-ru07d006"
+  },
+  "code": {
+    "id": "RU07D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU07",
+    "level": 1,
+    "name": {
+      "local": "Belgorod",
+      "en": "Belgorod",
+      "slug": "belgorod-ru07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.963",
+    "lon": "37.832"
+  },
+  "metadata": {},
+  "source": {}
+}

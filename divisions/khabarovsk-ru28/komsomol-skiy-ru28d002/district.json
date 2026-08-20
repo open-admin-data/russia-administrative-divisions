@@ -1,0 +1,45 @@
+{
+  "id": "RU28D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Komsomol'skiy",
+    "en": "Komsomol'skiy",
+    "slug": "komsomol-skiy-ru28d002"
+  },
+  "code": {
+    "id": "RU28D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU28",
+    "level": 1,
+    "name": {
+      "local": "Khabarovsk",
+      "en": "Khabarovsk",
+      "slug": "khabarovsk-ru28"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.484",
+    "lon": "137.987"
+  },
+  "metadata": {},
+  "source": {}
+}

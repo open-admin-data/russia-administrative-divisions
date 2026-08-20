@@ -1,0 +1,45 @@
+{
+  "id": "RU51D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novokhoperskiy",
+    "en": "Novokhoperskiy",
+    "slug": "novokhoperskiy-ru51d015"
+  },
+  "code": {
+    "id": "RU51D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.127",
+    "lon": "41.385"
+  },
+  "metadata": {},
+  "source": {}
+}

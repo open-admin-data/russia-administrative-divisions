@@ -1,0 +1,139 @@
+# Amur — Russia Administrative Divisions
+
+> 26 districts
+> Code: RU30
+> Coordinates: 53.291, 128.368
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Arkharinskiy
+
+Code: RU30D007, Coordinates: 49.433, 130.644
+
+
+### Belogorsk
+
+Code: RU30D010, Coordinates: 50.891, 128.466
+
+
+### Belogorskiy
+
+Code: RU30D005, Coordinates: 50.792, 128.239
+
+
+### Blagoveshhensk
+
+Code: RU30D011, Coordinates: 50.391, 127.621
+
+
+### Blagoveshhenskiy
+
+Code: RU30D008, Coordinates: 50.753, 127.517
+
+
+### Burejskiy
+
+Code: RU30D012, Coordinates: 50.097, 130.184
+
+
+### Konstantinovskiy
+
+Code: RU30D013, Coordinates: 49.707, 128.111
+
+
+### Magdagachinskiy
+
+Code: RU30D006, Coordinates: 53.46, 125.849
+
+
+### Mazanovskiy
+
+Code: RU30D014, Coordinates: 51.938, 129.309
+
+
+### Progress
+
+Code: RU30D015, Coordinates: 49.743, 129.663
+
+
+### Rajchikhinsk
+
+Code: RU30D016, Coordinates: 49.783, 129.44
+
+
+### Romnenskiy
+
+Code: RU30D009, Coordinates: 50.936, 130.033
+
+
+### Selemdzhinskiy
+
+Code: RU30D017, Coordinates: 52.448, 131.565
+
+
+### Seryshevskiy
+
+Code: RU30D004, Coordinates: 51.104, 128.757
+
+
+### Shimanovsk
+
+Code: RU30D018, Coordinates: 51.999, 127.71
+
+
+### Shimanovskiy
+
+Code: RU30D019, Coordinates: 52.145, 127.246
+
+
+### Skovorodinskiy
+
+Code: RU30D002, Coordinates: 53.913, 123.022
+
+
+### Svobodnenskiy
+
+Code: RU30D020, Coordinates: 51.405, 127.581
+
+
+### Svobodnyj
+
+Code: RU30D021, Coordinates: 51.38, 128.105
+
+
+### Tambovskiy
+
+Code: RU30D003, Coordinates: 50.064, 128.03
+
+
+### Tynda
+
+Code: RU30D022, Coordinates: 55.145, 124.759
+
+
+### Tyndinskiy
+
+Code: RU30D023, Coordinates: 55.429, 123.015
+
+
+### Uglegorsk (ZATO)
+
+Code: RU30D024, Coordinates: 51.787, 128.128
+
+
+### Zavitinskiy
+
+Code: RU30D001, Coordinates: 50.391, 129.719
+
+
+### Zeja
+
+Code: RU30D025, Coordinates: 53.746, 127.243
+
+
+### Zejskiy
+
+Code: RU30D026, Coordinates: 54.47, 129.041
+
+

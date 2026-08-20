@@ -1,0 +1,45 @@
+{
+  "id": "RU23D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Abazinskiy",
+    "en": "Abazinskiy",
+    "slug": "abazinskiy-ru23d005"
+  },
+  "code": {
+    "id": "RU23D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU23",
+    "level": 1,
+    "name": {
+      "local": "Karachay-Cherkess",
+      "en": "Karachay-Cherkess",
+      "slug": "karachay-cherkess-ru23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.043",
+    "lon": "41.872"
+  },
+  "metadata": {},
+  "source": {}
+}

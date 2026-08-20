@@ -1,0 +1,45 @@
+{
+  "id": "RU13D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Olenjokskiy",
+    "en": "Olenjokskiy",
+    "slug": "olenjokskiy-ru13d022"
+  },
+  "code": {
+    "id": "RU13D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "66.811",
+    "lon": "106.006"
+  },
+  "metadata": {},
+  "source": {}
+}

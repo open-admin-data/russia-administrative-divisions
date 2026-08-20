@@ -1,0 +1,45 @@
+{
+  "id": "RU41D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kameshkirskiy",
+    "en": "Kameshkirskiy",
+    "slug": "kameshkirskiy-ru41d010"
+  },
+  "code": {
+    "id": "RU41D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.806",
+    "lon": "46.143"
+  },
+  "metadata": {},
+  "source": {}
+}

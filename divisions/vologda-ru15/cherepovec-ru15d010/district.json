@@ -1,0 +1,45 @@
+{
+  "id": "RU15D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Cherepovec",
+    "en": "Cherepovec",
+    "slug": "cherepovec-ru15d010"
+  },
+  "code": {
+    "id": "RU15D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU15",
+    "level": 1,
+    "name": {
+      "local": "Vologda",
+      "en": "Vologda",
+      "slug": "vologda-ru15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.11",
+    "lon": "37.932"
+  },
+  "metadata": {},
+  "source": {}
+}

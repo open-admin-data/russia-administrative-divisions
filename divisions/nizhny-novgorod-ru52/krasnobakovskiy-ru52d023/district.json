@@ -1,0 +1,45 @@
+{
+  "id": "RU52D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnobakovskiy",
+    "en": "Krasnobakovskiy",
+    "slug": "krasnobakovskiy-ru52d023"
+  },
+  "code": {
+    "id": "RU52D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU52",
+    "level": 1,
+    "name": {
+      "local": "Nizhny Novgorod",
+      "en": "Nizhny Novgorod",
+      "slug": "nizhny-novgorod-ru52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.102",
+    "lon": "45.091"
+  },
+  "metadata": {},
+  "source": {}
+}

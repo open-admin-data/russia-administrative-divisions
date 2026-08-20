@@ -1,0 +1,45 @@
+{
+  "id": "RU42D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chernyshevskiy",
+    "en": "Chernyshevskiy",
+    "slug": "chernyshevskiy-ru42d010"
+  },
+  "code": {
+    "id": "RU42D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU42",
+    "level": 1,
+    "name": {
+      "local": "Zabaykalsky",
+      "en": "Zabaykalsky",
+      "slug": "zabaykalsky-ru42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.849",
+    "lon": "117.08"
+  },
+  "metadata": {},
+  "source": {}
+}

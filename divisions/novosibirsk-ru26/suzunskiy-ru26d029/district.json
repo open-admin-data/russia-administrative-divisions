@@ -1,0 +1,45 @@
+{
+  "id": "RU26D029",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Suzunskiy",
+    "en": "Suzunskiy",
+    "slug": "suzunskiy-ru26d029"
+  },
+  "code": {
+    "id": "RU26D029",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU26",
+    "level": 1,
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.964",
+    "lon": "82.348"
+  },
+  "metadata": {},
+  "source": {}
+}

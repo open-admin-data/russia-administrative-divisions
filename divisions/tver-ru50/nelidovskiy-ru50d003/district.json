@@ -1,0 +1,45 @@
+{
+  "id": "RU50D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nelidovskiy",
+    "en": "Nelidovskiy",
+    "slug": "nelidovskiy-ru50d003"
+  },
+  "code": {
+    "id": "RU50D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.225",
+    "lon": "32.749"
+  },
+  "metadata": {},
+  "source": {}
+}

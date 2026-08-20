@@ -1,0 +1,45 @@
+{
+  "id": "RU27D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnosel'kupskiy",
+    "en": "Krasnosel'kupskiy",
+    "slug": "krasnosel-kupskiy-ru27d009"
+  },
+  "code": {
+    "id": "RU27D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU27",
+    "level": 1,
+    "name": {
+      "local": "Yamalo-Nenets",
+      "en": "Yamalo-Nenets",
+      "slug": "yamalo-nenets-ru27"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "64.557",
+    "lon": "82.276"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,124 @@
+# Smolensk — Russia Administrative Divisions
+
+> 23 districts
+> Code: RU08
+> Coordinates: 54.759, 32.771
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Demidovskiy
+
+Code: RU08D006, Coordinates: 55.375, 31.738
+
+
+### Desnogorsk
+
+Code: RU08D012, Coordinates: 54.143, 33.286
+
+
+### Dorogobuzhskiy
+
+Code: RU08D007, Coordinates: 54.884, 33.354
+
+
+### Dukhovshhinskiy
+
+Code: RU08D008, Coordinates: 55.399, 32.313
+
+
+### El&#39;ninskiy
+
+Code: RU08D009, Coordinates: 54.548, 33.317
+
+
+### Ershichskiy
+
+Code: RU08D010, Coordinates: 53.628, 32.737
+
+
+### Gagarinskiy
+
+Code: RU08D001, Coordinates: 55.679, 35.013
+
+
+### Glinkovskiy
+
+Code: RU08D011, Coordinates: 54.663, 32.81
+
+
+### Jarcevskiy
+
+Code: RU08D013, Coordinates: 55.217, 32.794
+
+
+### Kardymovskiy
+
+Code: RU08D002, Coordinates: 54.869, 32.447
+
+
+### Khislavichskiy
+
+Code: RU08D014, Coordinates: 54.135, 32.138
+
+
+### Kholm-ZHirkovskiy
+
+Code: RU08D015, Coordinates: 55.55, 33.387
+
+
+### Monastyrshhinskiy
+
+Code: RU08D016, Coordinates: 54.327, 31.792
+
+
+### Novoduginskiy
+
+Code: RU08D017, Coordinates: 55.573, 34.083
+
+
+### Roslavl&#39;skiy
+
+Code: RU08D005, Coordinates: 53.967, 33.03
+
+
+### Rudnjanskiy
+
+Code: RU08D018, Coordinates: 54.938, 31.16
+
+
+### Safonovskiy
+
+Code: RU08D003, Coordinates: 55.214, 33.433
+
+
+### Shumyachskiy
+
+Code: RU08D019, Coordinates: 53.885, 32.406
+
+
+### Smolensk
+
+Code: RU08D020, Coordinates: 54.792, 32.055
+
+
+### Sychjovskiy
+
+Code: RU08D021, Coordinates: 55.875, 34.146
+
+
+### Temkinskiy
+
+Code: RU08D004, Coordinates: 55.116, 34.98
+
+
+### Ugranskiy
+
+Code: RU08D022, Coordinates: 54.692, 34.249
+
+
+### Velizhskiy
+
+Code: RU08D023, Coordinates: 55.579, 31.271
+
+

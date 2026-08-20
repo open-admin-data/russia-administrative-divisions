@@ -1,0 +1,33 @@
+{
+  "id": "RU04",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Chukotka",
+    "en": "Chukotka",
+    "slug": "chukotka-ru04"
+  },
+  "code": {
+    "id": "RU04",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "66.196",
+    "lon": "171.794"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/chukotka-ru04/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU42D027",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Priargunskiy",
+    "en": "Priargunskiy",
+    "slug": "priargunskiy-ru42d027"
+  },
+  "code": {
+    "id": "RU42D027",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU42",
+    "level": 1,
+    "name": {
+      "local": "Zabaykalsky",
+      "en": "Zabaykalsky",
+      "slug": "zabaykalsky-ru42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.402",
+    "lon": "118.836"
+  },
+  "metadata": {},
+  "source": {}
+}

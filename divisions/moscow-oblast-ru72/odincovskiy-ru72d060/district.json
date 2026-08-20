@@ -1,0 +1,45 @@
+{
+  "id": "RU72D060",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Odincovskiy",
+    "en": "Odincovskiy",
+    "slug": "odincovskiy-ru72d060"
+  },
+  "code": {
+    "id": "RU72D060",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.621",
+    "lon": "36.697"
+  },
+  "metadata": {},
+  "source": {}
+}

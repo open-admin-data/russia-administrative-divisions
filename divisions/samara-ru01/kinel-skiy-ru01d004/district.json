@@ -1,0 +1,45 @@
+{
+  "id": "RU01D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kinel'skiy",
+    "en": "Kinel'skiy",
+    "slug": "kinel-skiy-ru01d004"
+  },
+  "code": {
+    "id": "RU01D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU01",
+    "level": 1,
+    "name": {
+      "local": "Samara",
+      "en": "Samara",
+      "slug": "samara-ru01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.176",
+    "lon": "50.896"
+  },
+  "metadata": {},
+  "source": {}
+}

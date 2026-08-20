@@ -1,0 +1,45 @@
+{
+  "id": "RU75D041",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ivdel'skiy",
+    "en": "Ivdel'skiy",
+    "slug": "ivdel-skiy-ru75d041"
+  },
+  "code": {
+    "id": "RU75D041",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.393",
+    "lon": "61.964"
+  },
+  "metadata": {},
+  "source": {}
+}

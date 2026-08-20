@@ -1,0 +1,33 @@
+{
+  "id": "RU26",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Novosibirsk",
+    "en": "Novosibirsk",
+    "slug": "novosibirsk-ru26"
+  },
+  "code": {
+    "id": "RU26",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 34
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.361",
+    "lon": "78.866"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/novosibirsk-ru26/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

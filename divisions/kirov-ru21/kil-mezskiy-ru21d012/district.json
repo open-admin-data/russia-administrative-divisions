@@ -1,0 +1,45 @@
+{
+  "id": "RU21D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kil'mezskiy",
+    "en": "Kil'mezskiy",
+    "slug": "kil-mezskiy-ru21d012"
+  },
+  "code": {
+    "id": "RU21D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU21",
+    "level": 1,
+    "name": {
+      "local": "Kirov",
+      "en": "Kirov",
+      "slug": "kirov-ru21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.04",
+    "lon": "50.93"
+  },
+  "metadata": {},
+  "source": {}
+}

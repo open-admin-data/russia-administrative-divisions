@@ -1,0 +1,45 @@
+{
+  "id": "RU75D048",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnoufimskiy",
+    "en": "Krasnoufimskiy",
+    "slug": "krasnoufimskiy-ru75d048"
+  },
+  "code": {
+    "id": "RU75D048",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.368",
+    "lon": "57.827"
+  },
+  "metadata": {},
+  "source": {}
+}

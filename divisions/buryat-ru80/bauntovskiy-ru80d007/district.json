@@ -1,0 +1,45 @@
+{
+  "id": "RU80D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bauntovskiy",
+    "en": "Bauntovskiy",
+    "slug": "bauntovskiy-ru80d007"
+  },
+  "code": {
+    "id": "RU80D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU80",
+    "level": 1,
+    "name": {
+      "local": "Buryat",
+      "en": "Buryat",
+      "slug": "buryat-ru80"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.69",
+    "lon": "113.71"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,3197 @@
+[
+  {
+    "id": "RU75D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Achitskiy",
+      "en": "Achitskiy",
+      "slug": "achitskiy-ru75d006"
+    },
+    "code": {
+      "id": "RU75D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.868",
+      "lon": "58.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D045",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alapaevsk",
+      "en": "Alapaevsk",
+      "slug": "alapaevsk-ru75d045"
+    },
+    "code": {
+      "id": "RU75D045",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.818",
+      "lon": "61.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D053",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alapaevskiy",
+      "en": "Alapaevskiy",
+      "slug": "alapaevskiy-ru75d053"
+    },
+    "code": {
+      "id": "RU75D053",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.761",
+      "lon": "62.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alapaevskoe Municipal'noe Obrazovanie",
+      "en": "Alapaevskoe Municipal'noe Obrazovanie",
+      "slug": "alapaevskoe-municipal-noe-obrazovanie-ru75d007"
+    },
+    "code": {
+      "id": "RU75D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.923",
+      "lon": "62.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aramil'skiy",
+      "en": "Aramil'skiy",
+      "slug": "aramil-skiy-ru75d008"
+    },
+    "code": {
+      "id": "RU75D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.688",
+      "lon": "60.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Artinskiy",
+      "en": "Artinskiy",
+      "slug": "artinskiy-ru75d009"
+    },
+    "code": {
+      "id": "RU75D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.371",
+      "lon": "58.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Artjomovskiy",
+      "en": "Artjomovskiy",
+      "slug": "artjomovskiy-ru75d010"
+    },
+    "code": {
+      "id": "RU75D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.369",
+      "lon": "62.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Asbestovskiy",
+      "en": "Asbestovskiy",
+      "slug": "asbestovskiy-ru75d011"
+    },
+    "code": {
+      "id": "RU75D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.02",
+      "lon": "61.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bajkalovskiy",
+      "en": "Bajkalovskiy",
+      "slug": "bajkalovskiy-ru75d012"
+    },
+    "code": {
+      "id": "RU75D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.478",
+      "lon": "63.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belojarskiy",
+      "en": "Belojarskiy",
+      "slug": "belojarskiy-ru75d013"
+    },
+    "code": {
+      "id": "RU75D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.594",
+      "lon": "61.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Berjozovskiy",
+      "en": "Berjozovskiy",
+      "slug": "berjozovskiy-ru75d014"
+    },
+    "code": {
+      "id": "RU75D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.017",
+      "lon": "61.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bisertskiy",
+      "en": "Bisertskiy",
+      "slug": "bisertskiy-ru75d015"
+    },
+    "code": {
+      "id": "RU75D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.882",
+      "lon": "59.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bogdanovich",
+      "en": "Bogdanovich",
+      "slug": "bogdanovich-ru75d018"
+    },
+    "code": {
+      "id": "RU75D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.726",
+      "lon": "62.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Degtjarsk",
+      "en": "Degtjarsk",
+      "slug": "degtjarsk-ru75d019"
+    },
+    "code": {
+      "id": "RU75D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.724",
+      "lon": "60.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D046",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ekaterinburg",
+      "en": "Ekaterinburg",
+      "slug": "ekaterinburg-ru75d046"
+    },
+    "code": {
+      "id": "RU75D046",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.784",
+      "lon": "60.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Garinskiy",
+      "en": "Garinskiy",
+      "slug": "garinskiy-ru75d016"
+    },
+    "code": {
+      "id": "RU75D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.727",
+      "lon": "62.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gornoural'skiy",
+      "en": "Gornoural'skiy",
+      "slug": "gornoural-skiy-ru75d017"
+    },
+    "code": {
+      "id": "RU75D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.715",
+      "lon": "60.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D047",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Irbit",
+      "en": "Irbit",
+      "slug": "irbit-ru75d047"
+    },
+    "code": {
+      "id": "RU75D047",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.643",
+      "lon": "63.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Irbitskoe municipal'noe obrazovanie",
+      "en": "Irbitskoe municipal'noe obrazovanie",
+      "slug": "irbitskoe-municipal-noe-obrazovanie-ru75d040"
+    },
+    "code": {
+      "id": "RU75D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.583",
+      "lon": "62.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ivdel'skiy",
+      "en": "Ivdel'skiy",
+      "slug": "ivdel-skiy-ru75d041"
+    },
+    "code": {
+      "id": "RU75D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.393",
+      "lon": "61.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D042",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kachkanarskiy",
+      "en": "Kachkanarskiy",
+      "slug": "kachkanarskiy-ru75d042"
+    },
+    "code": {
+      "id": "RU75D042",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.731",
+      "lon": "59.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kamensk-Ural'skiy",
+      "en": "Kamensk-Ural'skiy",
+      "slug": "kamensk-ural-skiy-ru75d003"
+    },
+    "code": {
+      "id": "RU75D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.403",
+      "lon": "61.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kamyshlovskiy",
+      "en": "Kamyshlovskiy",
+      "slug": "kamyshlovskiy-ru75d004"
+    },
+    "code": {
+      "id": "RU75D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.835",
+      "lon": "62.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karpinsk",
+      "en": "Karpinsk",
+      "slug": "karpinsk-ru75d021"
+    },
+    "code": {
+      "id": "RU75D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.846",
+      "lon": "59.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D043",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kirovgradskiy",
+      "en": "Kirovgradskiy",
+      "slug": "kirovgradskiy-ru75d043"
+    },
+    "code": {
+      "id": "RU75D043",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.528",
+      "lon": "59.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnotur'insk",
+      "en": "Krasnotur'insk",
+      "slug": "krasnotur-insk-ru75d022"
+    },
+    "code": {
+      "id": "RU75D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.748",
+      "lon": "60.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnoufimsk",
+      "en": "Krasnoufimsk",
+      "slug": "krasnoufimsk-ru75d023"
+    },
+    "code": {
+      "id": "RU75D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.54",
+      "lon": "57.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D048",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnoufimskiy",
+      "en": "Krasnoufimskiy",
+      "slug": "krasnoufimskiy-ru75d048"
+    },
+    "code": {
+      "id": "RU75D048",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.368",
+      "lon": "57.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnoural'sk",
+      "en": "Krasnoural'sk",
+      "slug": "krasnoural-sk-ru75d024"
+    },
+    "code": {
+      "id": "RU75D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.344",
+      "lon": "60.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D044",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kushvinskiy",
+      "en": "Kushvinskiy",
+      "slug": "kushvinskiy-ru75d044"
+    },
+    "code": {
+      "id": "RU75D044",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.207",
+      "lon": "59.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lesnoj",
+      "en": "Lesnoj",
+      "slug": "lesnoj-ru75d020"
+    },
+    "code": {
+      "id": "RU75D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.625",
+      "lon": "59.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Malysheva",
+      "en": "Malysheva",
+      "slug": "malysheva-ru75d025"
+    },
+    "code": {
+      "id": "RU75D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.106",
+      "lon": "61.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D050",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nev'janskiy",
+      "en": "Nev'janskiy",
+      "slug": "nev-janskiy-ru75d050"
+    },
+    "code": {
+      "id": "RU75D050",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.444",
+      "lon": "60.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D051",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizhneserginskiy",
+      "en": "Nizhneserginskiy",
+      "slug": "nizhneserginskiy-ru75d051"
+    },
+    "code": {
+      "id": "RU75D051",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.531",
+      "lon": "59.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D052",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizhneturinskiy",
+      "en": "Nizhneturinskiy",
+      "slug": "nizhneturinskiy-ru75d052"
+    },
+    "code": {
+      "id": "RU75D052",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.869",
+      "lon": "59.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizhnij Tagil",
+      "en": "Nizhnij Tagil",
+      "slug": "nizhnij-tagil-ru75d026"
+    },
+    "code": {
+      "id": "RU75D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.679",
+      "lon": "59.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizhnjaja Salda",
+      "en": "Nizhnjaja Salda",
+      "slug": "nizhnjaja-salda-ru75d027"
+    },
+    "code": {
+      "id": "RU75D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.093",
+      "lon": "60.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D054",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novoljalinskiy",
+      "en": "Novoljalinskiy",
+      "slug": "novoljalinskiy-ru75d054"
+    },
+    "code": {
+      "id": "RU75D054",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.174",
+      "lon": "60.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D055",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novoural'skiy",
+      "en": "Novoural'skiy",
+      "slug": "novoural-skiy-ru75d055"
+    },
+    "code": {
+      "id": "RU75D055",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.175",
+      "lon": "60.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pelym",
+      "en": "Pelym",
+      "slug": "pelym-ru75d028"
+    },
+    "code": {
+      "id": "RU75D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.059",
+      "lon": "62.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pervoural'sk",
+      "en": "Pervoural'sk",
+      "slug": "pervoural-sk-ru75d005"
+    },
+    "code": {
+      "id": "RU75D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.976",
+      "lon": "59.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D056",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Polevskoj",
+      "en": "Polevskoj",
+      "slug": "polevskoj-ru75d056"
+    },
+    "code": {
+      "id": "RU75D056",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.41",
+      "lon": "60.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D057",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pyshminskiy",
+      "en": "Pyshminskiy",
+      "slug": "pyshminskiy-ru75d057"
+    },
+    "code": {
+      "id": "RU75D057",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.78",
+      "lon": "63.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D058",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Reftinskiy",
+      "en": "Reftinskiy",
+      "slug": "reftinskiy-ru75d058"
+    },
+    "code": {
+      "id": "RU75D058",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.084",
+      "lon": "61.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Revda",
+      "en": "Revda",
+      "slug": "revda-ru75d002"
+    },
+    "code": {
+      "id": "RU75D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.605",
+      "lon": "59.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D059",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rezhevskoj",
+      "en": "Rezhevskoj",
+      "slug": "rezhevskoj-ru75d059"
+    },
+    "code": {
+      "id": "RU75D059",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.372",
+      "lon": "61.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D060",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Serovskiy",
+      "en": "Serovskiy",
+      "slug": "serovskiy-ru75d060"
+    },
+    "code": {
+      "id": "RU75D060",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.714",
+      "lon": "60.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D061",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Severoural'skiy",
+      "en": "Severoural'skiy",
+      "slug": "severoural-skiy-ru75d061"
+    },
+    "code": {
+      "id": "RU75D061",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.344",
+      "lon": "59.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D062",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shalinskiy",
+      "en": "Shalinskiy",
+      "slug": "shalinskiy-ru75d062"
+    },
+    "code": {
+      "id": "RU75D062",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.32",
+      "lon": "58.587"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D063",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Slobodo-Turinskiy",
+      "en": "Slobodo-Turinskiy",
+      "slug": "slobodo-turinskiy-ru75d063"
+    },
+    "code": {
+      "id": "RU75D063",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.603",
+      "lon": "64.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D064",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sos'vinskiy",
+      "en": "Sos'vinskiy",
+      "slug": "sos-vinskiy-ru75d064"
+    },
+    "code": {
+      "id": "RU75D064",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.064",
+      "lon": "61.734"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sredneural'sk",
+      "en": "Sredneural'sk",
+      "slug": "sredneural-sk-ru75d029"
+    },
+    "code": {
+      "id": "RU75D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.003",
+      "lon": "60.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Staroutkinsk",
+      "en": "Staroutkinsk",
+      "slug": "staroutkinsk-ru75d030"
+    },
+    "code": {
+      "id": "RU75D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.265",
+      "lon": "59.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sukhoj Log",
+      "en": "Sukhoj Log",
+      "slug": "sukhoj-log-ru75d031"
+    },
+    "code": {
+      "id": "RU75D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.029",
+      "lon": "62.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sysertskiy",
+      "en": "Sysertskiy",
+      "slug": "sysertskiy-ru75d001"
+    },
+    "code": {
+      "id": "RU75D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.442",
+      "lon": "60.853"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D065",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Taborinskiy",
+      "en": "Taborinskiy",
+      "slug": "taborinskiy-ru75d065"
+    },
+    "code": {
+      "id": "RU75D065",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.806",
+      "lon": "64.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D066",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Talickij",
+      "en": "Talickij",
+      "slug": "talickij-ru75d066"
+    },
+    "code": {
+      "id": "RU75D066",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.936",
+      "lon": "63.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D067",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tavdinskiy",
+      "en": "Tavdinskiy",
+      "slug": "tavdinskiy-ru75d067"
+    },
+    "code": {
+      "id": "RU75D067",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.21",
+      "lon": "65.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D068",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tugulymskiy",
+      "en": "Tugulymskiy",
+      "slug": "tugulymskiy-ru75d068"
+    },
+    "code": {
+      "id": "RU75D068",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.063",
+      "lon": "64.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D069",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Turinskiy",
+      "en": "Turinskiy",
+      "slug": "turinskiy-ru75d069"
+    },
+    "code": {
+      "id": "RU75D069",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.264",
+      "lon": "63.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D049",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ural'skiy",
+      "en": "Ural'skiy",
+      "slug": "ural-skiy-ru75d049"
+    },
+    "code": {
+      "id": "RU75D049",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.68",
+      "lon": "61.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkh-Nejvinskiy",
+      "en": "Verkh-Nejvinskiy",
+      "slug": "verkh-nejvinskiy-ru75d032"
+    },
+    "code": {
+      "id": "RU75D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.283",
+      "lon": "60.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhnee Dubrovo",
+      "en": "Verkhnee Dubrovo",
+      "slug": "verkhnee-dubrovo-ru75d033"
+    },
+    "code": {
+      "id": "RU75D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.803",
+      "lon": "61.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D070",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhnesaldinskiy",
+      "en": "Verkhnesaldinskiy",
+      "slug": "verkhnesaldinskiy-ru75d070"
+    },
+    "code": {
+      "id": "RU75D070",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.324",
+      "lon": "60.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhnij Tagil",
+      "en": "Verkhnij Tagil",
+      "slug": "verkhnij-tagil-ru75d034"
+    },
+    "code": {
+      "id": "RU75D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.336",
+      "lon": "59.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhnjaja Pyshma",
+      "en": "Verkhnjaja Pyshma",
+      "slug": "verkhnjaja-pyshma-ru75d035"
+    },
+    "code": {
+      "id": "RU75D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.161",
+      "lon": "60.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhnjaja Tura",
+      "en": "Verkhnjaja Tura",
+      "slug": "verkhnjaja-tura-ru75d036"
+    },
+    "code": {
+      "id": "RU75D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.411",
+      "lon": "59.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhoturskiy",
+      "en": "Verkhoturskiy",
+      "slug": "verkhoturskiy-ru75d037"
+    },
+    "code": {
+      "id": "RU75D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.72",
+      "lon": "61.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D071",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Volchanskiy",
+      "en": "Volchanskiy",
+      "slug": "volchanskiy-ru75d071"
+    },
+    "code": {
+      "id": "RU75D071",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.95",
+      "lon": "60.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zarechnyj",
+      "en": "Zarechnyj",
+      "slug": "zarechnyj-ru75d038"
+    },
+    "code": {
+      "id": "RU75D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.827",
+      "lon": "61.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU75D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "ZATO Svobodnyj",
+      "en": "ZATO Svobodnyj",
+      "slug": "zato-svobodnyj-ru75d039"
+    },
+    "code": {
+      "id": "RU75D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU75",
+        "level": 1,
+        "name": {
+          "local": "Sverdlovsk",
+          "en": "Sverdlovsk",
+          "slug": "sverdlovsk-ru75"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.119",
+      "lon": "60.477"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

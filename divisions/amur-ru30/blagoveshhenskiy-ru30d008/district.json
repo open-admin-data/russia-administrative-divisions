@@ -1,0 +1,45 @@
+{
+  "id": "RU30D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Blagoveshhenskiy",
+    "en": "Blagoveshhenskiy",
+    "slug": "blagoveshhenskiy-ru30d008"
+  },
+  "code": {
+    "id": "RU30D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU30",
+    "level": 1,
+    "name": {
+      "local": "Amur",
+      "en": "Amur",
+      "slug": "amur-ru30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.753",
+    "lon": "127.517"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU44D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Groznenskiy",
+    "en": "Groznenskiy",
+    "slug": "groznenskiy-ru44d005"
+  },
+  "code": {
+    "id": "RU44D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU44",
+    "level": 1,
+    "name": {
+      "local": "Chechnya",
+      "en": "Chechnya",
+      "slug": "chechnya-ru44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.301",
+    "lon": "45.668"
+  },
+  "metadata": {},
+  "source": {}
+}

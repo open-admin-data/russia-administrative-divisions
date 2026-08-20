@@ -1,0 +1,45 @@
+{
+  "id": "RU32D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Viljuchinskiy",
+    "en": "Viljuchinskiy",
+    "slug": "viljuchinskiy-ru32d014"
+  },
+  "code": {
+    "id": "RU32D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU32",
+    "level": 1,
+    "name": {
+      "local": "Kamchatka",
+      "en": "Kamchatka",
+      "slug": "kamchatka-ru32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.9",
+    "lon": "158.343"
+  },
+  "metadata": {},
+  "source": {}
+}

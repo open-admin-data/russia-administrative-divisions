@@ -1,0 +1,45 @@
+{
+  "id": "RU34D026",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zakharovskiy",
+    "en": "Zakharovskiy",
+    "slug": "zakharovskiy-ru34d026"
+  },
+  "code": {
+    "id": "RU34D026",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU34",
+    "level": 1,
+    "name": {
+      "local": "Ryazan",
+      "en": "Ryazan",
+      "slug": "ryazan-ru34"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.394",
+    "lon": "39.308"
+  },
+  "metadata": {},
+  "source": {}
+}

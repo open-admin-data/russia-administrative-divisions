@@ -1,0 +1,45 @@
+{
+  "id": "RU47D039",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sholokhovskiy",
+    "en": "Sholokhovskiy",
+    "slug": "sholokhovskiy-ru47d039"
+  },
+  "code": {
+    "id": "RU47D039",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.663",
+    "lon": "41.777"
+  },
+  "metadata": {},
+  "source": {}
+}

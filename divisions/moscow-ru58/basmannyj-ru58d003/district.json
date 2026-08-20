@@ -1,0 +1,45 @@
+{
+  "id": "RU58D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Basmannyj",
+    "en": "Basmannyj",
+    "slug": "basmannyj-ru58d003"
+  },
+  "code": {
+    "id": "RU58D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.765",
+    "lon": "37.671"
+  },
+  "metadata": {},
+  "source": {}
+}

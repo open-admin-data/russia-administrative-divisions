@@ -1,0 +1,45 @@
+{
+  "id": "RU75D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Berjozovskiy",
+    "en": "Berjozovskiy",
+    "slug": "berjozovskiy-ru75d014"
+  },
+  "code": {
+    "id": "RU75D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.017",
+    "lon": "61.003"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU01D031",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shigonskiy",
+    "en": "Shigonskiy",
+    "slug": "shigonskiy-ru01d031"
+  },
+  "code": {
+    "id": "RU01D031",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU01",
+    "level": 1,
+    "name": {
+      "local": "Samara",
+      "en": "Samara",
+      "slug": "samara-ru01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.52",
+    "lon": "48.789"
+  },
+  "metadata": {},
+  "source": {}
+}

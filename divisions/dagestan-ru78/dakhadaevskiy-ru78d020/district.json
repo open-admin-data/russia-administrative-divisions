@@ -1,0 +1,45 @@
+{
+  "id": "RU78D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dakhadaevskiy",
+    "en": "Dakhadaevskiy",
+    "slug": "dakhadaevskiy-ru78d020"
+  },
+  "code": {
+    "id": "RU78D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU78",
+    "level": 1,
+    "name": {
+      "local": "Dagestan",
+      "en": "Dagestan",
+      "slug": "dagestan-ru78"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.077",
+    "lon": "47.555"
+  },
+  "metadata": {},
+  "source": {}
+}

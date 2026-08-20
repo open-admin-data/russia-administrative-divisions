@@ -1,0 +1,45 @@
+{
+  "id": "RU58D033",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Fili-Davydkovo",
+    "en": "Fili-Davydkovo",
+    "slug": "fili-davydkovo-ru58d033"
+  },
+  "code": {
+    "id": "RU58D033",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.729",
+    "lon": "37.463"
+  },
+  "metadata": {},
+  "source": {}
+}

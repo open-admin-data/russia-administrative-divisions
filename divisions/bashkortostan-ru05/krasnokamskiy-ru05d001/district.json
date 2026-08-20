@@ -1,0 +1,45 @@
+{
+  "id": "RU05D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnokamskiy",
+    "en": "Krasnokamskiy",
+    "slug": "krasnokamskiy-ru05d001"
+  },
+  "code": {
+    "id": "RU05D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.883",
+    "lon": "54.266"
+  },
+  "metadata": {},
+  "source": {}
+}

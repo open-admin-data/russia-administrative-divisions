@@ -1,0 +1,33 @@
+{
+  "id": "RU21",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Kirov",
+    "en": "Kirov",
+    "slug": "kirov-ru21"
+  },
+  "code": {
+    "id": "RU21",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 42
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.095",
+    "lon": "50.089"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/kirov-ru21/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

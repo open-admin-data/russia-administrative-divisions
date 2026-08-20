@@ -1,0 +1,45 @@
+{
+  "id": "RU30D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Selemdzhinskiy",
+    "en": "Selemdzhinskiy",
+    "slug": "selemdzhinskiy-ru30d017"
+  },
+  "code": {
+    "id": "RU30D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU30",
+    "level": 1,
+    "name": {
+      "local": "Amur",
+      "en": "Amur",
+      "slug": "amur-ru30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.448",
+    "lon": "131.565"
+  },
+  "metadata": {},
+  "source": {}
+}

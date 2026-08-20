@@ -1,0 +1,45 @@
+{
+  "id": "RU24D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dankovskiy",
+    "en": "Dankovskiy",
+    "slug": "dankovskiy-ru24d003"
+  },
+  "code": {
+    "id": "RU24D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU24",
+    "level": 1,
+    "name": {
+      "local": "Lipetsk",
+      "en": "Lipetsk",
+      "slug": "lipetsk-ru24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.319",
+    "lon": "38.967"
+  },
+  "metadata": {},
+  "source": {}
+}

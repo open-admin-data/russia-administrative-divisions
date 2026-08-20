@@ -1,0 +1,33 @@
+{
+  "id": "RU64",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Kostroma",
+    "en": "Kostroma",
+    "slug": "kostroma-ru64"
+  },
+  "code": {
+    "id": "RU64",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 29
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.35",
+    "lon": "43.795"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/kostroma-ru64/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

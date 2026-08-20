@@ -1,0 +1,45 @@
+{
+  "id": "RU44D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nadterechnyj",
+    "en": "Nadterechnyj",
+    "slug": "nadterechnyj-ru44d008"
+  },
+  "code": {
+    "id": "RU44D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU44",
+    "level": 1,
+    "name": {
+      "local": "Chechnya",
+      "en": "Chechnya",
+      "slug": "chechnya-ru44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.601",
+    "lon": "45.029"
+  },
+  "metadata": {},
+  "source": {}
+}

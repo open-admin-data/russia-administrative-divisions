@@ -1,0 +1,45 @@
+{
+  "id": "RU58D080",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Preobrazhenskoe",
+    "en": "Preobrazhenskoe",
+    "slug": "preobrazhenskoe-ru58d080"
+  },
+  "code": {
+    "id": "RU58D080",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.797",
+    "lon": "37.721"
+  },
+  "metadata": {},
+  "source": {}
+}

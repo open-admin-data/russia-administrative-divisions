@@ -1,0 +1,45 @@
+{
+  "id": "RU65D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sel'co",
+    "en": "Sel'co",
+    "slug": "sel-co-ru65d024"
+  },
+  "code": {
+    "id": "RU65D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU65",
+    "level": 1,
+    "name": {
+      "local": "Bryansk",
+      "en": "Bryansk",
+      "slug": "bryansk-ru65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.368",
+    "lon": "34.1"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU42D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnochikojskiy",
+    "en": "Krasnochikojskiy",
+    "slug": "krasnochikojskiy-ru42d018"
+  },
+  "code": {
+    "id": "RU42D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU42",
+    "level": 1,
+    "name": {
+      "local": "Zabaykalsky",
+      "en": "Zabaykalsky",
+      "slug": "zabaykalsky-ru42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.974",
+    "lon": "109.138"
+  },
+  "metadata": {},
+  "source": {}
+}

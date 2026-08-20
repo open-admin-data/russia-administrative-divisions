@@ -1,0 +1,349 @@
+# Krasnodar — Russia Administrative Divisions
+
+> 68 districts
+> Code: RU46
+> Coordinates: 45.912, 39.3
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Abinskiy
+
+Code: RU46D012, Coordinates: 44.852, 38.288
+
+
+### Alushtynska
+
+Code: RU46D065, Coordinates: 44.675, 34.334
+
+
+### Anapa
+
+Code: RU46D010, Coordinates: 45.029, 37.392
+
+
+### Apsheronskiy
+
+Code: RU46D002, Coordinates: 44.39, 39.693
+
+
+### Armavir
+
+Code: RU46D013, Coordinates: 44.977, 41.126
+
+
+### Armianska
+
+Code: RU46D059, Coordinates: 46.138, 33.676
+
+
+### Bakhchysaraiskyi
+
+Code: RU46D041, Coordinates: 44.695, 33.922
+
+
+### Beloglinskiy
+
+Code: RU46D014, Coordinates: 45.999, 40.999
+
+
+### Belorechenskiy
+
+Code: RU46D009, Coordinates: 44.8, 39.781
+
+
+### Bilohirskyi
+
+Code: RU46D042, Coordinates: 45.048, 34.565
+
+
+### Brjukhoveckij
+
+Code: RU46D015, Coordinates: 45.952, 38.916
+
+
+### Chornomorskyi
+
+Code: RU46D054, Coordinates: 45.501, 32.971
+
+
+### Dinskoj
+
+Code: RU46D016, Coordinates: 45.292, 39.109
+
+
+### Dzhankoiska
+
+Code: RU46D064, Coordinates: 45.705, 34.395
+
+
+### Dzhankoiskyi
+
+Code: RU46D043, Coordinates: 45.826, 34.277
+
+
+### Ejskiy
+
+Code: RU46D017, Coordinates: 46.504, 38.273
+
+
+### Feodosiiska
+
+Code: RU46D058, Coordinates: 45.03, 35.314
+
+
+### Gelendzhik
+
+Code: RU46D011, Coordinates: 44.494, 38.349
+
+
+### Gorjachij Kljuch
+
+Code: RU46D018, Coordinates: 44.653, 39.214
+
+
+### Gul&#39;kevichskiy
+
+Code: RU46D019, Coordinates: 45.279, 40.678
+
+
+### Hresivska
+
+Code: RU46D068, Coordinates: 45.008, 34.027
+
+
+### Kavkazskiy
+
+Code: RU46D020, Coordinates: 45.529, 40.619
+
+
+### Kerchenska
+
+Code: RU46D062, Coordinates: 45.327, 36.451
+
+
+### Kirovskyi
+
+Code: RU46D044, Coordinates: 45.202, 35.223
+
+
+### Korenovskiy
+
+Code: RU46D021, Coordinates: 45.495, 39.39
+
+
+### Krasnodar
+
+Code: RU46D008, Coordinates: 45.079, 39.083
+
+
+### Krasnohvardiiskyi
+
+Code: RU46D045, Coordinates: 45.425, 34.256
+
+
+### Krasnoperekopska
+
+Code: RU46D061, Coordinates: 45.958, 33.805
+
+
+### Krasnoperekopskyi
+
+Code: RU46D046, Coordinates: 45.898, 33.949
+
+
+### Krylovskiy
+
+Code: RU46D022, Coordinates: 46.37, 40.074
+
+
+### Krymskiy
+
+Code: RU46D004, Coordinates: 44.983, 37.922
+
+
+### Kurganinskiy
+
+Code: RU46D023, Coordinates: 45.008, 40.611
+
+
+### Kushhjovskiy
+
+Code: RU46D024, Coordinates: 46.623, 39.568
+
+
+### Labinskiy
+
+Code: RU46D025, Coordinates: 44.49, 40.981
+
+
+### Leningradskiy
+
+Code: RU46D026, Coordinates: 46.184, 39.335
+
+
+### Leninskyi
+
+Code: RU46D047, Coordinates: 45.203, 35.924
+
+
+### Mostovskiy
+
+Code: RU46D006, Coordinates: 44.162, 40.658
+
+
+### Nakhimovskyi
+
+Code: RU46D067, Coordinates: 44.779, 33.619
+
+
+### Novokubanskiy
+
+Code: RU46D027, Coordinates: 45.127, 40.988
+
+
+### Novopokrovskiy
+
+Code: RU46D028, Coordinates: 45.871, 40.68
+
+
+### Novorossijsk
+
+Code: RU46D029, Coordinates: 44.79, 37.631
+
+
+### Nyzhnohirskyi
+
+Code: RU46D048, Coordinates: 45.503, 34.764
+
+
+### Otradnenskiy
+
+Code: RU46D030, Coordinates: 44.299, 41.386
+
+
+### Pervomaiskyi
+
+Code: RU46D049, Coordinates: 45.6, 33.834
+
+
+### Primorsko-Akhtarskiy
+
+Code: RU46D031, Coordinates: 45.923, 38.301
+
+
+### Rozdolnenskyi
+
+Code: RU46D050, Coordinates: 45.671, 33.437
+
+
+### Sakska
+
+Code: RU46D060, Coordinates: 45.13, 33.569
+
+
+### Sakskyi
+
+Code: RU46D051, Coordinates: 45.295, 33.518
+
+
+### Sevastopolska
+
+Code: RU46D055, Coordinates: 44.55, 33.67
+
+
+### Severskiy
+
+Code: RU46D032, Coordinates: 44.723, 38.705
+
+
+### Shcherbinovskiy
+
+Code: RU46D033, Coordinates: 46.554, 38.644
+
+
+### Simferopolska
+
+Code: RU46D066, Coordinates: 44.948, 34.107
+
+
+### Simferopolskyi
+
+Code: RU46D052, Coordinates: 45.113, 34.103
+
+
+### Slavjanskiy
+
+Code: RU46D034, Coordinates: 45.466, 37.844
+
+
+### Sochi
+
+Code: RU46D007, Coordinates: 43.714, 39.884
+
+
+### Sovietskyi
+
+Code: RU46D053, Coordinates: 45.291, 34.894
+
+
+### Starominskiy
+
+Code: RU46D035, Coordinates: 46.461, 39.019
+
+
+### Sudatska
+
+Code: RU46D057, Coordinates: 44.914, 34.958
+
+
+### Tbilisskiy
+
+Code: RU46D036, Coordinates: 45.413, 40.178
+
+
+### Temrjukskiy
+
+Code: RU46D037, Coordinates: 45.169, 37.171
+
+
+### Tikhoreckij
+
+Code: RU46D038, Coordinates: 45.792, 40.321
+
+
+### Timashevskiy
+
+Code: RU46D003, Coordinates: 45.578, 38.953
+
+
+### Tuapsinskiy
+
+Code: RU46D005, Coordinates: 44.245, 39.171
+
+
+### Uspenskiy
+
+Code: RU46D039, Coordinates: 44.853, 41.402
+
+
+### Ust&#39;-Labinskiy
+
+Code: RU46D001, Coordinates: 45.276, 39.809
+
+
+### Vyselkovskiy
+
+Code: RU46D040, Coordinates: 45.666, 39.763
+
+
+### Yaltynska
+
+Code: RU46D056, Coordinates: 44.473, 34.107
+
+
+### Yevpatoriiska
+
+Code: RU46D063, Coordinates: 45.199, 33.345
+
+

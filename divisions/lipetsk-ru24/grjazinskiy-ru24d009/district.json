@@ -1,0 +1,45 @@
+{
+  "id": "RU24D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Grjazinskiy",
+    "en": "Grjazinskiy",
+    "slug": "grjazinskiy-ru24d009"
+  },
+  "code": {
+    "id": "RU24D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU24",
+    "level": 1,
+    "name": {
+      "local": "Lipetsk",
+      "en": "Lipetsk",
+      "slug": "lipetsk-ru24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.46",
+    "lon": "39.929"
+  },
+  "metadata": {},
+  "source": {}
+}

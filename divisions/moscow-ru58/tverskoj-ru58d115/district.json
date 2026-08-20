@@ -1,0 +1,45 @@
+{
+  "id": "RU58D115",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tverskoj",
+    "en": "Tverskoj",
+    "slug": "tverskoj-ru58d115"
+  },
+  "code": {
+    "id": "RU58D115",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.771",
+    "lon": "37.608"
+  },
+  "metadata": {},
+  "source": {}
+}

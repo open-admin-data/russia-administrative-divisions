@@ -1,0 +1,45 @@
+{
+  "id": "RU34D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shilovskiy",
+    "en": "Shilovskiy",
+    "slug": "shilovskiy-ru34d021"
+  },
+  "code": {
+    "id": "RU34D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU34",
+    "level": 1,
+    "name": {
+      "local": "Ryazan",
+      "en": "Ryazan",
+      "slug": "ryazan-ru34"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.51",
+    "lon": "41.168"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU50D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnokholmskiy",
+    "en": "Krasnokholmskiy",
+    "slug": "krasnokholmskiy-ru50d023"
+  },
+  "code": {
+    "id": "RU50D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.128",
+    "lon": "37.182"
+  },
+  "metadata": {},
+  "source": {}
+}

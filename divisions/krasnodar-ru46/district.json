@@ -1,0 +1,3062 @@
+[
+  {
+    "id": "RU46D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Abinskiy",
+      "en": "Abinskiy",
+      "slug": "abinskiy-ru46d012"
+    },
+    "code": {
+      "id": "RU46D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.852",
+      "lon": "38.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D065",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alushtynska",
+      "en": "Alushtynska",
+      "slug": "alushtynska-ru46d065"
+    },
+    "code": {
+      "id": "RU46D065",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.675",
+      "lon": "34.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anapa",
+      "en": "Anapa",
+      "slug": "anapa-ru46d010"
+    },
+    "code": {
+      "id": "RU46D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.029",
+      "lon": "37.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Apsheronskiy",
+      "en": "Apsheronskiy",
+      "slug": "apsheronskiy-ru46d002"
+    },
+    "code": {
+      "id": "RU46D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.39",
+      "lon": "39.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Armavir",
+      "en": "Armavir",
+      "slug": "armavir-ru46d013"
+    },
+    "code": {
+      "id": "RU46D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.977",
+      "lon": "41.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D059",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Armianska",
+      "en": "Armianska",
+      "slug": "armianska-ru46d059"
+    },
+    "code": {
+      "id": "RU46D059",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.138",
+      "lon": "33.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bakhchysaraiskyi",
+      "en": "Bakhchysaraiskyi",
+      "slug": "bakhchysaraiskyi-ru46d041"
+    },
+    "code": {
+      "id": "RU46D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.695",
+      "lon": "33.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Beloglinskiy",
+      "en": "Beloglinskiy",
+      "slug": "beloglinskiy-ru46d014"
+    },
+    "code": {
+      "id": "RU46D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.999",
+      "lon": "40.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belorechenskiy",
+      "en": "Belorechenskiy",
+      "slug": "belorechenskiy-ru46d009"
+    },
+    "code": {
+      "id": "RU46D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.8",
+      "lon": "39.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D042",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bilohirskyi",
+      "en": "Bilohirskyi",
+      "slug": "bilohirskyi-ru46d042"
+    },
+    "code": {
+      "id": "RU46D042",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.048",
+      "lon": "34.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Brjukhoveckij",
+      "en": "Brjukhoveckij",
+      "slug": "brjukhoveckij-ru46d015"
+    },
+    "code": {
+      "id": "RU46D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.952",
+      "lon": "38.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D054",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chornomorskyi",
+      "en": "Chornomorskyi",
+      "slug": "chornomorskyi-ru46d054"
+    },
+    "code": {
+      "id": "RU46D054",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.501",
+      "lon": "32.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dinskoj",
+      "en": "Dinskoj",
+      "slug": "dinskoj-ru46d016"
+    },
+    "code": {
+      "id": "RU46D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.292",
+      "lon": "39.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D064",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dzhankoiska",
+      "en": "Dzhankoiska",
+      "slug": "dzhankoiska-ru46d064"
+    },
+    "code": {
+      "id": "RU46D064",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.705",
+      "lon": "34.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D043",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dzhankoiskyi",
+      "en": "Dzhankoiskyi",
+      "slug": "dzhankoiskyi-ru46d043"
+    },
+    "code": {
+      "id": "RU46D043",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.826",
+      "lon": "34.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ejskiy",
+      "en": "Ejskiy",
+      "slug": "ejskiy-ru46d017"
+    },
+    "code": {
+      "id": "RU46D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.504",
+      "lon": "38.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D058",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Feodosiiska",
+      "en": "Feodosiiska",
+      "slug": "feodosiiska-ru46d058"
+    },
+    "code": {
+      "id": "RU46D058",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.03",
+      "lon": "35.314"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gelendzhik",
+      "en": "Gelendzhik",
+      "slug": "gelendzhik-ru46d011"
+    },
+    "code": {
+      "id": "RU46D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.494",
+      "lon": "38.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gorjachij Kljuch",
+      "en": "Gorjachij Kljuch",
+      "slug": "gorjachij-kljuch-ru46d018"
+    },
+    "code": {
+      "id": "RU46D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.653",
+      "lon": "39.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gul'kevichskiy",
+      "en": "Gul'kevichskiy",
+      "slug": "gul-kevichskiy-ru46d019"
+    },
+    "code": {
+      "id": "RU46D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.279",
+      "lon": "40.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D068",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Hresivska",
+      "en": "Hresivska",
+      "slug": "hresivska-ru46d068"
+    },
+    "code": {
+      "id": "RU46D068",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.008",
+      "lon": "34.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kavkazskiy",
+      "en": "Kavkazskiy",
+      "slug": "kavkazskiy-ru46d020"
+    },
+    "code": {
+      "id": "RU46D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.529",
+      "lon": "40.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D062",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kerchenska",
+      "en": "Kerchenska",
+      "slug": "kerchenska-ru46d062"
+    },
+    "code": {
+      "id": "RU46D062",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.327",
+      "lon": "36.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D044",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kirovskyi",
+      "en": "Kirovskyi",
+      "slug": "kirovskyi-ru46d044"
+    },
+    "code": {
+      "id": "RU46D044",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.202",
+      "lon": "35.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Korenovskiy",
+      "en": "Korenovskiy",
+      "slug": "korenovskiy-ru46d021"
+    },
+    "code": {
+      "id": "RU46D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.495",
+      "lon": "39.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46d008"
+    },
+    "code": {
+      "id": "RU46D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.079",
+      "lon": "39.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D045",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnohvardiiskyi",
+      "en": "Krasnohvardiiskyi",
+      "slug": "krasnohvardiiskyi-ru46d045"
+    },
+    "code": {
+      "id": "RU46D045",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.425",
+      "lon": "34.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D061",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnoperekopska",
+      "en": "Krasnoperekopska",
+      "slug": "krasnoperekopska-ru46d061"
+    },
+    "code": {
+      "id": "RU46D061",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.958",
+      "lon": "33.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D046",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnoperekopskyi",
+      "en": "Krasnoperekopskyi",
+      "slug": "krasnoperekopskyi-ru46d046"
+    },
+    "code": {
+      "id": "RU46D046",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.898",
+      "lon": "33.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krylovskiy",
+      "en": "Krylovskiy",
+      "slug": "krylovskiy-ru46d022"
+    },
+    "code": {
+      "id": "RU46D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.37",
+      "lon": "40.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krymskiy",
+      "en": "Krymskiy",
+      "slug": "krymskiy-ru46d004"
+    },
+    "code": {
+      "id": "RU46D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.983",
+      "lon": "37.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kurganinskiy",
+      "en": "Kurganinskiy",
+      "slug": "kurganinskiy-ru46d023"
+    },
+    "code": {
+      "id": "RU46D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.008",
+      "lon": "40.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kushhjovskiy",
+      "en": "Kushhjovskiy",
+      "slug": "kushhjovskiy-ru46d024"
+    },
+    "code": {
+      "id": "RU46D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.623",
+      "lon": "39.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Labinskiy",
+      "en": "Labinskiy",
+      "slug": "labinskiy-ru46d025"
+    },
+    "code": {
+      "id": "RU46D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.49",
+      "lon": "40.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Leningradskiy",
+      "en": "Leningradskiy",
+      "slug": "leningradskiy-ru46d026"
+    },
+    "code": {
+      "id": "RU46D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.184",
+      "lon": "39.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D047",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Leninskyi",
+      "en": "Leninskyi",
+      "slug": "leninskyi-ru46d047"
+    },
+    "code": {
+      "id": "RU46D047",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.203",
+      "lon": "35.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mostovskiy",
+      "en": "Mostovskiy",
+      "slug": "mostovskiy-ru46d006"
+    },
+    "code": {
+      "id": "RU46D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.162",
+      "lon": "40.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D067",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nakhimovskyi",
+      "en": "Nakhimovskyi",
+      "slug": "nakhimovskyi-ru46d067"
+    },
+    "code": {
+      "id": "RU46D067",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.779",
+      "lon": "33.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novokubanskiy",
+      "en": "Novokubanskiy",
+      "slug": "novokubanskiy-ru46d027"
+    },
+    "code": {
+      "id": "RU46D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.127",
+      "lon": "40.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novopokrovskiy",
+      "en": "Novopokrovskiy",
+      "slug": "novopokrovskiy-ru46d028"
+    },
+    "code": {
+      "id": "RU46D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.871",
+      "lon": "40.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novorossijsk",
+      "en": "Novorossijsk",
+      "slug": "novorossijsk-ru46d029"
+    },
+    "code": {
+      "id": "RU46D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.79",
+      "lon": "37.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D048",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nyzhnohirskyi",
+      "en": "Nyzhnohirskyi",
+      "slug": "nyzhnohirskyi-ru46d048"
+    },
+    "code": {
+      "id": "RU46D048",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.503",
+      "lon": "34.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Otradnenskiy",
+      "en": "Otradnenskiy",
+      "slug": "otradnenskiy-ru46d030"
+    },
+    "code": {
+      "id": "RU46D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.299",
+      "lon": "41.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D049",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pervomaiskyi",
+      "en": "Pervomaiskyi",
+      "slug": "pervomaiskyi-ru46d049"
+    },
+    "code": {
+      "id": "RU46D049",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.6",
+      "lon": "33.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Primorsko-Akhtarskiy",
+      "en": "Primorsko-Akhtarskiy",
+      "slug": "primorsko-akhtarskiy-ru46d031"
+    },
+    "code": {
+      "id": "RU46D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.923",
+      "lon": "38.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D050",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rozdolnenskyi",
+      "en": "Rozdolnenskyi",
+      "slug": "rozdolnenskyi-ru46d050"
+    },
+    "code": {
+      "id": "RU46D050",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.671",
+      "lon": "33.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D060",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sakska",
+      "en": "Sakska",
+      "slug": "sakska-ru46d060"
+    },
+    "code": {
+      "id": "RU46D060",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.13",
+      "lon": "33.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D051",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sakskyi",
+      "en": "Sakskyi",
+      "slug": "sakskyi-ru46d051"
+    },
+    "code": {
+      "id": "RU46D051",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.295",
+      "lon": "33.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D055",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sevastopolska",
+      "en": "Sevastopolska",
+      "slug": "sevastopolska-ru46d055"
+    },
+    "code": {
+      "id": "RU46D055",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.55",
+      "lon": "33.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Severskiy",
+      "en": "Severskiy",
+      "slug": "severskiy-ru46d032"
+    },
+    "code": {
+      "id": "RU46D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.723",
+      "lon": "38.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shcherbinovskiy",
+      "en": "Shcherbinovskiy",
+      "slug": "shcherbinovskiy-ru46d033"
+    },
+    "code": {
+      "id": "RU46D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.554",
+      "lon": "38.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D066",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Simferopolska",
+      "en": "Simferopolska",
+      "slug": "simferopolska-ru46d066"
+    },
+    "code": {
+      "id": "RU46D066",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.948",
+      "lon": "34.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D052",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Simferopolskyi",
+      "en": "Simferopolskyi",
+      "slug": "simferopolskyi-ru46d052"
+    },
+    "code": {
+      "id": "RU46D052",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.113",
+      "lon": "34.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Slavjanskiy",
+      "en": "Slavjanskiy",
+      "slug": "slavjanskiy-ru46d034"
+    },
+    "code": {
+      "id": "RU46D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.466",
+      "lon": "37.844"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sochi",
+      "en": "Sochi",
+      "slug": "sochi-ru46d007"
+    },
+    "code": {
+      "id": "RU46D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.714",
+      "lon": "39.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D053",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sovietskyi",
+      "en": "Sovietskyi",
+      "slug": "sovietskyi-ru46d053"
+    },
+    "code": {
+      "id": "RU46D053",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.291",
+      "lon": "34.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Starominskiy",
+      "en": "Starominskiy",
+      "slug": "starominskiy-ru46d035"
+    },
+    "code": {
+      "id": "RU46D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.461",
+      "lon": "39.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D057",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sudatska",
+      "en": "Sudatska",
+      "slug": "sudatska-ru46d057"
+    },
+    "code": {
+      "id": "RU46D057",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.914",
+      "lon": "34.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tbilisskiy",
+      "en": "Tbilisskiy",
+      "slug": "tbilisskiy-ru46d036"
+    },
+    "code": {
+      "id": "RU46D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.413",
+      "lon": "40.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Temrjukskiy",
+      "en": "Temrjukskiy",
+      "slug": "temrjukskiy-ru46d037"
+    },
+    "code": {
+      "id": "RU46D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.169",
+      "lon": "37.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tikhoreckij",
+      "en": "Tikhoreckij",
+      "slug": "tikhoreckij-ru46d038"
+    },
+    "code": {
+      "id": "RU46D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.792",
+      "lon": "40.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Timashevskiy",
+      "en": "Timashevskiy",
+      "slug": "timashevskiy-ru46d003"
+    },
+    "code": {
+      "id": "RU46D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.578",
+      "lon": "38.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tuapsinskiy",
+      "en": "Tuapsinskiy",
+      "slug": "tuapsinskiy-ru46d005"
+    },
+    "code": {
+      "id": "RU46D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.245",
+      "lon": "39.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uspenskiy",
+      "en": "Uspenskiy",
+      "slug": "uspenskiy-ru46d039"
+    },
+    "code": {
+      "id": "RU46D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.853",
+      "lon": "41.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Labinskiy",
+      "en": "Ust'-Labinskiy",
+      "slug": "ust-labinskiy-ru46d001"
+    },
+    "code": {
+      "id": "RU46D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.276",
+      "lon": "39.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vyselkovskiy",
+      "en": "Vyselkovskiy",
+      "slug": "vyselkovskiy-ru46d040"
+    },
+    "code": {
+      "id": "RU46D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.666",
+      "lon": "39.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D056",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yaltynska",
+      "en": "Yaltynska",
+      "slug": "yaltynska-ru46d056"
+    },
+    "code": {
+      "id": "RU46D056",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.473",
+      "lon": "34.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU46D063",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yevpatoriiska",
+      "en": "Yevpatoriiska",
+      "slug": "yevpatoriiska-ru46d063"
+    },
+    "code": {
+      "id": "RU46D063",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU46",
+        "level": 1,
+        "name": {
+          "local": "Krasnodar",
+          "en": "Krasnodar",
+          "slug": "krasnodar-ru46"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.199",
+      "lon": "33.345"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "RU32D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Penzhinskiy",
+    "en": "Penzhinskiy",
+    "slug": "penzhinskiy-ru32d009"
+  },
+  "code": {
+    "id": "RU32D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU32",
+    "level": 1,
+    "name": {
+      "local": "Kamchatka",
+      "en": "Kamchatka",
+      "slug": "kamchatka-ru32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "63.067",
+    "lon": "166.687"
+  },
+  "metadata": {},
+  "source": {}
+}

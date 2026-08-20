@@ -1,0 +1,33 @@
+{
+  "id": "RU44",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Chechnya",
+    "en": "Chechnya",
+    "slug": "chechnya-ru44"
+  },
+  "code": {
+    "id": "RU44",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.291",
+    "lon": "45.673"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/chechnya-ru44/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

@@ -1,0 +1,2207 @@
+[
+  {
+    "id": "RU47D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aksajskiy",
+      "en": "Aksajskiy",
+      "slug": "aksajskiy-ru47d006"
+    },
+    "code": {
+      "id": "RU47D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.276",
+      "lon": "39.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Azov",
+      "en": "Azov",
+      "slug": "azov-ru47d007"
+    },
+    "code": {
+      "id": "RU47D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.1",
+      "lon": "39.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Azovskiy",
+      "en": "Azovskiy",
+      "slug": "azovskiy-ru47d008"
+    },
+    "code": {
+      "id": "RU47D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.871",
+      "lon": "39.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bagaevskiy",
+      "en": "Bagaevskiy",
+      "slug": "bagaevskiy-ru47d009"
+    },
+    "code": {
+      "id": "RU47D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.247",
+      "lon": "40.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Batajsk",
+      "en": "Batajsk",
+      "slug": "batajsk-ru47d010"
+    },
+    "code": {
+      "id": "RU47D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.131",
+      "lon": "39.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belokalitvinskiy",
+      "en": "Belokalitvinskiy",
+      "slug": "belokalitvinskiy-ru47d011"
+    },
+    "code": {
+      "id": "RU47D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.17",
+      "lon": "40.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bokovskiy",
+      "en": "Bokovskiy",
+      "slug": "bokovskiy-ru47d012"
+    },
+    "code": {
+      "id": "RU47D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.271",
+      "lon": "41.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Celinskiy",
+      "en": "Celinskiy",
+      "slug": "celinskiy-ru47d013"
+    },
+    "code": {
+      "id": "RU47D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.636",
+      "lon": "41.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chertkovskiy",
+      "en": "Chertkovskiy",
+      "slug": "chertkovskiy-ru47d014"
+    },
+    "code": {
+      "id": "RU47D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.42",
+      "lon": "40.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cimljanskiy",
+      "en": "Cimljanskiy",
+      "slug": "cimljanskiy-ru47d015"
+    },
+    "code": {
+      "id": "RU47D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.784",
+      "lon": "42.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Doneck",
+      "en": "Doneck",
+      "slug": "doneck-ru47d016"
+    },
+    "code": {
+      "id": "RU47D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.323",
+      "lon": "40.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Egorlykskiy",
+      "en": "Egorlykskiy",
+      "slug": "egorlykskiy-ru47d017"
+    },
+    "code": {
+      "id": "RU47D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.457",
+      "lon": "40.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gukovo",
+      "en": "Gukovo",
+      "slug": "gukovo-ru47d018"
+    },
+    "code": {
+      "id": "RU47D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.049",
+      "lon": "39.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kagal'nickij",
+      "en": "Kagal'nickij",
+      "slug": "kagal-nickij-ru47d019"
+    },
+    "code": {
+      "id": "RU47D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.913",
+      "lon": "40.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kamensk-SHakhtinskiy",
+      "en": "Kamensk-SHakhtinskiy",
+      "slug": "kamensk-shakhtinskiy-ru47d020"
+    },
+    "code": {
+      "id": "RU47D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.284",
+      "lon": "40.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kamenskiy",
+      "en": "Kamenskiy",
+      "slug": "kamenskiy-ru47d005"
+    },
+    "code": {
+      "id": "RU47D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.398",
+      "lon": "40.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kasharskiy",
+      "en": "Kasharskiy",
+      "slug": "kasharskiy-ru47d021"
+    },
+    "code": {
+      "id": "RU47D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.03",
+      "lon": "41.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnosulinskiy",
+      "en": "Krasnosulinskiy",
+      "slug": "krasnosulinskiy-ru47d022"
+    },
+    "code": {
+      "id": "RU47D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.988",
+      "lon": "40.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Martynovskiy",
+      "en": "Martynovskiy",
+      "slug": "martynovskiy-ru47d023"
+    },
+    "code": {
+      "id": "RU47D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.265",
+      "lon": "41.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Matveevo-Kurganskiy",
+      "en": "Matveevo-Kurganskiy",
+      "slug": "matveevo-kurganskiy-ru47d024"
+    },
+    "code": {
+      "id": "RU47D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.535",
+      "lon": "38.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Miljutinskiy",
+      "en": "Miljutinskiy",
+      "slug": "miljutinskiy-ru47d025"
+    },
+    "code": {
+      "id": "RU47D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.705",
+      "lon": "41.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Millerovskiy",
+      "en": "Millerovskiy",
+      "slug": "millerovskiy-ru47d001"
+    },
+    "code": {
+      "id": "RU47D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.983",
+      "lon": "40.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mjasnikovskiy",
+      "en": "Mjasnikovskiy",
+      "slug": "mjasnikovskiy-ru47d026"
+    },
+    "code": {
+      "id": "RU47D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.362",
+      "lon": "39.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Morozovskiy",
+      "en": "Morozovskiy",
+      "slug": "morozovskiy-ru47d027"
+    },
+    "code": {
+      "id": "RU47D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.27",
+      "lon": "41.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Neklinovskiy",
+      "en": "Neklinovskiy",
+      "slug": "neklinovskiy-ru47d003"
+    },
+    "code": {
+      "id": "RU47D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.277",
+      "lon": "38.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novocherkassk",
+      "en": "Novocherkassk",
+      "slug": "novocherkassk-ru47d028"
+    },
+    "code": {
+      "id": "RU47D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.423",
+      "lon": "40.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novoshakhtinsk",
+      "en": "Novoshakhtinsk",
+      "slug": "novoshakhtinsk-ru47d029"
+    },
+    "code": {
+      "id": "RU47D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.784",
+      "lon": "39.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oblivskiy",
+      "en": "Oblivskiy",
+      "slug": "oblivskiy-ru47d030"
+    },
+    "code": {
+      "id": "RU47D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.687",
+      "lon": "42.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Peschanokopskiy",
+      "en": "Peschanokopskiy",
+      "slug": "peschanokopskiy-ru47d031"
+    },
+    "code": {
+      "id": "RU47D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.151",
+      "lon": "41.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Proletarskiy",
+      "en": "Proletarskiy",
+      "slug": "proletarskiy-ru47d032"
+    },
+    "code": {
+      "id": "RU47D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.94",
+      "lon": "41.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Remontnenskiy",
+      "en": "Remontnenskiy",
+      "slug": "remontnenskiy-ru47d033"
+    },
+    "code": {
+      "id": "RU47D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.468",
+      "lon": "43.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rodionovo-Nesvetajskiy",
+      "en": "Rodionovo-Nesvetajskiy",
+      "slug": "rodionovo-nesvetajskiy-ru47d034"
+    },
+    "code": {
+      "id": "RU47D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.68",
+      "lon": "39.587"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rostov-na-Donu",
+      "en": "Rostov-na-Donu",
+      "slug": "rostov-na-donu-ru47d035"
+    },
+    "code": {
+      "id": "RU47D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.24",
+      "lon": "39.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sal'skiy",
+      "en": "Sal'skiy",
+      "slug": "sal-skiy-ru47d036"
+    },
+    "code": {
+      "id": "RU47D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.553",
+      "lon": "41.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Semikarakorskiy",
+      "en": "Semikarakorskiy",
+      "slug": "semikarakorskiy-ru47d037"
+    },
+    "code": {
+      "id": "RU47D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.464",
+      "lon": "40.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shakhty",
+      "en": "Shakhty",
+      "slug": "shakhty-ru47d038"
+    },
+    "code": {
+      "id": "RU47D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.713",
+      "lon": "40.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sholokhovskiy",
+      "en": "Sholokhovskiy",
+      "slug": "sholokhovskiy-ru47d039"
+    },
+    "code": {
+      "id": "RU47D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.663",
+      "lon": "41.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tacinskiy",
+      "en": "Tacinskiy",
+      "slug": "tacinskiy-ru47d040"
+    },
+    "code": {
+      "id": "RU47D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.151",
+      "lon": "41.311"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Taganrog",
+      "en": "Taganrog",
+      "slug": "taganrog-ru47d041"
+    },
+    "code": {
+      "id": "RU47D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.235",
+      "lon": "38.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tarasovskiy",
+      "en": "Tarasovskiy",
+      "slug": "tarasovskiy-ru47d004"
+    },
+    "code": {
+      "id": "RU47D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.705",
+      "lon": "40.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D042",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Doneckij",
+      "en": "Ust'-Doneckij",
+      "slug": "ust-doneckij-ru47d042"
+    },
+    "code": {
+      "id": "RU47D042",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.731",
+      "lon": "40.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D043",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhnedonskoj",
+      "en": "Verkhnedonskoj",
+      "slug": "verkhnedonskoj-ru47d043"
+    },
+    "code": {
+      "id": "RU47D043",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.797",
+      "lon": "41.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D044",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Veselovskiy",
+      "en": "Veselovskiy",
+      "slug": "veselovskiy-ru47d044"
+    },
+    "code": {
+      "id": "RU47D044",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.194",
+      "lon": "40.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D046",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Volgodonsk",
+      "en": "Volgodonsk",
+      "slug": "volgodonsk-ru47d046"
+    },
+    "code": {
+      "id": "RU47D046",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.525",
+      "lon": "42.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D045",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Volgodonskoj",
+      "en": "Volgodonskoj",
+      "slug": "volgodonskoj-ru47d045"
+    },
+    "code": {
+      "id": "RU47D045",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.449",
+      "lon": "41.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D047",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zavetinskiy",
+      "en": "Zavetinskiy",
+      "slug": "zavetinskiy-ru47d047"
+    },
+    "code": {
+      "id": "RU47D047",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.012",
+      "lon": "43.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zernogradskiy",
+      "en": "Zernogradskiy",
+      "slug": "zernogradskiy-ru47d002"
+    },
+    "code": {
+      "id": "RU47D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.874",
+      "lon": "40.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D048",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zimovnikovskiy",
+      "en": "Zimovnikovskiy",
+      "slug": "zimovnikovskiy-ru47d048"
+    },
+    "code": {
+      "id": "RU47D048",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.015",
+      "lon": "42.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU47D049",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zverevo",
+      "en": "Zverevo",
+      "slug": "zverevo-ru47d049"
+    },
+    "code": {
+      "id": "RU47D049",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU47",
+        "level": 1,
+        "name": {
+          "local": "Rostov",
+          "en": "Rostov",
+          "slug": "rostov-ru47"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.048",
+      "lon": "40.16"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

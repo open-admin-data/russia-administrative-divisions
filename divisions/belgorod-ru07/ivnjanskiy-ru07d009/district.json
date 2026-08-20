@@ -1,0 +1,45 @@
+{
+  "id": "RU07D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ivnjanskiy",
+    "en": "Ivnjanskiy",
+    "slug": "ivnjanskiy-ru07d009"
+  },
+  "code": {
+    "id": "RU07D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU07",
+    "level": 1,
+    "name": {
+      "local": "Belgorod",
+      "en": "Belgorod",
+      "slug": "belgorod-ru07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.009",
+    "lon": "36.231"
+  },
+  "metadata": {},
+  "source": {}
+}

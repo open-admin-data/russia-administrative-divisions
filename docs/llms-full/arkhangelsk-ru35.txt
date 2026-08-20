@@ -1,0 +1,144 @@
+# Arkhangelsk — Russia Administrative Divisions
+
+> 27 districts
+> Code: RU35
+> Coordinates: 63.574, 43.053
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Arkhangel&#39;sk
+
+Code: RU35D001, Coordinates: 64.506, 40.642
+
+
+### Franz Josef Land
+
+Code: RU35D018, Coordinates: 80.688, 49.94
+
+
+### Kargopol&#39;skiy
+
+Code: RU35D002, Coordinates: 61.364, 38.685
+
+
+### Kholmogorskiy
+
+Code: RU35D007, Coordinates: 63.867, 42
+
+
+### Konoshskiy
+
+Code: RU35D008, Coordinates: 61.046, 40.204
+
+
+### Korjazhma
+
+Code: RU35D009, Coordinates: 61.29, 47.113
+
+
+### Kotlas
+
+Code: RU35D010, Coordinates: 61.258, 46.723
+
+
+### Kotlasskiy
+
+Code: RU35D011, Coordinates: 61.245, 46.331
+
+
+### Krasnoborskiy
+
+Code: RU35D012, Coordinates: 61.828, 46.731
+
+
+### Lenskiy
+
+Code: RU35D013, Coordinates: 62.048, 48.704
+
+
+### Leshukonskiy
+
+Code: RU35D014, Coordinates: 64.873, 47.367
+
+
+### Mezenskiy
+
+Code: RU35D015, Coordinates: 65.797, 44.6
+
+
+### Mirnyj
+
+Code: RU35D016, Coordinates: 62.96, 40.896
+
+
+### Njandomskiy
+
+Code: RU35D017, Coordinates: 61.939, 40.592
+
+
+### Novaja Zemlja
+
+Code: RU35D019, Coordinates: 75.108, 58.689
+
+
+### Novodvinsk
+
+Code: RU35D020, Coordinates: 64.418, 40.807
+
+
+### Onezhskiy
+
+Code: RU35D021, Coordinates: 63.385, 37.992
+
+
+### Pinezhskiy
+
+Code: RU35D022, Coordinates: 63.993, 44.33
+
+
+### Pleseckij
+
+Code: RU35D023, Coordinates: 62.478, 39.382
+
+
+### Primorskiy
+
+Code: RU35D005, Coordinates: 65.29, 40.686
+
+
+### Severodvinsk
+
+Code: RU35D006, Coordinates: 64.208, 39.844
+
+
+### Shenkurskiy
+
+Code: RU35D024, Coordinates: 62.143, 42.427
+
+
+### Ust&#39;janskiy
+
+Code: RU35D025, Coordinates: 61.455, 43.951
+
+
+### Vel&#39;skiy
+
+Code: RU35D003, Coordinates: 61.2, 42.34
+
+
+### Verkhnetoemskiy
+
+Code: RU35D026, Coordinates: 62.558, 45.812
+
+
+### Vilegodskiy
+
+Code: RU35D027, Coordinates: 61.173, 48.22
+
+
+### Vinogradovskiy
+
+Code: RU35D004, Coordinates: 62.831, 43.402
+
+

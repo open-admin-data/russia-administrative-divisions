@@ -1,0 +1,45 @@
+{
+  "id": "RU49D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zvenigovskiy",
+    "en": "Zvenigovskiy",
+    "slug": "zvenigovskiy-ru49d015"
+  },
+  "code": {
+    "id": "RU49D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU49",
+    "level": 1,
+    "name": {
+      "local": "Mari El",
+      "en": "Mari El",
+      "slug": "mari-el-ru49"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.166",
+    "lon": "48.076"
+  },
+  "metadata": {},
+  "source": {}
+}

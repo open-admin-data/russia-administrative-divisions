@@ -1,0 +1,45 @@
+{
+  "id": "RU35D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kholmogorskiy",
+    "en": "Kholmogorskiy",
+    "slug": "kholmogorskiy-ru35d007"
+  },
+  "code": {
+    "id": "RU35D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU35",
+    "level": 1,
+    "name": {
+      "local": "Arkhangelsk",
+      "en": "Arkhangelsk",
+      "slug": "arkhangelsk-ru35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "63.867",
+    "lon": "42"
+  },
+  "metadata": {},
+  "source": {}
+}

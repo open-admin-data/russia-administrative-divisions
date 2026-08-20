@@ -1,0 +1,45 @@
+{
+  "id": "RU20D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ten'kinskiy",
+    "en": "Ten'kinskiy",
+    "slug": "ten-kinskiy-ru20d009"
+  },
+  "code": {
+    "id": "RU20D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU20",
+    "level": 1,
+    "name": {
+      "local": "Magadan",
+      "en": "Magadan",
+      "slug": "magadan-ru20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU20",
+      "level": 1,
+      "name": {
+        "local": "Magadan",
+        "en": "Magadan",
+        "slug": "magadan-ru20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.678",
+    "lon": "148.65"
+  },
+  "metadata": {},
+  "source": {}
+}

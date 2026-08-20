@@ -1,0 +1,354 @@
+# Moscow Oblast — Russia Administrative Divisions
+
+> 69 districts
+> Code: RU72
+> Coordinates: 55.313, 38.463
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Balashikha
+
+Code: RU72D029, Coordinates: 55.814, 37.933
+
+
+### Bronnicy
+
+Code: RU72D027, Coordinates: 55.418, 38.248
+
+
+### Chekhovskiy
+
+Code: RU72D028, Coordinates: 55.159, 37.429
+
+
+### Chernogolovka
+
+Code: RU72D030, Coordinates: 56.013, 38.377
+
+
+### Dmitrovskiy
+
+Code: RU72D017, Coordinates: 56.322, 37.423
+
+
+### Dolgoprudnyj
+
+Code: RU72D031, Coordinates: 55.951, 37.503
+
+
+### Domodedovo
+
+Code: RU72D032, Coordinates: 55.342, 37.832
+
+
+### Dubna
+
+Code: RU72D016, Coordinates: 56.737, 37.17
+
+
+### Egor&#39;evskiy
+
+Code: RU72D013, Coordinates: 55.333, 39.271
+
+
+### Ehlektrogorsk
+
+Code: RU72D033, Coordinates: 55.881, 38.787
+
+
+### Ehlektrostal&#39;
+
+Code: RU72D034, Coordinates: 55.787, 38.46
+
+
+### Frjazino
+
+Code: RU72D035, Coordinates: 55.961, 38.047
+
+
+### Istrinskiy
+
+Code: RU72D005, Coordinates: 55.962, 36.75
+
+
+### Ivanteevka
+
+Code: RU72D036, Coordinates: 55.971, 37.922
+
+
+### Jubilejnyj
+
+Code: RU72D037, Coordinates: 55.939, 37.845
+
+
+### Kashirskiy
+
+Code: RU72D012, Coordinates: 54.76, 38.349
+
+
+### Khimki
+
+Code: RU72D038, Coordinates: 55.921, 37.441
+
+
+### Klimovsk
+
+Code: RU72D052, Coordinates: 55.372, 37.544
+
+
+### Klinskiy
+
+Code: RU72D020, Coordinates: 56.276, 36.519
+
+
+### Kolomenskiy
+
+Code: RU72D021, Coordinates: 55.109, 38.581
+
+
+### Kolomna
+
+Code: RU72D039, Coordinates: 55.081, 38.751
+
+
+### Koroljov
+
+Code: RU72D040, Coordinates: 55.905, 37.883
+
+
+### Kotel&#39;niki
+
+Code: RU72D041, Coordinates: 55.653, 37.865
+
+
+### Krasnoarmejsk
+
+Code: RU72D042, Coordinates: 56.167, 38.259
+
+
+### Krasnoznamensk
+
+Code: RU72D053, Coordinates: 55.59, 37.059
+
+
+### Leninskiy
+
+Code: RU72D022, Coordinates: 55.559, 37.786
+
+
+### Ljubereckij
+
+Code: RU72D054, Coordinates: 55.665, 38.001
+
+
+### Lobnja
+
+Code: RU72D043, Coordinates: 56.028, 37.465
+
+
+### Losino-Petrovskiy
+
+Code: RU72D044, Coordinates: 55.872, 38.202
+
+
+### Lotoshinskiy
+
+Code: RU72D026, Coordinates: 56.287, 35.648
+
+
+### Lukhovickij
+
+Code: RU72D055, Coordinates: 54.944, 39.236
+
+
+### Lytkarino
+
+Code: RU72D045, Coordinates: 55.587, 37.899
+
+
+### Molodjozhnyj
+
+Code: RU72D056, Coordinates: 55.329, 36.805
+
+
+### Mozhajskiy
+
+Code: RU72D057, Coordinates: 55.509, 35.699
+
+
+### Mytishhinskiy
+
+Code: RU72D058, Coordinates: 56.006, 37.635
+
+
+### Naro-Fominskiy
+
+Code: RU72D024, Coordinates: 55.384, 36.693
+
+
+### Noginskiy
+
+Code: RU72D002, Coordinates: 55.887, 38.354
+
+
+### Odincovskiy
+
+Code: RU72D060, Coordinates: 55.621, 36.697
+
+
+### Odintsovskiy
+
+Code: RU72D059, Coordinates: 55.652, 37.291
+
+
+### Orekhovo-Zuevo
+
+Code: RU72D046, Coordinates: 55.809, 38.988
+
+
+### Orekhovo-Zuevskiy
+
+Code: RU72D011, Coordinates: 55.676, 39.129
+
+
+### Pavlovo-Posadskiy
+
+Code: RU72D001, Coordinates: 55.732, 38.677
+
+
+### Podol&#39;sk
+
+Code: RU72D006, Coordinates: 55.432, 37.563
+
+
+### Podol&#39;skiy
+
+Code: RU72D019, Coordinates: 55.315, 37.564
+
+
+### Protvino
+
+Code: RU72D047, Coordinates: 54.879, 37.214
+
+
+### Pushhino
+
+Code: RU72D048, Coordinates: 54.827, 37.612
+
+
+### Pushkinskiy
+
+Code: RU72D008, Coordinates: 56.102, 37.9
+
+
+### Ramenskiy
+
+Code: RU72D009, Coordinates: 55.565, 38.303
+
+
+### Reutov
+
+Code: RU72D010, Coordinates: 55.764, 37.862
+
+
+### Roshal&#39;
+
+Code: RU72D049, Coordinates: 55.661, 39.851
+
+
+### Ruzskiy
+
+Code: RU72D014, Coordinates: 55.729, 36.278
+
+
+### Serebrjano-Prudskiy
+
+Code: RU72D061, Coordinates: 54.483, 38.638
+
+
+### Sergievo-Posadskiy
+
+Code: RU72D003, Coordinates: 56.445, 38.085
+
+
+### Serpukhov
+
+Code: RU72D004, Coordinates: 54.919, 37.411
+
+
+### Serpukhovskiy
+
+Code: RU72D007, Coordinates: 54.916, 37.567
+
+
+### Shakhovskoy
+
+Code: RU72D062, Coordinates: 55.967, 35.464
+
+
+### Shaturskiy
+
+Code: RU72D063, Coordinates: 55.417, 39.826
+
+
+### Shhjolkovskiy
+
+Code: RU72D064, Coordinates: 55.962, 38.152
+
+
+### Solnechnogorskiy
+
+Code: RU72D015, Coordinates: 56.128, 37.061
+
+
+### Stupinskiy
+
+Code: RU72D025, Coordinates: 55.038, 38.087
+
+
+### Taldomskiy
+
+Code: RU72D023, Coordinates: 56.701, 37.605
+
+
+### Vlasikha
+
+Code: RU72D065, Coordinates: 55.686, 37.185
+
+
+### Volokolamskiy
+
+Code: RU72D018, Coordinates: 56.007, 35.971
+
+
+### Voskhod
+
+Code: RU72D066, Coordinates: 55.947, 36.467
+
+
+### Zarajskiy
+
+Code: RU72D067, Coordinates: 54.741, 38.871
+
+
+### Zheleznodorozhnyj
+
+Code: RU72D050, Coordinates: 55.739, 37.997
+
+
+### Zhukovskiy
+
+Code: RU72D068, Coordinates: 55.579, 38.104
+
+
+### Zveni
+
+Code: RU72D051, Coordinates: 55.725, 36.839
+
+
+### Zvjozdnyj ok
+
+Code: RU72D069, Coordinates: 55.877, 38.118
+
+

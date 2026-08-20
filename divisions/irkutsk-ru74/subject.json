@@ -1,0 +1,33 @@
+{
+  "id": "RU74",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Irkutsk",
+    "en": "Irkutsk",
+    "slug": "irkutsk-ru74"
+  },
+  "code": {
+    "id": "RU74",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 42
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.648",
+    "lon": "105.566"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/irkutsk-ru74/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

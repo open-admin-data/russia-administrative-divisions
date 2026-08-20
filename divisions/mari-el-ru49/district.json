@@ -1,0 +1,677 @@
+[
+  {
+    "id": "RU49D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gornomarijskiy",
+      "en": "Gornomarijskiy",
+      "slug": "gornomarijskiy-ru49d001"
+    },
+    "code": {
+      "id": "RU49D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.467",
+      "lon": "46.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU49D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Joshkar-Ola",
+      "en": "Joshkar-Ola",
+      "slug": "joshkar-ola-ru49d002"
+    },
+    "code": {
+      "id": "RU49D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.624",
+      "lon": "47.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU49D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jurinskiy",
+      "en": "Jurinskiy",
+      "slug": "jurinskiy-ru49d003"
+    },
+    "code": {
+      "id": "RU49D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.551",
+      "lon": "46.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU49D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kilemarskiy",
+      "en": "Kilemarskiy",
+      "slug": "kilemarskiy-ru49d004"
+    },
+    "code": {
+      "id": "RU49D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.649",
+      "lon": "46.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU49D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Koz'modem'jansk",
+      "en": "Koz'modem'jansk",
+      "slug": "koz-modem-jansk-ru49d005"
+    },
+    "code": {
+      "id": "RU49D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.327",
+      "lon": "46.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU49D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kuzhenerskiy",
+      "en": "Kuzhenerskiy",
+      "slug": "kuzhenerskiy-ru49d006"
+    },
+    "code": {
+      "id": "RU49D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.793",
+      "lon": "48.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU49D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mari-Turekskiy",
+      "en": "Mari-Turekskiy",
+      "slug": "mari-turekskiy-ru49d007"
+    },
+    "code": {
+      "id": "RU49D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.707",
+      "lon": "49.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU49D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Medvedevskiy",
+      "en": "Medvedevskiy",
+      "slug": "medvedevskiy-ru49d008"
+    },
+    "code": {
+      "id": "RU49D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.645",
+      "lon": "47.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU49D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Morkinskiy",
+      "en": "Morkinskiy",
+      "slug": "morkinskiy-ru49d009"
+    },
+    "code": {
+      "id": "RU49D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.424",
+      "lon": "48.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU49D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novotor'jal'skiy",
+      "en": "Novotor'jal'skiy",
+      "slug": "novotor-jal-skiy-ru49d010"
+    },
+    "code": {
+      "id": "RU49D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.027",
+      "lon": "48.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU49D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Orshanskiy",
+      "en": "Orshanskiy",
+      "slug": "orshanskiy-ru49d011"
+    },
+    "code": {
+      "id": "RU49D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.884",
+      "lon": "48.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU49D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paran'ginskiy",
+      "en": "Paran'ginskiy",
+      "slug": "paran-ginskiy-ru49d012"
+    },
+    "code": {
+      "id": "RU49D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.729",
+      "lon": "49.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU49D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sernurskiy",
+      "en": "Sernurskiy",
+      "slug": "sernurskiy-ru49d013"
+    },
+    "code": {
+      "id": "RU49D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.023",
+      "lon": "49.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU49D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Volzhsk",
+      "en": "Volzhsk",
+      "slug": "volzhsk-ru49d014"
+    },
+    "code": {
+      "id": "RU49D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.869",
+      "lon": "48.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU49D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zvenigovskiy",
+      "en": "Zvenigovskiy",
+      "slug": "zvenigovskiy-ru49d015"
+    },
+    "code": {
+      "id": "RU49D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU49",
+        "level": 1,
+        "name": {
+          "local": "Mari El",
+          "en": "Mari El",
+          "slug": "mari-el-ru49"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.166",
+      "lon": "48.076"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

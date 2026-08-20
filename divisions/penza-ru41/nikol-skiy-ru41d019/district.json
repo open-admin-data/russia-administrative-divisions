@@ -1,0 +1,45 @@
+{
+  "id": "RU41D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nikol'skiy",
+    "en": "Nikol'skiy",
+    "slug": "nikol-skiy-ru41d019"
+  },
+  "code": {
+    "id": "RU41D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.738",
+    "lon": "45.932"
+  },
+  "metadata": {},
+  "source": {}
+}

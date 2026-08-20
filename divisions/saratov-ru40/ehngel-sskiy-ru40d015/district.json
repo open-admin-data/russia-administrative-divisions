@@ -1,0 +1,45 @@
+{
+  "id": "RU40D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "EHngel'sskiy",
+    "en": "EHngel'sskiy",
+    "slug": "ehngel-sskiy-ru40d015"
+  },
+  "code": {
+    "id": "RU40D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.358",
+    "lon": "46.36"
+  },
+  "metadata": {},
+  "source": {}
+}

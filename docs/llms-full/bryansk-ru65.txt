@@ -1,0 +1,174 @@
+# Bryansk — Russia Administrative Divisions
+
+> 33 districts
+> Code: RU65
+> Coordinates: 53.092, 33.729
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Brasovskiy
+
+Code: RU65D002, Coordinates: 52.636, 34.738
+
+
+### Brjansk
+
+Code: RU65D003, Coordinates: 53.265, 34.366
+
+
+### Brjanskiy
+
+Code: RU65D004, Coordinates: 53.416, 34.241
+
+
+### Djat&#39;kovskiy
+
+Code: RU65D005, Coordinates: 53.685, 34.199
+
+
+### Dubrovskiy
+
+Code: RU65D006, Coordinates: 53.651, 33.377
+
+
+### Fokino
+
+Code: RU65D007, Coordinates: 53.455, 34.412
+
+
+### Gordeevskiy
+
+Code: RU65D008, Coordinates: 52.961, 31.871
+
+
+### Karachevskiy
+
+Code: RU65D010, Coordinates: 53.105, 34.904
+
+
+### Kletnjanskiy
+
+Code: RU65D011, Coordinates: 53.372, 33.146
+
+
+### Klimovo
+
+Code: RU65D012, Coordinates: 52.38, 32.193
+
+
+### Klimovskiy
+
+Code: RU65D013, Coordinates: 52.22, 32.181
+
+
+### Klincovskiy
+
+Code: RU65D014, Coordinates: 52.775, 32.064
+
+
+### Klincy
+
+Code: RU65D015, Coordinates: 52.738, 32.261
+
+
+### Komarichskiy
+
+Code: RU65D016, Coordinates: 52.384, 34.726
+
+
+### Krasnogorskiy
+
+Code: RU65D001, Coordinates: 53.027, 31.539
+
+
+### Mglinskiy
+
+Code: RU65D017, Coordinates: 53.099, 32.894
+
+
+### Navlinskiy
+
+Code: RU65D018, Coordinates: 52.879, 34.4
+
+
+### Novozybkov
+
+Code: RU65D019, Coordinates: 52.54, 31.933
+
+
+### Novozybkovskiy
+
+Code: RU65D020, Coordinates: 52.585, 31.773
+
+
+### Pochepskiy
+
+Code: RU65D021, Coordinates: 52.897, 33.485
+
+
+### Pogarskiy
+
+Code: RU65D022, Coordinates: 52.539, 33.236
+
+
+### Rognedinskiy
+
+Code: RU65D023, Coordinates: 53.873, 33.609
+
+
+### Sel&#39;co
+
+Code: RU65D024, Coordinates: 53.368, 34.1
+
+
+### Sevskiy
+
+Code: RU65D025, Coordinates: 52.137, 34.378
+
+
+### Starodub
+
+Code: RU65D009, Coordinates: 52.581, 32.769
+
+
+### Starodubskiy
+
+Code: RU65D026, Coordinates: 52.411, 32.716
+
+
+### Surazhskiy
+
+Code: RU65D027, Coordinates: 53.066, 32.473
+
+
+### Suzemskiy
+
+Code: RU65D028, Coordinates: 52.34, 34.137
+
+
+### Trubchevskiy
+
+Code: RU65D029, Coordinates: 52.623, 33.889
+
+
+### Unechskiy
+
+Code: RU65D030, Coordinates: 52.842, 32.792
+
+
+### Vygonichskiy
+
+Code: RU65D031, Coordinates: 53.061, 33.933
+
+
+### Zhirjatinskiy
+
+Code: RU65D032, Coordinates: 53.222, 33.567
+
+
+### Zlynkovskiy
+
+Code: RU65D033, Coordinates: 52.338, 31.808
+
+

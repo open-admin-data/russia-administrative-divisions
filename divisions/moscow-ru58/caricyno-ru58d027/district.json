@@ -1,0 +1,45 @@
+{
+  "id": "RU58D027",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Caricyno",
+    "en": "Caricyno",
+    "slug": "caricyno-ru58d027"
+  },
+  "code": {
+    "id": "RU58D027",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.626",
+    "lon": "37.647"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU79D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Efremovskiy",
+    "en": "Efremovskiy",
+    "slug": "efremovskiy-ru79d007"
+  },
+  "code": {
+    "id": "RU79D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU79",
+    "level": 1,
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.17",
+    "lon": "38.259"
+  },
+  "metadata": {},
+  "source": {}
+}

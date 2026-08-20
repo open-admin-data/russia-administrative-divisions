@@ -1,0 +1,45 @@
+{
+  "id": "RU10D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Znamenskiy",
+    "en": "Znamenskiy",
+    "slug": "znamenskiy-ru10d003"
+  },
+  "code": {
+    "id": "RU10D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU10",
+    "level": 1,
+    "name": {
+      "local": "Tambov",
+      "en": "Tambov",
+      "slug": "tambov-ru10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.38",
+    "lon": "41.351"
+  },
+  "metadata": {},
+  "source": {}
+}

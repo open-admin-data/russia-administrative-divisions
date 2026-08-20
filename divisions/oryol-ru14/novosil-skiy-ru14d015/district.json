@@ -1,0 +1,45 @@
+{
+  "id": "RU14D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novosil'skiy",
+    "en": "Novosil'skiy",
+    "slug": "novosil-skiy-ru14d015"
+  },
+  "code": {
+    "id": "RU14D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU14",
+    "level": 1,
+    "name": {
+      "local": "Oryol",
+      "en": "Oryol",
+      "slug": "oryol-ru14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.035",
+    "lon": "37.062"
+  },
+  "metadata": {},
+  "source": {}
+}

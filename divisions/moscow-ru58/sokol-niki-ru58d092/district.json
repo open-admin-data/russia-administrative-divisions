@@ -1,0 +1,45 @@
+{
+  "id": "RU58D092",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sokol'niki",
+    "en": "Sokol'niki",
+    "slug": "sokol-niki-ru58d092"
+  },
+  "code": {
+    "id": "RU58D092",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.8",
+    "lon": "37.679"
+  },
+  "metadata": {},
+  "source": {}
+}

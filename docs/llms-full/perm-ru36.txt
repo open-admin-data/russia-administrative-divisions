@@ -1,0 +1,214 @@
+# Perm — Russia Administrative Divisions
+
+> 41 districts
+> Code: RU36
+> Coordinates: 58.976, 56.152
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Bardymskiy
+
+Code: RU36D006, Coordinates: 56.842, 55.7
+
+
+### Bereznikovskiy
+
+Code: RU36D007, Coordinates: 59.416, 56.804
+
+
+### Bol&#39;shesosnovskiy
+
+Code: RU36D008, Coordinates: 57.544, 54.46
+
+
+### Chajkovskiy
+
+Code: RU36D009, Coordinates: 56.68, 54.395
+
+
+### Chastinskiy
+
+Code: RU36D010, Coordinates: 57.219, 54.822
+
+
+### Cherdynskiy
+
+Code: RU36D011, Coordinates: 60.969, 56.719
+
+
+### Chernushinskiy
+
+Code: RU36D012, Coordinates: 56.523, 56.178
+
+
+### Chusovskoj
+
+Code: RU36D013, Coordinates: 58.391, 57.549
+
+
+### Dobrjanskiy
+
+Code: RU36D014, Coordinates: 58.613, 56.595
+
+
+### Elovskiy
+
+Code: RU36D015, Coordinates: 56.909, 54.965
+
+
+### Gajnskiy
+
+Code: RU36D016, Coordinates: 60.464, 54.15
+
+
+### Gornozavodskiy
+
+Code: RU36D017, Coordinates: 58.573, 58.728
+
+
+### Gremjachinskiy
+
+Code: RU36D018, Coordinates: 58.669, 57.812
+
+
+### Gubakhinskiy
+
+Code: RU36D019, Coordinates: 58.874, 57.548
+
+
+### Jurlinskiy
+
+Code: RU36D020, Coordinates: 59.439, 53.641
+
+
+### Jus&#39;vinskiy
+
+Code: RU36D021, Coordinates: 59.09, 55.531
+
+
+### Karagajskiy
+
+Code: RU36D022, Coordinates: 58.452, 55.024
+
+
+### Kishertskiy
+
+Code: RU36D023, Coordinates: 57.331, 57.599
+
+
+### Kizelovskiy
+
+Code: RU36D024, Coordinates: 59.141, 58.272
+
+
+### Kochevskiy
+
+Code: RU36D025, Coordinates: 59.749, 54.2
+
+
+### Kosinskiy
+
+Code: RU36D026, Coordinates: 59.918, 55.071
+
+
+### Krasnovisherskiy
+
+Code: RU36D001, Coordinates: 60.365, 58.656
+
+
+### Kudymkar
+
+Code: RU36D027, Coordinates: 59.017, 54.652
+
+
+### Kudymkarskiy
+
+Code: RU36D028, Coordinates: 58.945, 54.313
+
+
+### Kuedinskiy
+
+Code: RU36D029, Coordinates: 56.563, 55.142
+
+
+### Kungur
+
+Code: RU36D030, Coordinates: 57.418, 56.978
+
+
+### Kungurskiy
+
+Code: RU36D031, Coordinates: 57.402, 56.609
+
+
+### Lys&#39;venskiy
+
+Code: RU36D032, Coordinates: 57.987, 57.849
+
+
+### Nytvenskiy
+
+Code: RU36D033, Coordinates: 58.201, 55.371
+
+
+### Ocherskiy
+
+Code: RU36D034, Coordinates: 57.892, 54.582
+
+
+### Okhanskiy
+
+Code: RU36D002, Coordinates: 57.687, 55.189
+
+
+### Ordinskiy
+
+Code: RU36D035, Coordinates: 57.139, 56.851
+
+
+### Perm&#39;
+
+Code: RU36D004, Coordinates: 58.06, 56.328
+
+
+### Permskiy
+
+Code: RU36D003, Coordinates: 57.726, 55.917
+
+
+### Sivinskiy
+
+Code: RU36D036, Coordinates: 58.478, 54.214
+
+
+### Solikamsk
+
+Code: RU36D038, Coordinates: 59.628, 56.76
+
+
+### Solikamskiy
+
+Code: RU36D037, Coordinates: 59.892, 56.817
+
+
+### Suksunskiy
+
+Code: RU36D005, Coordinates: 57.067, 57.547
+
+
+### Uinskiy
+
+Code: RU36D039, Coordinates: 56.834, 56.562
+
+
+### Vereshhaginskiy
+
+Code: RU36D040, Coordinates: 58.067, 54.352
+
+
+### Zvezdnyj
+
+Code: RU36D041, Coordinates: 57.72, 56.29
+
+

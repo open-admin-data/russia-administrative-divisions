@@ -1,0 +1,45 @@
+{
+  "id": "RU41D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Maloserdobinskiy",
+    "en": "Maloserdobinskiy",
+    "slug": "maloserdobinskiy-ru41d015"
+  },
+  "code": {
+    "id": "RU41D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.528",
+    "lon": "45.021"
+  },
+  "metadata": {},
+  "source": {}
+}

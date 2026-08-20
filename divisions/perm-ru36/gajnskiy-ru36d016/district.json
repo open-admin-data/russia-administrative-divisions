@@ -1,0 +1,45 @@
+{
+  "id": "RU36D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gajnskiy",
+    "en": "Gajnskiy",
+    "slug": "gajnskiy-ru36d016"
+  },
+  "code": {
+    "id": "RU36D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU36",
+    "level": 1,
+    "name": {
+      "local": "Perm",
+      "en": "Perm",
+      "slug": "perm-ru36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.464",
+    "lon": "54.15"
+  },
+  "metadata": {},
+  "source": {}
+}

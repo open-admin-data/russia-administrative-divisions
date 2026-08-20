@@ -1,0 +1,45 @@
+{
+  "id": "RU58D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Arbat",
+    "en": "Arbat",
+    "slug": "arbat-ru58d020"
+  },
+  "code": {
+    "id": "RU58D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.751",
+    "lon": "37.591"
+  },
+  "metadata": {},
+  "source": {}
+}

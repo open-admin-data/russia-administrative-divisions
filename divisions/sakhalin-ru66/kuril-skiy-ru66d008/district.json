@@ -1,0 +1,45 @@
+{
+  "id": "RU66D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kuril'skiy",
+    "en": "Kuril'skiy",
+    "slug": "kuril-skiy-ru66d008"
+  },
+  "code": {
+    "id": "RU66D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU66",
+    "level": 1,
+    "name": {
+      "local": "Sakhalin",
+      "en": "Sakhalin",
+      "slug": "sakhalin-ru66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.92",
+    "lon": "149.958"
+  },
+  "metadata": {},
+  "source": {}
+}

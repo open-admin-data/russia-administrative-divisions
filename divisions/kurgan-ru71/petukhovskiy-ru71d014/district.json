@@ -1,0 +1,45 @@
+{
+  "id": "RU71D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Petukhovskiy",
+    "en": "Petukhovskiy",
+    "slug": "petukhovskiy-ru71d014"
+  },
+  "code": {
+    "id": "RU71D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.155",
+    "lon": "67.979"
+  },
+  "metadata": {},
+  "source": {}
+}

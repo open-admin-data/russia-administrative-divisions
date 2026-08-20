@@ -1,0 +1,45 @@
+{
+  "id": "RU12D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kalmanskiy",
+    "en": "Kalmanskiy",
+    "slug": "kalmanskiy-ru12d018"
+  },
+  "code": {
+    "id": "RU12D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.019",
+    "lon": "83.411"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU58D037",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Izmajlovo",
+    "en": "Izmajlovo",
+    "slug": "izmajlovo-ru58d037"
+  },
+  "code": {
+    "id": "RU58D037",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.785",
+    "lon": "37.772"
+  },
+  "metadata": {},
+  "source": {}
+}

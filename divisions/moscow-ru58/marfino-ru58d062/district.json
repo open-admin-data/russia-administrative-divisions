@@ -1,0 +1,45 @@
+{
+  "id": "RU58D062",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Marfino",
+    "en": "Marfino",
+    "slug": "marfino-ru58d062"
+  },
+  "code": {
+    "id": "RU58D062",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.832",
+    "lon": "37.587"
+  },
+  "metadata": {},
+  "source": {}
+}

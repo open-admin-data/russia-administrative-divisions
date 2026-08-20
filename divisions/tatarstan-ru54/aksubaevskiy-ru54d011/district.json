@@ -1,0 +1,45 @@
+{
+  "id": "RU54D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Aksubaevskiy",
+    "en": "Aksubaevskiy",
+    "slug": "aksubaevskiy-ru54d011"
+  },
+  "code": {
+    "id": "RU54D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.843",
+    "lon": "50.841"
+  },
+  "metadata": {},
+  "source": {}
+}

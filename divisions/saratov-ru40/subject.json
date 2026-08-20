@@ -1,0 +1,33 @@
+{
+  "id": "RU40",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Saratov",
+    "en": "Saratov",
+    "slug": "saratov-ru40"
+  },
+  "code": {
+    "id": "RU40",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 38
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.63",
+    "lon": "46.796"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/saratov-ru40/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

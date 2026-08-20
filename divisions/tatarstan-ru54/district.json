@@ -1,0 +1,1982 @@
+[
+  {
+    "id": "RU54D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Agryzskiy",
+      "en": "Agryzskiy",
+      "slug": "agryzskiy-ru54d010"
+    },
+    "code": {
+      "id": "RU54D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.03",
+      "lon": "52.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aksubaevskiy",
+      "en": "Aksubaevskiy",
+      "slug": "aksubaevskiy-ru54d011"
+    },
+    "code": {
+      "id": "RU54D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.843",
+      "lon": "50.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aktanyshskiy",
+      "en": "Aktanyshskiy",
+      "slug": "aktanyshskiy-ru54d012"
+    },
+    "code": {
+      "id": "RU54D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.669",
+      "lon": "53.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Al'keevskiy",
+      "en": "Al'keevskiy",
+      "slug": "al-keevskiy-ru54d013"
+    },
+    "code": {
+      "id": "RU54D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.81",
+      "lon": "49.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Al'met'evskiy",
+      "en": "Al'met'evskiy",
+      "slug": "al-met-evskiy-ru54d014"
+    },
+    "code": {
+      "id": "RU54D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.926",
+      "lon": "52.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Apastovskiy",
+      "en": "Apastovskiy",
+      "slug": "apastovskiy-ru54d015"
+    },
+    "code": {
+      "id": "RU54D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.226",
+      "lon": "48.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arskiy",
+      "en": "Arskiy",
+      "slug": "arskiy-ru54d016"
+    },
+    "code": {
+      "id": "RU54D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.158",
+      "lon": "49.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Atninskiy",
+      "en": "Atninskiy",
+      "slug": "atninskiy-ru54d017"
+    },
+    "code": {
+      "id": "RU54D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.273",
+      "lon": "49.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aznakaevskiy",
+      "en": "Aznakaevskiy",
+      "slug": "aznakaevskiy-ru54d018"
+    },
+    "code": {
+      "id": "RU54D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.942",
+      "lon": "53.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Baltasinskiy",
+      "en": "Baltasinskiy",
+      "slug": "baltasinskiy-ru54d019"
+    },
+    "code": {
+      "id": "RU54D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.427",
+      "lon": "50.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bavlinskiy",
+      "en": "Bavlinskiy",
+      "slug": "bavlinskiy-ru54d020"
+    },
+    "code": {
+      "id": "RU54D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.25",
+      "lon": "53.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bugul'minskiy",
+      "en": "Bugul'minskiy",
+      "slug": "bugul-minskiy-ru54d001"
+    },
+    "code": {
+      "id": "RU54D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.503",
+      "lon": "52.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buinskiy",
+      "en": "Buinskiy",
+      "slug": "buinskiy-ru54d009"
+    },
+    "code": {
+      "id": "RU54D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.922",
+      "lon": "48.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cheremshanskiy",
+      "en": "Cheremshanskiy",
+      "slug": "cheremshanskiy-ru54d021"
+    },
+    "code": {
+      "id": "RU54D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.807",
+      "lon": "51.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chistopol'skiy",
+      "en": "Chistopol'skiy",
+      "slug": "chistopol-skiy-ru54d022"
+    },
+    "code": {
+      "id": "RU54D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.244",
+      "lon": "50.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Drozhzhanovskiy",
+      "en": "Drozhzhanovskiy",
+      "slug": "drozhzhanovskiy-ru54d023"
+    },
+    "code": {
+      "id": "RU54D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.7",
+      "lon": "47.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Elabuzhskiy",
+      "en": "Elabuzhskiy",
+      "slug": "elabuzhskiy-ru54d024"
+    },
+    "code": {
+      "id": "RU54D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.801",
+      "lon": "51.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jutazinskiy",
+      "en": "Jutazinskiy",
+      "slug": "jutazinskiy-ru54d025"
+    },
+    "code": {
+      "id": "RU54D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.643",
+      "lon": "53.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kajbickij",
+      "en": "Kajbickij",
+      "slug": "kajbickij-ru54d026"
+    },
+    "code": {
+      "id": "RU54D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.392",
+      "lon": "48.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kamsko-Ust'inskiy",
+      "en": "Kamsko-Ust'inskiy",
+      "slug": "kamsko-ust-inskiy-ru54d027"
+    },
+    "code": {
+      "id": "RU54D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.239",
+      "lon": "49.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kazan'",
+      "en": "Kazan'",
+      "slug": "kazan-ru54d006"
+    },
+    "code": {
+      "id": "RU54D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.796",
+      "lon": "49.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kukmorskiy",
+      "en": "Kukmorskiy",
+      "slug": "kukmorskiy-ru54d028"
+    },
+    "code": {
+      "id": "RU54D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.076",
+      "lon": "50.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Laishevskiy",
+      "en": "Laishevskiy",
+      "slug": "laishevskiy-ru54d005"
+    },
+    "code": {
+      "id": "RU54D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.454",
+      "lon": "49.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Leninogorskiy",
+      "en": "Leninogorskiy",
+      "slug": "leninogorskiy-ru54d029"
+    },
+    "code": {
+      "id": "RU54D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.575",
+      "lon": "52.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mamadyshskiy",
+      "en": "Mamadyshskiy",
+      "slug": "mamadyshskiy-ru54d030"
+    },
+    "code": {
+      "id": "RU54D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.726",
+      "lon": "51.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mendeleevskiy",
+      "en": "Mendeleevskiy",
+      "slug": "mendeleevskiy-ru54d031"
+    },
+    "code": {
+      "id": "RU54D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.946",
+      "lon": "52.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Menzelinskiy",
+      "en": "Menzelinskiy",
+      "slug": "menzelinskiy-ru54d004"
+    },
+    "code": {
+      "id": "RU54D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.654",
+      "lon": "53.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Musljumovskiy",
+      "en": "Musljumovskiy",
+      "slug": "musljumovskiy-ru54d032"
+    },
+    "code": {
+      "id": "RU54D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.313",
+      "lon": "53.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Naberezhnye Chelny",
+      "en": "Naberezhnye Chelny",
+      "slug": "naberezhnye-chelny-ru54d033"
+    },
+    "code": {
+      "id": "RU54D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.729",
+      "lon": "52.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizhnekamskiy",
+      "en": "Nizhnekamskiy",
+      "slug": "nizhnekamskiy-ru54d034"
+    },
+    "code": {
+      "id": "RU54D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.372",
+      "lon": "51.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novosheshminskiy",
+      "en": "Novosheshminskiy",
+      "slug": "novosheshminskiy-ru54d035"
+    },
+    "code": {
+      "id": "RU54D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.073",
+      "lon": "51.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nurlatskiy",
+      "en": "Nurlatskiy",
+      "slug": "nurlatskiy-ru54d036"
+    },
+    "code": {
+      "id": "RU54D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.598",
+      "lon": "50.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pestrechinskiy",
+      "en": "Pestrechinskiy",
+      "slug": "pestrechinskiy-ru54d037"
+    },
+    "code": {
+      "id": "RU54D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.773",
+      "lon": "49.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rybno-Slobodskiy",
+      "en": "Rybno-Slobodskiy",
+      "slug": "rybno-slobodskiy-ru54d038"
+    },
+    "code": {
+      "id": "RU54D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.558",
+      "lon": "50.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sabinskiy",
+      "en": "Sabinskiy",
+      "slug": "sabinskiy-ru54d039"
+    },
+    "code": {
+      "id": "RU54D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.013",
+      "lon": "50.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sarmanovskiy",
+      "en": "Sarmanovskiy",
+      "slug": "sarmanovskiy-ru54d040"
+    },
+    "code": {
+      "id": "RU54D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.252",
+      "lon": "52.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Spasskiy",
+      "en": "Spasskiy",
+      "slug": "spasskiy-ru54d008"
+    },
+    "code": {
+      "id": "RU54D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.985",
+      "lon": "49.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tetjushskiy",
+      "en": "Tetjushskiy",
+      "slug": "tetjushskiy-ru54d041"
+    },
+    "code": {
+      "id": "RU54D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.826",
+      "lon": "48.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D042",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tjuljachinskiy",
+      "en": "Tjuljachinskiy",
+      "slug": "tjuljachinskiy-ru54d042"
+    },
+    "code": {
+      "id": "RU54D042",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.831",
+      "lon": "50.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tukaevskiy",
+      "en": "Tukaevskiy",
+      "slug": "tukaevskiy-ru54d002"
+    },
+    "code": {
+      "id": "RU54D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.554",
+      "lon": "52.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhneuslonskiy",
+      "en": "Verkhneuslonskiy",
+      "slug": "verkhneuslonskiy-ru54d007"
+    },
+    "code": {
+      "id": "RU54D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.594",
+      "lon": "48.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D043",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vysokogorskiy",
+      "en": "Vysokogorskiy",
+      "slug": "vysokogorskiy-ru54d043"
+    },
+    "code": {
+      "id": "RU54D043",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.021",
+      "lon": "49.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D044",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zainskiy",
+      "en": "Zainskiy",
+      "slug": "zainskiy-ru54d044"
+    },
+    "code": {
+      "id": "RU54D044",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.301",
+      "lon": "52.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU54D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zelenodol'skiy",
+      "en": "Zelenodol'skiy",
+      "slug": "zelenodol-skiy-ru54d003"
+    },
+    "code": {
+      "id": "RU54D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU54",
+        "level": 1,
+        "name": {
+          "local": "Tatarstan",
+          "en": "Tatarstan",
+          "slug": "tatarstan-ru54"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.831",
+      "lon": "48.544"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

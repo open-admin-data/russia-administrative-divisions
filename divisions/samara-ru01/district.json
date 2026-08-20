@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "RU01D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bezenchukskiy",
+      "en": "Bezenchukskiy",
+      "slug": "bezenchukskiy-ru01d007"
+    },
+    "code": {
+      "id": "RU01D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.029",
+      "lon": "49.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bogatovskiy",
+      "en": "Bogatovskiy",
+      "slug": "bogatovskiy-ru01d008"
+    },
+    "code": {
+      "id": "RU01D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.036",
+      "lon": "51.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bol'shechernigovskiy",
+      "en": "Bol'shechernigovskiy",
+      "slug": "bol-shechernigovskiy-ru01d009"
+    },
+    "code": {
+      "id": "RU01D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.049",
+      "lon": "50.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bol'sheglushickij",
+      "en": "Bol'sheglushickij",
+      "slug": "bol-sheglushickij-ru01d010"
+    },
+    "code": {
+      "id": "RU01D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.477",
+      "lon": "50.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Borskiy",
+      "en": "Borskiy",
+      "slug": "borskiy-ru01d005"
+    },
+    "code": {
+      "id": "RU01D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.073",
+      "lon": "51.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chapaevsk",
+      "en": "Chapaevsk",
+      "slug": "chapaevsk-ru01d011"
+    },
+    "code": {
+      "id": "RU01D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.981",
+      "lon": "49.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chelno-Vershinskiy",
+      "en": "Chelno-Vershinskiy",
+      "slug": "chelno-vershinskiy-ru01d012"
+    },
+    "code": {
+      "id": "RU01D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.397",
+      "lon": "51.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Elkhovskiy",
+      "en": "Elkhovskiy",
+      "slug": "elkhovskiy-ru01d013"
+    },
+    "code": {
+      "id": "RU01D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.905",
+      "lon": "50.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Isaklinskiy",
+      "en": "Isaklinskiy",
+      "slug": "isaklinskiy-ru01d017"
+    },
+    "code": {
+      "id": "RU01D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.018",
+      "lon": "51.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kamyshlinskiy",
+      "en": "Kamyshlinskiy",
+      "slug": "kamyshlinskiy-ru01d018"
+    },
+    "code": {
+      "id": "RU01D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.069",
+      "lon": "52.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khvorostjanskiy",
+      "en": "Khvorostjanskiy",
+      "slug": "khvorostjanskiy-ru01d019"
+    },
+    "code": {
+      "id": "RU01D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.677",
+      "lon": "49.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kinel'",
+      "en": "Kinel'",
+      "slug": "kinel-ru01d021"
+    },
+    "code": {
+      "id": "RU01D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.22",
+      "lon": "50.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kinel'-CHerkasskiy",
+      "en": "Kinel'-CHerkasskiy",
+      "slug": "kinel-cherkasskiy-ru01d020"
+    },
+    "code": {
+      "id": "RU01D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.439",
+      "lon": "51.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kinel'skiy",
+      "en": "Kinel'skiy",
+      "slug": "kinel-skiy-ru01d004"
+    },
+    "code": {
+      "id": "RU01D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.176",
+      "lon": "50.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kljavlinskiy",
+      "en": "Kljavlinskiy",
+      "slug": "kljavlinskiy-ru01d022"
+    },
+    "code": {
+      "id": "RU01D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.263",
+      "lon": "51.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Koshkinskiy",
+      "en": "Koshkinskiy",
+      "slug": "koshkinskiy-ru01d023"
+    },
+    "code": {
+      "id": "RU01D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.205",
+      "lon": "50.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Neftegorskiy",
+      "en": "Neftegorskiy",
+      "slug": "neftegorskiy-ru01d006"
+    },
+    "code": {
+      "id": "RU01D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.787",
+      "lon": "50.915"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novokujbyshevsk",
+      "en": "Novokujbyshevsk",
+      "slug": "novokujbyshevsk-ru01d014"
+    },
+    "code": {
+      "id": "RU01D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.019",
+      "lon": "49.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oktjabr'sk",
+      "en": "Oktjabr'sk",
+      "slug": "oktjabr-sk-ru01d024"
+    },
+    "code": {
+      "id": "RU01D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.166",
+      "lon": "48.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Otradnyj",
+      "en": "Otradnyj",
+      "slug": "otradnyj-ru01d015"
+    },
+    "code": {
+      "id": "RU01D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.382",
+      "lon": "51.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pestravskiy",
+      "en": "Pestravskiy",
+      "slug": "pestravskiy-ru01d025"
+    },
+    "code": {
+      "id": "RU01D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.338",
+      "lon": "49.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pokhvistnevo",
+      "en": "Pokhvistnevo",
+      "slug": "pokhvistnevo-ru01d026"
+    },
+    "code": {
+      "id": "RU01D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.649",
+      "lon": "52.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pokhvistnevskiy",
+      "en": "Pokhvistnevskiy",
+      "slug": "pokhvistnevskiy-ru01d027"
+    },
+    "code": {
+      "id": "RU01D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.644",
+      "lon": "51.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Privolzhskiy",
+      "en": "Privolzhskiy",
+      "slug": "privolzhskiy-ru01d001"
+    },
+    "code": {
+      "id": "RU01D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.002",
+      "lon": "48.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Samara",
+      "en": "Samara",
+      "slug": "samara-ru01d028"
+    },
+    "code": {
+      "id": "RU01D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.237",
+      "lon": "50.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sergievskiy",
+      "en": "Sergievskiy",
+      "slug": "sergievskiy-ru01d029"
+    },
+    "code": {
+      "id": "RU01D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.91",
+      "lon": "51.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shentalinskiy",
+      "en": "Shentalinskiy",
+      "slug": "shentalinskiy-ru01d030"
+    },
+    "code": {
+      "id": "RU01D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.411",
+      "lon": "51.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shigonskiy",
+      "en": "Shigonskiy",
+      "slug": "shigonskiy-ru01d031"
+    },
+    "code": {
+      "id": "RU01D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.52",
+      "lon": "48.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Stavropol'skiy",
+      "en": "Stavropol'skiy",
+      "slug": "stavropol-skiy-ru01d002"
+    },
+    "code": {
+      "id": "RU01D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.721",
+      "lon": "49.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Syzran'",
+      "en": "Syzran'",
+      "slug": "syzran-ru01d032"
+    },
+    "code": {
+      "id": "RU01D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.137",
+      "lon": "48.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Syzranskiy",
+      "en": "Syzranskiy",
+      "slug": "syzranskiy-ru01d033"
+    },
+    "code": {
+      "id": "RU01D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.318",
+      "lon": "48.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tol'jatti",
+      "en": "Tol'jatti",
+      "slug": "tol-jatti-ru01d034"
+    },
+    "code": {
+      "id": "RU01D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.503",
+      "lon": "49.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Volzhskiy",
+      "en": "Volzhskiy",
+      "slug": "volzhskiy-ru01d003"
+    },
+    "code": {
+      "id": "RU01D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.976",
+      "lon": "50.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU01D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zhigulevsk",
+      "en": "Zhigulevsk",
+      "slug": "zhigulevsk-ru01d016"
+    },
+    "code": {
+      "id": "RU01D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU01",
+        "level": 1,
+        "name": {
+          "local": "Samara",
+          "en": "Samara",
+          "slug": "samara-ru01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.396",
+      "lon": "49.48"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

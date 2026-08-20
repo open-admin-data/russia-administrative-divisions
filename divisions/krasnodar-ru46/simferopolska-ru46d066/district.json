@@ -1,0 +1,45 @@
+{
+  "id": "RU46D066",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Simferopolska",
+    "en": "Simferopolska",
+    "slug": "simferopolska-ru46d066"
+  },
+  "code": {
+    "id": "RU46D066",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.948",
+    "lon": "34.107"
+  },
+  "metadata": {},
+  "source": {}
+}

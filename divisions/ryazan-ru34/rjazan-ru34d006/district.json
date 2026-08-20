@@ -1,0 +1,45 @@
+{
+  "id": "RU34D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rjazan'",
+    "en": "Rjazan'",
+    "slug": "rjazan-ru34d006"
+  },
+  "code": {
+    "id": "RU34D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU34",
+    "level": 1,
+    "name": {
+      "local": "Ryazan",
+      "en": "Ryazan",
+      "slug": "ryazan-ru34"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.617",
+    "lon": "39.724"
+  },
+  "metadata": {},
+  "source": {}
+}

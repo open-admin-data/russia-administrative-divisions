@@ -1,0 +1,45 @@
+{
+  "id": "RU77D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pudozhskiy",
+    "en": "Pudozhskiy",
+    "slug": "pudozhskiy-ru77d010"
+  },
+  "code": {
+    "id": "RU77D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU77",
+    "level": 1,
+    "name": {
+      "local": "Karelia",
+      "en": "Karelia",
+      "slug": "karelia-ru77"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "62.153",
+    "lon": "36.625"
+  },
+  "metadata": {},
+  "source": {}
+}

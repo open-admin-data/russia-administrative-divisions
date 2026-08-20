@@ -1,0 +1,45 @@
+{
+  "id": "RU34D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ukholovskiy",
+    "en": "Ukholovskiy",
+    "slug": "ukholovskiy-ru34d025"
+  },
+  "code": {
+    "id": "RU34D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU34",
+    "level": 1,
+    "name": {
+      "local": "Ryazan",
+      "en": "Ryazan",
+      "slug": "ryazan-ru34"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.715",
+    "lon": "40.543"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU30D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shimanovskiy",
+    "en": "Shimanovskiy",
+    "slug": "shimanovskiy-ru30d019"
+  },
+  "code": {
+    "id": "RU30D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU30",
+    "level": 1,
+    "name": {
+      "local": "Amur",
+      "en": "Amur",
+      "slug": "amur-ru30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.145",
+    "lon": "127.246"
+  },
+  "metadata": {},
+  "source": {}
+}

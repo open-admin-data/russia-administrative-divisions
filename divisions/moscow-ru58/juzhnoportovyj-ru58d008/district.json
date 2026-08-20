@@ -1,0 +1,45 @@
+{
+  "id": "RU58D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Juzhnoportovyj",
+    "en": "Juzhnoportovyj",
+    "slug": "juzhnoportovyj-ru58d008"
+  },
+  "code": {
+    "id": "RU58D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.717",
+    "lon": "37.675"
+  },
+  "metadata": {},
+  "source": {}
+}

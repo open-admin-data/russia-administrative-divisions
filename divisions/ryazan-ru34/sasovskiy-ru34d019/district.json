@@ -1,0 +1,45 @@
+{
+  "id": "RU34D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sasovskiy",
+    "en": "Sasovskiy",
+    "slug": "sasovskiy-ru34d019"
+  },
+  "code": {
+    "id": "RU34D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU34",
+    "level": 1,
+    "name": {
+      "local": "Ryazan",
+      "en": "Ryazan",
+      "slug": "ryazan-ru34"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.359",
+    "lon": "42.139"
+  },
+  "metadata": {},
+  "source": {}
+}

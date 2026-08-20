@@ -1,0 +1,45 @@
+{
+  "id": "RU54D037",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pestrechinskiy",
+    "en": "Pestrechinskiy",
+    "slug": "pestrechinskiy-ru54d037"
+  },
+  "code": {
+    "id": "RU54D037",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.773",
+    "lon": "49.754"
+  },
+  "metadata": {},
+  "source": {}
+}

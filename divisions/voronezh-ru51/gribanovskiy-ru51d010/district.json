@@ -1,0 +1,45 @@
+{
+  "id": "RU51D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gribanovskiy",
+    "en": "Gribanovskiy",
+    "slug": "gribanovskiy-ru51d010"
+  },
+  "code": {
+    "id": "RU51D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.373",
+    "lon": "41.652"
+  },
+  "metadata": {},
+  "source": {}
+}

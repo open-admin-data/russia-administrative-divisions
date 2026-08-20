@@ -1,0 +1,45 @@
+{
+  "id": "RU47D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bagaevskiy",
+    "en": "Bagaevskiy",
+    "slug": "bagaevskiy-ru47d009"
+  },
+  "code": {
+    "id": "RU47D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.247",
+    "lon": "40.389"
+  },
+  "metadata": {},
+  "source": {}
+}

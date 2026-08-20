@@ -1,0 +1,45 @@
+{
+  "id": "RU68D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Takhtamukajskiy",
+    "en": "Takhtamukajskiy",
+    "slug": "takhtamukajskiy-ru68d008"
+  },
+  "code": {
+    "id": "RU68D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU68",
+    "level": 1,
+    "name": {
+      "local": "Adygea",
+      "en": "Adygea",
+      "slug": "adygea-ru68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU68",
+      "level": 1,
+      "name": {
+        "local": "Adygea",
+        "en": "Adygea",
+        "slug": "adygea-ru68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.954",
+    "lon": "38.903"
+  },
+  "metadata": {},
+  "source": {}
+}

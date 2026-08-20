@@ -1,0 +1,45 @@
+{
+  "id": "RU11D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Uporovskiy",
+    "en": "Uporovskiy",
+    "slug": "uporovskiy-ru11d022"
+  },
+  "code": {
+    "id": "RU11D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.238",
+    "lon": "65.99"
+  },
+  "metadata": {},
+  "source": {}
+}

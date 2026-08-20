@@ -1,0 +1,45 @@
+{
+  "id": "RU10D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sampurskiy",
+    "en": "Sampurskiy",
+    "slug": "sampurskiy-ru10d004"
+  },
+  "code": {
+    "id": "RU10D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU10",
+    "level": 1,
+    "name": {
+      "local": "Tambov",
+      "en": "Tambov",
+      "slug": "tambov-ru10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.26",
+    "lon": "41.639"
+  },
+  "metadata": {},
+  "source": {}
+}

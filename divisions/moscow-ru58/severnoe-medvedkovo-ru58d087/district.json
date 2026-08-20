@@ -1,0 +1,45 @@
+{
+  "id": "RU58D087",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Severnoe Medvedkovo",
+    "en": "Severnoe Medvedkovo",
+    "slug": "severnoe-medvedkovo-ru58d087"
+  },
+  "code": {
+    "id": "RU58D087",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.886",
+    "lon": "37.649"
+  },
+  "metadata": {},
+  "source": {}
+}

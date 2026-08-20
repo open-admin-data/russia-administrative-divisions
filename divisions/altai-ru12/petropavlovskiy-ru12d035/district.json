@@ -1,0 +1,45 @@
+{
+  "id": "RU12D035",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Petropavlovskiy",
+    "en": "Petropavlovskiy",
+    "slug": "petropavlovskiy-ru12d035"
+  },
+  "code": {
+    "id": "RU12D035",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.102",
+    "lon": "84.125"
+  },
+  "metadata": {},
+  "source": {}
+}

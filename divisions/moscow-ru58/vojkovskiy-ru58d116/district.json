@@ -1,0 +1,45 @@
+{
+  "id": "RU58D116",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vojkovskiy",
+    "en": "Vojkovskiy",
+    "slug": "vojkovskiy-ru58d116"
+  },
+  "code": {
+    "id": "RU58D116",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.825",
+    "lon": "37.499"
+  },
+  "metadata": {},
+  "source": {}
+}

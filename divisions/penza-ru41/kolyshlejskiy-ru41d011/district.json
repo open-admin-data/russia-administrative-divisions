@@ -1,0 +1,45 @@
+{
+  "id": "RU41D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kolyshlejskiy",
+    "en": "Kolyshlejskiy",
+    "slug": "kolyshlejskiy-ru41d011"
+  },
+  "code": {
+    "id": "RU41D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.743",
+    "lon": "44.561"
+  },
+  "metadata": {},
+  "source": {}
+}

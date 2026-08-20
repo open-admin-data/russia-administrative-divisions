@@ -1,0 +1,45 @@
+{
+  "id": "RU65D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Brjanskiy",
+    "en": "Brjanskiy",
+    "slug": "brjanskiy-ru65d004"
+  },
+  "code": {
+    "id": "RU65D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU65",
+    "level": 1,
+    "name": {
+      "local": "Bryansk",
+      "en": "Bryansk",
+      "slug": "bryansk-ru65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.416",
+    "lon": "34.241"
+  },
+  "metadata": {},
+  "source": {}
+}

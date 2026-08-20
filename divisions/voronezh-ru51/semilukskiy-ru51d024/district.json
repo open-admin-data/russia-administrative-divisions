@@ -1,0 +1,45 @@
+{
+  "id": "RU51D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Semilukskiy",
+    "en": "Semilukskiy",
+    "slug": "semilukskiy-ru51d024"
+  },
+  "code": {
+    "id": "RU51D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.821",
+    "lon": "38.654"
+  },
+  "metadata": {},
+  "source": {}
+}

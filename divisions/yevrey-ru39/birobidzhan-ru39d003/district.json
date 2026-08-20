@@ -1,0 +1,45 @@
+{
+  "id": "RU39D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Birobidzhan",
+    "en": "Birobidzhan",
+    "slug": "birobidzhan-ru39d003"
+  },
+  "code": {
+    "id": "RU39D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU39",
+    "level": 1,
+    "name": {
+      "local": "Yevrey",
+      "en": "Yevrey",
+      "slug": "yevrey-ru39"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU39",
+      "level": 1,
+      "name": {
+        "local": "Yevrey",
+        "en": "Yevrey",
+        "slug": "yevrey-ru39"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.787",
+    "lon": "132.89"
+  },
+  "metadata": {},
+  "source": {}
+}

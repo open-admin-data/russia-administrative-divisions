@@ -1,0 +1,45 @@
+{
+  "id": "RU02D028",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Votkinskiy",
+    "en": "Votkinskiy",
+    "slug": "votkinskiy-ru02d028"
+  },
+  "code": {
+    "id": "RU02D028",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU02",
+    "level": 1,
+    "name": {
+      "local": "Udmurt",
+      "en": "Udmurt",
+      "slug": "udmurt-ru02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.926",
+    "lon": "53.871"
+  },
+  "metadata": {},
+  "source": {}
+}

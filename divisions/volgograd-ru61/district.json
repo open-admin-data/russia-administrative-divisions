@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "RU61D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bykovskiy",
+      "en": "Bykovskiy",
+      "slug": "bykovskiy-ru61d006"
+    },
+    "code": {
+      "id": "RU61D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.507",
+      "lon": "45.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chernyshkovskiy",
+      "en": "Chernyshkovskiy",
+      "slug": "chernyshkovskiy-ru61d007"
+    },
+    "code": {
+      "id": "RU61D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.219",
+      "lon": "42.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dubovskiy",
+      "en": "Dubovskiy",
+      "slug": "dubovskiy-ru61d001"
+    },
+    "code": {
+      "id": "RU61D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.3",
+      "lon": "44.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Elanskiy",
+      "en": "Elanskiy",
+      "slug": "elanskiy-ru61d008"
+    },
+    "code": {
+      "id": "RU61D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.84",
+      "lon": "43.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Frolovo",
+      "en": "Frolovo",
+      "slug": "frolovo-ru61d009"
+    },
+    "code": {
+      "id": "RU61D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.76",
+      "lon": "43.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Frolovskiy",
+      "en": "Frolovskiy",
+      "slug": "frolovskiy-ru61d010"
+    },
+    "code": {
+      "id": "RU61D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.92",
+      "lon": "43.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ilovlinskiy",
+      "en": "Ilovlinskiy",
+      "slug": "ilovlinskiy-ru61d011"
+    },
+    "code": {
+      "id": "RU61D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.34",
+      "lon": "43.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kalachevskiy",
+      "en": "Kalachevskiy",
+      "slug": "kalachevskiy-ru61d005"
+    },
+    "code": {
+      "id": "RU61D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.615",
+      "lon": "43.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kamyshin",
+      "en": "Kamyshin",
+      "slug": "kamyshin-ru61d012"
+    },
+    "code": {
+      "id": "RU61D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.066",
+      "lon": "45.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kamyshinskiy",
+      "en": "Kamyshinskiy",
+      "slug": "kamyshinskiy-ru61d004"
+    },
+    "code": {
+      "id": "RU61D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.347",
+      "lon": "45.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kikvidzenskiy",
+      "en": "Kikvidzenskiy",
+      "slug": "kikvidzenskiy-ru61d013"
+    },
+    "code": {
+      "id": "RU61D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.747",
+      "lon": "43.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kletskiy",
+      "en": "Kletskiy",
+      "slug": "kletskiy-ru61d014"
+    },
+    "code": {
+      "id": "RU61D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.157",
+      "lon": "42.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kotel'nikovskiy",
+      "en": "Kotel'nikovskiy",
+      "slug": "kotel-nikovskiy-ru61d015"
+    },
+    "code": {
+      "id": "RU61D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.791",
+      "lon": "43.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kotovskiy",
+      "en": "Kotovskiy",
+      "slug": "kotovskiy-ru61d016"
+    },
+    "code": {
+      "id": "RU61D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.344",
+      "lon": "44.807"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kumylzhenskiy",
+      "en": "Kumylzhenskiy",
+      "slug": "kumylzhenskiy-ru61d017"
+    },
+    "code": {
+      "id": "RU61D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.809",
+      "lon": "42.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mikhajlovka",
+      "en": "Mikhajlovka",
+      "slug": "mikhajlovka-ru61d018"
+    },
+    "code": {
+      "id": "RU61D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.079",
+      "lon": "43.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nekhaevskiy",
+      "en": "Nekhaevskiy",
+      "slug": "nekhaevskiy-ru61d019"
+    },
+    "code": {
+      "id": "RU61D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.319",
+      "lon": "41.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novoanninskiy",
+      "en": "Novoanninskiy",
+      "slug": "novoanninskiy-ru61d020"
+    },
+    "code": {
+      "id": "RU61D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.489",
+      "lon": "42.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novonikolaevskiy",
+      "en": "Novonikolaevskiy",
+      "slug": "novonikolaevskiy-ru61d021"
+    },
+    "code": {
+      "id": "RU61D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.053",
+      "lon": "42.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ol'khovskiy",
+      "en": "Ol'khovskiy",
+      "slug": "ol-khovskiy-ru61d022"
+    },
+    "code": {
+      "id": "RU61D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.822",
+      "lon": "44.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pallasovskiy",
+      "en": "Pallasovskiy",
+      "slug": "pallasovskiy-ru61d023"
+    },
+    "code": {
+      "id": "RU61D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.308",
+      "lon": "46.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Serafimovichskiy",
+      "en": "Serafimovichskiy",
+      "slug": "serafimovichskiy-ru61d024"
+    },
+    "code": {
+      "id": "RU61D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.608",
+      "lon": "43.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sredneakhtubinskiy",
+      "en": "Sredneakhtubinskiy",
+      "slug": "sredneakhtubinskiy-ru61d002"
+    },
+    "code": {
+      "id": "RU61D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.016",
+      "lon": "45.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Staropoltavskiy",
+      "en": "Staropoltavskiy",
+      "slug": "staropoltavskiy-ru61d025"
+    },
+    "code": {
+      "id": "RU61D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.491",
+      "lon": "46.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Surovikinskiy",
+      "en": "Surovikinskiy",
+      "slug": "surovikinskiy-ru61d026"
+    },
+    "code": {
+      "id": "RU61D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.579",
+      "lon": "42.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Svetlojarskiy",
+      "en": "Svetlojarskiy",
+      "slug": "svetlojarskiy-ru61d027"
+    },
+    "code": {
+      "id": "RU61D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.272",
+      "lon": "44.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Urjupinsk",
+      "en": "Urjupinsk",
+      "slug": "urjupinsk-ru61d029"
+    },
+    "code": {
+      "id": "RU61D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.79",
+      "lon": "42.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Urjupinskiy",
+      "en": "Urjupinskiy",
+      "slug": "urjupinskiy-ru61d028"
+    },
+    "code": {
+      "id": "RU61D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.819",
+      "lon": "41.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61d003"
+    },
+    "code": {
+      "id": "RU61D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.638",
+      "lon": "44.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU61D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zhirnovskiy",
+      "en": "Zhirnovskiy",
+      "slug": "zhirnovskiy-ru61d030"
+    },
+    "code": {
+      "id": "RU61D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU61",
+        "level": 1,
+        "name": {
+          "local": "Volgograd",
+          "en": "Volgograd",
+          "slug": "volgograd-ru61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.859",
+      "lon": "44.969"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

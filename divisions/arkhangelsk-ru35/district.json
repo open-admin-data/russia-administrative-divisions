@@ -1,0 +1,1217 @@
+[
+  {
+    "id": "RU35D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arkhangel'sk",
+      "en": "Arkhangel'sk",
+      "slug": "arkhangel-sk-ru35d001"
+    },
+    "code": {
+      "id": "RU35D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.506",
+      "lon": "40.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Franz Josef Land",
+      "en": "Franz Josef Land",
+      "slug": "franz-josef-land-ru35d018"
+    },
+    "code": {
+      "id": "RU35D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "80.688",
+      "lon": "49.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kargopol'skiy",
+      "en": "Kargopol'skiy",
+      "slug": "kargopol-skiy-ru35d002"
+    },
+    "code": {
+      "id": "RU35D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.364",
+      "lon": "38.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kholmogorskiy",
+      "en": "Kholmogorskiy",
+      "slug": "kholmogorskiy-ru35d007"
+    },
+    "code": {
+      "id": "RU35D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "63.867",
+      "lon": "42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Konoshskiy",
+      "en": "Konoshskiy",
+      "slug": "konoshskiy-ru35d008"
+    },
+    "code": {
+      "id": "RU35D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.046",
+      "lon": "40.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Korjazhma",
+      "en": "Korjazhma",
+      "slug": "korjazhma-ru35d009"
+    },
+    "code": {
+      "id": "RU35D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.29",
+      "lon": "47.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kotlas",
+      "en": "Kotlas",
+      "slug": "kotlas-ru35d010"
+    },
+    "code": {
+      "id": "RU35D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.258",
+      "lon": "46.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kotlasskiy",
+      "en": "Kotlasskiy",
+      "slug": "kotlasskiy-ru35d011"
+    },
+    "code": {
+      "id": "RU35D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.245",
+      "lon": "46.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnoborskiy",
+      "en": "Krasnoborskiy",
+      "slug": "krasnoborskiy-ru35d012"
+    },
+    "code": {
+      "id": "RU35D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.828",
+      "lon": "46.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lenskiy",
+      "en": "Lenskiy",
+      "slug": "lenskiy-ru35d013"
+    },
+    "code": {
+      "id": "RU35D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.048",
+      "lon": "48.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Leshukonskiy",
+      "en": "Leshukonskiy",
+      "slug": "leshukonskiy-ru35d014"
+    },
+    "code": {
+      "id": "RU35D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.873",
+      "lon": "47.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mezenskiy",
+      "en": "Mezenskiy",
+      "slug": "mezenskiy-ru35d015"
+    },
+    "code": {
+      "id": "RU35D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "65.797",
+      "lon": "44.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mirnyj",
+      "en": "Mirnyj",
+      "slug": "mirnyj-ru35d016"
+    },
+    "code": {
+      "id": "RU35D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.96",
+      "lon": "40.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Njandomskiy",
+      "en": "Njandomskiy",
+      "slug": "njandomskiy-ru35d017"
+    },
+    "code": {
+      "id": "RU35D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.939",
+      "lon": "40.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novaja Zemlja",
+      "en": "Novaja Zemlja",
+      "slug": "novaja-zemlja-ru35d019"
+    },
+    "code": {
+      "id": "RU35D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "75.108",
+      "lon": "58.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novodvinsk",
+      "en": "Novodvinsk",
+      "slug": "novodvinsk-ru35d020"
+    },
+    "code": {
+      "id": "RU35D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.418",
+      "lon": "40.807"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Onezhskiy",
+      "en": "Onezhskiy",
+      "slug": "onezhskiy-ru35d021"
+    },
+    "code": {
+      "id": "RU35D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "63.385",
+      "lon": "37.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pinezhskiy",
+      "en": "Pinezhskiy",
+      "slug": "pinezhskiy-ru35d022"
+    },
+    "code": {
+      "id": "RU35D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "63.993",
+      "lon": "44.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pleseckij",
+      "en": "Pleseckij",
+      "slug": "pleseckij-ru35d023"
+    },
+    "code": {
+      "id": "RU35D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.478",
+      "lon": "39.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Primorskiy",
+      "en": "Primorskiy",
+      "slug": "primorskiy-ru35d005"
+    },
+    "code": {
+      "id": "RU35D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "65.29",
+      "lon": "40.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Severodvinsk",
+      "en": "Severodvinsk",
+      "slug": "severodvinsk-ru35d006"
+    },
+    "code": {
+      "id": "RU35D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.208",
+      "lon": "39.844"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shenkurskiy",
+      "en": "Shenkurskiy",
+      "slug": "shenkurskiy-ru35d024"
+    },
+    "code": {
+      "id": "RU35D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.143",
+      "lon": "42.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'janskiy",
+      "en": "Ust'janskiy",
+      "slug": "ust-janskiy-ru35d025"
+    },
+    "code": {
+      "id": "RU35D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.455",
+      "lon": "43.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vel'skiy",
+      "en": "Vel'skiy",
+      "slug": "vel-skiy-ru35d003"
+    },
+    "code": {
+      "id": "RU35D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.2",
+      "lon": "42.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhnetoemskiy",
+      "en": "Verkhnetoemskiy",
+      "slug": "verkhnetoemskiy-ru35d026"
+    },
+    "code": {
+      "id": "RU35D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.558",
+      "lon": "45.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vilegodskiy",
+      "en": "Vilegodskiy",
+      "slug": "vilegodskiy-ru35d027"
+    },
+    "code": {
+      "id": "RU35D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "61.173",
+      "lon": "48.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU35D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vinogradovskiy",
+      "en": "Vinogradovskiy",
+      "slug": "vinogradovskiy-ru35d004"
+    },
+    "code": {
+      "id": "RU35D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU35",
+        "level": 1,
+        "name": {
+          "local": "Arkhangelsk",
+          "en": "Arkhangelsk",
+          "slug": "arkhangelsk-ru35"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "62.831",
+      "lon": "43.402"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

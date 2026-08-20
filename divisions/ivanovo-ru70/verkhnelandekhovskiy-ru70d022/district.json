@@ -1,0 +1,45 @@
+{
+  "id": "RU70D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Verkhnelandekhovskiy",
+    "en": "Verkhnelandekhovskiy",
+    "slug": "verkhnelandekhovskiy-ru70d022"
+  },
+  "code": {
+    "id": "RU70D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU70",
+    "level": 1,
+    "name": {
+      "local": "Ivanovo",
+      "en": "Ivanovo",
+      "slug": "ivanovo-ru70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU70",
+      "level": 1,
+      "name": {
+        "local": "Ivanovo",
+        "en": "Ivanovo",
+        "slug": "ivanovo-ru70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.835",
+    "lon": "42.523"
+  },
+  "metadata": {},
+  "source": {}
+}

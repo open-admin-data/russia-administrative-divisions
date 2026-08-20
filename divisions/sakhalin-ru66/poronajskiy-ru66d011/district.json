@@ -1,0 +1,45 @@
+{
+  "id": "RU66D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Poronajskiy",
+    "en": "Poronajskiy",
+    "slug": "poronajskiy-ru66d011"
+  },
+  "code": {
+    "id": "RU66D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU66",
+    "level": 1,
+    "name": {
+      "local": "Sakhalin",
+      "en": "Sakhalin",
+      "slug": "sakhalin-ru66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.511",
+    "lon": "143.427"
+  },
+  "metadata": {},
+  "source": {}
+}

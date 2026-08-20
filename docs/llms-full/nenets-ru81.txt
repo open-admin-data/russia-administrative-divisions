@@ -1,0 +1,19 @@
+# Nenets — Russia Administrative Divisions
+
+> 2 districts
+> Code: RU81
+> Coordinates: 67.82, 56.139
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Nar&#39;jan-Mar
+
+Code: RU81D001, Coordinates: 67.643, 53.049
+
+
+### Zapoljarnyj
+
+Code: RU81D002, Coordinates: 67.82, 56.139
+
+

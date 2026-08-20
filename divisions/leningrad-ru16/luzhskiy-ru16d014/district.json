@@ -1,0 +1,45 @@
+{
+  "id": "RU16D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Luzhskiy",
+    "en": "Luzhskiy",
+    "slug": "luzhskiy-ru16d014"
+  },
+  "code": {
+    "id": "RU16D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU16",
+    "level": 1,
+    "name": {
+      "local": "Leningrad",
+      "en": "Leningrad",
+      "slug": "leningrad-ru16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU16",
+      "level": 1,
+      "name": {
+        "local": "Leningrad",
+        "en": "Leningrad",
+        "slug": "leningrad-ru16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.748",
+    "lon": "29.792"
+  },
+  "metadata": {},
+  "source": {}
+}

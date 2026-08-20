@@ -1,0 +1,45 @@
+{
+  "id": "RU79D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kimovskiy",
+    "en": "Kimovskiy",
+    "slug": "kimovskiy-ru79d009"
+  },
+  "code": {
+    "id": "RU79D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU79",
+    "level": 1,
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.837",
+    "lon": "38.668"
+  },
+  "metadata": {},
+  "source": {}
+}

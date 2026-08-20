@@ -1,0 +1,45 @@
+{
+  "id": "RU57D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dombarovskiy",
+    "en": "Dombarovskiy",
+    "slug": "dombarovskiy-ru57d012"
+  },
+  "code": {
+    "id": "RU57D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU57",
+    "level": 1,
+    "name": {
+      "local": "Orenburg",
+      "en": "Orenburg",
+      "slug": "orenburg-ru57"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.835",
+    "lon": "59.128"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU50D032",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sonkovskiy",
+    "en": "Sonkovskiy",
+    "slug": "sonkovskiy-ru50d032"
+  },
+  "code": {
+    "id": "RU50D032",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.769",
+    "lon": "37.153"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU29D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'-Kanskiy",
+    "en": "Ust'-Kanskiy",
+    "slug": "ust-kanskiy-ru29d011"
+  },
+  "code": {
+    "id": "RU29D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU29",
+    "level": 1,
+    "name": {
+      "local": "Gorno-Altay",
+      "en": "Gorno-Altay",
+      "slug": "gorno-altay-ru29"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.022",
+    "lon": "84.807"
+  },
+  "metadata": {},
+  "source": {}
+}

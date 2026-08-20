@@ -1,0 +1,45 @@
+{
+  "id": "RU46D034",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Slavjanskiy",
+    "en": "Slavjanskiy",
+    "slug": "slavjanskiy-ru46d034"
+  },
+  "code": {
+    "id": "RU46D034",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.466",
+    "lon": "37.844"
+  },
+  "metadata": {},
+  "source": {}
+}

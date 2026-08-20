@@ -1,0 +1,45 @@
+{
+  "id": "RU09D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Arzgirskiy",
+    "en": "Arzgirskiy",
+    "slug": "arzgirskiy-ru09d004"
+  },
+  "code": {
+    "id": "RU09D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU09",
+    "level": 1,
+    "name": {
+      "local": "Stavropol",
+      "en": "Stavropol",
+      "slug": "stavropol-ru09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.31",
+    "lon": "44.285"
+  },
+  "metadata": {},
+  "source": {}
+}

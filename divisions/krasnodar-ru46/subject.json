@@ -1,0 +1,33 @@
+{
+  "id": "RU46",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Krasnodar",
+    "en": "Krasnodar",
+    "slug": "krasnodar-ru46"
+  },
+  "code": {
+    "id": "RU46",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 68
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.912",
+    "lon": "39.3"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/krasnodar-ru46/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

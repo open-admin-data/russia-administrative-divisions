@@ -1,0 +1,45 @@
+{
+  "id": "RU79D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shchekinskiy",
+    "en": "Shchekinskiy",
+    "slug": "shchekinskiy-ru79d016"
+  },
+  "code": {
+    "id": "RU79D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU79",
+    "level": 1,
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.888",
+    "lon": "37.489"
+  },
+  "metadata": {},
+  "source": {}
+}

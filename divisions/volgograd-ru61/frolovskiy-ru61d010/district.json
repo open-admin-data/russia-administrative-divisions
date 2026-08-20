@@ -1,0 +1,45 @@
+{
+  "id": "RU61D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Frolovskiy",
+    "en": "Frolovskiy",
+    "slug": "frolovskiy-ru61d010"
+  },
+  "code": {
+    "id": "RU61D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.92",
+    "lon": "43.918"
+  },
+  "metadata": {},
+  "source": {}
+}

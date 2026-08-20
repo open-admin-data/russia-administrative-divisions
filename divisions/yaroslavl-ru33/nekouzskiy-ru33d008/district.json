@@ -1,0 +1,45 @@
+{
+  "id": "RU33D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nekouzskiy",
+    "en": "Nekouzskiy",
+    "slug": "nekouzskiy-ru33d008"
+  },
+  "code": {
+    "id": "RU33D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU33",
+    "level": 1,
+    "name": {
+      "local": "Yaroslavl",
+      "en": "Yaroslavl",
+      "slug": "yaroslavl-ru33"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU33",
+      "level": 1,
+      "name": {
+        "local": "Yaroslavl",
+        "en": "Yaroslavl",
+        "slug": "yaroslavl-ru33"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.941",
+    "lon": "37.88"
+  },
+  "metadata": {},
+  "source": {}
+}

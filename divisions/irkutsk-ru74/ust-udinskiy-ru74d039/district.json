@@ -1,0 +1,45 @@
+{
+  "id": "RU74D039",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'-Udinskiy",
+    "en": "Ust'-Udinskiy",
+    "slug": "ust-udinskiy-ru74d039"
+  },
+  "code": {
+    "id": "RU74D039",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.558",
+    "lon": "104.043"
+  },
+  "metadata": {},
+  "source": {}
+}

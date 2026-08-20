@@ -1,0 +1,45 @@
+{
+  "id": "RU36D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Perm'",
+    "en": "Perm'",
+    "slug": "perm-ru36d004"
+  },
+  "code": {
+    "id": "RU36D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU36",
+    "level": 1,
+    "name": {
+      "local": "Perm",
+      "en": "Perm",
+      "slug": "perm-ru36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.06",
+    "lon": "56.328"
+  },
+  "metadata": {},
+  "source": {}
+}

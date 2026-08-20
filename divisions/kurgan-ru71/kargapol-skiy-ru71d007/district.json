@@ -1,0 +1,45 @@
+{
+  "id": "RU71D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kargapol'skiy",
+    "en": "Kargapol'skiy",
+    "slug": "kargapol-skiy-ru71d007"
+  },
+  "code": {
+    "id": "RU71D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.916",
+    "lon": "64.672"
+  },
+  "metadata": {},
+  "source": {}
+}

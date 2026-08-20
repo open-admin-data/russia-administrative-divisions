@@ -1,0 +1,45 @@
+{
+  "id": "RU56D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Priluzskiy",
+    "en": "Priluzskiy",
+    "slug": "priluzskiy-ru56d013"
+  },
+  "code": {
+    "id": "RU56D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU56",
+    "level": 1,
+    "name": {
+      "local": "Komi",
+      "en": "Komi",
+      "slug": "komi-ru56"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU56",
+      "level": 1,
+      "name": {
+        "local": "Komi",
+        "en": "Komi",
+        "slug": "komi-ru56"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.191",
+    "lon": "49.303"
+  },
+  "metadata": {},
+  "source": {}
+}

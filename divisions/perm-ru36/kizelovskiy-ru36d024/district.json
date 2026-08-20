@@ -1,0 +1,45 @@
+{
+  "id": "RU36D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kizelovskiy",
+    "en": "Kizelovskiy",
+    "slug": "kizelovskiy-ru36d024"
+  },
+  "code": {
+    "id": "RU36D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU36",
+    "level": 1,
+    "name": {
+      "local": "Perm",
+      "en": "Perm",
+      "slug": "perm-ru36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.141",
+    "lon": "58.272"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU62D029",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tjazhinskiy",
+    "en": "Tjazhinskiy",
+    "slug": "tjazhinskiy-ru62d029"
+  },
+  "code": {
+    "id": "RU62D029",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU62",
+    "level": 1,
+    "name": {
+      "local": "Kemerovo",
+      "en": "Kemerovo",
+      "slug": "kemerovo-ru62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.107",
+    "lon": "88.757"
+  },
+  "metadata": {},
+  "source": {}
+}

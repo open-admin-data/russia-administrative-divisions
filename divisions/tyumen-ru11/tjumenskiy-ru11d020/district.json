@@ -1,0 +1,45 @@
+{
+  "id": "RU11D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tjumenskiy",
+    "en": "Tjumenskiy",
+    "slug": "tjumenskiy-ru11d020"
+  },
+  "code": {
+    "id": "RU11D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.071",
+    "lon": "65.978"
+  },
+  "metadata": {},
+  "source": {}
+}

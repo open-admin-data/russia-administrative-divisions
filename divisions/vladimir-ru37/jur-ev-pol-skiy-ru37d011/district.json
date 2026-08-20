@@ -1,0 +1,45 @@
+{
+  "id": "RU37D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jur'ev-Pol'skiy",
+    "en": "Jur'ev-Pol'skiy",
+    "slug": "jur-ev-pol-skiy-ru37d011"
+  },
+  "code": {
+    "id": "RU37D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU37",
+    "level": 1,
+    "name": {
+      "local": "Vladimir",
+      "en": "Vladimir",
+      "slug": "vladimir-ru37"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.597",
+    "lon": "39.654"
+  },
+  "metadata": {},
+  "source": {}
+}

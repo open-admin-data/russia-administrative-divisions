@@ -1,0 +1,45 @@
+{
+  "id": "RU68D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Majkop",
+    "en": "Majkop",
+    "slug": "majkop-ru68d003"
+  },
+  "code": {
+    "id": "RU68D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU68",
+    "level": 1,
+    "name": {
+      "local": "Adygea",
+      "en": "Adygea",
+      "slug": "adygea-ru68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU68",
+      "level": 1,
+      "name": {
+        "local": "Adygea",
+        "en": "Adygea",
+        "slug": "adygea-ru68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.668",
+    "lon": "40.018"
+  },
+  "metadata": {},
+  "source": {}
+}

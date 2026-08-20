@@ -1,0 +1,45 @@
+{
+  "id": "RU48D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Baj-Tajginskiy",
+    "en": "Baj-Tajginskiy",
+    "slug": "baj-tajginskiy-ru48d003"
+  },
+  "code": {
+    "id": "RU48D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU48",
+    "level": 1,
+    "name": {
+      "local": "Tuva",
+      "en": "Tuva",
+      "slug": "tuva-ru48"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.972",
+    "lon": "89.668"
+  },
+  "metadata": {},
+  "source": {}
+}

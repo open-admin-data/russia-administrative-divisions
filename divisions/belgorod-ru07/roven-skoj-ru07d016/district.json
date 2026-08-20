@@ -1,0 +1,45 @@
+{
+  "id": "RU07D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Roven'skoj",
+    "en": "Roven'skoj",
+    "slug": "roven-skoj-ru07d016"
+  },
+  "code": {
+    "id": "RU07D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU07",
+    "level": 1,
+    "name": {
+      "local": "Belgorod",
+      "en": "Belgorod",
+      "slug": "belgorod-ru07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.018",
+    "lon": "39.008"
+  },
+  "metadata": {},
+  "source": {}
+}

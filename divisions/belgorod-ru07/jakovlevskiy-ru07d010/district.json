@@ -1,0 +1,45 @@
+{
+  "id": "RU07D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jakovlevskiy",
+    "en": "Jakovlevskiy",
+    "slug": "jakovlevskiy-ru07d010"
+  },
+  "code": {
+    "id": "RU07D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU07",
+    "level": 1,
+    "name": {
+      "local": "Belgorod",
+      "en": "Belgorod",
+      "slug": "belgorod-ru07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.76",
+    "lon": "36.275"
+  },
+  "metadata": {},
+  "source": {}
+}

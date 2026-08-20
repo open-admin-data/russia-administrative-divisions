@@ -1,0 +1,45 @@
+{
+  "id": "RU13D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Oljokminskiy",
+    "en": "Oljokminskiy",
+    "slug": "oljokminskiy-ru13d023"
+  },
+  "code": {
+    "id": "RU13D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.784",
+    "lon": "120.808"
+  },
+  "metadata": {},
+  "source": {}
+}

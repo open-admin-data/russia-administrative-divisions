@@ -1,0 +1,54 @@
+# Adygea — Russia Administrative Divisions
+
+> 9 districts
+> Code: RU68
+> Coordinates: 44.491, 40.154
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Adygejsk
+
+Code: RU68D001, Coordinates: 44.872, 39.21
+
+
+### Giaginskiy
+
+Code: RU68D002, Coordinates: 44.837, 40.166
+
+
+### Koshekhabl&#39;skiy
+
+Code: RU68D004, Coordinates: 44.83, 40.515
+
+
+### Krasnogvardejskiy
+
+Code: RU68D005, Coordinates: 45.055, 39.726
+
+
+### Majkop
+
+Code: RU68D003, Coordinates: 44.668, 40.018
+
+
+### Majkopskiy
+
+Code: RU68D006, Coordinates: 44.375, 40.223
+
+
+### Shovgenovskiy
+
+Code: RU68D007, Coordinates: 45.033, 40.124
+
+
+### Takhtamukajskiy
+
+Code: RU68D008, Coordinates: 44.954, 38.903
+
+
+### Teuchezhskiy
+
+Code: RU68D009, Coordinates: 44.909, 39.352
+
+

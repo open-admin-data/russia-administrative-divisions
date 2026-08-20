@@ -1,0 +1,45 @@
+{
+  "id": "RU05D050",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nurimanovskiy",
+    "en": "Nurimanovskiy",
+    "slug": "nurimanovskiy-ru05d050"
+  },
+  "code": {
+    "id": "RU05D050",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.286",
+    "lon": "56.899"
+  },
+  "metadata": {},
+  "source": {}
+}

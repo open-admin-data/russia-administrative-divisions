@@ -1,0 +1,45 @@
+{
+  "id": "RU50D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bel'skiy",
+    "en": "Bel'skiy",
+    "slug": "bel-skiy-ru50d016"
+  },
+  "code": {
+    "id": "RU50D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.827",
+    "lon": "33.055"
+  },
+  "metadata": {},
+  "source": {}
+}

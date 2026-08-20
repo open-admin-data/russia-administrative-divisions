@@ -1,0 +1,45 @@
+{
+  "id": "RU75D052",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nizhneturinskiy",
+    "en": "Nizhneturinskiy",
+    "slug": "nizhneturinskiy-ru75d052"
+  },
+  "code": {
+    "id": "RU75D052",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.869",
+    "lon": "59.791"
+  },
+  "metadata": {},
+  "source": {}
+}

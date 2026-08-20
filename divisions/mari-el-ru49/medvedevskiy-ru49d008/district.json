@@ -1,0 +1,45 @@
+{
+  "id": "RU49D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Medvedevskiy",
+    "en": "Medvedevskiy",
+    "slug": "medvedevskiy-ru49d008"
+  },
+  "code": {
+    "id": "RU49D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU49",
+    "level": 1,
+    "name": {
+      "local": "Mari El",
+      "en": "Mari El",
+      "slug": "mari-el-ru49"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.645",
+    "lon": "47.624"
+  },
+  "metadata": {},
+  "source": {}
+}

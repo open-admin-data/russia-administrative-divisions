@@ -1,0 +1,45 @@
+{
+  "id": "RU46D046",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnoperekopskyi",
+    "en": "Krasnoperekopskyi",
+    "slug": "krasnoperekopskyi-ru46d046"
+  },
+  "code": {
+    "id": "RU46D046",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.898",
+    "lon": "33.949"
+  },
+  "metadata": {},
+  "source": {}
+}

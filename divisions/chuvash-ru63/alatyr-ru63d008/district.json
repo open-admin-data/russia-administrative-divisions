@@ -1,0 +1,45 @@
+{
+  "id": "RU63D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Alatyr'",
+    "en": "Alatyr'",
+    "slug": "alatyr-ru63d008"
+  },
+  "code": {
+    "id": "RU63D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU63",
+    "level": 1,
+    "name": {
+      "local": "Chuvash",
+      "en": "Chuvash",
+      "slug": "chuvash-ru63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.846",
+    "lon": "46.598"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU45D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Lesozavodskiy",
+    "en": "Lesozavodskiy",
+    "slug": "lesozavodskiy-ru45d017"
+  },
+  "code": {
+    "id": "RU45D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.491",
+    "lon": "133.653"
+  },
+  "metadata": {},
+  "source": {}
+}

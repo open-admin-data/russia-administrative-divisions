@@ -1,0 +1,45 @@
+{
+  "id": "RU66D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tomarinskiy",
+    "en": "Tomarinskiy",
+    "slug": "tomarinskiy-ru66d014"
+  },
+  "code": {
+    "id": "RU66D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU66",
+    "level": 1,
+    "name": {
+      "local": "Sakhalin",
+      "en": "Sakhalin",
+      "slug": "sakhalin-ru66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.51",
+    "lon": "142.259"
+  },
+  "metadata": {},
+  "source": {}
+}

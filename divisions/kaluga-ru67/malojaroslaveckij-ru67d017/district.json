@@ -1,0 +1,45 @@
+{
+  "id": "RU67D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Malojaroslaveckij",
+    "en": "Malojaroslaveckij",
+    "slug": "malojaroslaveckij-ru67d017"
+  },
+  "code": {
+    "id": "RU67D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU67",
+    "level": 1,
+    "name": {
+      "local": "Kaluga",
+      "en": "Kaluga",
+      "slug": "kaluga-ru67"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.895",
+    "lon": "36.399"
+  },
+  "metadata": {},
+  "source": {}
+}

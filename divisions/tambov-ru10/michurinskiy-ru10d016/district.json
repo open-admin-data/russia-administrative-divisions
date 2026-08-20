@@ -1,0 +1,45 @@
+{
+  "id": "RU10D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Michurinskiy",
+    "en": "Michurinskiy",
+    "slug": "michurinskiy-ru10d016"
+  },
+  "code": {
+    "id": "RU10D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU10",
+    "level": 1,
+    "name": {
+      "local": "Tambov",
+      "en": "Tambov",
+      "slug": "tambov-ru10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.92",
+    "lon": "40.305"
+  },
+  "metadata": {},
+  "source": {}
+}

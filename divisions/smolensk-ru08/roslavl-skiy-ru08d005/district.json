@@ -1,0 +1,45 @@
+{
+  "id": "RU08D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Roslavl'skiy",
+    "en": "Roslavl'skiy",
+    "slug": "roslavl-skiy-ru08d005"
+  },
+  "code": {
+    "id": "RU08D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU08",
+    "level": 1,
+    "name": {
+      "local": "Smolensk",
+      "en": "Smolensk",
+      "slug": "smolensk-ru08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.967",
+    "lon": "33.03"
+  },
+  "metadata": {},
+  "source": {}
+}

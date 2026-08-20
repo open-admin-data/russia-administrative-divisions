@@ -1,0 +1,45 @@
+{
+  "id": "RU58D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nagornyj",
+    "en": "Nagornyj",
+    "slug": "nagornyj-ru58d013"
+  },
+  "code": {
+    "id": "RU58D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.67",
+    "lon": "37.615"
+  },
+  "metadata": {},
+  "source": {}
+}

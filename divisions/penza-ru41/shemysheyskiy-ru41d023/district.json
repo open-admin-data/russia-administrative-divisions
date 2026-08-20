@@ -1,0 +1,45 @@
+{
+  "id": "RU41D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shemysheyskiy",
+    "en": "Shemysheyskiy",
+    "slug": "shemysheyskiy-ru41d023"
+  },
+  "code": {
+    "id": "RU41D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.867",
+    "lon": "45.466"
+  },
+  "metadata": {},
+  "source": {}
+}

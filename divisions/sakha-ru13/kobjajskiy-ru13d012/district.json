@@ -1,0 +1,45 @@
+{
+  "id": "RU13D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kobjajskiy",
+    "en": "Kobjajskiy",
+    "slug": "kobjajskiy-ru13d012"
+  },
+  "code": {
+    "id": "RU13D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "65.032",
+    "lon": "128.817"
+  },
+  "metadata": {},
+  "source": {}
+}

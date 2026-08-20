@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "RU12D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alejsk",
+      "en": "Alejsk",
+      "slug": "alejsk-ru12d005"
+    },
+    "code": {
+      "id": "RU12D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.482",
+      "lon": "82.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alejskiy",
+      "en": "Alejskiy",
+      "slug": "alejskiy-ru12d006"
+    },
+    "code": {
+      "id": "RU12D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.512",
+      "lon": "82.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Altajskiy",
+      "en": "Altajskiy",
+      "slug": "altajskiy-ru12d007"
+    },
+    "code": {
+      "id": "RU12D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.834",
+      "lon": "85.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Baevskiy",
+      "en": "Baevskiy",
+      "slug": "baevskiy-ru12d008"
+    },
+    "code": {
+      "id": "RU12D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.337",
+      "lon": "80.639"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Barnaul",
+      "en": "Barnaul",
+      "slug": "barnaul-ru12d003"
+    },
+    "code": {
+      "id": "RU12D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.284",
+      "lon": "83.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belokurikha",
+      "en": "Belokurikha",
+      "slug": "belokurikha-ru12d009"
+    },
+    "code": {
+      "id": "RU12D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.009",
+      "lon": "84.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bijsk",
+      "en": "Bijsk",
+      "slug": "bijsk-ru12d010"
+    },
+    "code": {
+      "id": "RU12D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.517",
+      "lon": "85.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bijskiy",
+      "en": "Bijskiy",
+      "slug": "bijskiy-ru12d011"
+    },
+    "code": {
+      "id": "RU12D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.592",
+      "lon": "85.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Burlinskiy",
+      "en": "Burlinskiy",
+      "slug": "burlinskiy-ru12d012"
+    },
+    "code": {
+      "id": "RU12D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.303",
+      "lon": "78.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bystroistokskiy",
+      "en": "Bystroistokskiy",
+      "slug": "bystroistokskiy-ru12d013"
+    },
+    "code": {
+      "id": "RU12D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.361",
+      "lon": "84.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Celinnyj",
+      "en": "Celinnyj",
+      "slug": "celinnyj-ru12d014"
+    },
+    "code": {
+      "id": "RU12D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.02",
+      "lon": "85.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Charyshskiy",
+      "en": "Charyshskiy",
+      "slug": "charyshskiy-ru12d015"
+    },
+    "code": {
+      "id": "RU12D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.31",
+      "lon": "83.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "El'covskiy",
+      "en": "El'covskiy",
+      "slug": "el-covskiy-ru12d016"
+    },
+    "code": {
+      "id": "RU12D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.202",
+      "lon": "86.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jarovoe",
+      "en": "Jarovoe",
+      "slug": "jarovoe-ru12d017"
+    },
+    "code": {
+      "id": "RU12D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.931",
+      "lon": "78.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kalmanskiy",
+      "en": "Kalmanskiy",
+      "slug": "kalmanskiy-ru12d018"
+    },
+    "code": {
+      "id": "RU12D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.019",
+      "lon": "83.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kamen'-na-Obi",
+      "en": "Kamen'-na-Obi",
+      "slug": "kamen-na-obi-ru12d019"
+    },
+    "code": {
+      "id": "RU12D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.79",
+      "lon": "81.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khabarskiy",
+      "en": "Khabarskiy",
+      "slug": "khabarskiy-ru12d020"
+    },
+    "code": {
+      "id": "RU12D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.549",
+      "lon": "79.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kljuchevskiy",
+      "en": "Kljuchevskiy",
+      "slug": "kljuchevskiy-ru12d021"
+    },
+    "code": {
+      "id": "RU12D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.252",
+      "lon": "79.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kosikhinskiy",
+      "en": "Kosikhinskiy",
+      "slug": "kosikhinskiy-ru12d022"
+    },
+    "code": {
+      "id": "RU12D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.349",
+      "lon": "84.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnoshhekovskiy",
+      "en": "Krasnoshhekovskiy",
+      "slug": "krasnoshhekovskiy-ru12d023"
+    },
+    "code": {
+      "id": "RU12D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.619",
+      "lon": "82.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krutikhinskiy",
+      "en": "Krutikhinskiy",
+      "slug": "krutikhinskiy-ru12d001"
+    },
+    "code": {
+      "id": "RU12D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.026",
+      "lon": "80.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kulundinskiy",
+      "en": "Kulundinskiy",
+      "slug": "kulundinskiy-ru12d024"
+    },
+    "code": {
+      "id": "RU12D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.608",
+      "lon": "79.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kur'inskiy",
+      "en": "Kur'inskiy",
+      "slug": "kur-inskiy-ru12d025"
+    },
+    "code": {
+      "id": "RU12D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.611",
+      "lon": "82.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kytmanovskiy",
+      "en": "Kytmanovskiy",
+      "slug": "kytmanovskiy-ru12d026"
+    },
+    "code": {
+      "id": "RU12D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.454",
+      "lon": "85.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Loktevskiy",
+      "en": "Loktevskiy",
+      "slug": "loktevskiy-ru12d027"
+    },
+    "code": {
+      "id": "RU12D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.055",
+      "lon": "81.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mamontovskiy",
+      "en": "Mamontovskiy",
+      "slug": "mamontovskiy-ru12d028"
+    },
+    "code": {
+      "id": "RU12D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.766",
+      "lon": "81.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mikhajlovskiy",
+      "en": "Mikhajlovskiy",
+      "slug": "mikhajlovskiy-ru12d029"
+    },
+    "code": {
+      "id": "RU12D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.807",
+      "lon": "79.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nemeckij Nacional'nyj",
+      "en": "Nemeckij Nacional'nyj",
+      "slug": "nemeckij-nacional-nyj-ru12d030"
+    },
+    "code": {
+      "id": "RU12D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.29",
+      "lon": "78.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novichikhinskiy",
+      "en": "Novichikhinskiy",
+      "slug": "novichikhinskiy-ru12d031"
+    },
+    "code": {
+      "id": "RU12D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.163",
+      "lon": "81.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novoaltajsk",
+      "en": "Novoaltajsk",
+      "slug": "novoaltajsk-ru12d032"
+    },
+    "code": {
+      "id": "RU12D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.404",
+      "lon": "83.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pankrushikhinskiy",
+      "en": "Pankrushikhinskiy",
+      "slug": "pankrushikhinskiy-ru12d033"
+    },
+    "code": {
+      "id": "RU12D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.819",
+      "lon": "80.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pervomajskiy",
+      "en": "Pervomajskiy",
+      "slug": "pervomajskiy-ru12d034"
+    },
+    "code": {
+      "id": "RU12D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.497",
+      "lon": "84.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Petropavlovskiy",
+      "en": "Petropavlovskiy",
+      "slug": "petropavlovskiy-ru12d035"
+    },
+    "code": {
+      "id": "RU12D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.102",
+      "lon": "84.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pospelikhinskiy",
+      "en": "Pospelikhinskiy",
+      "slug": "pospelikhinskiy-ru12d036"
+    },
+    "code": {
+      "id": "RU12D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.874",
+      "lon": "81.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rebrikhinskiy",
+      "en": "Rebrikhinskiy",
+      "slug": "rebrikhinskiy-ru12d037"
+    },
+    "code": {
+      "id": "RU12D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.02",
+      "lon": "82.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rodinskiy",
+      "en": "Rodinskiy",
+      "slug": "rodinskiy-ru12d038"
+    },
+    "code": {
+      "id": "RU12D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.487",
+      "lon": "80.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Romanovskiy",
+      "en": "Romanovskiy",
+      "slug": "romanovskiy-ru12d039"
+    },
+    "code": {
+      "id": "RU12D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.61",
+      "lon": "81.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rubcovsk",
+      "en": "Rubcovsk",
+      "slug": "rubcovsk-ru12d040"
+    },
+    "code": {
+      "id": "RU12D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.515",
+      "lon": "81.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rubcovskiy",
+      "en": "Rubcovskiy",
+      "slug": "rubcovskiy-ru12d041"
+    },
+    "code": {
+      "id": "RU12D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.458",
+      "lon": "81.505"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D042",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shelabolikhinskiy",
+      "en": "Shelabolikhinskiy",
+      "slug": "shelabolikhinskiy-ru12d042"
+    },
+    "code": {
+      "id": "RU12D042",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.441",
+      "lon": "82.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D043",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shipunovskiy",
+      "en": "Shipunovskiy",
+      "slug": "shipunovskiy-ru12d043"
+    },
+    "code": {
+      "id": "RU12D043",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.23",
+      "lon": "82.158"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D044",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sibirskiy",
+      "en": "Sibirskiy",
+      "slug": "sibirskiy-ru12d044"
+    },
+    "code": {
+      "id": "RU12D044",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.56",
+      "lon": "83.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D045",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Slav",
+      "en": "Slav",
+      "slug": "slav-ru12d045"
+    },
+    "code": {
+      "id": "RU12D045",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.981",
+      "lon": "78.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D046",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Slavskiy",
+      "en": "Slavskiy",
+      "slug": "slavskiy-ru12d046"
+    },
+    "code": {
+      "id": "RU12D046",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.116",
+      "lon": "79.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Smolenskiy",
+      "en": "Smolenskiy",
+      "slug": "smolenskiy-ru12d002"
+    },
+    "code": {
+      "id": "RU12D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.253",
+      "lon": "84.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D047",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Soloneshenskiy",
+      "en": "Soloneshenskiy",
+      "slug": "soloneshenskiy-ru12d047"
+    },
+    "code": {
+      "id": "RU12D047",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.627",
+      "lon": "84.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D048",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Soltonskiy",
+      "en": "Soltonskiy",
+      "slug": "soltonskiy-ru12d048"
+    },
+    "code": {
+      "id": "RU12D048",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.8",
+      "lon": "86.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D049",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Suetskiy",
+      "en": "Suetskiy",
+      "slug": "suetskiy-ru12d049"
+    },
+    "code": {
+      "id": "RU12D049",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.3",
+      "lon": "79.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D050",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tabunskiy",
+      "en": "Tabunskiy",
+      "slug": "tabunskiy-ru12d050"
+    },
+    "code": {
+      "id": "RU12D050",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.926",
+      "lon": "79.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D051",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tal'menskiy",
+      "en": "Tal'menskiy",
+      "slug": "tal-menskiy-ru12d051"
+    },
+    "code": {
+      "id": "RU12D051",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.727",
+      "lon": "83.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D052",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tjumencevskiy",
+      "en": "Tjumencevskiy",
+      "slug": "tjumencevskiy-ru12d052"
+    },
+    "code": {
+      "id": "RU12D052",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.225",
+      "lon": "81.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D053",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Togul'skiy",
+      "en": "Togul'skiy",
+      "slug": "togul-skiy-ru12d053"
+    },
+    "code": {
+      "id": "RU12D053",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.501",
+      "lon": "86.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D054",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Topchikhinskiy",
+      "en": "Topchikhinskiy",
+      "slug": "topchikhinskiy-ru12d054"
+    },
+    "code": {
+      "id": "RU12D054",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.685",
+      "lon": "83.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D055",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tret'jakovskiy",
+      "en": "Tret'jakovskiy",
+      "slug": "tret-jakovskiy-ru12d055"
+    },
+    "code": {
+      "id": "RU12D055",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.9",
+      "lon": "82.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D056",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uglovskiy",
+      "en": "Uglovskiy",
+      "slug": "uglovskiy-ru12d056"
+    },
+    "code": {
+      "id": "RU12D056",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.295",
+      "lon": "80.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D057",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Kalmanskiy",
+      "en": "Ust'-Kalmanskiy",
+      "slug": "ust-kalmanskiy-ru12d057"
+    },
+    "code": {
+      "id": "RU12D057",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.971",
+      "lon": "83.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D058",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Pristanskiy",
+      "en": "Ust'-Pristanskiy",
+      "slug": "ust-pristanskiy-ru12d058"
+    },
+    "code": {
+      "id": "RU12D058",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.374",
+      "lon": "83.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D059",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Volchikhinskiy",
+      "en": "Volchikhinskiy",
+      "slug": "volchikhinskiy-ru12d059"
+    },
+    "code": {
+      "id": "RU12D059",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.011",
+      "lon": "80.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D060",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zalesovskiy",
+      "en": "Zalesovskiy",
+      "slug": "zalesovskiy-ru12d060"
+    },
+    "code": {
+      "id": "RU12D060",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.107",
+      "lon": "84.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D061",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zarinsk",
+      "en": "Zarinsk",
+      "slug": "zarinsk-ru12d061"
+    },
+    "code": {
+      "id": "RU12D061",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.701",
+      "lon": "84.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zarinskiy",
+      "en": "Zarinskiy",
+      "slug": "zarinskiy-ru12d004"
+    },
+    "code": {
+      "id": "RU12D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.954",
+      "lon": "85.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D062",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zav'jalovskiy",
+      "en": "Zav'jalovskiy",
+      "slug": "zav-jalovskiy-ru12d062"
+    },
+    "code": {
+      "id": "RU12D062",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.897",
+      "lon": "80.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D063",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zmeinogorskiy",
+      "en": "Zmeinogorskiy",
+      "slug": "zmeinogorskiy-ru12d063"
+    },
+    "code": {
+      "id": "RU12D063",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.192",
+      "lon": "82.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU12D064",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zonal'nyj",
+      "en": "Zonal'nyj",
+      "slug": "zonal-nyj-ru12d064"
+    },
+    "code": {
+      "id": "RU12D064",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU12",
+        "level": 1,
+        "name": {
+          "local": "Altai",
+          "en": "Altai",
+          "slug": "altai-ru12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.706",
+      "lon": "84.951"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

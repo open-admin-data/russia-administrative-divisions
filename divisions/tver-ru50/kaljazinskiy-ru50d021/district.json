@@ -1,0 +1,45 @@
+{
+  "id": "RU50D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kaljazinskiy",
+    "en": "Kaljazinskiy",
+    "slug": "kaljazinskiy-ru50d021"
+  },
+  "code": {
+    "id": "RU50D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.087",
+    "lon": "37.957"
+  },
+  "metadata": {},
+  "source": {}
+}

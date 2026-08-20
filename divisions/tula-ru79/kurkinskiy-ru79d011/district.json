@@ -1,0 +1,45 @@
+{
+  "id": "RU79D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kurkinskiy",
+    "en": "Kurkinskiy",
+    "slug": "kurkinskiy-ru79d011"
+  },
+  "code": {
+    "id": "RU79D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU79",
+    "level": 1,
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.479",
+    "lon": "38.567"
+  },
+  "metadata": {},
+  "source": {}
+}

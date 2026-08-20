@@ -1,0 +1,3107 @@
+[
+  {
+    "id": "RU72D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Balashikha",
+      "en": "Balashikha",
+      "slug": "balashikha-ru72d029"
+    },
+    "code": {
+      "id": "RU72D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.814",
+      "lon": "37.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bronnicy",
+      "en": "Bronnicy",
+      "slug": "bronnicy-ru72d027"
+    },
+    "code": {
+      "id": "RU72D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.418",
+      "lon": "38.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chekhovskiy",
+      "en": "Chekhovskiy",
+      "slug": "chekhovskiy-ru72d028"
+    },
+    "code": {
+      "id": "RU72D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.159",
+      "lon": "37.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chernogolovka",
+      "en": "Chernogolovka",
+      "slug": "chernogolovka-ru72d030"
+    },
+    "code": {
+      "id": "RU72D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.013",
+      "lon": "38.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dmitrovskiy",
+      "en": "Dmitrovskiy",
+      "slug": "dmitrovskiy-ru72d017"
+    },
+    "code": {
+      "id": "RU72D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.322",
+      "lon": "37.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dolgoprudnyj",
+      "en": "Dolgoprudnyj",
+      "slug": "dolgoprudnyj-ru72d031"
+    },
+    "code": {
+      "id": "RU72D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.951",
+      "lon": "37.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Domodedovo",
+      "en": "Domodedovo",
+      "slug": "domodedovo-ru72d032"
+    },
+    "code": {
+      "id": "RU72D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.342",
+      "lon": "37.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dubna",
+      "en": "Dubna",
+      "slug": "dubna-ru72d016"
+    },
+    "code": {
+      "id": "RU72D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.737",
+      "lon": "37.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Egor'evskiy",
+      "en": "Egor'evskiy",
+      "slug": "egor-evskiy-ru72d013"
+    },
+    "code": {
+      "id": "RU72D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.333",
+      "lon": "39.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ehlektrogorsk",
+      "en": "Ehlektrogorsk",
+      "slug": "ehlektrogorsk-ru72d033"
+    },
+    "code": {
+      "id": "RU72D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.881",
+      "lon": "38.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ehlektrostal'",
+      "en": "Ehlektrostal'",
+      "slug": "ehlektrostal-ru72d034"
+    },
+    "code": {
+      "id": "RU72D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.787",
+      "lon": "38.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Frjazino",
+      "en": "Frjazino",
+      "slug": "frjazino-ru72d035"
+    },
+    "code": {
+      "id": "RU72D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.961",
+      "lon": "38.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Istrinskiy",
+      "en": "Istrinskiy",
+      "slug": "istrinskiy-ru72d005"
+    },
+    "code": {
+      "id": "RU72D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.962",
+      "lon": "36.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ivanteevka",
+      "en": "Ivanteevka",
+      "slug": "ivanteevka-ru72d036"
+    },
+    "code": {
+      "id": "RU72D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.971",
+      "lon": "37.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jubilejnyj",
+      "en": "Jubilejnyj",
+      "slug": "jubilejnyj-ru72d037"
+    },
+    "code": {
+      "id": "RU72D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.939",
+      "lon": "37.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kashirskiy",
+      "en": "Kashirskiy",
+      "slug": "kashirskiy-ru72d012"
+    },
+    "code": {
+      "id": "RU72D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.76",
+      "lon": "38.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khimki",
+      "en": "Khimki",
+      "slug": "khimki-ru72d038"
+    },
+    "code": {
+      "id": "RU72D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.921",
+      "lon": "37.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D052",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Klimovsk",
+      "en": "Klimovsk",
+      "slug": "klimovsk-ru72d052"
+    },
+    "code": {
+      "id": "RU72D052",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.372",
+      "lon": "37.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Klinskiy",
+      "en": "Klinskiy",
+      "slug": "klinskiy-ru72d020"
+    },
+    "code": {
+      "id": "RU72D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.276",
+      "lon": "36.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kolomenskiy",
+      "en": "Kolomenskiy",
+      "slug": "kolomenskiy-ru72d021"
+    },
+    "code": {
+      "id": "RU72D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.109",
+      "lon": "38.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kolomna",
+      "en": "Kolomna",
+      "slug": "kolomna-ru72d039"
+    },
+    "code": {
+      "id": "RU72D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.081",
+      "lon": "38.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Koroljov",
+      "en": "Koroljov",
+      "slug": "koroljov-ru72d040"
+    },
+    "code": {
+      "id": "RU72D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.905",
+      "lon": "37.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kotel'niki",
+      "en": "Kotel'niki",
+      "slug": "kotel-niki-ru72d041"
+    },
+    "code": {
+      "id": "RU72D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.653",
+      "lon": "37.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D042",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnoarmejsk",
+      "en": "Krasnoarmejsk",
+      "slug": "krasnoarmejsk-ru72d042"
+    },
+    "code": {
+      "id": "RU72D042",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.167",
+      "lon": "38.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D053",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnoznamensk",
+      "en": "Krasnoznamensk",
+      "slug": "krasnoznamensk-ru72d053"
+    },
+    "code": {
+      "id": "RU72D053",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.59",
+      "lon": "37.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Leninskiy",
+      "en": "Leninskiy",
+      "slug": "leninskiy-ru72d022"
+    },
+    "code": {
+      "id": "RU72D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.559",
+      "lon": "37.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D054",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ljubereckij",
+      "en": "Ljubereckij",
+      "slug": "ljubereckij-ru72d054"
+    },
+    "code": {
+      "id": "RU72D054",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.665",
+      "lon": "38.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D043",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lobnja",
+      "en": "Lobnja",
+      "slug": "lobnja-ru72d043"
+    },
+    "code": {
+      "id": "RU72D043",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.028",
+      "lon": "37.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D044",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Losino-Petrovskiy",
+      "en": "Losino-Petrovskiy",
+      "slug": "losino-petrovskiy-ru72d044"
+    },
+    "code": {
+      "id": "RU72D044",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.872",
+      "lon": "38.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lotoshinskiy",
+      "en": "Lotoshinskiy",
+      "slug": "lotoshinskiy-ru72d026"
+    },
+    "code": {
+      "id": "RU72D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.287",
+      "lon": "35.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D055",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lukhovickij",
+      "en": "Lukhovickij",
+      "slug": "lukhovickij-ru72d055"
+    },
+    "code": {
+      "id": "RU72D055",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.944",
+      "lon": "39.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D045",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lytkarino",
+      "en": "Lytkarino",
+      "slug": "lytkarino-ru72d045"
+    },
+    "code": {
+      "id": "RU72D045",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.587",
+      "lon": "37.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D056",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Molodjozhnyj",
+      "en": "Molodjozhnyj",
+      "slug": "molodjozhnyj-ru72d056"
+    },
+    "code": {
+      "id": "RU72D056",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.329",
+      "lon": "36.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D057",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mozhajskiy",
+      "en": "Mozhajskiy",
+      "slug": "mozhajskiy-ru72d057"
+    },
+    "code": {
+      "id": "RU72D057",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.509",
+      "lon": "35.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D058",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mytishhinskiy",
+      "en": "Mytishhinskiy",
+      "slug": "mytishhinskiy-ru72d058"
+    },
+    "code": {
+      "id": "RU72D058",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.006",
+      "lon": "37.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Naro-Fominskiy",
+      "en": "Naro-Fominskiy",
+      "slug": "naro-fominskiy-ru72d024"
+    },
+    "code": {
+      "id": "RU72D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.384",
+      "lon": "36.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Noginskiy",
+      "en": "Noginskiy",
+      "slug": "noginskiy-ru72d002"
+    },
+    "code": {
+      "id": "RU72D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.887",
+      "lon": "38.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D060",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Odincovskiy",
+      "en": "Odincovskiy",
+      "slug": "odincovskiy-ru72d060"
+    },
+    "code": {
+      "id": "RU72D060",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.621",
+      "lon": "36.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D059",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Odintsovskiy",
+      "en": "Odintsovskiy",
+      "slug": "odintsovskiy-ru72d059"
+    },
+    "code": {
+      "id": "RU72D059",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.652",
+      "lon": "37.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D046",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Orekhovo-Zuevo",
+      "en": "Orekhovo-Zuevo",
+      "slug": "orekhovo-zuevo-ru72d046"
+    },
+    "code": {
+      "id": "RU72D046",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.809",
+      "lon": "38.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Orekhovo-Zuevskiy",
+      "en": "Orekhovo-Zuevskiy",
+      "slug": "orekhovo-zuevskiy-ru72d011"
+    },
+    "code": {
+      "id": "RU72D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.676",
+      "lon": "39.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pavlovo-Posadskiy",
+      "en": "Pavlovo-Posadskiy",
+      "slug": "pavlovo-posadskiy-ru72d001"
+    },
+    "code": {
+      "id": "RU72D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.732",
+      "lon": "38.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Podol'sk",
+      "en": "Podol'sk",
+      "slug": "podol-sk-ru72d006"
+    },
+    "code": {
+      "id": "RU72D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.432",
+      "lon": "37.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Podol'skiy",
+      "en": "Podol'skiy",
+      "slug": "podol-skiy-ru72d019"
+    },
+    "code": {
+      "id": "RU72D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.315",
+      "lon": "37.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D047",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Protvino",
+      "en": "Protvino",
+      "slug": "protvino-ru72d047"
+    },
+    "code": {
+      "id": "RU72D047",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.879",
+      "lon": "37.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D048",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pushhino",
+      "en": "Pushhino",
+      "slug": "pushhino-ru72d048"
+    },
+    "code": {
+      "id": "RU72D048",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.827",
+      "lon": "37.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pushkinskiy",
+      "en": "Pushkinskiy",
+      "slug": "pushkinskiy-ru72d008"
+    },
+    "code": {
+      "id": "RU72D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.102",
+      "lon": "37.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ramenskiy",
+      "en": "Ramenskiy",
+      "slug": "ramenskiy-ru72d009"
+    },
+    "code": {
+      "id": "RU72D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.565",
+      "lon": "38.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Reutov",
+      "en": "Reutov",
+      "slug": "reutov-ru72d010"
+    },
+    "code": {
+      "id": "RU72D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.764",
+      "lon": "37.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D049",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Roshal'",
+      "en": "Roshal'",
+      "slug": "roshal-ru72d049"
+    },
+    "code": {
+      "id": "RU72D049",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.661",
+      "lon": "39.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ruzskiy",
+      "en": "Ruzskiy",
+      "slug": "ruzskiy-ru72d014"
+    },
+    "code": {
+      "id": "RU72D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.729",
+      "lon": "36.278"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D061",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Serebrjano-Prudskiy",
+      "en": "Serebrjano-Prudskiy",
+      "slug": "serebrjano-prudskiy-ru72d061"
+    },
+    "code": {
+      "id": "RU72D061",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.483",
+      "lon": "38.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sergievo-Posadskiy",
+      "en": "Sergievo-Posadskiy",
+      "slug": "sergievo-posadskiy-ru72d003"
+    },
+    "code": {
+      "id": "RU72D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.445",
+      "lon": "38.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Serpukhov",
+      "en": "Serpukhov",
+      "slug": "serpukhov-ru72d004"
+    },
+    "code": {
+      "id": "RU72D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.919",
+      "lon": "37.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Serpukhovskiy",
+      "en": "Serpukhovskiy",
+      "slug": "serpukhovskiy-ru72d007"
+    },
+    "code": {
+      "id": "RU72D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.916",
+      "lon": "37.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D062",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shakhovskoy",
+      "en": "Shakhovskoy",
+      "slug": "shakhovskoy-ru72d062"
+    },
+    "code": {
+      "id": "RU72D062",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.967",
+      "lon": "35.464"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D063",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shaturskiy",
+      "en": "Shaturskiy",
+      "slug": "shaturskiy-ru72d063"
+    },
+    "code": {
+      "id": "RU72D063",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.417",
+      "lon": "39.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D064",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shhjolkovskiy",
+      "en": "Shhjolkovskiy",
+      "slug": "shhjolkovskiy-ru72d064"
+    },
+    "code": {
+      "id": "RU72D064",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.962",
+      "lon": "38.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Solnechnogorskiy",
+      "en": "Solnechnogorskiy",
+      "slug": "solnechnogorskiy-ru72d015"
+    },
+    "code": {
+      "id": "RU72D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.128",
+      "lon": "37.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Stupinskiy",
+      "en": "Stupinskiy",
+      "slug": "stupinskiy-ru72d025"
+    },
+    "code": {
+      "id": "RU72D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.038",
+      "lon": "38.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Taldomskiy",
+      "en": "Taldomskiy",
+      "slug": "taldomskiy-ru72d023"
+    },
+    "code": {
+      "id": "RU72D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.701",
+      "lon": "37.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D065",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vlasikha",
+      "en": "Vlasikha",
+      "slug": "vlasikha-ru72d065"
+    },
+    "code": {
+      "id": "RU72D065",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.686",
+      "lon": "37.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Volokolamskiy",
+      "en": "Volokolamskiy",
+      "slug": "volokolamskiy-ru72d018"
+    },
+    "code": {
+      "id": "RU72D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.007",
+      "lon": "35.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D066",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Voskhod",
+      "en": "Voskhod",
+      "slug": "voskhod-ru72d066"
+    },
+    "code": {
+      "id": "RU72D066",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.947",
+      "lon": "36.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D067",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zarajskiy",
+      "en": "Zarajskiy",
+      "slug": "zarajskiy-ru72d067"
+    },
+    "code": {
+      "id": "RU72D067",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.741",
+      "lon": "38.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D050",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zheleznodorozhnyj",
+      "en": "Zheleznodorozhnyj",
+      "slug": "zheleznodorozhnyj-ru72d050"
+    },
+    "code": {
+      "id": "RU72D050",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.739",
+      "lon": "37.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D068",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zhukovskiy",
+      "en": "Zhukovskiy",
+      "slug": "zhukovskiy-ru72d068"
+    },
+    "code": {
+      "id": "RU72D068",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.579",
+      "lon": "38.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D051",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zveni",
+      "en": "Zveni",
+      "slug": "zveni-ru72d051"
+    },
+    "code": {
+      "id": "RU72D051",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.725",
+      "lon": "36.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU72D069",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zvjozdnyj ok",
+      "en": "Zvjozdnyj ok",
+      "slug": "zvjozdnyj-ok-ru72d069"
+    },
+    "code": {
+      "id": "RU72D069",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU72",
+        "level": 1,
+        "name": {
+          "local": "Moscow Oblast",
+          "en": "Moscow Oblast",
+          "slug": "moscow-oblast-ru72"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.877",
+      "lon": "38.118"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

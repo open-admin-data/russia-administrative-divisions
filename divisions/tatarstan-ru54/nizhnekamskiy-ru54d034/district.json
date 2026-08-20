@@ -1,0 +1,45 @@
+{
+  "id": "RU54D034",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nizhnekamskiy",
+    "en": "Nizhnekamskiy",
+    "slug": "nizhnekamskiy-ru54d034"
+  },
+  "code": {
+    "id": "RU54D034",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.372",
+    "lon": "51.599"
+  },
+  "metadata": {},
+  "source": {}
+}

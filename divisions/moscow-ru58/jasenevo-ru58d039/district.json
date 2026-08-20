@@ -1,0 +1,45 @@
+{
+  "id": "RU58D039",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jasenevo",
+    "en": "Jasenevo",
+    "slug": "jasenevo-ru58d039"
+  },
+  "code": {
+    "id": "RU58D039",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.609",
+    "lon": "37.551"
+  },
+  "metadata": {},
+  "source": {}
+}

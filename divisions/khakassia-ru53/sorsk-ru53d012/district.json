@@ -1,0 +1,45 @@
+{
+  "id": "RU53D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sorsk",
+    "en": "Sorsk",
+    "slug": "sorsk-ru53d012"
+  },
+  "code": {
+    "id": "RU53D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU53",
+    "level": 1,
+    "name": {
+      "local": "Khakassia",
+      "en": "Khakassia",
+      "slug": "khakassia-ru53"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.1",
+    "lon": "89.978"
+  },
+  "metadata": {},
+  "source": {}
+}

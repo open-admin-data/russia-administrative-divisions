@@ -1,0 +1,99 @@
+# Vladimir — Russia Administrative Divisions
+
+> 18 districts
+> Code: RU37
+> Coordinates: 55.891, 40.836
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Gorokhoveckij
+
+Code: RU37D010, Coordinates: 56.096, 42.538
+
+
+### Gus&#39;-Khrustal&#39;nyj
+
+Code: RU37D009, Coordinates: 55.612, 40.652
+
+
+### Jur&#39;ev-Pol&#39;skiy
+
+Code: RU37D011, Coordinates: 56.597, 39.654
+
+
+### Kameshkovskiy
+
+Code: RU37D012, Coordinates: 56.335, 40.891
+
+
+### Kirzhachskiy
+
+Code: RU37D003, Coordinates: 56.138, 38.896
+
+
+### Kol&#39;chuginskiy
+
+Code: RU37D013, Coordinates: 56.299, 39.401
+
+
+### Kovrov
+
+Code: RU37D014, Coordinates: 56.36, 41.318
+
+
+### Kovrovskiy
+
+Code: RU37D001, Coordinates: 56.177, 41.421
+
+
+### Melenkovskiy
+
+Code: RU37D015, Coordinates: 55.381, 41.607
+
+
+### Murom
+
+Code: RU37D017, Coordinates: 55.574, 42.019
+
+
+### Muromskiy
+
+Code: RU37D016, Coordinates: 55.73, 42.004
+
+
+### Petushinskiy
+
+Code: RU37D004, Coordinates: 55.961, 39.469
+
+
+### Selivanovskiy
+
+Code: RU37D008, Coordinates: 55.843, 41.648
+
+
+### Sobinskiy
+
+Code: RU37D002, Coordinates: 55.982, 40.026
+
+
+### Sudogodskiy
+
+Code: RU37D007, Coordinates: 55.964, 40.962
+
+
+### Suzdal&#39;skiy
+
+Code: RU37D005, Coordinates: 56.354, 40.407
+
+
+### Vjaznikovskiy
+
+Code: RU37D018, Coordinates: 56.178, 42.005
+
+
+### Vladimir
+
+Code: RU37D006, Coordinates: 56.127, 40.398
+
+

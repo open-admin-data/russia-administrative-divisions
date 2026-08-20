@@ -1,0 +1,45 @@
+{
+  "id": "RU22D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Staromajnskiy",
+    "en": "Staromajnskiy",
+    "slug": "staromajnskiy-ru22d019"
+  },
+  "code": {
+    "id": "RU22D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU22",
+    "level": 1,
+    "name": {
+      "local": "Ulyanovsk",
+      "en": "Ulyanovsk",
+      "slug": "ulyanovsk-ru22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.612",
+    "lon": "49.204"
+  },
+  "metadata": {},
+  "source": {}
+}

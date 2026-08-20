@@ -1,0 +1,45 @@
+{
+  "id": "RU66D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Makarovskiy",
+    "en": "Makarovskiy",
+    "slug": "makarovskiy-ru66d009"
+  },
+  "code": {
+    "id": "RU66D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU66",
+    "level": 1,
+    "name": {
+      "local": "Sakhalin",
+      "en": "Sakhalin",
+      "slug": "sakhalin-ru66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "48.69",
+    "lon": "142.631"
+  },
+  "metadata": {},
+  "source": {}
+}

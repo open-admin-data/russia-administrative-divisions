@@ -1,0 +1,45 @@
+{
+  "id": "RU45D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ol'ginskiy",
+    "en": "Ol'ginskiy",
+    "slug": "ol-ginskiy-ru45d019"
+  },
+  "code": {
+    "id": "RU45D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.723",
+    "lon": "134.854"
+  },
+  "metadata": {},
+  "source": {}
+}

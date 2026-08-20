@@ -1,0 +1,45 @@
+{
+  "id": "RU49D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novotor'jal'skiy",
+    "en": "Novotor'jal'skiy",
+    "slug": "novotor-jal-skiy-ru49d010"
+  },
+  "code": {
+    "id": "RU49D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU49",
+    "level": 1,
+    "name": {
+      "local": "Mari El",
+      "en": "Mari El",
+      "slug": "mari-el-ru49"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU49",
+      "level": 1,
+      "name": {
+        "local": "Mari El",
+        "en": "Mari El",
+        "slug": "mari-el-ru49"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.027",
+    "lon": "48.695"
+  },
+  "metadata": {},
+  "source": {}
+}

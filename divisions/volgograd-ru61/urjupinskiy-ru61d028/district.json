@@ -1,0 +1,45 @@
+{
+  "id": "RU61D028",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Urjupinskiy",
+    "en": "Urjupinskiy",
+    "slug": "urjupinskiy-ru61d028"
+  },
+  "code": {
+    "id": "RU61D028",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.819",
+    "lon": "41.772"
+  },
+  "metadata": {},
+  "source": {}
+}

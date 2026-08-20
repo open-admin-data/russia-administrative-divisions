@@ -1,0 +1,45 @@
+{
+  "id": "RU18D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Monchegorskiy",
+    "en": "Monchegorskiy",
+    "slug": "monchegorskiy-ru18d004"
+  },
+  "code": {
+    "id": "RU18D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU18",
+    "level": 1,
+    "name": {
+      "local": "Murmansk",
+      "en": "Murmansk",
+      "slug": "murmansk-ru18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "67.951",
+    "lon": "32.582"
+  },
+  "metadata": {},
+  "source": {}
+}

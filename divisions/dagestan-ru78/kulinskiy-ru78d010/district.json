@@ -1,0 +1,45 @@
+{
+  "id": "RU78D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kulinskiy",
+    "en": "Kulinskiy",
+    "slug": "kulinskiy-ru78d010"
+  },
+  "code": {
+    "id": "RU78D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU78",
+    "level": 1,
+    "name": {
+      "local": "Dagestan",
+      "en": "Dagestan",
+      "slug": "dagestan-ru78"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "41.97",
+    "lon": "47.217"
+  },
+  "metadata": {},
+  "source": {}
+}

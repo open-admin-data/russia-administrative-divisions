@@ -1,0 +1,45 @@
+{
+  "id": "RU16D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kingiseppskiy",
+    "en": "Kingiseppskiy",
+    "slug": "kingiseppskiy-ru16d005"
+  },
+  "code": {
+    "id": "RU16D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU16",
+    "level": 1,
+    "name": {
+      "local": "Leningrad",
+      "en": "Leningrad",
+      "slug": "leningrad-ru16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU16",
+      "level": 1,
+      "name": {
+        "local": "Leningrad",
+        "en": "Leningrad",
+        "slug": "leningrad-ru16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.509",
+    "lon": "28.647"
+  },
+  "metadata": {},
+  "source": {}
+}

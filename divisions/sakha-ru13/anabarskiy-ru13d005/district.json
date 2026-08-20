@@ -1,0 +1,45 @@
+{
+  "id": "RU13D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Anabarskiy",
+    "en": "Anabarskiy",
+    "slug": "anabarskiy-ru13d005"
+  },
+  "code": {
+    "id": "RU13D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "73.689",
+    "lon": "110.975"
+  },
+  "metadata": {},
+  "source": {}
+}

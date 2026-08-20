@@ -1,0 +1,45 @@
+{
+  "id": "RU40D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Atkarskiy",
+    "en": "Atkarskiy",
+    "slug": "atkarskiy-ru40d008"
+  },
+  "code": {
+    "id": "RU40D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.853",
+    "lon": "45"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU44D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nozhaj-Jurtovskiy",
+    "en": "Nozhaj-Jurtovskiy",
+    "slug": "nozhaj-jurtovskiy-ru44d009"
+  },
+  "code": {
+    "id": "RU44D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU44",
+    "level": 1,
+    "name": {
+      "local": "Chechnya",
+      "en": "Chechnya",
+      "slug": "chechnya-ru44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU44",
+      "level": 1,
+      "name": {
+        "local": "Chechnya",
+        "en": "Chechnya",
+        "slug": "chechnya-ru44"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.021",
+    "lon": "46.356"
+  },
+  "metadata": {},
+  "source": {}
+}

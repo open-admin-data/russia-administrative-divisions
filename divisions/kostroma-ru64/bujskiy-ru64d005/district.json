@@ -1,0 +1,45 @@
+{
+  "id": "RU64D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bujskiy",
+    "en": "Bujskiy",
+    "slug": "bujskiy-ru64d005"
+  },
+  "code": {
+    "id": "RU64D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU64",
+    "level": 1,
+    "name": {
+      "local": "Kostroma",
+      "en": "Kostroma",
+      "slug": "kostroma-ru64"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU64",
+      "level": 1,
+      "name": {
+        "local": "Kostroma",
+        "en": "Kostroma",
+        "slug": "kostroma-ru64"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.703",
+    "lon": "41.504"
+  },
+  "metadata": {},
+  "source": {}
+}

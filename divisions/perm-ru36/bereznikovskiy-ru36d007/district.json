@@ -1,0 +1,45 @@
+{
+  "id": "RU36D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bereznikovskiy",
+    "en": "Bereznikovskiy",
+    "slug": "bereznikovskiy-ru36d007"
+  },
+  "code": {
+    "id": "RU36D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU36",
+    "level": 1,
+    "name": {
+      "local": "Perm",
+      "en": "Perm",
+      "slug": "perm-ru36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.416",
+    "lon": "56.804"
+  },
+  "metadata": {},
+  "source": {}
+}

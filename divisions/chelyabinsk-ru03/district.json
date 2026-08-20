@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "RU03D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Agapovskiy",
+      "en": "Agapovskiy",
+      "slug": "agapovskiy-ru03d007"
+    },
+    "code": {
+      "id": "RU03D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.243",
+      "lon": "59.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Argajashskiy",
+      "en": "Argajashskiy",
+      "slug": "argajashskiy-ru03d008"
+    },
+    "code": {
+      "id": "RU03D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.356",
+      "lon": "60.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ashinskiy",
+      "en": "Ashinskiy",
+      "slug": "ashinskiy-ru03d006"
+    },
+    "code": {
+      "id": "RU03D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.059",
+      "lon": "57.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bredinskiy",
+      "en": "Bredinskiy",
+      "slug": "bredinskiy-ru03d009"
+    },
+    "code": {
+      "id": "RU03D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.441",
+      "lon": "60.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chebarkul'skiy",
+      "en": "Chebarkul'skiy",
+      "slug": "chebarkul-skiy-ru03d010"
+    },
+    "code": {
+      "id": "RU03D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.986",
+      "lon": "60.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cheljabinskiy",
+      "en": "Cheljabinskiy",
+      "slug": "cheljabinskiy-ru03d011"
+    },
+    "code": {
+      "id": "RU03D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.165",
+      "lon": "61.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chesmenskiy",
+      "en": "Chesmenskiy",
+      "slug": "chesmenskiy-ru03d012"
+    },
+    "code": {
+      "id": "RU03D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.68",
+      "lon": "60.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Emanzhelinskiy",
+      "en": "Emanzhelinskiy",
+      "slug": "emanzhelinskiy-ru03d013"
+    },
+    "code": {
+      "id": "RU03D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.754",
+      "lon": "61.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Etkul'skiy",
+      "en": "Etkul'skiy",
+      "slug": "etkul-skiy-ru03d014"
+    },
+    "code": {
+      "id": "RU03D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.776",
+      "lon": "61.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Juzhnoural'skiy",
+      "en": "Juzhnoural'skiy",
+      "slug": "juzhnoural-skiy-ru03d015"
+    },
+    "code": {
+      "id": "RU03D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.45",
+      "lon": "61.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karabashskiy",
+      "en": "Karabashskiy",
+      "slug": "karabashskiy-ru03d016"
+    },
+    "code": {
+      "id": "RU03D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.516",
+      "lon": "60.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kartalinskiy",
+      "en": "Kartalinskiy",
+      "slug": "kartalinskiy-ru03d017"
+    },
+    "code": {
+      "id": "RU03D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.031",
+      "lon": "60.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kaslinskiy",
+      "en": "Kaslinskiy",
+      "slug": "kaslinskiy-ru03d018"
+    },
+    "code": {
+      "id": "RU03D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.137",
+      "lon": "61.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Katav-Ivanovskiy",
+      "en": "Katav-Ivanovskiy",
+      "slug": "katav-ivanovskiy-ru03d004"
+    },
+    "code": {
+      "id": "RU03D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.652",
+      "lon": "58.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kizil'skiy",
+      "en": "Kizil'skiy",
+      "slug": "kizil-skiy-ru03d019"
+    },
+    "code": {
+      "id": "RU03D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.749",
+      "lon": "59.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kopejskiy",
+      "en": "Kopejskiy",
+      "slug": "kopejskiy-ru03d020"
+    },
+    "code": {
+      "id": "RU03D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.005",
+      "lon": "61.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Korkinskiy",
+      "en": "Korkinskiy",
+      "slug": "korkinskiy-ru03d021"
+    },
+    "code": {
+      "id": "RU03D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.904",
+      "lon": "61.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnoarmejskiy",
+      "en": "Krasnoarmejskiy",
+      "slug": "krasnoarmejskiy-ru03d022"
+    },
+    "code": {
+      "id": "RU03D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.654",
+      "lon": "62.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kunashakskiy",
+      "en": "Kunashakskiy",
+      "slug": "kunashakskiy-ru03d023"
+    },
+    "code": {
+      "id": "RU03D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.78",
+      "lon": "61.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kusinskiy",
+      "en": "Kusinskiy",
+      "slug": "kusinskiy-ru03d024"
+    },
+    "code": {
+      "id": "RU03D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.4",
+      "lon": "59.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kyshtymskiy",
+      "en": "Kyshtymskiy",
+      "slug": "kyshtymskiy-ru03d025"
+    },
+    "code": {
+      "id": "RU03D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.714",
+      "lon": "60.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lokomotivnyj",
+      "en": "Lokomotivnyj",
+      "slug": "lokomotivnyj-ru03d026"
+    },
+    "code": {
+      "id": "RU03D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.041",
+      "lon": "60.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Magnitogorskiy",
+      "en": "Magnitogorskiy",
+      "slug": "magnitogorskiy-ru03d003"
+    },
+    "code": {
+      "id": "RU03D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.409",
+      "lon": "59.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Miasskiy",
+      "en": "Miasskiy",
+      "slug": "miasskiy-ru03d027"
+    },
+    "code": {
+      "id": "RU03D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.069",
+      "lon": "60.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nagajbakskiy",
+      "en": "Nagajbakskiy",
+      "slug": "nagajbakskiy-ru03d028"
+    },
+    "code": {
+      "id": "RU03D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.528",
+      "lon": "59.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Njazepetrovskiy",
+      "en": "Njazepetrovskiy",
+      "slug": "njazepetrovskiy-ru03d029"
+    },
+    "code": {
+      "id": "RU03D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.959",
+      "lon": "59.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ozerskiy",
+      "en": "Ozerskiy",
+      "slug": "ozerskiy-ru03d002"
+    },
+    "code": {
+      "id": "RU03D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.689",
+      "lon": "60.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Plastovskiy",
+      "en": "Plastovskiy",
+      "slug": "plastovskiy-ru03d030"
+    },
+    "code": {
+      "id": "RU03D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.362",
+      "lon": "60.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Satkinskiy",
+      "en": "Satkinskiy",
+      "slug": "satkinskiy-ru03d001"
+    },
+    "code": {
+      "id": "RU03D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.964",
+      "lon": "59.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Snezhinskiy",
+      "en": "Snezhinskiy",
+      "slug": "snezhinskiy-ru03d031"
+    },
+    "code": {
+      "id": "RU03D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.118",
+      "lon": "60.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sosnovskiy",
+      "en": "Sosnovskiy",
+      "slug": "sosnovskiy-ru03d005"
+    },
+    "code": {
+      "id": "RU03D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.203",
+      "lon": "61.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Trekhgornyj",
+      "en": "Trekhgornyj",
+      "slug": "trekhgornyj-ru03d032"
+    },
+    "code": {
+      "id": "RU03D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.793",
+      "lon": "58.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Troickij",
+      "en": "Troickij",
+      "slug": "troickij-ru03d033"
+    },
+    "code": {
+      "id": "RU03D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.067",
+      "lon": "61.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ujskiy",
+      "en": "Ujskiy",
+      "slug": "ujskiy-ru03d034"
+    },
+    "code": {
+      "id": "RU03D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.37",
+      "lon": "60.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Katavskiy",
+      "en": "Ust'-Katavskiy",
+      "slug": "ust-katavskiy-ru03d035"
+    },
+    "code": {
+      "id": "RU03D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.988",
+      "lon": "58.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uvel'skiy",
+      "en": "Uvel'skiy",
+      "slug": "uvel-skiy-ru03d036"
+    },
+    "code": {
+      "id": "RU03D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.487",
+      "lon": "61.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Varnenskiy",
+      "en": "Varnenskiy",
+      "slug": "varnenskiy-ru03d037"
+    },
+    "code": {
+      "id": "RU03D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.445",
+      "lon": "60.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhneufalejskiy",
+      "en": "Verkhneufalejskiy",
+      "slug": "verkhneufalejskiy-ru03d038"
+    },
+    "code": {
+      "id": "RU03D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.027",
+      "lon": "60.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhneural'skiy",
+      "en": "Verkhneural'skiy",
+      "slug": "verkhneural-skiy-ru03d039"
+    },
+    "code": {
+      "id": "RU03D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.916",
+      "lon": "59.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU03D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zlatoustovskiy",
+      "en": "Zlatoustovskiy",
+      "slug": "zlatoustovskiy-ru03d040"
+    },
+    "code": {
+      "id": "RU03D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU03",
+        "level": 1,
+        "name": {
+          "local": "Chelyabinsk",
+          "en": "Chelyabinsk",
+          "slug": "chelyabinsk-ru03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.038",
+      "lon": "59.495"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "RU66D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Smirnykhovskiy",
+    "en": "Smirnykhovskiy",
+    "slug": "smirnykhovskiy-ru66d013"
+  },
+  "code": {
+    "id": "RU66D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU66",
+    "level": 1,
+    "name": {
+      "local": "Sakhalin",
+      "en": "Sakhalin",
+      "slug": "sakhalin-ru66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.026",
+    "lon": "143.161"
+  },
+  "metadata": {},
+  "source": {}
+}

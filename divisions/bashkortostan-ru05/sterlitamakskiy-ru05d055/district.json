@@ -1,0 +1,45 @@
+{
+  "id": "RU05D055",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sterlitamakskiy",
+    "en": "Sterlitamakskiy",
+    "slug": "sterlitamakskiy-ru05d055"
+  },
+  "code": {
+    "id": "RU05D055",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.603",
+    "lon": "55.709"
+  },
+  "metadata": {},
+  "source": {}
+}

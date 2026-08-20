@@ -1,0 +1,45 @@
+{
+  "id": "RU19D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ruzaevskiy",
+    "en": "Ruzaevskiy",
+    "slug": "ruzaevskiy-ru19d018"
+  },
+  "code": {
+    "id": "RU19D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.091",
+    "lon": "44.748"
+  },
+  "metadata": {},
+  "source": {}
+}

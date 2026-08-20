@@ -1,0 +1,45 @@
+{
+  "id": "RU01D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kljavlinskiy",
+    "en": "Kljavlinskiy",
+    "slug": "kljavlinskiy-ru01d022"
+  },
+  "code": {
+    "id": "RU01D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU01",
+    "level": 1,
+    "name": {
+      "local": "Samara",
+      "en": "Samara",
+      "slug": "samara-ru01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.263",
+    "lon": "51.988"
+  },
+  "metadata": {},
+  "source": {}
+}

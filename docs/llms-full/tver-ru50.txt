@@ -1,0 +1,219 @@
+# Tver — Russia Administrative Divisions
+
+> 42 districts
+> Code: RU50
+> Coordinates: 57.071, 34.449
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Andreapol&#39;skiy
+
+Code: RU50D006, Coordinates: 56.812, 31.936
+
+
+### Bel&#39;skiy
+
+Code: RU50D016, Coordinates: 55.827, 33.055
+
+
+### Bezheckij
+
+Code: RU50D017, Coordinates: 57.705, 36.556
+
+
+### Bologovskiy
+
+Code: RU50D014, Coordinates: 57.941, 34.037
+
+
+### Firovskiy
+
+Code: RU50D018, Coordinates: 57.484, 33.71
+
+
+### Kalininskiy
+
+Code: RU50D009, Coordinates: 56.617, 35.814
+
+
+### Kaljazinskiy
+
+Code: RU50D021, Coordinates: 57.087, 37.957
+
+
+### Kashinskiy
+
+Code: RU50D013, Coordinates: 57.329, 37.55
+
+
+### Kesovogorskiy
+
+Code: RU50D022, Coordinates: 57.585, 37.291
+
+
+### Kimrskiy
+
+Code: RU50D005, Coordinates: 56.989, 37.086
+
+
+### Kimry
+
+Code: RU50D019, Coordinates: 56.863, 37.363
+
+
+### Konakovskiy
+
+Code: RU50D002, Coordinates: 56.681, 36.646
+
+
+### Krasnokholmskiy
+
+Code: RU50D023, Coordinates: 58.128, 37.182
+
+
+### Kuvshinovskiy
+
+Code: RU50D024, Coordinates: 57.043, 34.124
+
+
+### Likhoslavl&#39;skiy
+
+Code: RU50D011, Coordinates: 57.26, 35.558
+
+
+### Maksatikhinskiy
+
+Code: RU50D025, Coordinates: 57.822, 35.901
+
+
+### Molokovskiy
+
+Code: RU50D026, Coordinates: 58.132, 36.653
+
+
+### Nelidovskiy
+
+Code: RU50D003, Coordinates: 56.225, 32.749
+
+
+### Oleninskiy
+
+Code: RU50D027, Coordinates: 56.217, 33.468
+
+
+### Ostashkovskiy
+
+Code: RU50D001, Coordinates: 57.209, 33.322
+
+
+### Ozjornyj
+
+Code: RU50D028, Coordinates: 57.712, 33.745
+
+
+### Penovskiy
+
+Code: RU50D004, Coordinates: 56.954, 32.48
+
+
+### Rameshkovskiy
+
+Code: RU50D029, Coordinates: 57.262, 36.265
+
+
+### Rzhev
+
+Code: RU50D030, Coordinates: 56.257, 34.339
+
+
+### Rzhevskiy
+
+Code: RU50D012, Coordinates: 56.388, 34.056
+
+
+### Sandovskiy
+
+Code: RU50D031, Coordinates: 58.393, 36.513
+
+
+### Selizharovskiy
+
+Code: RU50D015, Coordinates: 56.766, 33.501
+
+
+### Sonkovskiy
+
+Code: RU50D032, Coordinates: 57.769, 37.153
+
+
+### Spirovskiy
+
+Code: RU50D033, Coordinates: 57.468, 35.18
+
+
+### Starickij
+
+Code: RU50D034, Coordinates: 56.531, 34.728
+
+
+### Toropeckij
+
+Code: RU50D035, Coordinates: 56.606, 31.398
+
+
+### Torzhok
+
+Code: RU50D020, Coordinates: 57.048, 34.974
+
+
+### Torzhokskiy
+
+Code: RU50D008, Coordinates: 56.807, 34.961
+
+
+### Tver&#39;
+
+Code: RU50D010, Coordinates: 56.849, 35.914
+
+
+### Udomel&#39;skiy
+
+Code: RU50D036, Coordinates: 58.036, 34.891
+
+
+### Udomlja
+
+Code: RU50D037, Coordinates: 57.877, 35.006
+
+
+### Ves&#39;egonskiy
+
+Code: RU50D007, Coordinates: 58.578, 37.046
+
+
+### Vyshnevolockij
+
+Code: RU50D038, Coordinates: 57.477, 34.305
+
+
+### Vyshnij Volochek
+
+Code: RU50D039, Coordinates: 57.572, 34.562
+
+
+### Zapadnodvinskiy
+
+Code: RU50D040, Coordinates: 56.13, 31.829
+
+
+### Zharkovskiy
+
+Code: RU50D041, Coordinates: 55.885, 32.239
+
+
+### Zubcovskiy
+
+Code: RU50D042, Coordinates: 56.138, 34.92
+
+

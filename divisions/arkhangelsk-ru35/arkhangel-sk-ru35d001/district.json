@@ -1,0 +1,45 @@
+{
+  "id": "RU35D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Arkhangel'sk",
+    "en": "Arkhangel'sk",
+    "slug": "arkhangel-sk-ru35d001"
+  },
+  "code": {
+    "id": "RU35D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU35",
+    "level": 1,
+    "name": {
+      "local": "Arkhangelsk",
+      "en": "Arkhangelsk",
+      "slug": "arkhangelsk-ru35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "64.506",
+    "lon": "40.642"
+  },
+  "metadata": {},
+  "source": {}
+}

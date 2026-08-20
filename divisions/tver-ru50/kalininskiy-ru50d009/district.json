@@ -1,0 +1,45 @@
+{
+  "id": "RU50D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kalininskiy",
+    "en": "Kalininskiy",
+    "slug": "kalininskiy-ru50d009"
+  },
+  "code": {
+    "id": "RU50D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.617",
+    "lon": "35.814"
+  },
+  "metadata": {},
+  "source": {}
+}

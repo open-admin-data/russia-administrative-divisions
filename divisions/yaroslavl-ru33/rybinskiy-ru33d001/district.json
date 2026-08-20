@@ -1,0 +1,45 @@
+{
+  "id": "RU33D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rybinskiy",
+    "en": "Rybinskiy",
+    "slug": "rybinskiy-ru33d001"
+  },
+  "code": {
+    "id": "RU33D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU33",
+    "level": 1,
+    "name": {
+      "local": "Yaroslavl",
+      "en": "Yaroslavl",
+      "slug": "yaroslavl-ru33"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU33",
+      "level": 1,
+      "name": {
+        "local": "Yaroslavl",
+        "en": "Yaroslavl",
+        "slug": "yaroslavl-ru33"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.152",
+    "lon": "38.784"
+  },
+  "metadata": {},
+  "source": {}
+}

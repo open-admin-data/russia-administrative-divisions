@@ -1,0 +1,45 @@
+{
+  "id": "RU48D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mongun-Tajginskiy",
+    "en": "Mongun-Tajginskiy",
+    "slug": "mongun-tajginskiy-ru48d011"
+  },
+  "code": {
+    "id": "RU48D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU48",
+    "level": 1,
+    "name": {
+      "local": "Tuva",
+      "en": "Tuva",
+      "slug": "tuva-ru48"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.29",
+    "lon": "90.066"
+  },
+  "metadata": {},
+  "source": {}
+}

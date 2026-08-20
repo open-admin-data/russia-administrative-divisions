@@ -1,0 +1,45 @@
+{
+  "id": "RU32D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Elizovskiy",
+    "en": "Elizovskiy",
+    "slug": "elizovskiy-ru32d005"
+  },
+  "code": {
+    "id": "RU32D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU32",
+    "level": 1,
+    "name": {
+      "local": "Kamchatka",
+      "en": "Kamchatka",
+      "slug": "kamchatka-ru32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU32",
+      "level": 1,
+      "name": {
+        "local": "Kamchatka",
+        "en": "Kamchatka",
+        "slug": "kamchatka-ru32"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.83",
+    "lon": "159.24"
+  },
+  "metadata": {},
+  "source": {}
+}

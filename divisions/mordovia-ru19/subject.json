@@ -1,0 +1,33 @@
+{
+  "id": "RU19",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Mordovia",
+    "en": "Mordovia",
+    "slug": "mordovia-ru19"
+  },
+  "code": {
+    "id": "RU19",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.145",
+    "lon": "44.24"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/mordovia-ru19/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

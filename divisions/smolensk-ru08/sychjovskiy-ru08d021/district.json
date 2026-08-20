@@ -1,0 +1,45 @@
+{
+  "id": "RU08D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sychjovskiy",
+    "en": "Sychjovskiy",
+    "slug": "sychjovskiy-ru08d021"
+  },
+  "code": {
+    "id": "RU08D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU08",
+    "level": 1,
+    "name": {
+      "local": "Smolensk",
+      "en": "Smolensk",
+      "slug": "smolensk-ru08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.875",
+    "lon": "34.146"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RU01",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Samara",
+    "en": "Samara",
+    "slug": "samara-ru01"
+  },
+  "code": {
+    "id": "RU01",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 34
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.061",
+    "lon": "50.622"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/samara-ru01/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

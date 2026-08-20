@@ -1,0 +1,229 @@
+# Tatarstan — Russia Administrative Divisions
+
+> 44 districts
+> Code: RU54
+> Coordinates: 55.371, 50.573
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Agryzskiy
+
+Code: RU54D010, Coordinates: 56.03, 52.997
+
+
+### Aksubaevskiy
+
+Code: RU54D011, Coordinates: 54.843, 50.841
+
+
+### Aktanyshskiy
+
+Code: RU54D012, Coordinates: 55.669, 53.752
+
+
+### Al&#39;keevskiy
+
+Code: RU54D013, Coordinates: 54.81, 49.914
+
+
+### Al&#39;met&#39;evskiy
+
+Code: RU54D014, Coordinates: 54.926, 52.113
+
+
+### Apastovskiy
+
+Code: RU54D015, Coordinates: 55.226, 48.534
+
+
+### Arskiy
+
+Code: RU54D016, Coordinates: 56.158, 49.863
+
+
+### Atninskiy
+
+Code: RU54D017, Coordinates: 56.273, 49.456
+
+
+### Aznakaevskiy
+
+Code: RU54D018, Coordinates: 54.942, 53.022
+
+
+### Baltasinskiy
+
+Code: RU54D019, Coordinates: 56.427, 50.282
+
+
+### Bavlinskiy
+
+Code: RU54D020, Coordinates: 54.25, 53.28
+
+
+### Bugul&#39;minskiy
+
+Code: RU54D001, Coordinates: 54.503, 52.859
+
+
+### Buinskiy
+
+Code: RU54D009, Coordinates: 54.922, 48.251
+
+
+### Cheremshanskiy
+
+Code: RU54D021, Coordinates: 54.807, 51.407
+
+
+### Chistopol&#39;skiy
+
+Code: RU54D022, Coordinates: 55.244, 50.726
+
+
+### Drozhzhanovskiy
+
+Code: RU54D023, Coordinates: 54.7, 47.52
+
+
+### Elabuzhskiy
+
+Code: RU54D024, Coordinates: 55.801, 51.624
+
+
+### Jutazinskiy
+
+Code: RU54D025, Coordinates: 54.643, 53.351
+
+
+### Kajbickij
+
+Code: RU54D026, Coordinates: 55.392, 48.127
+
+
+### Kamsko-Ust&#39;inskiy
+
+Code: RU54D027, Coordinates: 55.239, 49.011
+
+
+### Kazan&#39;
+
+Code: RU54D006, Coordinates: 55.796, 49.135
+
+
+### Kukmorskiy
+
+Code: RU54D028, Coordinates: 56.076, 50.849
+
+
+### Laishevskiy
+
+Code: RU54D005, Coordinates: 55.454, 49.414
+
+
+### Leninogorskiy
+
+Code: RU54D029, Coordinates: 54.575, 52.094
+
+
+### Mamadyshskiy
+
+Code: RU54D030, Coordinates: 55.726, 51.144
+
+
+### Mendeleevskiy
+
+Code: RU54D031, Coordinates: 55.946, 52.387
+
+
+### Menzelinskiy
+
+Code: RU54D004, Coordinates: 55.654, 53.088
+
+
+### Musljumovskiy
+
+Code: RU54D032, Coordinates: 55.313, 53.198
+
+
+### Naberezhnye Chelny
+
+Code: RU54D033, Coordinates: 55.729, 52.44
+
+
+### Nizhnekamskiy
+
+Code: RU54D034, Coordinates: 55.372, 51.599
+
+
+### Novosheshminskiy
+
+Code: RU54D035, Coordinates: 55.073, 51.215
+
+
+### Nurlatskiy
+
+Code: RU54D036, Coordinates: 54.598, 50.472
+
+
+### Pestrechinskiy
+
+Code: RU54D037, Coordinates: 55.773, 49.754
+
+
+### Rybno-Slobodskiy
+
+Code: RU54D038, Coordinates: 55.558, 50.398
+
+
+### Sabinskiy
+
+Code: RU54D039, Coordinates: 56.013, 50.486
+
+
+### Sarmanovskiy
+
+Code: RU54D040, Coordinates: 55.252, 52.679
+
+
+### Spasskiy
+
+Code: RU54D008, Coordinates: 54.985, 49.43
+
+
+### Tetjushskiy
+
+Code: RU54D041, Coordinates: 54.826, 48.724
+
+
+### Tjuljachinskiy
+
+Code: RU54D042, Coordinates: 55.831, 50.28
+
+
+### Tukaevskiy
+
+Code: RU54D002, Coordinates: 55.554, 52.549
+
+
+### Verkhneuslonskiy
+
+Code: RU54D007, Coordinates: 55.594, 48.748
+
+
+### Vysokogorskiy
+
+Code: RU54D043, Coordinates: 56.021, 49.313
+
+
+### Zainskiy
+
+Code: RU54D044, Coordinates: 55.301, 52.104
+
+
+### Zelenodol&#39;skiy
+
+Code: RU54D003, Coordinates: 55.831, 48.544
+
+

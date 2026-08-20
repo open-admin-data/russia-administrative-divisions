@@ -1,0 +1,45 @@
+{
+  "id": "RU72D032",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Domodedovo",
+    "en": "Domodedovo",
+    "slug": "domodedovo-ru72d032"
+  },
+  "code": {
+    "id": "RU72D032",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.342",
+    "lon": "37.832"
+  },
+  "metadata": {},
+  "source": {}
+}

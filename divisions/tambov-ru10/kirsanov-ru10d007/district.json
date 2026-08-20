@@ -1,0 +1,45 @@
+{
+  "id": "RU10D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kirsanov",
+    "en": "Kirsanov",
+    "slug": "kirsanov-ru10d007"
+  },
+  "code": {
+    "id": "RU10D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU10",
+    "level": 1,
+    "name": {
+      "local": "Tambov",
+      "en": "Tambov",
+      "slug": "tambov-ru10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.658",
+    "lon": "42.723"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU62D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Polysaevo",
+    "en": "Polysaevo",
+    "slug": "polysaevo-ru62d024"
+  },
+  "code": {
+    "id": "RU62D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU62",
+    "level": 1,
+    "name": {
+      "local": "Kemerovo",
+      "en": "Kemerovo",
+      "slug": "kemerovo-ru62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.586",
+    "lon": "86.256"
+  },
+  "metadata": {},
+  "source": {}
+}

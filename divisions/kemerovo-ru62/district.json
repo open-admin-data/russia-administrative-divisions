@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "RU62D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anzhero-Sudzhensk",
+      "en": "Anzhero-Sudzhensk",
+      "slug": "anzhero-sudzhensk-ru62d004"
+    },
+    "code": {
+      "id": "RU62D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.08",
+      "lon": "86.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belovo",
+      "en": "Belovo",
+      "slug": "belovo-ru62d005"
+    },
+    "code": {
+      "id": "RU62D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.37",
+      "lon": "86.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belovskiy",
+      "en": "Belovskiy",
+      "slug": "belovskiy-ru62d003"
+    },
+    "code": {
+      "id": "RU62D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.467",
+      "lon": "86.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chebulinskiy",
+      "en": "Chebulinskiy",
+      "slug": "chebulinskiy-ru62d006"
+    },
+    "code": {
+      "id": "RU62D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.814",
+      "lon": "87.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Izhmorskiy",
+      "en": "Izhmorskiy",
+      "slug": "izhmorskiy-ru62d007"
+    },
+    "code": {
+      "id": "RU62D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.118",
+      "lon": "86.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jajskiy",
+      "en": "Jajskiy",
+      "slug": "jajskiy-ru62d008"
+    },
+    "code": {
+      "id": "RU62D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.319",
+      "lon": "86.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jashkinskiy",
+      "en": "Jashkinskiy",
+      "slug": "jashkinskiy-ru62d009"
+    },
+    "code": {
+      "id": "RU62D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.94",
+      "lon": "85.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jurga",
+      "en": "Jurga",
+      "slug": "jurga-ru62d010"
+    },
+    "code": {
+      "id": "RU62D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.728",
+      "lon": "84.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jurginskiy",
+      "en": "Jurginskiy",
+      "slug": "jurginskiy-ru62d011"
+    },
+    "code": {
+      "id": "RU62D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.913",
+      "lon": "84.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kaltan",
+      "en": "Kaltan",
+      "slug": "kaltan-ru62d012"
+    },
+    "code": {
+      "id": "RU62D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.534",
+      "lon": "87.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kemerovo",
+      "en": "Kemerovo",
+      "slug": "kemerovo-ru62d013"
+    },
+    "code": {
+      "id": "RU62D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.36",
+      "lon": "86.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kemerovskiy",
+      "en": "Kemerovskiy",
+      "slug": "kemerovskiy-ru62d001"
+    },
+    "code": {
+      "id": "RU62D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.577",
+      "lon": "86.505"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kiseljovsk",
+      "en": "Kiseljovsk",
+      "slug": "kiseljovsk-ru62d014"
+    },
+    "code": {
+      "id": "RU62D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.029",
+      "lon": "86.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krapivinskiy",
+      "en": "Krapivinskiy",
+      "slug": "krapivinskiy-ru62d015"
+    },
+    "code": {
+      "id": "RU62D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.967",
+      "lon": "87.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnobrodskiy",
+      "en": "Krasnobrodskiy",
+      "slug": "krasnobrodskiy-ru62d016"
+    },
+    "code": {
+      "id": "RU62D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.16",
+      "lon": "86.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Leninsk-Kuzneckij",
+      "en": "Leninsk-Kuzneckij",
+      "slug": "leninsk-kuzneckij-ru62d017"
+    },
+    "code": {
+      "id": "RU62D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.655",
+      "lon": "85.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mariinskiy",
+      "en": "Mariinskiy",
+      "slug": "mariinskiy-ru62d018"
+    },
+    "code": {
+      "id": "RU62D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.367",
+      "lon": "87.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mezhdurechensk",
+      "en": "Mezhdurechensk",
+      "slug": "mezhdurechensk-ru62d019"
+    },
+    "code": {
+      "id": "RU62D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.829",
+      "lon": "88.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Myski",
+      "en": "Myski",
+      "slug": "myski-ru62d020"
+    },
+    "code": {
+      "id": "RU62D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.715",
+      "lon": "87.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novokuzneck",
+      "en": "Novokuzneck",
+      "slug": "novokuzneck-ru62d022"
+    },
+    "code": {
+      "id": "RU62D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.771",
+      "lon": "87.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novokuzneckij",
+      "en": "Novokuzneckij",
+      "slug": "novokuzneckij-ru62d021"
+    },
+    "code": {
+      "id": "RU62D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.139",
+      "lon": "87.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Osinniki",
+      "en": "Osinniki",
+      "slug": "osinniki-ru62d023"
+    },
+    "code": {
+      "id": "RU62D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.629",
+      "lon": "87.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Polysaevo",
+      "en": "Polysaevo",
+      "slug": "polysaevo-ru62d024"
+    },
+    "code": {
+      "id": "RU62D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.586",
+      "lon": "86.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Prokop'evsk",
+      "en": "Prokop'evsk",
+      "slug": "prokop-evsk-ru62d026"
+    },
+    "code": {
+      "id": "RU62D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.881",
+      "lon": "86.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Prokop'evskiy",
+      "en": "Prokop'evskiy",
+      "slug": "prokop-evskiy-ru62d025"
+    },
+    "code": {
+      "id": "RU62D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.19",
+      "lon": "86.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Promyshlennovskiy",
+      "en": "Promyshlennovskiy",
+      "slug": "promyshlennovskiy-ru62d027"
+    },
+    "code": {
+      "id": "RU62D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.894",
+      "lon": "85.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tajga",
+      "en": "Tajga",
+      "slug": "tajga-ru62d028"
+    },
+    "code": {
+      "id": "RU62D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.065",
+      "lon": "85.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tashtagol'skiy",
+      "en": "Tashtagol'skiy",
+      "slug": "tashtagol-skiy-ru62d002"
+    },
+    "code": {
+      "id": "RU62D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.835",
+      "lon": "88.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tjazhinskiy",
+      "en": "Tjazhinskiy",
+      "slug": "tjazhinskiy-ru62d029"
+    },
+    "code": {
+      "id": "RU62D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.107",
+      "lon": "88.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU62D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Topkinskiy",
+      "en": "Topkinskiy",
+      "slug": "topkinskiy-ru62d030"
+    },
+    "code": {
+      "id": "RU62D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU62",
+        "level": 1,
+        "name": {
+          "local": "Kemerovo",
+          "en": "Kemerovo",
+          "slug": "kemerovo-ru62"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.323",
+      "lon": "85.411"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

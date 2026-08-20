@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "RU63D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alatyr'",
+      "en": "Alatyr'",
+      "slug": "alatyr-ru63d008"
+    },
+    "code": {
+      "id": "RU63D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.846",
+      "lon": "46.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alatyrskiy",
+      "en": "Alatyrskiy",
+      "slug": "alatyrskiy-ru63d003"
+    },
+    "code": {
+      "id": "RU63D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.885",
+      "lon": "46.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alikovskiy",
+      "en": "Alikovskiy",
+      "slug": "alikovskiy-ru63d004"
+    },
+    "code": {
+      "id": "RU63D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.743",
+      "lon": "46.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Batyrevskiy",
+      "en": "Batyrevskiy",
+      "slug": "batyrevskiy-ru63d005"
+    },
+    "code": {
+      "id": "RU63D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.02",
+      "lon": "47.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cheboksarskiy",
+      "en": "Cheboksarskiy",
+      "slug": "cheboksarskiy-ru63d006"
+    },
+    "code": {
+      "id": "RU63D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.986",
+      "lon": "47.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cheboksary",
+      "en": "Cheboksary",
+      "slug": "cheboksary-ru63d002"
+    },
+    "code": {
+      "id": "RU63D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.131",
+      "lon": "47.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Civil'skiy",
+      "en": "Civil'skiy",
+      "slug": "civil-skiy-ru63d007"
+    },
+    "code": {
+      "id": "RU63D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.833",
+      "lon": "47.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ibresinskiy",
+      "en": "Ibresinskiy",
+      "slug": "ibresinskiy-ru63d012"
+    },
+    "code": {
+      "id": "RU63D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.241",
+      "lon": "47.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jadrinskiy",
+      "en": "Jadrinskiy",
+      "slug": "jadrinskiy-ru63d013"
+    },
+    "code": {
+      "id": "RU63D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.933",
+      "lon": "46.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jal'chikskiy",
+      "en": "Jal'chikskiy",
+      "slug": "jal-chikskiy-ru63d014"
+    },
+    "code": {
+      "id": "RU63D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.178",
+      "lon": "47.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jantikovskiy",
+      "en": "Jantikovskiy",
+      "slug": "jantikovskiy-ru63d015"
+    },
+    "code": {
+      "id": "RU63D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.484",
+      "lon": "47.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kanash",
+      "en": "Kanash",
+      "slug": "kanash-ru63d009"
+    },
+    "code": {
+      "id": "RU63D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.511",
+      "lon": "47.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kanashskiy",
+      "en": "Kanashskiy",
+      "slug": "kanashskiy-ru63d016"
+    },
+    "code": {
+      "id": "RU63D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.518",
+      "lon": "47.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kozlovskiy",
+      "en": "Kozlovskiy",
+      "slug": "kozlovskiy-ru63d001"
+    },
+    "code": {
+      "id": "RU63D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.838",
+      "lon": "48.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnochetajskiy",
+      "en": "Krasnochetajskiy",
+      "slug": "krasnochetajskiy-ru63d017"
+    },
+    "code": {
+      "id": "RU63D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.686",
+      "lon": "46.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mariinsko-Posadskiy",
+      "en": "Mariinsko-Posadskiy",
+      "slug": "mariinsko-posadskiy-ru63d018"
+    },
+    "code": {
+      "id": "RU63D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.009",
+      "lon": "47.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Morgaushskiy",
+      "en": "Morgaushskiy",
+      "slug": "morgaushskiy-ru63d019"
+    },
+    "code": {
+      "id": "RU63D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.984",
+      "lon": "46.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novocheboksarsk",
+      "en": "Novocheboksarsk",
+      "slug": "novocheboksarsk-ru63d010"
+    },
+    "code": {
+      "id": "RU63D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.101",
+      "lon": "47.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Poreckij",
+      "en": "Poreckij",
+      "slug": "poreckij-ru63d020"
+    },
+    "code": {
+      "id": "RU63D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.163",
+      "lon": "46.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shemurshinskiy",
+      "en": "Shemurshinskiy",
+      "slug": "shemurshinskiy-ru63d021"
+    },
+    "code": {
+      "id": "RU63D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.758",
+      "lon": "47.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shumerlinskiy",
+      "en": "Shumerlinskiy",
+      "slug": "shumerlinskiy-ru63d022"
+    },
+    "code": {
+      "id": "RU63D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.398",
+      "lon": "46.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shumerlja",
+      "en": "Shumerlja",
+      "slug": "shumerlja-ru63d011"
+    },
+    "code": {
+      "id": "RU63D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.499",
+      "lon": "46.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Urmarskiy",
+      "en": "Urmarskiy",
+      "slug": "urmarskiy-ru63d023"
+    },
+    "code": {
+      "id": "RU63D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.693",
+      "lon": "47.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU63D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vurnarskiy",
+      "en": "Vurnarskiy",
+      "slug": "vurnarskiy-ru63d024"
+    },
+    "code": {
+      "id": "RU63D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU63",
+        "level": 1,
+        "name": {
+          "local": "Chuvash",
+          "en": "Chuvash",
+          "slug": "chuvash-ru63"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.532",
+      "lon": "46.959"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

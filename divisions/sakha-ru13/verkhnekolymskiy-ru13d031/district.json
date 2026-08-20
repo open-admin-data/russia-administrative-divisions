@@ -1,0 +1,45 @@
+{
+  "id": "RU13D031",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Verkhnekolymskiy",
+    "en": "Verkhnekolymskiy",
+    "slug": "verkhnekolymskiy-ru13d031"
+  },
+  "code": {
+    "id": "RU13D031",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "65.944",
+    "lon": "150.081"
+  },
+  "metadata": {},
+  "source": {}
+}

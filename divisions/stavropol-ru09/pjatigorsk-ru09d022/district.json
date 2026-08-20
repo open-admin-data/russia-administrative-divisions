@@ -1,0 +1,45 @@
+{
+  "id": "RU09D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pjatigorsk",
+    "en": "Pjatigorsk",
+    "slug": "pjatigorsk-ru09d022"
+  },
+  "code": {
+    "id": "RU09D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU09",
+    "level": 1,
+    "name": {
+      "local": "Stavropol",
+      "en": "Stavropol",
+      "slug": "stavropol-ru09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.043",
+    "lon": "43.051"
+  },
+  "metadata": {},
+  "source": {}
+}

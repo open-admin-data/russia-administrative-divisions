@@ -1,0 +1,45 @@
+{
+  "id": "RU61D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pallasovskiy",
+    "en": "Pallasovskiy",
+    "slug": "pallasovskiy-ru61d023"
+  },
+  "code": {
+    "id": "RU61D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.308",
+    "lon": "46.349"
+  },
+  "metadata": {},
+  "source": {}
+}

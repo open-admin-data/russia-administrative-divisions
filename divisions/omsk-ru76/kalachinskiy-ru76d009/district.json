@@ -1,0 +1,45 @@
+{
+  "id": "RU76D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kalachinskiy",
+    "en": "Kalachinskiy",
+    "slug": "kalachinskiy-ru76d009"
+  },
+  "code": {
+    "id": "RU76D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU76",
+    "level": 1,
+    "name": {
+      "local": "Omsk",
+      "en": "Omsk",
+      "slug": "omsk-ru76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.098",
+    "lon": "74.739"
+  },
+  "metadata": {},
+  "source": {}
+}

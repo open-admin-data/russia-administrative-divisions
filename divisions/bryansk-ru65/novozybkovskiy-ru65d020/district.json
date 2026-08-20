@@ -1,0 +1,45 @@
+{
+  "id": "RU65D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novozybkovskiy",
+    "en": "Novozybkovskiy",
+    "slug": "novozybkovskiy-ru65d020"
+  },
+  "code": {
+    "id": "RU65D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU65",
+    "level": 1,
+    "name": {
+      "local": "Bryansk",
+      "en": "Bryansk",
+      "slug": "bryansk-ru65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.585",
+    "lon": "31.773"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU18D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vidjaevo",
+    "en": "Vidjaevo",
+    "slug": "vidjaevo-ru18d013"
+  },
+  "code": {
+    "id": "RU18D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU18",
+    "level": 1,
+    "name": {
+      "local": "Murmansk",
+      "en": "Murmansk",
+      "slug": "murmansk-ru18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "69.34",
+    "lon": "32.775"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU58D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bibirevo",
+    "en": "Bibirevo",
+    "slug": "bibirevo-ru58d022"
+  },
+  "code": {
+    "id": "RU58D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.891",
+    "lon": "37.608"
+  },
+  "metadata": {},
+  "source": {}
+}

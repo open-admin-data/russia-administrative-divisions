@@ -1,0 +1,587 @@
+[
+  {
+    "id": "RU27D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gubkinskiy",
+      "en": "Gubkinskiy",
+      "slug": "gubkinskiy-ru27d004"
+    },
+    "code": {
+      "id": "RU27D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU27",
+        "level": 1,
+        "name": {
+          "local": "Yamalo-Nenets",
+          "en": "Yamalo-Nenets",
+          "slug": "yamalo-nenets-ru27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.413",
+      "lon": "76.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU27D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jamal'skiy",
+      "en": "Jamal'skiy",
+      "slug": "jamal-skiy-ru27d008"
+    },
+    "code": {
+      "id": "RU27D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU27",
+        "level": 1,
+        "name": {
+          "local": "Yamalo-Nenets",
+          "en": "Yamalo-Nenets",
+          "slug": "yamalo-nenets-ru27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "70.135",
+      "lon": "70.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU27D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnosel'kupskiy",
+      "en": "Krasnosel'kupskiy",
+      "slug": "krasnosel-kupskiy-ru27d009"
+    },
+    "code": {
+      "id": "RU27D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU27",
+        "level": 1,
+        "name": {
+          "local": "Yamalo-Nenets",
+          "en": "Yamalo-Nenets",
+          "slug": "yamalo-nenets-ru27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.557",
+      "lon": "82.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU27D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Labytnangi",
+      "en": "Labytnangi",
+      "slug": "labytnangi-ru27d005"
+    },
+    "code": {
+      "id": "RU27D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU27",
+        "level": 1,
+        "name": {
+          "local": "Yamalo-Nenets",
+          "en": "Yamalo-Nenets",
+          "slug": "yamalo-nenets-ru27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "66.653",
+      "lon": "66.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU27D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Muravlenko",
+      "en": "Muravlenko",
+      "slug": "muravlenko-ru27d006"
+    },
+    "code": {
+      "id": "RU27D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU27",
+        "level": 1,
+        "name": {
+          "local": "Yamalo-Nenets",
+          "en": "Yamalo-Nenets",
+          "slug": "yamalo-nenets-ru27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "63.785",
+      "lon": "74.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU27D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nadymskiy",
+      "en": "Nadymskiy",
+      "slug": "nadymskiy-ru27d001"
+    },
+    "code": {
+      "id": "RU27D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU27",
+        "level": 1,
+        "name": {
+          "local": "Yamalo-Nenets",
+          "en": "Yamalo-Nenets",
+          "slug": "yamalo-nenets-ru27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "65.228",
+      "lon": "73.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU27D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nojabr'sk",
+      "en": "Nojabr'sk",
+      "slug": "nojabr-sk-ru27d007"
+    },
+    "code": {
+      "id": "RU27D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU27",
+        "level": 1,
+        "name": {
+          "local": "Yamalo-Nenets",
+          "en": "Yamalo-Nenets",
+          "slug": "yamalo-nenets-ru27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "63.167",
+      "lon": "75.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU27D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novyj Urengoj",
+      "en": "Novyj Urengoj",
+      "slug": "novyj-urengoj-ru27d010"
+    },
+    "code": {
+      "id": "RU27D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU27",
+        "level": 1,
+        "name": {
+          "local": "Yamalo-Nenets",
+          "en": "Yamalo-Nenets",
+          "slug": "yamalo-nenets-ru27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "66.096",
+      "lon": "76.593"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU27D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Priural'skiy",
+      "en": "Priural'skiy",
+      "slug": "priural-skiy-ru27d011"
+    },
+    "code": {
+      "id": "RU27D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU27",
+        "level": 1,
+        "name": {
+          "local": "Yamalo-Nenets",
+          "en": "Yamalo-Nenets",
+          "slug": "yamalo-nenets-ru27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "67.194",
+      "lon": "67.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU27D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Purovskiy",
+      "en": "Purovskiy",
+      "slug": "purovskiy-ru27d003"
+    },
+    "code": {
+      "id": "RU27D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU27",
+        "level": 1,
+        "name": {
+          "local": "Yamalo-Nenets",
+          "en": "Yamalo-Nenets",
+          "slug": "yamalo-nenets-ru27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "65.026",
+      "lon": "77.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU27D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Salekhard",
+      "en": "Salekhard",
+      "slug": "salekhard-ru27d002"
+    },
+    "code": {
+      "id": "RU27D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU27",
+        "level": 1,
+        "name": {
+          "local": "Yamalo-Nenets",
+          "en": "Yamalo-Nenets",
+          "slug": "yamalo-nenets-ru27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "66.376",
+      "lon": "66.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU27D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shuryshkarskiy",
+      "en": "Shuryshkarskiy",
+      "slug": "shuryshkarskiy-ru27d012"
+    },
+    "code": {
+      "id": "RU27D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU27",
+        "level": 1,
+        "name": {
+          "local": "Yamalo-Nenets",
+          "en": "Yamalo-Nenets",
+          "slug": "yamalo-nenets-ru27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "65.618",
+      "lon": "64.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU27D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tazovskiy",
+      "en": "Tazovskiy",
+      "slug": "tazovskiy-ru27d013"
+    },
+    "code": {
+      "id": "RU27D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU27",
+      "level": 1,
+      "name": {
+        "local": "Yamalo-Nenets",
+        "en": "Yamalo-Nenets",
+        "slug": "yamalo-nenets-ru27"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU27",
+        "level": 1,
+        "name": {
+          "local": "Yamalo-Nenets",
+          "en": "Yamalo-Nenets",
+          "slug": "yamalo-nenets-ru27"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "67.889",
+      "lon": "80.259"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

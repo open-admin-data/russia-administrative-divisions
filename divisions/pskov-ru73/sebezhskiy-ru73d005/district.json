@@ -1,0 +1,45 @@
+{
+  "id": "RU73D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sebezhskiy",
+    "en": "Sebezhskiy",
+    "slug": "sebezhskiy-ru73d005"
+  },
+  "code": {
+    "id": "RU73D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU73",
+    "level": 1,
+    "name": {
+      "local": "Pskov",
+      "en": "Pskov",
+      "slug": "pskov-ru73"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.244",
+    "lon": "28.874"
+  },
+  "metadata": {},
+  "source": {}
+}

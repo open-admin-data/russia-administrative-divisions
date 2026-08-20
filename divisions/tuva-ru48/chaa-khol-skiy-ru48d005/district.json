@@ -1,0 +1,45 @@
+{
+  "id": "RU48D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chaa-Khol'skiy",
+    "en": "Chaa-Khol'skiy",
+    "slug": "chaa-khol-skiy-ru48d005"
+  },
+  "code": {
+    "id": "RU48D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU48",
+    "level": 1,
+    "name": {
+      "local": "Tuva",
+      "en": "Tuva",
+      "slug": "tuva-ru48"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.542",
+    "lon": "92.177"
+  },
+  "metadata": {},
+  "source": {}
+}

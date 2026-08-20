@@ -1,0 +1,45 @@
+{
+  "id": "RU20D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jagodninskiy",
+    "en": "Jagodninskiy",
+    "slug": "jagodninskiy-ru20d002"
+  },
+  "code": {
+    "id": "RU20D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU20",
+    "level": 1,
+    "name": {
+      "local": "Magadan",
+      "en": "Magadan",
+      "slug": "magadan-ru20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU20",
+      "level": 1,
+      "name": {
+        "local": "Magadan",
+        "en": "Magadan",
+        "slug": "magadan-ru20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "62.673",
+    "lon": "150.122"
+  },
+  "metadata": {},
+  "source": {}
+}

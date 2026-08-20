@@ -1,0 +1,45 @@
+{
+  "id": "RU68D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Giaginskiy",
+    "en": "Giaginskiy",
+    "slug": "giaginskiy-ru68d002"
+  },
+  "code": {
+    "id": "RU68D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU68",
+    "level": 1,
+    "name": {
+      "local": "Adygea",
+      "en": "Adygea",
+      "slug": "adygea-ru68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU68",
+      "level": 1,
+      "name": {
+        "local": "Adygea",
+        "en": "Adygea",
+        "slug": "adygea-ru68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.837",
+    "lon": "40.166"
+  },
+  "metadata": {},
+  "source": {}
+}

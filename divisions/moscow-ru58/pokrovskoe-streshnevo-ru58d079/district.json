@@ -1,0 +1,45 @@
+{
+  "id": "RU58D079",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pokrovskoe-Streshnevo",
+    "en": "Pokrovskoe-Streshnevo",
+    "slug": "pokrovskoe-streshnevo-ru58d079"
+  },
+  "code": {
+    "id": "RU58D079",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.823",
+    "lon": "37.439"
+  },
+  "metadata": {},
+  "source": {}
+}

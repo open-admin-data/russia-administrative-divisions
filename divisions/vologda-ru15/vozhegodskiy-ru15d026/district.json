@@ -1,0 +1,45 @@
+{
+  "id": "RU15D026",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vozhegodskiy",
+    "en": "Vozhegodskiy",
+    "slug": "vozhegodskiy-ru15d026"
+  },
+  "code": {
+    "id": "RU15D026",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU15",
+    "level": 1,
+    "name": {
+      "local": "Vologda",
+      "en": "Vologda",
+      "slug": "vologda-ru15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.484",
+    "lon": "40.212"
+  },
+  "metadata": {},
+  "source": {}
+}

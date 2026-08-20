@@ -1,0 +1,45 @@
+{
+  "id": "RU38D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Astrakhan'",
+    "en": "Astrakhan'",
+    "slug": "astrakhan-ru38d002"
+  },
+  "code": {
+    "id": "RU38D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU38",
+    "level": 1,
+    "name": {
+      "local": "Astrakhan",
+      "en": "Astrakhan",
+      "slug": "astrakhan-ru38"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU38",
+      "level": 1,
+      "name": {
+        "local": "Astrakhan",
+        "en": "Astrakhan",
+        "slug": "astrakhan-ru38"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.353",
+    "lon": "48.035"
+  },
+  "metadata": {},
+  "source": {}
+}

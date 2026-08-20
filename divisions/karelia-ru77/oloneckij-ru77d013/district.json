@@ -1,0 +1,45 @@
+{
+  "id": "RU77D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Oloneckij",
+    "en": "Oloneckij",
+    "slug": "oloneckij-ru77d013"
+  },
+  "code": {
+    "id": "RU77D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU77",
+    "level": 1,
+    "name": {
+      "local": "Karelia",
+      "en": "Karelia",
+      "slug": "karelia-ru77"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "61.028",
+    "lon": "32.809"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,1307 @@
+[
+  {
+    "id": "RU51D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anninskiy",
+      "en": "Anninskiy",
+      "slug": "anninskiy-ru51d005"
+    },
+    "code": {
+      "id": "RU51D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.503",
+      "lon": "40.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bobrovskiy",
+      "en": "Bobrovskiy",
+      "slug": "bobrovskiy-ru51d006"
+    },
+    "code": {
+      "id": "RU51D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.101",
+      "lon": "40.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bogucharskiy",
+      "en": "Bogucharskiy",
+      "slug": "bogucharskiy-ru51d007"
+    },
+    "code": {
+      "id": "RU51D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.868",
+      "lon": "40.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buturlinovskiy",
+      "en": "Buturlinovskiy",
+      "slug": "buturlinovskiy-ru51d008"
+    },
+    "code": {
+      "id": "RU51D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.781",
+      "lon": "40.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "EHrtil'skiy",
+      "en": "EHrtil'skiy",
+      "slug": "ehrtil-skiy-ru51d009"
+    },
+    "code": {
+      "id": "RU51D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.781",
+      "lon": "40.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gribanovskiy",
+      "en": "Gribanovskiy",
+      "slug": "gribanovskiy-ru51d010"
+    },
+    "code": {
+      "id": "RU51D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.373",
+      "lon": "41.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kalacheevskiy",
+      "en": "Kalacheevskiy",
+      "slug": "kalacheevskiy-ru51d011"
+    },
+    "code": {
+      "id": "RU51D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.401",
+      "lon": "41.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kantemirovskiy",
+      "en": "Kantemirovskiy",
+      "slug": "kantemirovskiy-ru51d012"
+    },
+    "code": {
+      "id": "RU51D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "49.746",
+      "lon": "39.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khokhol'skiy",
+      "en": "Khokhol'skiy",
+      "slug": "khokhol-skiy-ru51d013"
+    },
+    "code": {
+      "id": "RU51D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.427",
+      "lon": "38.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Liskinskiy",
+      "en": "Liskinskiy",
+      "slug": "liskinskiy-ru51d002"
+    },
+    "code": {
+      "id": "RU51D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.04",
+      "lon": "39.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizhnedevickij",
+      "en": "Nizhnedevickij",
+      "slug": "nizhnedevickij-ru51d014"
+    },
+    "code": {
+      "id": "RU51D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.504",
+      "lon": "38.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novokhoperskiy",
+      "en": "Novokhoperskiy",
+      "slug": "novokhoperskiy-ru51d015"
+    },
+    "code": {
+      "id": "RU51D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.127",
+      "lon": "41.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novousmanskiy",
+      "en": "Novousmanskiy",
+      "slug": "novousmanskiy-ru51d001"
+    },
+    "code": {
+      "id": "RU51D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.615",
+      "lon": "39.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novovoronezh",
+      "en": "Novovoronezh",
+      "slug": "novovoronezh-ru51d016"
+    },
+    "code": {
+      "id": "RU51D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.307",
+      "lon": "39.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ol'khovatskiy",
+      "en": "Ol'khovatskiy",
+      "slug": "ol-khovatskiy-ru51d017"
+    },
+    "code": {
+      "id": "RU51D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.319",
+      "lon": "39.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ostrogozhskiy",
+      "en": "Ostrogozhskiy",
+      "slug": "ostrogozhskiy-ru51d018"
+    },
+    "code": {
+      "id": "RU51D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.873",
+      "lon": "39.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paninskiy",
+      "en": "Paninskiy",
+      "slug": "paninskiy-ru51d019"
+    },
+    "code": {
+      "id": "RU51D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.621",
+      "lon": "40.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Podgorenskiy",
+      "en": "Podgorenskiy",
+      "slug": "podgorenskiy-ru51d020"
+    },
+    "code": {
+      "id": "RU51D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.524",
+      "lon": "39.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Povorinskiy",
+      "en": "Povorinskiy",
+      "slug": "povorinskiy-ru51d021"
+    },
+    "code": {
+      "id": "RU51D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.228",
+      "lon": "42.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ramonskiy",
+      "en": "Ramonskiy",
+      "slug": "ramonskiy-ru51d004"
+    },
+    "code": {
+      "id": "RU51D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.937",
+      "lon": "39.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rep'jovskiy",
+      "en": "Rep'jovskiy",
+      "slug": "rep-jovskiy-ru51d022"
+    },
+    "code": {
+      "id": "RU51D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.176",
+      "lon": "38.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rossoshanskiy",
+      "en": "Rossoshanskiy",
+      "slug": "rossoshanskiy-ru51d023"
+    },
+    "code": {
+      "id": "RU51D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.183",
+      "lon": "39.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Semilukskiy",
+      "en": "Semilukskiy",
+      "slug": "semilukskiy-ru51d024"
+    },
+    "code": {
+      "id": "RU51D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.821",
+      "lon": "38.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Talovskiy",
+      "en": "Talovskiy",
+      "slug": "talovskiy-ru51d025"
+    },
+    "code": {
+      "id": "RU51D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.166",
+      "lon": "40.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ternovskiy",
+      "en": "Ternovskiy",
+      "slug": "ternovskiy-ru51d026"
+    },
+    "code": {
+      "id": "RU51D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.642",
+      "lon": "41.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhnekhavskiy",
+      "en": "Verkhnekhavskiy",
+      "slug": "verkhnekhavskiy-ru51d027"
+    },
+    "code": {
+      "id": "RU51D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.862",
+      "lon": "39.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhnemamonskiy",
+      "en": "Verkhnemamonskiy",
+      "slug": "verkhnemamonskiy-ru51d028"
+    },
+    "code": {
+      "id": "RU51D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.208",
+      "lon": "40.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vorob'jovskiy",
+      "en": "Vorob'jovskiy",
+      "slug": "vorob-jovskiy-ru51d029"
+    },
+    "code": {
+      "id": "RU51D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.657",
+      "lon": "40.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU51D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51d003"
+    },
+    "code": {
+      "id": "RU51D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU51",
+        "level": 1,
+        "name": {
+          "local": "Voronezh",
+          "en": "Voronezh",
+          "slug": "voronezh-ru51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.645",
+      "lon": "39.197"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

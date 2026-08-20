@@ -1,0 +1,33 @@
+{
+  "id": "RU67",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Kaluga",
+    "en": "Kaluga",
+    "slug": "kaluga-ru67"
+  },
+  "code": {
+    "id": "RU67",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.128",
+    "lon": "35.258"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/kaluga-ru67/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

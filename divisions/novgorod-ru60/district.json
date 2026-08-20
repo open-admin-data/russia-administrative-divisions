@@ -1,0 +1,992 @@
+[
+  {
+    "id": "RU60D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bateckij",
+      "en": "Bateckij",
+      "slug": "bateckij-ru60d003"
+    },
+    "code": {
+      "id": "RU60D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.556",
+      "lon": "30.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Borovichskiy",
+      "en": "Borovichskiy",
+      "slug": "borovichskiy-ru60d001"
+    },
+    "code": {
+      "id": "RU60D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.452",
+      "lon": "34.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chudovskiy",
+      "en": "Chudovskiy",
+      "slug": "chudovskiy-ru60d004"
+    },
+    "code": {
+      "id": "RU60D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.126",
+      "lon": "31.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Demjanskiy",
+      "en": "Demjanskiy",
+      "slug": "demjanskiy-ru60d005"
+    },
+    "code": {
+      "id": "RU60D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.741",
+      "lon": "32.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kholmskiy",
+      "en": "Kholmskiy",
+      "slug": "kholmskiy-ru60d006"
+    },
+    "code": {
+      "id": "RU60D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.094",
+      "lon": "31.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khvojninskiy",
+      "en": "Khvojninskiy",
+      "slug": "khvojninskiy-ru60d007"
+    },
+    "code": {
+      "id": "RU60D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.939",
+      "lon": "34.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kresteckij",
+      "en": "Kresteckij",
+      "slug": "kresteckij-ru60d008"
+    },
+    "code": {
+      "id": "RU60D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.27",
+      "lon": "32.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ljubytinskiy",
+      "en": "Ljubytinskiy",
+      "slug": "ljubytinskiy-ru60d009"
+    },
+    "code": {
+      "id": "RU60D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.99",
+      "lon": "33.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Malovisherskiy",
+      "en": "Malovisherskiy",
+      "slug": "malovisherskiy-ru60d010"
+    },
+    "code": {
+      "id": "RU60D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.797",
+      "lon": "32.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marjovskiy",
+      "en": "Marjovskiy",
+      "slug": "marjovskiy-ru60d011"
+    },
+    "code": {
+      "id": "RU60D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.35",
+      "lon": "32.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Moshenskoj",
+      "en": "Moshenskoj",
+      "slug": "moshenskoj-ru60d012"
+    },
+    "code": {
+      "id": "RU60D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.464",
+      "lon": "34.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novskiy",
+      "en": "Novskiy",
+      "slug": "novskiy-ru60d013"
+    },
+    "code": {
+      "id": "RU60D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.522",
+      "lon": "31.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Okulovskiy",
+      "en": "Okulovskiy",
+      "slug": "okulovskiy-ru60d002"
+    },
+    "code": {
+      "id": "RU60D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.434",
+      "lon": "33.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Parfinskiy",
+      "en": "Parfinskiy",
+      "slug": "parfinskiy-ru60d014"
+    },
+    "code": {
+      "id": "RU60D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.992",
+      "lon": "31.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pestovskiy",
+      "en": "Pestovskiy",
+      "slug": "pestovskiy-ru60d015"
+    },
+    "code": {
+      "id": "RU60D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.636",
+      "lon": "35.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Poddorskiy",
+      "en": "Poddorskiy",
+      "slug": "poddorskiy-ru60d016"
+    },
+    "code": {
+      "id": "RU60D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.551",
+      "lon": "31.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shimskiy",
+      "en": "Shimskiy",
+      "slug": "shimskiy-ru60d017"
+    },
+    "code": {
+      "id": "RU60D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.285",
+      "lon": "30.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Soleckij",
+      "en": "Soleckij",
+      "slug": "soleckij-ru60d018"
+    },
+    "code": {
+      "id": "RU60D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.074",
+      "lon": "30.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Starorusskiy",
+      "en": "Starorusskiy",
+      "slug": "starorusskiy-ru60d019"
+    },
+    "code": {
+      "id": "RU60D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.974",
+      "lon": "31.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Valdajskiy",
+      "en": "Valdajskiy",
+      "slug": "valdajskiy-ru60d020"
+    },
+    "code": {
+      "id": "RU60D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.921",
+      "lon": "33.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Velikij Nov",
+      "en": "Velikij Nov",
+      "slug": "velikij-nov-ru60d021"
+    },
+    "code": {
+      "id": "RU60D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.536",
+      "lon": "31.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU60D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Volotovskiy",
+      "en": "Volotovskiy",
+      "slug": "volotovskiy-ru60d022"
+    },
+    "code": {
+      "id": "RU60D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU60",
+      "level": 1,
+      "name": {
+        "local": "Novgorod",
+        "en": "Novgorod",
+        "slug": "novgorod-ru60"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU60",
+        "level": 1,
+        "name": {
+          "local": "Novgorod",
+          "en": "Novgorod",
+          "slug": "novgorod-ru60"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.867",
+      "lon": "30.766"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

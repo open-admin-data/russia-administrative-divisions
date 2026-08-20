@@ -1,0 +1,45 @@
+{
+  "id": "RU45D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dal'negorskiy",
+    "en": "Dal'negorskiy",
+    "slug": "dal-negorskiy-ru45d010"
+  },
+  "code": {
+    "id": "RU45D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.734",
+    "lon": "135.579"
+  },
+  "metadata": {},
+  "source": {}
+}

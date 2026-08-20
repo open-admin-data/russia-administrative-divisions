@@ -1,0 +1,45 @@
+{
+  "id": "RU03D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Argajashskiy",
+    "en": "Argajashskiy",
+    "slug": "argajashskiy-ru03d008"
+  },
+  "code": {
+    "id": "RU03D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU03",
+    "level": 1,
+    "name": {
+      "local": "Chelyabinsk",
+      "en": "Chelyabinsk",
+      "slug": "chelyabinsk-ru03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.356",
+    "lon": "60.655"
+  },
+  "metadata": {},
+  "source": {}
+}

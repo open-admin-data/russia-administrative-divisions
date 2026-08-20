@@ -1,0 +1,45 @@
+{
+  "id": "RU01D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kamyshlinskiy",
+    "en": "Kamyshlinskiy",
+    "slug": "kamyshlinskiy-ru01d018"
+  },
+  "code": {
+    "id": "RU01D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU01",
+    "level": 1,
+    "name": {
+      "local": "Samara",
+      "en": "Samara",
+      "slug": "samara-ru01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.069",
+    "lon": "52.19"
+  },
+  "metadata": {},
+  "source": {}
+}

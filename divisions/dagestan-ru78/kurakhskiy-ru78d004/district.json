@@ -1,0 +1,45 @@
+{
+  "id": "RU78D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kurakhskiy",
+    "en": "Kurakhskiy",
+    "slug": "kurakhskiy-ru78d004"
+  },
+  "code": {
+    "id": "RU78D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU78",
+    "level": 1,
+    "name": {
+      "local": "Dagestan",
+      "en": "Dagestan",
+      "slug": "dagestan-ru78"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "41.605",
+    "lon": "47.78"
+  },
+  "metadata": {},
+  "source": {}
+}

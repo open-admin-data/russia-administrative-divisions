@@ -1,0 +1,45 @@
+{
+  "id": "RU45D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shkotovskiy",
+    "en": "Shkotovskiy",
+    "slug": "shkotovskiy-ru45d022"
+  },
+  "code": {
+    "id": "RU45D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.351",
+    "lon": "132.585"
+  },
+  "metadata": {},
+  "source": {}
+}

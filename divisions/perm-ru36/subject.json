@@ -1,0 +1,33 @@
+{
+  "id": "RU36",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Perm",
+    "en": "Perm",
+    "slug": "perm-ru36"
+  },
+  "code": {
+    "id": "RU36",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 41
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.976",
+    "lon": "56.152"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/perm-ru36/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

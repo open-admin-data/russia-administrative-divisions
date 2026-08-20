@@ -1,0 +1,45 @@
+{
+  "id": "RU65D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Karachevskiy",
+    "en": "Karachevskiy",
+    "slug": "karachevskiy-ru65d010"
+  },
+  "code": {
+    "id": "RU65D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU65",
+    "level": 1,
+    "name": {
+      "local": "Bryansk",
+      "en": "Bryansk",
+      "slug": "bryansk-ru65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.105",
+    "lon": "34.904"
+  },
+  "metadata": {},
+  "source": {}
+}

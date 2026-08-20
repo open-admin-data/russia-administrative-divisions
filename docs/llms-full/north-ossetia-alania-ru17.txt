@@ -1,0 +1,49 @@
+# North Ossetia-Alania — Russia Administrative Divisions
+
+> 8 districts
+> Code: RU17
+> Coordinates: 43.056, 44.358
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Alagirskiy
+
+Code: RU17D001, Coordinates: 42.778, 44.083
+
+
+### Ardonskiy
+
+Code: RU17D002, Coordinates: 43.159, 44.369
+
+
+### Digorskiy
+
+Code: RU17D003, Coordinates: 43.139, 44.089
+
+
+### Irafskiy
+
+Code: RU17D004, Coordinates: 42.935, 43.743
+
+
+### Mozdokskiy
+
+Code: RU17D005, Coordinates: 43.649, 44.628
+
+
+### Pravoberezhnyj
+
+Code: RU17D006, Coordinates: 43.292, 44.52
+
+
+### Prinyj
+
+Code: RU17D007, Coordinates: 43.037, 44.897
+
+
+### Vladikavkaz
+
+Code: RU17D008, Coordinates: 42.806, 44.645
+
+

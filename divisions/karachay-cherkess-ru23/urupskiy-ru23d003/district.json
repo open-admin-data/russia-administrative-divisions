@@ -1,0 +1,45 @@
+{
+  "id": "RU23D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Urupskiy",
+    "en": "Urupskiy",
+    "slug": "urupskiy-ru23d003"
+  },
+  "code": {
+    "id": "RU23D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU23",
+    "level": 1,
+    "name": {
+      "local": "Karachay-Cherkess",
+      "en": "Karachay-Cherkess",
+      "slug": "karachay-cherkess-ru23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU23",
+      "level": 1,
+      "name": {
+        "local": "Karachay-Cherkess",
+        "en": "Karachay-Cherkess",
+        "slug": "karachay-cherkess-ru23"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.796",
+    "lon": "41.027"
+  },
+  "metadata": {},
+  "source": {}
+}

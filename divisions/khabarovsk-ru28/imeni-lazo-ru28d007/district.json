@@ -1,0 +1,45 @@
+{
+  "id": "RU28D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Imeni Lazo",
+    "en": "Imeni Lazo",
+    "slug": "imeni-lazo-ru28d007"
+  },
+  "code": {
+    "id": "RU28D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU28",
+    "level": 1,
+    "name": {
+      "local": "Khabarovsk",
+      "en": "Khabarovsk",
+      "slug": "khabarovsk-ru28"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.509",
+    "lon": "136.352"
+  },
+  "metadata": {},
+  "source": {}
+}

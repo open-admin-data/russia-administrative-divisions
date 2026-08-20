@@ -1,0 +1,45 @@
+{
+  "id": "RU12D043",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shipunovskiy",
+    "en": "Shipunovskiy",
+    "slug": "shipunovskiy-ru12d043"
+  },
+  "code": {
+    "id": "RU12D043",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.23",
+    "lon": "82.158"
+  },
+  "metadata": {},
+  "source": {}
+}

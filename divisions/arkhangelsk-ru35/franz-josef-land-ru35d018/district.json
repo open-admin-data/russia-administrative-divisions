@@ -1,0 +1,45 @@
+{
+  "id": "RU35D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Franz Josef Land",
+    "en": "Franz Josef Land",
+    "slug": "franz-josef-land-ru35d018"
+  },
+  "code": {
+    "id": "RU35D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU35",
+    "level": 1,
+    "name": {
+      "local": "Arkhangelsk",
+      "en": "Arkhangelsk",
+      "slug": "arkhangelsk-ru35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "80.688",
+    "lon": "49.94"
+  },
+  "metadata": {},
+  "source": {}
+}

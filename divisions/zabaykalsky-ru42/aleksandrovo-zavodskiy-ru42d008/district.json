@@ -1,0 +1,45 @@
+{
+  "id": "RU42D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Aleksandrovo-Zavodskiy",
+    "en": "Aleksandrovo-Zavodskiy",
+    "slug": "aleksandrovo-zavodskiy-ru42d008"
+  },
+  "code": {
+    "id": "RU42D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU42",
+    "level": 1,
+    "name": {
+      "local": "Zabaykalsky",
+      "en": "Zabaykalsky",
+      "slug": "zabaykalsky-ru42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.91",
+    "lon": "118.038"
+  },
+  "metadata": {},
+  "source": {}
+}

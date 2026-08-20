@@ -1,0 +1,45 @@
+{
+  "id": "RU66D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Okhinskiy",
+    "en": "Okhinskiy",
+    "slug": "okhinskiy-ru66d010"
+  },
+  "code": {
+    "id": "RU66D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU66",
+    "level": 1,
+    "name": {
+      "local": "Sakhalin",
+      "en": "Sakhalin",
+      "slug": "sakhalin-ru66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.028",
+    "lon": "142.442"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU58D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Birjuljovo Zapadnoe",
+    "en": "Birjuljovo Zapadnoe",
+    "slug": "birjuljovo-zapadnoe-ru58d024"
+  },
+  "code": {
+    "id": "RU58D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.588",
+    "lon": "37.637"
+  },
+  "metadata": {},
+  "source": {}
+}

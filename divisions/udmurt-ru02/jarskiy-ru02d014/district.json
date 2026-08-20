@@ -1,0 +1,45 @@
+{
+  "id": "RU02D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jarskiy",
+    "en": "Jarskiy",
+    "slug": "jarskiy-ru02d014"
+  },
+  "code": {
+    "id": "RU02D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU02",
+    "level": 1,
+    "name": {
+      "local": "Udmurt",
+      "en": "Udmurt",
+      "slug": "udmurt-ru02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.255",
+    "lon": "52.075"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RU83",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Ingushetia",
+    "en": "Ingushetia",
+    "slug": "ingushetia-ru83"
+  },
+  "code": {
+    "id": "RU83",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.295",
+    "lon": "44.926"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/ingushetia-ru83/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

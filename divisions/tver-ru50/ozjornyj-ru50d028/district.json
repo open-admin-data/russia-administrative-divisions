@@ -1,0 +1,45 @@
+{
+  "id": "RU50D028",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ozjornyj",
+    "en": "Ozjornyj",
+    "slug": "ozjornyj-ru50d028"
+  },
+  "code": {
+    "id": "RU50D028",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.712",
+    "lon": "33.745"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU71D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ketovskiy",
+    "en": "Ketovskiy",
+    "slug": "ketovskiy-ru71d009"
+  },
+  "code": {
+    "id": "RU71D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.306",
+    "lon": "64.979"
+  },
+  "metadata": {},
+  "source": {}
+}

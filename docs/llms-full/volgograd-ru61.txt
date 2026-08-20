@@ -1,0 +1,159 @@
+# Volgograd — Russia Administrative Divisions
+
+> 30 districts
+> Code: RU61
+> Coordinates: 49.678, 44.09
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Bykovskiy
+
+Code: RU61D006, Coordinates: 49.507, 45.415
+
+
+### Chernyshkovskiy
+
+Code: RU61D007, Coordinates: 48.219, 42.398
+
+
+### Dubovskiy
+
+Code: RU61D001, Coordinates: 49.3, 44.729
+
+
+### Elanskiy
+
+Code: RU61D008, Coordinates: 50.84, 43.725
+
+
+### Frolovo
+
+Code: RU61D009, Coordinates: 49.76, 43.675
+
+
+### Frolovskiy
+
+Code: RU61D010, Coordinates: 49.92, 43.918
+
+
+### Ilovlinskiy
+
+Code: RU61D011, Coordinates: 49.34, 43.962
+
+
+### Kalachevskiy
+
+Code: RU61D005, Coordinates: 48.615, 43.672
+
+
+### Kamyshin
+
+Code: RU61D012, Coordinates: 50.066, 45.386
+
+
+### Kamyshinskiy
+
+Code: RU61D004, Coordinates: 50.347, 45.42
+
+
+### Kikvidzenskiy
+
+Code: RU61D013, Coordinates: 50.747, 43.148
+
+
+### Kletskiy
+
+Code: RU61D014, Coordinates: 49.157, 42.961
+
+
+### Kotel&#39;nikovskiy
+
+Code: RU61D015, Coordinates: 47.791, 43.165
+
+
+### Kotovskiy
+
+Code: RU61D016, Coordinates: 50.344, 44.807
+
+
+### Kumylzhenskiy
+
+Code: RU61D017, Coordinates: 49.809, 42.473
+
+
+### Mikhajlovka
+
+Code: RU61D018, Coordinates: 50.079, 43.223
+
+
+### Nekhaevskiy
+
+Code: RU61D019, Coordinates: 50.319, 41.729
+
+
+### Novoanninskiy
+
+Code: RU61D020, Coordinates: 50.489, 42.765
+
+
+### Novonikolaevskiy
+
+Code: RU61D021, Coordinates: 51.053, 42.766
+
+
+### Ol&#39;khovskiy
+
+Code: RU61D022, Coordinates: 49.822, 44.569
+
+
+### Pallasovskiy
+
+Code: RU61D023, Coordinates: 49.308, 46.349
+
+
+### Serafimovichskiy
+
+Code: RU61D024, Coordinates: 49.608, 43.023
+
+
+### Sredneakhtubinskiy
+
+Code: RU61D002, Coordinates: 49.016, 45.152
+
+
+### Staropoltavskiy
+
+Code: RU61D025, Coordinates: 50.491, 46.656
+
+
+### Surovikinskiy
+
+Code: RU61D026, Coordinates: 48.579, 42.986
+
+
+### Svetlojarskiy
+
+Code: RU61D027, Coordinates: 48.272, 44.73
+
+
+### Urjupinsk
+
+Code: RU61D029, Coordinates: 50.79, 42.01
+
+
+### Urjupinskiy
+
+Code: RU61D028, Coordinates: 50.819, 41.772
+
+
+### Volgograd
+
+Code: RU61D003, Coordinates: 48.638, 44.436
+
+
+### Zhirnovskiy
+
+Code: RU61D030, Coordinates: 50.859, 44.969
+
+

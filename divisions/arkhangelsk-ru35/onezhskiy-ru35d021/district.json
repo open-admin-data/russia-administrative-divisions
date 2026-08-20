@@ -1,0 +1,45 @@
+{
+  "id": "RU35D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Onezhskiy",
+    "en": "Onezhskiy",
+    "slug": "onezhskiy-ru35d021"
+  },
+  "code": {
+    "id": "RU35D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU35",
+    "level": 1,
+    "name": {
+      "local": "Arkhangelsk",
+      "en": "Arkhangelsk",
+      "slug": "arkhangelsk-ru35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "63.385",
+    "lon": "37.992"
+  },
+  "metadata": {},
+  "source": {}
+}

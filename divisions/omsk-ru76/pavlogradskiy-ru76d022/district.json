@@ -1,0 +1,45 @@
+{
+  "id": "RU76D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pavlogradskiy",
+    "en": "Pavlogradskiy",
+    "slug": "pavlogradskiy-ru76d022"
+  },
+  "code": {
+    "id": "RU76D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU76",
+    "level": 1,
+    "name": {
+      "local": "Omsk",
+      "en": "Omsk",
+      "slug": "omsk-ru76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.215",
+    "lon": "73.754"
+  },
+  "metadata": {},
+  "source": {}
+}

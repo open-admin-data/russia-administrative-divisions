@@ -1,0 +1,45 @@
+{
+  "id": "RU19D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kadoshkinskiy",
+    "en": "Kadoshkinskiy",
+    "slug": "kadoshkinskiy-ru19d011"
+  },
+  "code": {
+    "id": "RU19D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.023",
+    "lon": "44.398"
+  },
+  "metadata": {},
+  "source": {}
+}

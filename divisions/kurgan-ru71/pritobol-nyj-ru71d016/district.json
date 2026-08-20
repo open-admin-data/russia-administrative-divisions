@@ -1,0 +1,45 @@
+{
+  "id": "RU71D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pritobol'nyj",
+    "en": "Pritobol'nyj",
+    "slug": "pritobol-nyj-ru71d016"
+  },
+  "code": {
+    "id": "RU71D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.871",
+    "lon": "65.287"
+  },
+  "metadata": {},
+  "source": {}
+}

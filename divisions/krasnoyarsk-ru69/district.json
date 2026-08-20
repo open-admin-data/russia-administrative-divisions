@@ -1,0 +1,2567 @@
+[
+  {
+    "id": "RU69D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Abanskiy",
+      "en": "Abanskiy",
+      "slug": "abanskiy-ru69d007"
+    },
+    "code": {
+      "id": "RU69D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.006",
+      "lon": "96.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Achinsk",
+      "en": "Achinsk",
+      "slug": "achinsk-ru69d008"
+    },
+    "code": {
+      "id": "RU69D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.259",
+      "lon": "90.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Achinskiy",
+      "en": "Achinskiy",
+      "slug": "achinskiy-ru69d004"
+    },
+    "code": {
+      "id": "RU69D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.211",
+      "lon": "90.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Balakhtinskiy",
+      "en": "Balakhtinskiy",
+      "slug": "balakhtinskiy-ru69d009"
+    },
+    "code": {
+      "id": "RU69D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.29",
+      "lon": "92.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Berezovskiy",
+      "en": "Berezovskiy",
+      "slug": "berezovskiy-ru69d002"
+    },
+    "code": {
+      "id": "RU69D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.702",
+      "lon": "93.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Biriljusskiy",
+      "en": "Biriljusskiy",
+      "slug": "biriljusskiy-ru69d010"
+    },
+    "code": {
+      "id": "RU69D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.257",
+      "lon": "90.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bogotol",
+      "en": "Bogotol",
+      "slug": "bogotol-ru69d012"
+    },
+    "code": {
+      "id": "RU69D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.21",
+      "lon": "89.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bogotol'skiy",
+      "en": "Bogotol'skiy",
+      "slug": "bogotol-skiy-ru69d011"
+    },
+    "code": {
+      "id": "RU69D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.28",
+      "lon": "89.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Boguchanskiy",
+      "en": "Boguchanskiy",
+      "slug": "boguchanskiy-ru69d013"
+    },
+    "code": {
+      "id": "RU69D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.418",
+      "lon": "97.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bol'shemurtinskiy",
+      "en": "Bol'shemurtinskiy",
+      "slug": "bol-shemurtinskiy-ru69d014"
+    },
+    "code": {
+      "id": "RU69D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.982",
+      "lon": "93.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bol'sheulujskiy",
+      "en": "Bol'sheulujskiy",
+      "slug": "bol-sheulujskiy-ru69d015"
+    },
+    "code": {
+      "id": "RU69D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.667",
+      "lon": "90.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Borodino",
+      "en": "Borodino",
+      "slug": "borodino-ru69d016"
+    },
+    "code": {
+      "id": "RU69D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.899",
+      "lon": "94.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Divnogorsk",
+      "en": "Divnogorsk",
+      "slug": "divnogorsk-ru69d017"
+    },
+    "code": {
+      "id": "RU69D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.866",
+      "lon": "92.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ehvenkijskiy",
+      "en": "Ehvenkijskiy",
+      "slug": "ehvenkijskiy-ru69d018"
+    },
+    "code": {
+      "id": "RU69D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.806",
+      "lon": "98.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Emel'janovskiy",
+      "en": "Emel'janovskiy",
+      "slug": "emel-janovskiy-ru69d019"
+    },
+    "code": {
+      "id": "RU69D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.53",
+      "lon": "92.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Enisejsk",
+      "en": "Enisejsk",
+      "slug": "enisejsk-ru69d021"
+    },
+    "code": {
+      "id": "RU69D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.434",
+      "lon": "92.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Enisejskiy",
+      "en": "Enisejskiy",
+      "slug": "enisejskiy-ru69d020"
+    },
+    "code": {
+      "id": "RU69D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.378",
+      "lon": "90.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ermakovskiy",
+      "en": "Ermakovskiy",
+      "slug": "ermakovskiy-ru69d003"
+    },
+    "code": {
+      "id": "RU69D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.47",
+      "lon": "92.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Idrinskiy",
+      "en": "Idrinskiy",
+      "slug": "idrinskiy-ru69d022"
+    },
+    "code": {
+      "id": "RU69D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.542",
+      "lon": "92.493"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ilanskiy",
+      "en": "Ilanskiy",
+      "slug": "ilanskiy-ru69d023"
+    },
+    "code": {
+      "id": "RU69D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.832",
+      "lon": "96.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Irbejskiy",
+      "en": "Irbejskiy",
+      "slug": "irbejskiy-ru69d024"
+    },
+    "code": {
+      "id": "RU69D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.099",
+      "lon": "96.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kansk",
+      "en": "Kansk",
+      "slug": "kansk-ru69d025"
+    },
+    "code": {
+      "id": "RU69D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.206",
+      "lon": "95.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kanskiy",
+      "en": "Kanskiy",
+      "slug": "kanskiy-ru69d005"
+    },
+    "code": {
+      "id": "RU69D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.335",
+      "lon": "95.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karatuzskiy",
+      "en": "Karatuzskiy",
+      "slug": "karatuzskiy-ru69d026"
+    },
+    "code": {
+      "id": "RU69D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.353",
+      "lon": "93.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kazachinskiy",
+      "en": "Kazachinskiy",
+      "slug": "kazachinskiy-ru69d027"
+    },
+    "code": {
+      "id": "RU69D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.638",
+      "lon": "93.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kedrovyj",
+      "en": "Kedrovyj",
+      "slug": "kedrovyj-ru69d028"
+    },
+    "code": {
+      "id": "RU69D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.245",
+      "lon": "92.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kezhemskiy",
+      "en": "Kezhemskiy",
+      "slug": "kezhemskiy-ru69d029"
+    },
+    "code": {
+      "id": "RU69D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.841",
+      "lon": "100.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kozul'skiy",
+      "en": "Kozul'skiy",
+      "slug": "kozul-skiy-ru69d030"
+    },
+    "code": {
+      "id": "RU69D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.092",
+      "lon": "91.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnojarsk",
+      "en": "Krasnojarsk",
+      "slug": "krasnojarsk-ru69d031"
+    },
+    "code": {
+      "id": "RU69D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.022",
+      "lon": "92.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnoturanskiy",
+      "en": "Krasnoturanskiy",
+      "slug": "krasnoturanskiy-ru69d032"
+    },
+    "code": {
+      "id": "RU69D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.45",
+      "lon": "91.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kuraginskiy",
+      "en": "Kuraginskiy",
+      "slug": "kuraginskiy-ru69d033"
+    },
+    "code": {
+      "id": "RU69D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.987",
+      "lon": "94.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lesosibirsk",
+      "en": "Lesosibirsk",
+      "slug": "lesosibirsk-ru69d034"
+    },
+    "code": {
+      "id": "RU69D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.191",
+      "lon": "92.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Manskiy",
+      "en": "Manskiy",
+      "slug": "manskiy-ru69d035"
+    },
+    "code": {
+      "id": "RU69D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.253",
+      "lon": "93.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Minusinsk",
+      "en": "Minusinsk",
+      "slug": "minusinsk-ru69d037"
+    },
+    "code": {
+      "id": "RU69D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.712",
+      "lon": "91.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Minusinskiy",
+      "en": "Minusinskiy",
+      "slug": "minusinskiy-ru69d036"
+    },
+    "code": {
+      "id": "RU69D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.738",
+      "lon": "91.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Motyginskiy",
+      "en": "Motyginskiy",
+      "slug": "motyginskiy-ru69d038"
+    },
+    "code": {
+      "id": "RU69D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.524",
+      "lon": "94.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nazarovo",
+      "en": "Nazarovo",
+      "slug": "nazarovo-ru69d039"
+    },
+    "code": {
+      "id": "RU69D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.034",
+      "lon": "90.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nazarovskiy",
+      "en": "Nazarovskiy",
+      "slug": "nazarovskiy-ru69d040"
+    },
+    "code": {
+      "id": "RU69D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.795",
+      "lon": "90.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizhneingashskiy",
+      "en": "Nizhneingashskiy",
+      "slug": "nizhneingashskiy-ru69d001"
+    },
+    "code": {
+      "id": "RU69D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.267",
+      "lon": "96.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Noril'sk",
+      "en": "Noril'sk",
+      "slug": "noril-sk-ru69d041"
+    },
+    "code": {
+      "id": "RU69D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "68.03",
+      "lon": "87.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D042",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novoselovskiy",
+      "en": "Novoselovskiy",
+      "slug": "novoselovskiy-ru69d042"
+    },
+    "code": {
+      "id": "RU69D042",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.955",
+      "lon": "91.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D043",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pirovskiy",
+      "en": "Pirovskiy",
+      "slug": "pirovskiy-ru69d043"
+    },
+    "code": {
+      "id": "RU69D043",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.525",
+      "lon": "91.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D044",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sajanskiy",
+      "en": "Sajanskiy",
+      "slug": "sajanskiy-ru69d044"
+    },
+    "code": {
+      "id": "RU69D044",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.944",
+      "lon": "95.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D045",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Severo-Enisejskiy",
+      "en": "Severo-Enisejskiy",
+      "slug": "severo-enisejskiy-ru69d045"
+    },
+    "code": {
+      "id": "RU69D045",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.894",
+      "lon": "93.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D046",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sharypovo",
+      "en": "Sharypovo",
+      "slug": "sharypovo-ru69d046"
+    },
+    "code": {
+      "id": "RU69D046",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.54",
+      "lon": "89.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D048",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shushenskiy",
+      "en": "Shushenskiy",
+      "slug": "shushenskiy-ru69d048"
+    },
+    "code": {
+      "id": "RU69D048",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.632",
+      "lon": "91.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D049",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sosnovoborsk",
+      "en": "Sosnovoborsk",
+      "slug": "sosnovoborsk-ru69d049"
+    },
+    "code": {
+      "id": "RU69D049",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.126",
+      "lon": "93.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D050",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sukhobuzimskiy",
+      "en": "Sukhobuzimskiy",
+      "slug": "sukhobuzimskiy-ru69d050"
+    },
+    "code": {
+      "id": "RU69D050",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.614",
+      "lon": "93.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D051",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tajmyrskiy Dolgano-Neneckij",
+      "en": "Tajmyrskiy Dolgano-Neneckij",
+      "slug": "tajmyrskiy-dolgano-neneckij-ru69d051"
+    },
+    "code": {
+      "id": "RU69D051",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "72.276",
+      "lon": "78.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D052",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Taseevskiy",
+      "en": "Taseevskiy",
+      "slug": "taseevskiy-ru69d052"
+    },
+    "code": {
+      "id": "RU69D052",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.376",
+      "lon": "94.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D047",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tisul'skiy",
+      "en": "Tisul'skiy",
+      "slug": "tisul-skiy-ru69d047"
+    },
+    "code": {
+      "id": "RU69D047",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.595",
+      "lon": "89.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D053",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tjukhtetskiy",
+      "en": "Tjukhtetskiy",
+      "slug": "tjukhtetskiy-ru69d053"
+    },
+    "code": {
+      "id": "RU69D053",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.939",
+      "lon": "89.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Turukhanskiy",
+      "en": "Turukhanskiy",
+      "slug": "turukhanskiy-ru69d006"
+    },
+    "code": {
+      "id": "RU69D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "63.38",
+      "lon": "87.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D054",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ujarskiy",
+      "en": "Ujarskiy",
+      "slug": "ujarskiy-ru69d054"
+    },
+    "code": {
+      "id": "RU69D054",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.833",
+      "lon": "94.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D055",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uzhurskiy",
+      "en": "Uzhurskiy",
+      "slug": "uzhurskiy-ru69d055"
+    },
+    "code": {
+      "id": "RU69D055",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.377",
+      "lon": "90.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D056",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zelenogorsk",
+      "en": "Zelenogorsk",
+      "slug": "zelenogorsk-ru69d056"
+    },
+    "code": {
+      "id": "RU69D056",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.09",
+      "lon": "94.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU69D057",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zheleznogorsk",
+      "en": "Zheleznogorsk",
+      "slug": "zheleznogorsk-ru69d057"
+    },
+    "code": {
+      "id": "RU69D057",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU69",
+        "level": 1,
+        "name": {
+          "local": "Krasnoyarsk",
+          "en": "Krasnoyarsk",
+          "slug": "krasnoyarsk-ru69"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.295",
+      "lon": "93.614"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

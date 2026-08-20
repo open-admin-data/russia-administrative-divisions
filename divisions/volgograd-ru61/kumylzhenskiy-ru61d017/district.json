@@ -1,0 +1,45 @@
+{
+  "id": "RU61D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kumylzhenskiy",
+    "en": "Kumylzhenskiy",
+    "slug": "kumylzhenskiy-ru61d017"
+  },
+  "code": {
+    "id": "RU61D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.809",
+    "lon": "42.473"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU14D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pokrovskiy",
+    "en": "Pokrovskiy",
+    "slug": "pokrovskiy-ru14d017"
+  },
+  "code": {
+    "id": "RU14D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU14",
+    "level": 1,
+    "name": {
+      "local": "Oryol",
+      "en": "Oryol",
+      "slug": "oryol-ru14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU14",
+      "level": 1,
+      "name": {
+        "local": "Oryol",
+        "en": "Oryol",
+        "slug": "oryol-ru14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.563",
+    "lon": "36.903"
+  },
+  "metadata": {},
+  "source": {}
+}

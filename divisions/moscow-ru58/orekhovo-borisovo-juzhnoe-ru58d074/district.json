@@ -1,0 +1,45 @@
+{
+  "id": "RU58D074",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Orekhovo-Borisovo JUzhnoe",
+    "en": "Orekhovo-Borisovo JUzhnoe",
+    "slug": "orekhovo-borisovo-juzhnoe-ru58d074"
+  },
+  "code": {
+    "id": "RU58D074",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.601",
+    "lon": "37.727"
+  },
+  "metadata": {},
+  "source": {}
+}

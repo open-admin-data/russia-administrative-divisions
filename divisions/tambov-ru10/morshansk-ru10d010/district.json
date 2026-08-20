@@ -1,0 +1,45 @@
+{
+  "id": "RU10D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Morshansk",
+    "en": "Morshansk",
+    "slug": "morshansk-ru10d010"
+  },
+  "code": {
+    "id": "RU10D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU10",
+    "level": 1,
+    "name": {
+      "local": "Tambov",
+      "en": "Tambov",
+      "slug": "tambov-ru10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.45",
+    "lon": "41.809"
+  },
+  "metadata": {},
+  "source": {}
+}

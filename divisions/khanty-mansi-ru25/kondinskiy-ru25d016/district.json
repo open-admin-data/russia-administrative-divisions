@@ -1,0 +1,45 @@
+{
+  "id": "RU25D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kondinskiy",
+    "en": "Kondinskiy",
+    "slug": "kondinskiy-ru25d016"
+  },
+  "code": {
+    "id": "RU25D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU25",
+    "level": 1,
+    "name": {
+      "local": "Khanty-Mansi",
+      "en": "Khanty-Mansi",
+      "slug": "khanty-mansi-ru25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU25",
+      "level": 1,
+      "name": {
+        "local": "Khanty-Mansi",
+        "en": "Khanty-Mansi",
+        "slug": "khanty-mansi-ru25"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.721",
+    "lon": "66.253"
+  },
+  "metadata": {},
+  "source": {}
+}

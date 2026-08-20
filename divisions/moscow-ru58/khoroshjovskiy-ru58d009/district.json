@@ -1,0 +1,45 @@
+{
+  "id": "RU58D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Khoroshjovskiy",
+    "en": "Khoroshjovskiy",
+    "slug": "khoroshjovskiy-ru58d009"
+  },
+  "code": {
+    "id": "RU58D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.781",
+    "lon": "37.527"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU18D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pechengskiy",
+    "en": "Pechengskiy",
+    "slug": "pechengskiy-ru18d003"
+  },
+  "code": {
+    "id": "RU18D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU18",
+    "level": 1,
+    "name": {
+      "local": "Murmansk",
+      "en": "Murmansk",
+      "slug": "murmansk-ru18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU18",
+      "level": 1,
+      "name": {
+        "local": "Murmansk",
+        "en": "Murmansk",
+        "slug": "murmansk-ru18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "69.165",
+    "lon": "30.405"
+  },
+  "metadata": {},
+  "source": {}
+}

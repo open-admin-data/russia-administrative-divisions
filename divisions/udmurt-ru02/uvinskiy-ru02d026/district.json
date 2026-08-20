@@ -1,0 +1,45 @@
+{
+  "id": "RU02D026",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Uvinskiy",
+    "en": "Uvinskiy",
+    "slug": "uvinskiy-ru02d026"
+  },
+  "code": {
+    "id": "RU02D026",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU02",
+    "level": 1,
+    "name": {
+      "local": "Udmurt",
+      "en": "Udmurt",
+      "slug": "udmurt-ru02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.994",
+    "lon": "52.43"
+  },
+  "metadata": {},
+  "source": {}
+}

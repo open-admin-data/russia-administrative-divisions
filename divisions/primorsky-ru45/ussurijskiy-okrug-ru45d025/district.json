@@ -1,0 +1,45 @@
+{
+  "id": "RU45D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ussurijskiy okrug",
+    "en": "Ussurijskiy okrug",
+    "slug": "ussurijskiy-okrug-ru45d025"
+  },
+  "code": {
+    "id": "RU45D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.711",
+    "lon": "131.494"
+  },
+  "metadata": {},
+  "source": {}
+}

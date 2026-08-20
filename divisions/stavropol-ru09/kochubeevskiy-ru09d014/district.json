@@ -1,0 +1,45 @@
+{
+  "id": "RU09D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kochubeevskiy",
+    "en": "Kochubeevskiy",
+    "slug": "kochubeevskiy-ru09d014"
+  },
+  "code": {
+    "id": "RU09D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU09",
+    "level": 1,
+    "name": {
+      "local": "Stavropol",
+      "en": "Stavropol",
+      "slug": "stavropol-ru09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.653",
+    "lon": "41.732"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU75D032",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Verkh-Nejvinskiy",
+    "en": "Verkh-Nejvinskiy",
+    "slug": "verkh-nejvinskiy-ru75d032"
+  },
+  "code": {
+    "id": "RU75D032",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.283",
+    "lon": "60.192"
+  },
+  "metadata": {},
+  "source": {}
+}

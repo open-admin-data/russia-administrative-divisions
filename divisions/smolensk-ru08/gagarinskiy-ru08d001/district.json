@@ -1,0 +1,45 @@
+{
+  "id": "RU08D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gagarinskiy",
+    "en": "Gagarinskiy",
+    "slug": "gagarinskiy-ru08d001"
+  },
+  "code": {
+    "id": "RU08D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU08",
+    "level": 1,
+    "name": {
+      "local": "Smolensk",
+      "en": "Smolensk",
+      "slug": "smolensk-ru08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.679",
+    "lon": "35.013"
+  },
+  "metadata": {},
+  "source": {}
+}

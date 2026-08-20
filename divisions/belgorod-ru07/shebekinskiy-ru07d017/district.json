@@ -1,0 +1,45 @@
+{
+  "id": "RU07D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shebekinskiy",
+    "en": "Shebekinskiy",
+    "slug": "shebekinskiy-ru07d017"
+  },
+  "code": {
+    "id": "RU07D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU07",
+    "level": 1,
+    "name": {
+      "local": "Belgorod",
+      "en": "Belgorod",
+      "slug": "belgorod-ru07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.524",
+    "lon": "37.097"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU81D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zapoljarnyj",
+    "en": "Zapoljarnyj",
+    "slug": "zapoljarnyj-ru81d002"
+  },
+  "code": {
+    "id": "RU81D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU81",
+    "level": 1,
+    "name": {
+      "local": "Nenets",
+      "en": "Nenets",
+      "slug": "nenets-ru81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU81",
+      "level": 1,
+      "name": {
+        "local": "Nenets",
+        "en": "Nenets",
+        "slug": "nenets-ru81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "67.82",
+    "lon": "56.139"
+  },
+  "metadata": {},
+  "source": {}
+}

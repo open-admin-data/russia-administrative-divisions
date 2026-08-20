@@ -1,0 +1,45 @@
+{
+  "id": "RU43D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "L'govskiy",
+    "en": "L'govskiy",
+    "slug": "l-govskiy-ru43d016"
+  },
+  "code": {
+    "id": "RU43D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU43",
+    "level": 1,
+    "name": {
+      "local": "Kursk",
+      "en": "Kursk",
+      "slug": "kursk-ru43"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.556",
+    "lon": "35.352"
+  },
+  "metadata": {},
+  "source": {}
+}

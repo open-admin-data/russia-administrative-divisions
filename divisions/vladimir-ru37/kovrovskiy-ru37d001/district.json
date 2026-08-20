@@ -1,0 +1,45 @@
+{
+  "id": "RU37D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kovrovskiy",
+    "en": "Kovrovskiy",
+    "slug": "kovrovskiy-ru37d001"
+  },
+  "code": {
+    "id": "RU37D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU37",
+    "level": 1,
+    "name": {
+      "local": "Vladimir",
+      "en": "Vladimir",
+      "slug": "vladimir-ru37"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.177",
+    "lon": "41.421"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU02D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kambarskiy",
+    "en": "Kambarskiy",
+    "slug": "kambarskiy-ru02d016"
+  },
+  "code": {
+    "id": "RU02D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU02",
+    "level": 1,
+    "name": {
+      "local": "Udmurt",
+      "en": "Udmurt",
+      "slug": "udmurt-ru02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.324",
+    "lon": "54.228"
+  },
+  "metadata": {},
+  "source": {}
+}

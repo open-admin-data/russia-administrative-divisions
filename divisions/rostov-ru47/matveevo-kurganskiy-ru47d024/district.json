@@ -1,0 +1,45 @@
+{
+  "id": "RU47D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Matveevo-Kurganskiy",
+    "en": "Matveevo-Kurganskiy",
+    "slug": "matveevo-kurganskiy-ru47d024"
+  },
+  "code": {
+    "id": "RU47D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.535",
+    "lon": "38.643"
+  },
+  "metadata": {},
+  "source": {}
+}

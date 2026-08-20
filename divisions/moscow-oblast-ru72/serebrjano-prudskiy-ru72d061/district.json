@@ -1,0 +1,45 @@
+{
+  "id": "RU72D061",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Serebrjano-Prudskiy",
+    "en": "Serebrjano-Prudskiy",
+    "slug": "serebrjano-prudskiy-ru72d061"
+  },
+  "code": {
+    "id": "RU72D061",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.483",
+    "lon": "38.638"
+  },
+  "metadata": {},
+  "source": {}
+}

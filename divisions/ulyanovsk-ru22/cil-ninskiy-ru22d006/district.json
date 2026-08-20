@@ -1,0 +1,45 @@
+{
+  "id": "RU22D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Cil'ninskiy",
+    "en": "Cil'ninskiy",
+    "slug": "cil-ninskiy-ru22d006"
+  },
+  "code": {
+    "id": "RU22D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU22",
+    "level": 1,
+    "name": {
+      "local": "Ulyanovsk",
+      "en": "Ulyanovsk",
+      "slug": "ulyanovsk-ru22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.504",
+    "lon": "47.761"
+  },
+  "metadata": {},
+  "source": {}
+}

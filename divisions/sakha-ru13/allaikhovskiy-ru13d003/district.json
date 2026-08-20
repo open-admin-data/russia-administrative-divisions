@@ -1,0 +1,45 @@
+{
+  "id": "RU13D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Allaikhovskiy",
+    "en": "Allaikhovskiy",
+    "slug": "allaikhovskiy-ru13d003"
+  },
+  "code": {
+    "id": "RU13D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU13",
+    "level": 1,
+    "name": {
+      "local": "Sakha",
+      "en": "Sakha",
+      "slug": "sakha-ru13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU13",
+      "level": 1,
+      "name": {
+        "local": "Sakha",
+        "en": "Sakha",
+        "slug": "sakha-ru13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "70.816",
+    "lon": "147.388"
+  },
+  "metadata": {},
+  "source": {}
+}

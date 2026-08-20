@@ -1,0 +1,45 @@
+{
+  "id": "RU67D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Spas-Demenskiy",
+    "en": "Spas-Demenskiy",
+    "slug": "spas-demenskiy-ru67d021"
+  },
+  "code": {
+    "id": "RU67D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU67",
+    "level": 1,
+    "name": {
+      "local": "Kaluga",
+      "en": "Kaluga",
+      "slug": "kaluga-ru67"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.399",
+    "lon": "33.968"
+  },
+  "metadata": {},
+  "source": {}
+}

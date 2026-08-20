@@ -1,0 +1,45 @@
+{
+  "id": "RU03D040",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zlatoustovskiy",
+    "en": "Zlatoustovskiy",
+    "slug": "zlatoustovskiy-ru03d040"
+  },
+  "code": {
+    "id": "RU03D040",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU03",
+    "level": 1,
+    "name": {
+      "local": "Chelyabinsk",
+      "en": "Chelyabinsk",
+      "slug": "chelyabinsk-ru03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.038",
+    "lon": "59.495"
+  },
+  "metadata": {},
+  "source": {}
+}

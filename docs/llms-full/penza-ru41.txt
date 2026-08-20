@@ -1,0 +1,139 @@
+# Penza — Russia Administrative Divisions
+
+> 26 districts
+> Code: RU41
+> Coordinates: 53.187, 45.169
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Bashmakovskiy
+
+Code: RU41D004, Coordinates: 53.22, 42.867
+
+
+### Bekovskiy
+
+Code: RU41D005, Coordinates: 52.574, 43.675
+
+
+### Belinskiy
+
+Code: RU41D006, Coordinates: 53.003, 43.435
+
+
+### Bessonovskiy
+
+Code: RU41D001, Coordinates: 53.393, 44.991
+
+
+### Ishhenskiy
+
+Code: RU41D007, Coordinates: 53.205, 45.752
+
+
+### Issinskiy
+
+Code: RU41D009, Coordinates: 53.858, 44.886
+
+
+### Kameshkirskiy
+
+Code: RU41D010, Coordinates: 52.806, 46.143
+
+
+### Kolyshlejskiy
+
+Code: RU41D011, Coordinates: 52.743, 44.561
+
+
+### Kuzneck
+
+Code: RU41D008, Coordinates: 53.117, 46.609
+
+
+### Kuzneckij
+
+Code: RU41D012, Coordinates: 53.086, 46.427
+
+
+### Lopatinskiy
+
+Code: RU41D013, Coordinates: 52.602, 45.763
+
+
+### Luninskiy
+
+Code: RU41D014, Coordinates: 53.656, 45.273
+
+
+### Maloserdobinskiy
+
+Code: RU41D015, Coordinates: 52.528, 45.021
+
+
+### Mokshanskiy
+
+Code: RU41D016, Coordinates: 53.453, 44.437
+
+
+### Narovchatskiy
+
+Code: RU41D017, Coordinates: 53.816, 43.67
+
+
+### Neverkinskiy
+
+Code: RU41D018, Coordinates: 52.768, 46.722
+
+
+### Nikol&#39;skiy
+
+Code: RU41D019, Coordinates: 53.738, 45.932
+
+
+### Nizhnelomovskiy
+
+Code: RU41D020, Coordinates: 53.544, 43.723
+
+
+### Pachelmskiy
+
+Code: RU41D021, Coordinates: 53.32, 43.378
+
+
+### Penza
+
+Code: RU41D002, Coordinates: 53.208, 45.011
+
+
+### Penzenskiy
+
+Code: RU41D003, Coordinates: 52.953, 44.895
+
+
+### Serdobskiy
+
+Code: RU41D022, Coordinates: 52.522, 44.126
+
+
+### Shemysheyskiy
+
+Code: RU41D023, Coordinates: 52.867, 45.466
+
+
+### Tamalinskiy
+
+Code: RU41D024, Coordinates: 52.662, 43.378
+
+
+### Vadinskiy
+
+Code: RU41D025, Coordinates: 53.657, 43.014
+
+
+### Zemetchinskiy
+
+Code: RU41D026, Coordinates: 53.547, 42.482
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "RU71D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kurtamyshskiy",
+    "en": "Kurtamyshskiy",
+    "slug": "kurtamyshskiy-ru71d010"
+  },
+  "code": {
+    "id": "RU71D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.78",
+    "lon": "64.428"
+  },
+  "metadata": {},
+  "source": {}
+}

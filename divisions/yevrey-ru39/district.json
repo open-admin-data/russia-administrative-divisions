@@ -1,0 +1,182 @@
+[
+  {
+    "id": "RU39D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Birobidzhan",
+      "en": "Birobidzhan",
+      "slug": "birobidzhan-ru39d003"
+    },
+    "code": {
+      "id": "RU39D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU39",
+      "level": 1,
+      "name": {
+        "local": "Yevrey",
+        "en": "Yevrey",
+        "slug": "yevrey-ru39"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU39",
+        "level": 1,
+        "name": {
+          "local": "Yevrey",
+          "en": "Yevrey",
+          "slug": "yevrey-ru39"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.787",
+      "lon": "132.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU39D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Birobidzhanskiy",
+      "en": "Birobidzhanskiy",
+      "slug": "birobidzhanskiy-ru39d004"
+    },
+    "code": {
+      "id": "RU39D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU39",
+      "level": 1,
+      "name": {
+        "local": "Yevrey",
+        "en": "Yevrey",
+        "slug": "yevrey-ru39"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU39",
+        "level": 1,
+        "name": {
+          "local": "Yevrey",
+          "en": "Yevrey",
+          "slug": "yevrey-ru39"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.444",
+      "lon": "132.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU39D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Obluchenskiy",
+      "en": "Obluchenskiy",
+      "slug": "obluchenskiy-ru39d002"
+    },
+    "code": {
+      "id": "RU39D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU39",
+      "level": 1,
+      "name": {
+        "local": "Yevrey",
+        "en": "Yevrey",
+        "slug": "yevrey-ru39"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU39",
+        "level": 1,
+        "name": {
+          "local": "Yevrey",
+          "en": "Yevrey",
+          "slug": "yevrey-ru39"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.912",
+      "lon": "131.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU39D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Smidovichskiy",
+      "en": "Smidovichskiy",
+      "slug": "smidovichskiy-ru39d001"
+    },
+    "code": {
+      "id": "RU39D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU39",
+      "level": 1,
+      "name": {
+        "local": "Yevrey",
+        "en": "Yevrey",
+        "slug": "yevrey-ru39"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU39",
+        "level": 1,
+        "name": {
+          "local": "Yevrey",
+          "en": "Yevrey",
+          "slug": "yevrey-ru39"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "48.481",
+      "lon": "133.712"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

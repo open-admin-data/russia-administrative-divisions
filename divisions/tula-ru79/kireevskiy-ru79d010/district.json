@@ -1,0 +1,45 @@
+{
+  "id": "RU79D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kireevskiy",
+    "en": "Kireevskiy",
+    "slug": "kireevskiy-ru79d010"
+  },
+  "code": {
+    "id": "RU79D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU79",
+    "level": 1,
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.967",
+    "lon": "37.855"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU30D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Belogorskiy",
+    "en": "Belogorskiy",
+    "slug": "belogorskiy-ru30d005"
+  },
+  "code": {
+    "id": "RU30D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU30",
+    "level": 1,
+    "name": {
+      "local": "Amur",
+      "en": "Amur",
+      "slug": "amur-ru30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.792",
+    "lon": "128.239"
+  },
+  "metadata": {},
+  "source": {}
+}

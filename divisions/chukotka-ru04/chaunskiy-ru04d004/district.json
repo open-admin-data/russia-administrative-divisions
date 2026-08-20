@@ -1,0 +1,45 @@
+{
+  "id": "RU04D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chaunskiy",
+    "en": "Chaunskiy",
+    "slug": "chaunskiy-ru04d004"
+  },
+  "code": {
+    "id": "RU04D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU04",
+    "level": 1,
+    "name": {
+      "local": "Chukotka",
+      "en": "Chukotka",
+      "slug": "chukotka-ru04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU04",
+      "level": 1,
+      "name": {
+        "local": "Chukotka",
+        "en": "Chukotka",
+        "slug": "chukotka-ru04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "68.875",
+    "lon": "172.395"
+  },
+  "metadata": {},
+  "source": {}
+}

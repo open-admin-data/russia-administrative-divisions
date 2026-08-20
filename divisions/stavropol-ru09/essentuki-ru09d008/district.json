@@ -1,0 +1,45 @@
+{
+  "id": "RU09D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Essentuki",
+    "en": "Essentuki",
+    "slug": "essentuki-ru09d008"
+  },
+  "code": {
+    "id": "RU09D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU09",
+    "level": 1,
+    "name": {
+      "local": "Stavropol",
+      "en": "Stavropol",
+      "slug": "stavropol-ru09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.048",
+    "lon": "42.843"
+  },
+  "metadata": {},
+  "source": {}
+}

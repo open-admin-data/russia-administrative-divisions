@@ -1,0 +1,45 @@
+{
+  "id": "RU72D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Stupinskiy",
+    "en": "Stupinskiy",
+    "slug": "stupinskiy-ru72d025"
+  },
+  "code": {
+    "id": "RU72D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.038",
+    "lon": "38.087"
+  },
+  "metadata": {},
+  "source": {}
+}

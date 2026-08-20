@@ -1,0 +1,45 @@
+{
+  "id": "RU70D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vichugskiy",
+    "en": "Vichugskiy",
+    "slug": "vichugskiy-ru70d024"
+  },
+  "code": {
+    "id": "RU70D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU70",
+    "level": 1,
+    "name": {
+      "local": "Ivanovo",
+      "en": "Ivanovo",
+      "slug": "ivanovo-ru70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU70",
+      "level": 1,
+      "name": {
+        "local": "Ivanovo",
+        "en": "Ivanovo",
+        "slug": "ivanovo-ru70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.298",
+    "lon": "41.795"
+  },
+  "metadata": {},
+  "source": {}
+}

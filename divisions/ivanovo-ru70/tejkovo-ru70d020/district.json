@@ -1,0 +1,45 @@
+{
+  "id": "RU70D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tejkovo",
+    "en": "Tejkovo",
+    "slug": "tejkovo-ru70d020"
+  },
+  "code": {
+    "id": "RU70D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU70",
+    "level": 1,
+    "name": {
+      "local": "Ivanovo",
+      "en": "Ivanovo",
+      "slug": "ivanovo-ru70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU70",
+      "level": 1,
+      "name": {
+        "local": "Ivanovo",
+        "en": "Ivanovo",
+        "slug": "ivanovo-ru70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.859",
+    "lon": "40.529"
+  },
+  "metadata": {},
+  "source": {}
+}

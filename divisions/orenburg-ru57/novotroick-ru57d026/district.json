@@ -1,0 +1,45 @@
+{
+  "id": "RU57D026",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novotroick",
+    "en": "Novotroick",
+    "slug": "novotroick-ru57d026"
+  },
+  "code": {
+    "id": "RU57D026",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU57",
+    "level": 1,
+    "name": {
+      "local": "Orenburg",
+      "en": "Orenburg",
+      "slug": "orenburg-ru57"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.243",
+    "lon": "58.276"
+  },
+  "metadata": {},
+  "source": {}
+}

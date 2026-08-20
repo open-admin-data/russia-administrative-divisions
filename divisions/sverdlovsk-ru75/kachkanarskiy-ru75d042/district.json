@@ -1,0 +1,45 @@
+{
+  "id": "RU75D042",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kachkanarskiy",
+    "en": "Kachkanarskiy",
+    "slug": "kachkanarskiy-ru75d042"
+  },
+  "code": {
+    "id": "RU75D042",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.731",
+    "lon": "59.473"
+  },
+  "metadata": {},
+  "source": {}
+}

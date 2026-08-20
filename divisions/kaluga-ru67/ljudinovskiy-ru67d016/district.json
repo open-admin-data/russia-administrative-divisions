@@ -1,0 +1,45 @@
+{
+  "id": "RU67D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ljudinovskiy",
+    "en": "Ljudinovskiy",
+    "slug": "ljudinovskiy-ru67d016"
+  },
+  "code": {
+    "id": "RU67D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU67",
+    "level": 1,
+    "name": {
+      "local": "Kaluga",
+      "en": "Kaluga",
+      "slug": "kaluga-ru67"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.895",
+    "lon": "34.488"
+  },
+  "metadata": {},
+  "source": {}
+}

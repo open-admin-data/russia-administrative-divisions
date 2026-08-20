@@ -1,0 +1,45 @@
+{
+  "id": "RU35D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shenkurskiy",
+    "en": "Shenkurskiy",
+    "slug": "shenkurskiy-ru35d024"
+  },
+  "code": {
+    "id": "RU35D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU35",
+    "level": 1,
+    "name": {
+      "local": "Arkhangelsk",
+      "en": "Arkhangelsk",
+      "slug": "arkhangelsk-ru35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "62.143",
+    "lon": "42.427"
+  },
+  "metadata": {},
+  "source": {}
+}

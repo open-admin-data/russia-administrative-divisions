@@ -1,0 +1,45 @@
+{
+  "id": "RU58D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Obruchevskiy",
+    "en": "Obruchevskiy",
+    "slug": "obruchevskiy-ru58d016"
+  },
+  "code": {
+    "id": "RU58D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.657",
+    "lon": "37.514"
+  },
+  "metadata": {},
+  "source": {}
+}

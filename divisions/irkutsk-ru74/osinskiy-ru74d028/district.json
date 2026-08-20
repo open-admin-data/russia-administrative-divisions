@@ -1,0 +1,45 @@
+{
+  "id": "RU74D028",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Osinskiy",
+    "en": "Osinskiy",
+    "slug": "osinskiy-ru74d028"
+  },
+  "code": {
+    "id": "RU74D028",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.595",
+    "lon": "104.048"
+  },
+  "metadata": {},
+  "source": {}
+}

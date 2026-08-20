@@ -1,0 +1,45 @@
+{
+  "id": "RU74D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Cheremkhovskiy",
+    "en": "Cheremkhovskiy",
+    "slug": "cheremkhovskiy-ru74d017"
+  },
+  "code": {
+    "id": "RU74D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU74",
+    "level": 1,
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.718",
+    "lon": "102.258"
+  },
+  "metadata": {},
+  "source": {}
+}

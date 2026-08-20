@@ -1,0 +1,45 @@
+{
+  "id": "RU29D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Turochakskiy",
+    "en": "Turochakskiy",
+    "slug": "turochakskiy-ru29d002"
+  },
+  "code": {
+    "id": "RU29D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU29",
+    "level": 1,
+    "name": {
+      "local": "Gorno-Altay",
+      "en": "Gorno-Altay",
+      "slug": "gorno-altay-ru29"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.023",
+    "lon": "87.484"
+  },
+  "metadata": {},
+  "source": {}
+}

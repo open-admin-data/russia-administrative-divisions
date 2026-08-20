@@ -1,0 +1,45 @@
+{
+  "id": "RU73D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Velikie Luki",
+    "en": "Velikie Luki",
+    "slug": "velikie-luki-ru73d024"
+  },
+  "code": {
+    "id": "RU73D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU73",
+    "level": 1,
+    "name": {
+      "local": "Pskov",
+      "en": "Pskov",
+      "slug": "pskov-ru73"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.336",
+    "lon": "30.538"
+  },
+  "metadata": {},
+  "source": {}
+}

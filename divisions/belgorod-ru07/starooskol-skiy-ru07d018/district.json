@@ -1,0 +1,45 @@
+{
+  "id": "RU07D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Starooskol'skiy",
+    "en": "Starooskol'skiy",
+    "slug": "starooskol-skiy-ru07d018"
+  },
+  "code": {
+    "id": "RU07D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU07",
+    "level": 1,
+    "name": {
+      "local": "Belgorod",
+      "en": "Belgorod",
+      "slug": "belgorod-ru07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.24",
+    "lon": "37.912"
+  },
+  "metadata": {},
+  "source": {}
+}

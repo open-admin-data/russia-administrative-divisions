@@ -1,0 +1,45 @@
+{
+  "id": "RU75D054",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novoljalinskiy",
+    "en": "Novoljalinskiy",
+    "slug": "novoljalinskiy-ru75d054"
+  },
+  "code": {
+    "id": "RU75D054",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.174",
+    "lon": "60.148"
+  },
+  "metadata": {},
+  "source": {}
+}

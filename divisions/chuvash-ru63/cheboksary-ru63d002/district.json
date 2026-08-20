@@ -1,0 +1,45 @@
+{
+  "id": "RU63D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Cheboksary",
+    "en": "Cheboksary",
+    "slug": "cheboksary-ru63d002"
+  },
+  "code": {
+    "id": "RU63D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU63",
+    "level": 1,
+    "name": {
+      "local": "Chuvash",
+      "en": "Chuvash",
+      "slug": "chuvash-ru63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.131",
+    "lon": "47.257"
+  },
+  "metadata": {},
+  "source": {}
+}

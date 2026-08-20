@@ -1,0 +1,45 @@
+{
+  "id": "RU45D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Khankajskiy",
+    "en": "Khankajskiy",
+    "slug": "khankajskiy-ru45d013"
+  },
+  "code": {
+    "id": "RU45D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.928",
+    "lon": "131.857"
+  },
+  "metadata": {},
+  "source": {}
+}

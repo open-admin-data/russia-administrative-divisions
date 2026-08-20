@@ -1,0 +1,45 @@
+{
+  "id": "RU02D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Grakhovskiy",
+    "en": "Grakhovskiy",
+    "slug": "grakhovskiy-ru02d011"
+  },
+  "code": {
+    "id": "RU02D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU02",
+    "level": 1,
+    "name": {
+      "local": "Udmurt",
+      "en": "Udmurt",
+      "slug": "udmurt-ru02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.101",
+    "lon": "52.058"
+  },
+  "metadata": {},
+  "source": {}
+}

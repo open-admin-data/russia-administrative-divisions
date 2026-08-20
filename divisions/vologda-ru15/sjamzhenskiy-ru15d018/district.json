@@ -1,0 +1,45 @@
+{
+  "id": "RU15D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sjamzhenskiy",
+    "en": "Sjamzhenskiy",
+    "slug": "sjamzhenskiy-ru15d018"
+  },
+  "code": {
+    "id": "RU15D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU15",
+    "level": 1,
+    "name": {
+      "local": "Vologda",
+      "en": "Vologda",
+      "slug": "vologda-ru15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.043",
+    "lon": "41.307"
+  },
+  "metadata": {},
+  "source": {}
+}

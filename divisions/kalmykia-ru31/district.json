@@ -1,0 +1,542 @@
+[
+  {
+    "id": "RU31D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chernozemel'skiy",
+      "en": "Chernozemel'skiy",
+      "slug": "chernozemel-skiy-ru31d001"
+    },
+    "code": {
+      "id": "RU31D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU31",
+        "level": 1,
+        "name": {
+          "local": "Kalmykia",
+          "en": "Kalmykia",
+          "slug": "kalmykia-ru31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.47",
+      "lon": "45.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU31D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ehlista",
+      "en": "Ehlista",
+      "slug": "ehlista-ru31d002"
+    },
+    "code": {
+      "id": "RU31D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU31",
+        "level": 1,
+        "name": {
+          "local": "Kalmykia",
+          "en": "Kalmykia",
+          "slug": "kalmykia-ru31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.317",
+      "lon": "44.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU31D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Iki-Burul'skiy",
+      "en": "Iki-Burul'skiy",
+      "slug": "iki-burul-skiy-ru31d004"
+    },
+    "code": {
+      "id": "RU31D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU31",
+        "level": 1,
+        "name": {
+          "local": "Kalmykia",
+          "en": "Kalmykia",
+          "slug": "kalmykia-ru31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.745",
+      "lon": "44.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU31D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jashaltinskiy",
+      "en": "Jashaltinskiy",
+      "slug": "jashaltinskiy-ru31d005"
+    },
+    "code": {
+      "id": "RU31D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU31",
+        "level": 1,
+        "name": {
+          "local": "Kalmykia",
+          "en": "Kalmykia",
+          "slug": "kalmykia-ru31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.229",
+      "lon": "42.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU31D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jashkul'skiy",
+      "en": "Jashkul'skiy",
+      "slug": "jashkul-skiy-ru31d006"
+    },
+    "code": {
+      "id": "RU31D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU31",
+        "level": 1,
+        "name": {
+          "local": "Kalmykia",
+          "en": "Kalmykia",
+          "slug": "kalmykia-ru31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.406",
+      "lon": "45.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU31D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Justinskiy",
+      "en": "Justinskiy",
+      "slug": "justinskiy-ru31d007"
+    },
+    "code": {
+      "id": "RU31D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU31",
+        "level": 1,
+        "name": {
+          "local": "Kalmykia",
+          "en": "Kalmykia",
+          "slug": "kalmykia-ru31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.085",
+      "lon": "46.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU31D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ketchenerovskiy",
+      "en": "Ketchenerovskiy",
+      "slug": "ketchenerovskiy-ru31d008"
+    },
+    "code": {
+      "id": "RU31D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU31",
+        "level": 1,
+        "name": {
+          "local": "Kalmykia",
+          "en": "Kalmykia",
+          "slug": "kalmykia-ru31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.154",
+      "lon": "44.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU31D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Laganskiy",
+      "en": "Laganskiy",
+      "slug": "laganskiy-ru31d009"
+    },
+    "code": {
+      "id": "RU31D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU31",
+        "level": 1,
+        "name": {
+          "local": "Kalmykia",
+          "en": "Kalmykia",
+          "slug": "kalmykia-ru31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.254",
+      "lon": "47.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU31D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Maloderbetovskiy",
+      "en": "Maloderbetovskiy",
+      "slug": "maloderbetovskiy-ru31d010"
+    },
+    "code": {
+      "id": "RU31D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU31",
+        "level": 1,
+        "name": {
+          "local": "Kalmykia",
+          "en": "Kalmykia",
+          "slug": "kalmykia-ru31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.878",
+      "lon": "44.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU31D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ovikovskiy",
+      "en": "Ovikovskiy",
+      "slug": "ovikovskiy-ru31d003"
+    },
+    "code": {
+      "id": "RU31D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU31",
+        "level": 1,
+        "name": {
+          "local": "Kalmykia",
+          "en": "Kalmykia",
+          "slug": "kalmykia-ru31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.076",
+      "lon": "41.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU31D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Prijutnenskiy",
+      "en": "Prijutnenskiy",
+      "slug": "prijutnenskiy-ru31d011"
+    },
+    "code": {
+      "id": "RU31D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU31",
+        "level": 1,
+        "name": {
+          "local": "Kalmykia",
+          "en": "Kalmykia",
+          "slug": "kalmykia-ru31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.075",
+      "lon": "44.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU31D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sarpinskiy",
+      "en": "Sarpinskiy",
+      "slug": "sarpinskiy-ru31d012"
+    },
+    "code": {
+      "id": "RU31D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU31",
+        "level": 1,
+        "name": {
+          "local": "Kalmykia",
+          "en": "Kalmykia",
+          "slug": "kalmykia-ru31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.66",
+      "lon": "44.39"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

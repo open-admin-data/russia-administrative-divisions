@@ -1,0 +1,45 @@
+{
+  "id": "RU03D030",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Plastovskiy",
+    "en": "Plastovskiy",
+    "slug": "plastovskiy-ru03d030"
+  },
+  "code": {
+    "id": "RU03D030",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU03",
+    "level": 1,
+    "name": {
+      "local": "Chelyabinsk",
+      "en": "Chelyabinsk",
+      "slug": "chelyabinsk-ru03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.362",
+    "lon": "60.67"
+  },
+  "metadata": {},
+  "source": {}
+}

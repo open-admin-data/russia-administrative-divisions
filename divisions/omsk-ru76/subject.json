@@ -1,0 +1,33 @@
+{
+  "id": "RU76",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Omsk",
+    "en": "Omsk",
+    "slug": "omsk-ru76"
+  },
+  "code": {
+    "id": "RU76",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 32
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.048",
+    "lon": "73.347"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/omsk-ru76/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

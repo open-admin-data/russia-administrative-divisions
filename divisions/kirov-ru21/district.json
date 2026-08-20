@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "RU21D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Afanas'evskiy",
+      "en": "Afanas'evskiy",
+      "slug": "afanas-evskiy-ru21d003"
+    },
+    "code": {
+      "id": "RU21D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.84",
+      "lon": "53.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arbazhskiy",
+      "en": "Arbazhskiy",
+      "slug": "arbazhskiy-ru21d004"
+    },
+    "code": {
+      "id": "RU21D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.767",
+      "lon": "48.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belokholunickij",
+      "en": "Belokholunickij",
+      "slug": "belokholunickij-ru21d005"
+    },
+    "code": {
+      "id": "RU21D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.985",
+      "lon": "51.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Boskiy",
+      "en": "Boskiy",
+      "slug": "boskiy-ru21d006"
+    },
+    "code": {
+      "id": "RU21D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.811",
+      "lon": "50.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Darovskoj",
+      "en": "Darovskoj",
+      "slug": "darovskoj-ru21d007"
+    },
+    "code": {
+      "id": "RU21D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.053",
+      "lon": "47.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Falenskiy",
+      "en": "Falenskiy",
+      "slug": "falenskiy-ru21d008"
+    },
+    "code": {
+      "id": "RU21D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.277",
+      "lon": "51.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jaranskiy",
+      "en": "Jaranskiy",
+      "slug": "jaranskiy-ru21d009"
+    },
+    "code": {
+      "id": "RU21D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.225",
+      "lon": "47.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jur'janskiy",
+      "en": "Jur'janskiy",
+      "slug": "jur-janskiy-ru21d010"
+    },
+    "code": {
+      "id": "RU21D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.056",
+      "lon": "49.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kiknurskiy",
+      "en": "Kiknurskiy",
+      "slug": "kiknurskiy-ru21d011"
+    },
+    "code": {
+      "id": "RU21D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.307",
+      "lon": "47.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kil'mezskiy",
+      "en": "Kil'mezskiy",
+      "slug": "kil-mezskiy-ru21d012"
+    },
+    "code": {
+      "id": "RU21D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.04",
+      "lon": "50.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kirov",
+      "en": "Kirov",
+      "slug": "kirov-ru21d002"
+    },
+    "code": {
+      "id": "RU21D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.62",
+      "lon": "49.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kirovo-CHepeck",
+      "en": "Kirovo-CHepeck",
+      "slug": "kirovo-chepeck-ru21d014"
+    },
+    "code": {
+      "id": "RU21D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.54",
+      "lon": "50.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kirovo-CHepeckij",
+      "en": "Kirovo-CHepeckij",
+      "slug": "kirovo-chepeckij-ru21d013"
+    },
+    "code": {
+      "id": "RU21D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.314",
+      "lon": "50.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kotel'nich",
+      "en": "Kotel'nich",
+      "slug": "kotel-nich-ru21d015"
+    },
+    "code": {
+      "id": "RU21D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.309",
+      "lon": "48.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kotel'nichskiy",
+      "en": "Kotel'nichskiy",
+      "slug": "kotel-nichskiy-ru21d016"
+    },
+    "code": {
+      "id": "RU21D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.124",
+      "lon": "48.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kumenskiy",
+      "en": "Kumenskiy",
+      "slug": "kumenskiy-ru21d017"
+    },
+    "code": {
+      "id": "RU21D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.17",
+      "lon": "50.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lebjazhskiy",
+      "en": "Lebjazhskiy",
+      "slug": "lebjazhskiy-ru21d018"
+    },
+    "code": {
+      "id": "RU21D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.372",
+      "lon": "49.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Luzskiy",
+      "en": "Luzskiy",
+      "slug": "luzskiy-ru21d019"
+    },
+    "code": {
+      "id": "RU21D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.6",
+      "lon": "47.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Malmyzhskiy",
+      "en": "Malmyzhskiy",
+      "slug": "malmyzhskiy-ru21d020"
+    },
+    "code": {
+      "id": "RU21D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.565",
+      "lon": "50.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Murashinskiy",
+      "en": "Murashinskiy",
+      "slug": "murashinskiy-ru21d021"
+    },
+    "code": {
+      "id": "RU21D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.443",
+      "lon": "48.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nagorskiy",
+      "en": "Nagorskiy",
+      "slug": "nagorskiy-ru21d022"
+    },
+    "code": {
+      "id": "RU21D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.547",
+      "lon": "50.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nemskiy",
+      "en": "Nemskiy",
+      "slug": "nemskiy-ru21d023"
+    },
+    "code": {
+      "id": "RU21D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.545",
+      "lon": "50.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nolinskiy",
+      "en": "Nolinskiy",
+      "slug": "nolinskiy-ru21d024"
+    },
+    "code": {
+      "id": "RU21D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.597",
+      "lon": "49.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Omutninskiy",
+      "en": "Omutninskiy",
+      "slug": "omutninskiy-ru21d025"
+    },
+    "code": {
+      "id": "RU21D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.811",
+      "lon": "52.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oparinskiy",
+      "en": "Oparinskiy",
+      "slug": "oparinskiy-ru21d026"
+    },
+    "code": {
+      "id": "RU21D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.685",
+      "lon": "47.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Orichevskiy",
+      "en": "Orichevskiy",
+      "slug": "orichevskiy-ru21d001"
+    },
+    "code": {
+      "id": "RU21D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.323",
+      "lon": "48.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pizhanskiy",
+      "en": "Pizhanskiy",
+      "slug": "pizhanskiy-ru21d027"
+    },
+    "code": {
+      "id": "RU21D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.428",
+      "lon": "48.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Podosinovskiy",
+      "en": "Podosinovskiy",
+      "slug": "podosinovskiy-ru21d028"
+    },
+    "code": {
+      "id": "RU21D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.248",
+      "lon": "47.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sanchurskiy",
+      "en": "Sanchurskiy",
+      "slug": "sanchurskiy-ru21d029"
+    },
+    "code": {
+      "id": "RU21D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.021",
+      "lon": "47.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shabalinskiy",
+      "en": "Shabalinskiy",
+      "slug": "shabalinskiy-ru21d030"
+    },
+    "code": {
+      "id": "RU21D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.32",
+      "lon": "46.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Slobodskoj",
+      "en": "Slobodskoj",
+      "slug": "slobodskoj-ru21d031"
+    },
+    "code": {
+      "id": "RU21D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.931",
+      "lon": "49.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sunskiy",
+      "en": "Sunskiy",
+      "slug": "sunskiy-ru21d032"
+    },
+    "code": {
+      "id": "RU21D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.883",
+      "lon": "50.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Svechinskiy",
+      "en": "Svechinskiy",
+      "slug": "svechinskiy-ru21d033"
+    },
+    "code": {
+      "id": "RU21D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.36",
+      "lon": "47.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tuzhinskiy",
+      "en": "Tuzhinskiy",
+      "slug": "tuzhinskiy-ru21d034"
+    },
+    "code": {
+      "id": "RU21D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.621",
+      "lon": "47.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uninskiy",
+      "en": "Uninskiy",
+      "slug": "uninskiy-ru21d035"
+    },
+    "code": {
+      "id": "RU21D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.657",
+      "lon": "51.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Urzhumskiy",
+      "en": "Urzhumskiy",
+      "slug": "urzhumskiy-ru21d036"
+    },
+    "code": {
+      "id": "RU21D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.025",
+      "lon": "50.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhnekamskiy",
+      "en": "Verkhnekamskiy",
+      "slug": "verkhnekamskiy-ru21d037"
+    },
+    "code": {
+      "id": "RU21D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.793",
+      "lon": "52.464"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Verkhoshizhemskiy",
+      "en": "Verkhoshizhemskiy",
+      "slug": "verkhoshizhemskiy-ru21d038"
+    },
+    "code": {
+      "id": "RU21D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.984",
+      "lon": "49.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vjatskie Poljany",
+      "en": "Vjatskie Poljany",
+      "slug": "vjatskie-poljany-ru21d039"
+    },
+    "code": {
+      "id": "RU21D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.24",
+      "lon": "51.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vjatskopoljanskiy",
+      "en": "Vjatskopoljanskiy",
+      "slug": "vjatskopoljanskiy-ru21d040"
+    },
+    "code": {
+      "id": "RU21D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.24",
+      "lon": "51.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "ZATO Pervomajskiy",
+      "en": "ZATO Pervomajskiy",
+      "slug": "zato-pervomajskiy-ru21d041"
+    },
+    "code": {
+      "id": "RU21D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.07",
+      "lon": "49.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU21D042",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zuevskiy",
+      "en": "Zuevskiy",
+      "slug": "zuevskiy-ru21d042"
+    },
+    "code": {
+      "id": "RU21D042",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU21",
+        "level": 1,
+        "name": {
+          "local": "Kirov",
+          "en": "Kirov",
+          "slug": "kirov-ru21"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.384",
+      "lon": "51.089"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "RU70D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Lezhnevskiy",
+    "en": "Lezhnevskiy",
+    "slug": "lezhnevskiy-ru70d013"
+  },
+  "code": {
+    "id": "RU70D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU70",
+    "level": 1,
+    "name": {
+      "local": "Ivanovo",
+      "en": "Ivanovo",
+      "slug": "ivanovo-ru70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU70",
+      "level": 1,
+      "name": {
+        "local": "Ivanovo",
+        "en": "Ivanovo",
+        "slug": "ivanovo-ru70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.72",
+    "lon": "40.907"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU54D033",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Naberezhnye Chelny",
+    "en": "Naberezhnye Chelny",
+    "slug": "naberezhnye-chelny-ru54d033"
+  },
+  "code": {
+    "id": "RU54D033",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.729",
+    "lon": "52.44"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU76D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Omskiy",
+    "en": "Omskiy",
+    "slug": "omskiy-ru76d001"
+  },
+  "code": {
+    "id": "RU76D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU76",
+    "level": 1,
+    "name": {
+      "local": "Omsk",
+      "en": "Omsk",
+      "slug": "omsk-ru76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.258",
+    "lon": "73.391"
+  },
+  "metadata": {},
+  "source": {}
+}

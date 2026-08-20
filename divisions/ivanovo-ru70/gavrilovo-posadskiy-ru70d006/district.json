@@ -1,0 +1,45 @@
+{
+  "id": "RU70D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gavrilovo-Posadskiy",
+    "en": "Gavrilovo-Posadskiy",
+    "slug": "gavrilovo-posadskiy-ru70d006"
+  },
+  "code": {
+    "id": "RU70D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU70",
+    "level": 1,
+    "name": {
+      "local": "Ivanovo",
+      "en": "Ivanovo",
+      "slug": "ivanovo-ru70"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU70",
+      "level": 1,
+      "name": {
+        "local": "Ivanovo",
+        "en": "Ivanovo",
+        "slug": "ivanovo-ru70"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.624",
+    "lon": "40.078"
+  },
+  "metadata": {},
+  "source": {}
+}

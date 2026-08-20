@@ -1,0 +1,45 @@
+{
+  "id": "RU50D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Selizharovskiy",
+    "en": "Selizharovskiy",
+    "slug": "selizharovskiy-ru50d015"
+  },
+  "code": {
+    "id": "RU50D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.766",
+    "lon": "33.501"
+  },
+  "metadata": {},
+  "source": {}
+}

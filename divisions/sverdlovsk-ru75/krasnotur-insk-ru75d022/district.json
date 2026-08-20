@@ -1,0 +1,45 @@
+{
+  "id": "RU75D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnotur'insk",
+    "en": "Krasnotur'insk",
+    "slug": "krasnotur-insk-ru75d022"
+  },
+  "code": {
+    "id": "RU75D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.748",
+    "lon": "60.235"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,159 @@
+# Kemerovo — Russia Administrative Divisions
+
+> 30 districts
+> Code: RU62
+> Coordinates: 55.085, 87.04
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Anzhero-Sudzhensk
+
+Code: RU62D004, Coordinates: 56.08, 86.011
+
+
+### Belovo
+
+Code: RU62D005, Coordinates: 54.37, 86.334
+
+
+### Belovskiy
+
+Code: RU62D003, Coordinates: 54.467, 86.64
+
+
+### Chebulinskiy
+
+Code: RU62D006, Coordinates: 55.814, 87.57
+
+
+### Izhmorskiy
+
+Code: RU62D007, Coordinates: 56.118, 86.809
+
+
+### Jajskiy
+
+Code: RU62D008, Coordinates: 56.319, 86.231
+
+
+### Jashkinskiy
+
+Code: RU62D009, Coordinates: 55.94, 85.293
+
+
+### Jurga
+
+Code: RU62D010, Coordinates: 55.728, 84.905
+
+
+### Jurginskiy
+
+Code: RU62D011, Coordinates: 55.913, 84.76
+
+
+### Kaltan
+
+Code: RU62D012, Coordinates: 53.534, 87.257
+
+
+### Kemerovo
+
+Code: RU62D013, Coordinates: 55.36, 86.056
+
+
+### Kemerovskiy
+
+Code: RU62D001, Coordinates: 55.577, 86.505
+
+
+### Kiseljovsk
+
+Code: RU62D014, Coordinates: 54.029, 86.601
+
+
+### Krapivinskiy
+
+Code: RU62D015, Coordinates: 54.967, 87.085
+
+
+### Krasnobrodskiy
+
+Code: RU62D016, Coordinates: 54.16, 86.248
+
+
+### Leninsk-Kuzneckij
+
+Code: RU62D017, Coordinates: 54.655, 85.955
+
+
+### Mariinskiy
+
+Code: RU62D018, Coordinates: 56.367, 87.961
+
+
+### Mezhdurechensk
+
+Code: RU62D019, Coordinates: 53.829, 88.554
+
+
+### Myski
+
+Code: RU62D020, Coordinates: 53.715, 87.804
+
+
+### Novokuzneck
+
+Code: RU62D022, Coordinates: 53.771, 87.144
+
+
+### Novokuzneckij
+
+Code: RU62D021, Coordinates: 54.139, 87.718
+
+
+### Osinniki
+
+Code: RU62D023, Coordinates: 53.629, 87.376
+
+
+### Polysaevo
+
+Code: RU62D024, Coordinates: 54.586, 86.256
+
+
+### Prokop&#39;evsk
+
+Code: RU62D026, Coordinates: 53.881, 86.757
+
+
+### Prokop&#39;evskiy
+
+Code: RU62D025, Coordinates: 54.19, 86.906
+
+
+### Promyshlennovskiy
+
+Code: RU62D027, Coordinates: 54.894, 85.392
+
+
+### Tajga
+
+Code: RU62D028, Coordinates: 56.065, 85.621
+
+
+### Tashtagol&#39;skiy
+
+Code: RU62D002, Coordinates: 52.835, 88.224
+
+
+### Tjazhinskiy
+
+Code: RU62D029, Coordinates: 56.107, 88.757
+
+
+### Topkinskiy
+
+Code: RU62D030, Coordinates: 55.323, 85.411
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "RU75D064",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sos'vinskiy",
+    "en": "Sos'vinskiy",
+    "slug": "sos-vinskiy-ru75d064"
+  },
+  "code": {
+    "id": "RU75D064",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.064",
+    "lon": "61.734"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU47D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Batajsk",
+    "en": "Batajsk",
+    "slug": "batajsk-ru47d010"
+  },
+  "code": {
+    "id": "RU47D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.131",
+    "lon": "39.76"
+  },
+  "metadata": {},
+  "source": {}
+}

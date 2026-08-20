@@ -1,0 +1,45 @@
+{
+  "id": "RU63D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kozlovskiy",
+    "en": "Kozlovskiy",
+    "slug": "kozlovskiy-ru63d001"
+  },
+  "code": {
+    "id": "RU63D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU63",
+    "level": 1,
+    "name": {
+      "local": "Chuvash",
+      "en": "Chuvash",
+      "slug": "chuvash-ru63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.838",
+    "lon": "48.111"
+  },
+  "metadata": {},
+  "source": {}
+}

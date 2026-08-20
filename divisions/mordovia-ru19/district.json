@@ -1,0 +1,992 @@
+[
+  {
+    "id": "RU19D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Atjashevskiy",
+      "en": "Atjashevskiy",
+      "slug": "atjashevskiy-ru19d001"
+    },
+    "code": {
+      "id": "RU19D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.581",
+      "lon": "46.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Atjur'evskiy",
+      "en": "Atjur'evskiy",
+      "slug": "atjur-evskiy-ru19d002"
+    },
+    "code": {
+      "id": "RU19D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.352",
+      "lon": "43.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bol'shebereznikovskiy",
+      "en": "Bol'shebereznikovskiy",
+      "slug": "bol-shebereznikovskiy-ru19d003"
+    },
+    "code": {
+      "id": "RU19D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.17",
+      "lon": "45.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bol'sheignatovskiy",
+      "en": "Bol'sheignatovskiy",
+      "slug": "bol-sheignatovskiy-ru19d004"
+    },
+    "code": {
+      "id": "RU19D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.969",
+      "lon": "45.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chamzinskiy",
+      "en": "Chamzinskiy",
+      "slug": "chamzinskiy-ru19d005"
+    },
+    "code": {
+      "id": "RU19D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.414",
+      "lon": "45.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dubenskiy",
+      "en": "Dubenskiy",
+      "slug": "dubenskiy-ru19d006"
+    },
+    "code": {
+      "id": "RU19D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.38",
+      "lon": "46.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "El'nikovskiy",
+      "en": "El'nikovskiy",
+      "slug": "el-nikovskiy-ru19d007"
+    },
+    "code": {
+      "id": "RU19D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.673",
+      "lon": "43.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ichalkovskiy",
+      "en": "Ichalkovskiy",
+      "slug": "ichalkovskiy-ru19d009"
+    },
+    "code": {
+      "id": "RU19D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.709",
+      "lon": "45.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Insarskiy",
+      "en": "Insarskiy",
+      "slug": "insarskiy-ru19d010"
+    },
+    "code": {
+      "id": "RU19D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.796",
+      "lon": "44.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kadoshkinskiy",
+      "en": "Kadoshkinskiy",
+      "slug": "kadoshkinskiy-ru19d011"
+    },
+    "code": {
+      "id": "RU19D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.023",
+      "lon": "44.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kochkurovskiy",
+      "en": "Kochkurovskiy",
+      "slug": "kochkurovskiy-ru19d012"
+    },
+    "code": {
+      "id": "RU19D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.993",
+      "lon": "45.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kovylkinskiy",
+      "en": "Kovylkinskiy",
+      "slug": "kovylkinskiy-ru19d013"
+    },
+    "code": {
+      "id": "RU19D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.109",
+      "lon": "43.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krasnoslobodskiy",
+      "en": "Krasnoslobodskiy",
+      "slug": "krasnoslobodskiy-ru19d014"
+    },
+    "code": {
+      "id": "RU19D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.413",
+      "lon": "43.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ljambirskiy",
+      "en": "Ljambirskiy",
+      "slug": "ljambirskiy-ru19d015"
+    },
+    "code": {
+      "id": "RU19D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.282",
+      "lon": "45.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Romodanovskiy",
+      "en": "Romodanovskiy",
+      "slug": "romodanovskiy-ru19d017"
+    },
+    "code": {
+      "id": "RU19D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.446",
+      "lon": "45.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ruzaevskiy",
+      "en": "Ruzaevskiy",
+      "slug": "ruzaevskiy-ru19d018"
+    },
+    "code": {
+      "id": "RU19D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.091",
+      "lon": "44.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Saransk",
+      "en": "Saransk",
+      "slug": "saransk-ru19d008"
+    },
+    "code": {
+      "id": "RU19D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.158",
+      "lon": "45.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Staroshajgovskiy",
+      "en": "Staroshajgovskiy",
+      "slug": "staroshajgovskiy-ru19d019"
+    },
+    "code": {
+      "id": "RU19D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.34",
+      "lon": "44.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Temnikovskiy",
+      "en": "Temnikovskiy",
+      "slug": "temnikovskiy-ru19d016"
+    },
+    "code": {
+      "id": "RU19D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.88",
+      "lon": "43.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ten'gushevskiy",
+      "en": "Ten'gushevskiy",
+      "slug": "ten-gushevskiy-ru19d020"
+    },
+    "code": {
+      "id": "RU19D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.675",
+      "lon": "42.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Torbeevskiy",
+      "en": "Torbeevskiy",
+      "slug": "torbeevskiy-ru19d021"
+    },
+    "code": {
+      "id": "RU19D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.114",
+      "lon": "43.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU19D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zubovo-Poljanskiy",
+      "en": "Zubovo-Poljanskiy",
+      "slug": "zubovo-poljanskiy-ru19d022"
+    },
+    "code": {
+      "id": "RU19D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU19",
+        "level": 1,
+        "name": {
+          "local": "Mordovia",
+          "en": "Mordovia",
+          "slug": "mordovia-ru19"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.011",
+      "lon": "42.782"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

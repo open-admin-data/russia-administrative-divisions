@@ -1,0 +1,45 @@
+{
+  "id": "RU47D041",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Taganrog",
+    "en": "Taganrog",
+    "slug": "taganrog-ru47d041"
+  },
+  "code": {
+    "id": "RU47D041",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.235",
+    "lon": "38.888"
+  },
+  "metadata": {},
+  "source": {}
+}

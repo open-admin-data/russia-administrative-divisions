@@ -1,0 +1,33 @@
+{
+  "id": "RU02",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Udmurt",
+    "en": "Udmurt",
+    "slug": "udmurt-ru02"
+  },
+  "code": {
+    "id": "RU02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 28
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.467",
+    "lon": "52.822"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/udmurt-ru02/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

@@ -1,0 +1,857 @@
+[
+  {
+    "id": "RU48D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ak-Dovurak",
+      "en": "Ak-Dovurak",
+      "slug": "ak-dovurak-ru48d002"
+    },
+    "code": {
+      "id": "RU48D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.185",
+      "lon": "90.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Baj-Tajginskiy",
+      "en": "Baj-Tajginskiy",
+      "slug": "baj-tajginskiy-ru48d003"
+    },
+    "code": {
+      "id": "RU48D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.972",
+      "lon": "89.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Barun-KHemchikskiy",
+      "en": "Barun-KHemchikskiy",
+      "slug": "barun-khemchikskiy-ru48d004"
+    },
+    "code": {
+      "id": "RU48D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.491",
+      "lon": "90.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chaa-Khol'skiy",
+      "en": "Chaa-Khol'skiy",
+      "slug": "chaa-khol-skiy-ru48d005"
+    },
+    "code": {
+      "id": "RU48D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.542",
+      "lon": "92.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chedi-Khol'skiy",
+      "en": "Chedi-Khol'skiy",
+      "slug": "chedi-khol-skiy-ru48d006"
+    },
+    "code": {
+      "id": "RU48D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.173",
+      "lon": "93.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dzun-Khemchikskiy",
+      "en": "Dzun-Khemchikskiy",
+      "slug": "dzun-khemchikskiy-ru48d007"
+    },
+    "code": {
+      "id": "RU48D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.147",
+      "lon": "91.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "EHrzinskiy",
+      "en": "EHrzinskiy",
+      "slug": "ehrzinskiy-ru48d008"
+    },
+    "code": {
+      "id": "RU48D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.301",
+      "lon": "95.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kaa-Khemskiy",
+      "en": "Kaa-Khemskiy",
+      "slug": "kaa-khemskiy-ru48d009"
+    },
+    "code": {
+      "id": "RU48D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.224",
+      "lon": "96.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kyzyl",
+      "en": "Kyzyl",
+      "slug": "kyzyl-ru48d001"
+    },
+    "code": {
+      "id": "RU48D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.682",
+      "lon": "94.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kyzylskiy",
+      "en": "Kyzylskiy",
+      "slug": "kyzylskiy-ru48d010"
+    },
+    "code": {
+      "id": "RU48D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.064",
+      "lon": "94.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mongun-Tajginskiy",
+      "en": "Mongun-Tajginskiy",
+      "slug": "mongun-tajginskiy-ru48d011"
+    },
+    "code": {
+      "id": "RU48D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.29",
+      "lon": "90.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ovjurskiy",
+      "en": "Ovjurskiy",
+      "slug": "ovjurskiy-ru48d012"
+    },
+    "code": {
+      "id": "RU48D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.96",
+      "lon": "92.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pij-Khemskiy",
+      "en": "Pij-Khemskiy",
+      "slug": "pij-khemskiy-ru48d013"
+    },
+    "code": {
+      "id": "RU48D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.214",
+      "lon": "94.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sut-Khol'skiy",
+      "en": "Sut-Khol'skiy",
+      "slug": "sut-khol-skiy-ru48d014"
+    },
+    "code": {
+      "id": "RU48D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.611",
+      "lon": "90.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tandinskiy",
+      "en": "Tandinskiy",
+      "slug": "tandinskiy-ru48d015"
+    },
+    "code": {
+      "id": "RU48D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.17",
+      "lon": "94.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tere-Khol'skiy",
+      "en": "Tere-Khol'skiy",
+      "slug": "tere-khol-skiy-ru48d016"
+    },
+    "code": {
+      "id": "RU48D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.513",
+      "lon": "97.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tes-Khemskiy",
+      "en": "Tes-Khemskiy",
+      "slug": "tes-khemskiy-ru48d017"
+    },
+    "code": {
+      "id": "RU48D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "50.56",
+      "lon": "94.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Todzhinskiy",
+      "en": "Todzhinskiy",
+      "slug": "todzhinskiy-ru48d018"
+    },
+    "code": {
+      "id": "RU48D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.698",
+      "lon": "96.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU48D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ulug-Khemskiy",
+      "en": "Ulug-Khemskiy",
+      "slug": "ulug-khemskiy-ru48d019"
+    },
+    "code": {
+      "id": "RU48D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU48",
+        "level": 1,
+        "name": {
+          "local": "Tuva",
+          "en": "Tuva",
+          "slug": "tuva-ru48"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.522",
+      "lon": "92.9"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,169 @@
+# Omsk — Russia Administrative Divisions
+
+> 32 districts
+> Code: RU76
+> Coordinates: 56.048, 73.347
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Azovskiy Nemeckij Nacional&#39;nyj
+
+Code: RU76D003, Coordinates: 54.728, 73.033
+
+
+### Bol&#39;sherechenskiy
+
+Code: RU76D004, Coordinates: 56.085, 74.363
+
+
+### Bol&#39;sheukovskiy
+
+Code: RU76D005, Coordinates: 56.925, 72.337
+
+
+### Cherlakskiy
+
+Code: RU76D006, Coordinates: 54.22, 75.129
+
+
+### Gor&#39;kovskiy
+
+Code: RU76D007, Coordinates: 55.486, 74.141
+
+
+### Isil&#39;kul&#39;skiy
+
+Code: RU76D008, Coordinates: 54.967, 71.278
+
+
+### Kalachinskiy
+
+Code: RU76D009, Coordinates: 55.098, 74.739
+
+
+### Kolosovskiy
+
+Code: RU76D010, Coordinates: 56.404, 73.484
+
+
+### Kormilovskiy
+
+Code: RU76D011, Coordinates: 55.002, 74.088
+
+
+### Krutinskiy
+
+Code: RU76D012, Coordinates: 56.295, 71.358
+
+
+### Ljubinskiy
+
+Code: RU76D013, Coordinates: 55.318, 72.53
+
+
+### Mar&#39;janovskiy
+
+Code: RU76D014, Coordinates: 54.914, 72.602
+
+
+### Moskalenskiy
+
+Code: RU76D015, Coordinates: 54.96, 71.866
+
+
+### Muromcevskiy
+
+Code: RU76D016, Coordinates: 56.318, 75.228
+
+
+### Nazyvaevskiy
+
+Code: RU76D017, Coordinates: 55.614, 71.136
+
+
+### Nizhneomskiy
+
+Code: RU76D018, Coordinates: 55.597, 74.864
+
+
+### Novovarshavskiy
+
+Code: RU76D019, Coordinates: 54.058, 74.582
+
+
+### Odesskiy
+
+Code: RU76D020, Coordinates: 54.223, 72.941
+
+
+### Okoneshnikovskiy
+
+Code: RU76D021, Coordinates: 54.714, 75.213
+
+
+### Omsk
+
+Code: RU76D002, Coordinates: 54.956, 73.393
+
+
+### Omskiy
+
+Code: RU76D001, Coordinates: 55.258, 73.391
+
+
+### Pavlogradskiy
+
+Code: RU76D022, Coordinates: 54.215, 73.754
+
+
+### Poltavskiy
+
+Code: RU76D023, Coordinates: 54.372, 71.576
+
+
+### Russko-Poljanskiy
+
+Code: RU76D024, Coordinates: 53.804, 73.985
+
+
+### Sargatskiy
+
+Code: RU76D025, Coordinates: 55.785, 73.305
+
+
+### Sedel&#39;nikovskiy
+
+Code: RU76D026, Coordinates: 57.024, 75.59
+
+
+### Sherbakul&#39;skiy
+
+Code: RU76D027, Coordinates: 54.505, 72.442
+
+
+### Tarskiy
+
+Code: RU76D028, Coordinates: 57.675, 74.567
+
+
+### Tavricheskiy
+
+Code: RU76D029, Coordinates: 54.538, 73.638
+
+
+### Tevrizskiy
+
+Code: RU76D030, Coordinates: 57.635, 72.81
+
+
+### Tjukalinskiy
+
+Code: RU76D031, Coordinates: 55.951, 72.39
+
+
+### Ust&#39;-Ishimskiy
+
+Code: RU76D032, Coordinates: 57.718, 71.101
+
+

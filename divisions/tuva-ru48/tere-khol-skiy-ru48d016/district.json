@@ -1,0 +1,45 @@
+{
+  "id": "RU48D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tere-Khol'skiy",
+    "en": "Tere-Khol'skiy",
+    "slug": "tere-khol-skiy-ru48d016"
+  },
+  "code": {
+    "id": "RU48D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU48",
+    "level": 1,
+    "name": {
+      "local": "Tuva",
+      "en": "Tuva",
+      "slug": "tuva-ru48"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.513",
+    "lon": "97.485"
+  },
+  "metadata": {},
+  "source": {}
+}

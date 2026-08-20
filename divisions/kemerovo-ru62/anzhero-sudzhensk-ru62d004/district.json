@@ -1,0 +1,45 @@
+{
+  "id": "RU62D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Anzhero-Sudzhensk",
+    "en": "Anzhero-Sudzhensk",
+    "slug": "anzhero-sudzhensk-ru62d004"
+  },
+  "code": {
+    "id": "RU62D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU62",
+    "level": 1,
+    "name": {
+      "local": "Kemerovo",
+      "en": "Kemerovo",
+      "slug": "kemerovo-ru62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.08",
+    "lon": "86.011"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU05D056",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tatyshlinskiy",
+    "en": "Tatyshlinskiy",
+    "slug": "tatyshlinskiy-ru05d056"
+  },
+  "code": {
+    "id": "RU05D056",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.275",
+    "lon": "55.76"
+  },
+  "metadata": {},
+  "source": {}
+}

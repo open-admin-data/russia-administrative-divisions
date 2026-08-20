@@ -1,0 +1,45 @@
+{
+  "id": "RU36D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gremjachinskiy",
+    "en": "Gremjachinskiy",
+    "slug": "gremjachinskiy-ru36d018"
+  },
+  "code": {
+    "id": "RU36D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU36",
+    "level": 1,
+    "name": {
+      "local": "Perm",
+      "en": "Perm",
+      "slug": "perm-ru36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.669",
+    "lon": "57.812"
+  },
+  "metadata": {},
+  "source": {}
+}

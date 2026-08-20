@@ -1,0 +1,33 @@
+{
+  "id": "RU55",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Saint Petersburg",
+    "en": "Saint Petersburg",
+    "slug": "saint-petersburg-ru55"
+  },
+  "code": {
+    "id": "RU55",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.821",
+    "lon": "30.388"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/saint-petersburg-ru55/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

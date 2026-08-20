@@ -1,0 +1,45 @@
+{
+  "id": "RU47D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Krasnosulinskiy",
+    "en": "Krasnosulinskiy",
+    "slug": "krasnosulinskiy-ru47d022"
+  },
+  "code": {
+    "id": "RU47D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.988",
+    "lon": "40.351"
+  },
+  "metadata": {},
+  "source": {}
+}

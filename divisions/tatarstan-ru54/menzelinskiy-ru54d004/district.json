@@ -1,0 +1,45 @@
+{
+  "id": "RU54D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Menzelinskiy",
+    "en": "Menzelinskiy",
+    "slug": "menzelinskiy-ru54d004"
+  },
+  "code": {
+    "id": "RU54D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.654",
+    "lon": "53.088"
+  },
+  "metadata": {},
+  "source": {}
+}

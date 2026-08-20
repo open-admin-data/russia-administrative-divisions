@@ -1,0 +1,45 @@
+{
+  "id": "RU57D028",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Perevolockij",
+    "en": "Perevolockij",
+    "slug": "perevolockij-ru57d028"
+  },
+  "code": {
+    "id": "RU57D028",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU57",
+    "level": 1,
+    "name": {
+      "local": "Orenburg",
+      "en": "Orenburg",
+      "slug": "orenburg-ru57"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.914",
+    "lon": "54.295"
+  },
+  "metadata": {},
+  "source": {}
+}

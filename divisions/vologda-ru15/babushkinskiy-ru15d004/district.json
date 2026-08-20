@@ -1,0 +1,45 @@
+{
+  "id": "RU15D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Babushkinskiy",
+    "en": "Babushkinskiy",
+    "slug": "babushkinskiy-ru15d004"
+  },
+  "code": {
+    "id": "RU15D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU15",
+    "level": 1,
+    "name": {
+      "local": "Vologda",
+      "en": "Vologda",
+      "slug": "vologda-ru15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.67",
+    "lon": "43.947"
+  },
+  "metadata": {},
+  "source": {}
+}

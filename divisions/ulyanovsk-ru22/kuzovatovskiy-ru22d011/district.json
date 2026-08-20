@@ -1,0 +1,45 @@
+{
+  "id": "RU22D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kuzovatovskiy",
+    "en": "Kuzovatovskiy",
+    "slug": "kuzovatovskiy-ru22d011"
+  },
+  "code": {
+    "id": "RU22D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU22",
+    "level": 1,
+    "name": {
+      "local": "Ulyanovsk",
+      "en": "Ulyanovsk",
+      "slug": "ulyanovsk-ru22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.511",
+    "lon": "47.698"
+  },
+  "metadata": {},
+  "source": {}
+}

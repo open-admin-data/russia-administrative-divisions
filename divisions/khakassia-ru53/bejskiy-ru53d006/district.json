@@ -1,0 +1,45 @@
+{
+  "id": "RU53D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bejskiy",
+    "en": "Bejskiy",
+    "slug": "bejskiy-ru53d006"
+  },
+  "code": {
+    "id": "RU53D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU53",
+    "level": 1,
+    "name": {
+      "local": "Khakassia",
+      "en": "Khakassia",
+      "slug": "khakassia-ru53"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.989",
+    "lon": "90.964"
+  },
+  "metadata": {},
+  "source": {}
+}

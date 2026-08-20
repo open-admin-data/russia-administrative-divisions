@@ -1,0 +1,45 @@
+{
+  "id": "RU61D030",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zhirnovskiy",
+    "en": "Zhirnovskiy",
+    "slug": "zhirnovskiy-ru61d030"
+  },
+  "code": {
+    "id": "RU61D030",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.859",
+    "lon": "44.969"
+  },
+  "metadata": {},
+  "source": {}
+}

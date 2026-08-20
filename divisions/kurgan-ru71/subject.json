@@ -1,0 +1,33 @@
+{
+  "id": "RU71",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Kurgan",
+    "en": "Kurgan",
+    "slug": "kurgan-ru71"
+  },
+  "code": {
+    "id": "RU71",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.392",
+    "lon": "64.194"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/kurgan-ru71/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

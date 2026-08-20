@@ -1,0 +1,45 @@
+{
+  "id": "RU79D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Belevskiy",
+    "en": "Belevskiy",
+    "slug": "belevskiy-ru79d004"
+  },
+  "code": {
+    "id": "RU79D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU79",
+    "level": 1,
+    "name": {
+      "local": "Tula",
+      "en": "Tula",
+      "slug": "tula-ru79"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU79",
+      "level": 1,
+      "name": {
+        "local": "Tula",
+        "en": "Tula",
+        "slug": "tula-ru79"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.793",
+    "lon": "36.193"
+  },
+  "metadata": {},
+  "source": {}
+}

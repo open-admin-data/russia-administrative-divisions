@@ -1,0 +1,45 @@
+{
+  "id": "RU78D051",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Uncukul'skiy",
+    "en": "Uncukul'skiy",
+    "slug": "uncukul-skiy-ru78d051"
+  },
+  "code": {
+    "id": "RU78D051",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU78",
+    "level": 1,
+    "name": {
+      "local": "Dagestan",
+      "en": "Dagestan",
+      "slug": "dagestan-ru78"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.699",
+    "lon": "46.832"
+  },
+  "metadata": {},
+  "source": {}
+}

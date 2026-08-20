@@ -1,0 +1,33 @@
+{
+  "id": "RU60",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Novgorod",
+    "en": "Novgorod",
+    "slug": "novgorod-ru60"
+  },
+  "code": {
+    "id": "RU60",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.267",
+    "lon": "31.989"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/novgorod-ru60/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

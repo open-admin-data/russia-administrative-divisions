@@ -1,0 +1,45 @@
+{
+  "id": "RU58D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nizheskiy",
+    "en": "Nizheskiy",
+    "slug": "nizheskiy-ru58d014"
+  },
+  "code": {
+    "id": "RU58D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.726",
+    "lon": "37.722"
+  },
+  "metadata": {},
+  "source": {}
+}

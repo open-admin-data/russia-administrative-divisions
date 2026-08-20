@@ -1,0 +1,45 @@
+{
+  "id": "RU75D059",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rezhevskoj",
+    "en": "Rezhevskoj",
+    "slug": "rezhevskoj-ru75d059"
+  },
+  "code": {
+    "id": "RU75D059",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU75",
+    "level": 1,
+    "name": {
+      "local": "Sverdlovsk",
+      "en": "Sverdlovsk",
+      "slug": "sverdlovsk-ru75"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU75",
+      "level": 1,
+      "name": {
+        "local": "Sverdlovsk",
+        "en": "Sverdlovsk",
+        "slug": "sverdlovsk-ru75"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.372",
+    "lon": "61.241"
+  },
+  "metadata": {},
+  "source": {}
+}

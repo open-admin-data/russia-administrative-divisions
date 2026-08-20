@@ -1,0 +1,45 @@
+{
+  "id": "RU34D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novoderevenskiy",
+    "en": "Novoderevenskiy",
+    "slug": "novoderevenskiy-ru34d011"
+  },
+  "code": {
+    "id": "RU34D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU34",
+    "level": 1,
+    "name": {
+      "local": "Ryazan",
+      "en": "Ryazan",
+      "slug": "ryazan-ru34"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.486",
+    "lon": "40.288"
+  },
+  "metadata": {},
+  "source": {}
+}

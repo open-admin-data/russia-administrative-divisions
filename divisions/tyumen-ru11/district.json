@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "RU11D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Abatskiy",
+      "en": "Abatskiy",
+      "slug": "abatskiy-ru11d003"
+    },
+    "code": {
+      "id": "RU11D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.236",
+      "lon": "70.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Armizonskiy",
+      "en": "Armizonskiy",
+      "slug": "armizonskiy-ru11d004"
+    },
+    "code": {
+      "id": "RU11D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.913",
+      "lon": "67.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aromashevskiy",
+      "en": "Aromashevskiy",
+      "slug": "aromashevskiy-ru11d005"
+    },
+    "code": {
+      "id": "RU11D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.933",
+      "lon": "68.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Berdjuzhskiy",
+      "en": "Berdjuzhskiy",
+      "slug": "berdjuzhskiy-ru11d006"
+    },
+    "code": {
+      "id": "RU11D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.774",
+      "lon": "68.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Golyshmanovskiy",
+      "en": "Golyshmanovskiy",
+      "slug": "golyshmanovskiy-ru11d007"
+    },
+    "code": {
+      "id": "RU11D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.43",
+      "lon": "68.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Isetskiy",
+      "en": "Isetskiy",
+      "slug": "isetskiy-ru11d008"
+    },
+    "code": {
+      "id": "RU11D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.548",
+      "lon": "65.444"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ishim",
+      "en": "Ishim",
+      "slug": "ishim-ru11d010"
+    },
+    "code": {
+      "id": "RU11D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.099",
+      "lon": "69.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ishimskiy",
+      "en": "Ishimskiy",
+      "slug": "ishimskiy-ru11d009"
+    },
+    "code": {
+      "id": "RU11D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.309",
+      "lon": "69.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jalutorovsk",
+      "en": "Jalutorovsk",
+      "slug": "jalutorovsk-ru11d012"
+    },
+    "code": {
+      "id": "RU11D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.651",
+      "lon": "66.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jalutorovskiy",
+      "en": "Jalutorovskiy",
+      "slug": "jalutorovskiy-ru11d011"
+    },
+    "code": {
+      "id": "RU11D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.879",
+      "lon": "66.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jarkovskiy",
+      "en": "Jarkovskiy",
+      "slug": "jarkovskiy-ru11d013"
+    },
+    "code": {
+      "id": "RU11D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.573",
+      "lon": "67.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kazanskiy",
+      "en": "Kazanskiy",
+      "slug": "kazanskiy-ru11d014"
+    },
+    "code": {
+      "id": "RU11D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.599",
+      "lon": "69.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizhnetavdinskiy",
+      "en": "Nizhnetavdinskiy",
+      "slug": "nizhnetavdinskiy-ru11d015"
+    },
+    "code": {
+      "id": "RU11D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.631",
+      "lon": "66.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Omutinskiy",
+      "en": "Omutinskiy",
+      "slug": "omutinskiy-ru11d016"
+    },
+    "code": {
+      "id": "RU11D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.419",
+      "lon": "67.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sladkovskiy",
+      "en": "Sladkovskiy",
+      "slug": "sladkovskiy-ru11d017"
+    },
+    "code": {
+      "id": "RU11D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.554",
+      "lon": "70.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sorokinskiy",
+      "en": "Sorokinskiy",
+      "slug": "sorokinskiy-ru11d018"
+    },
+    "code": {
+      "id": "RU11D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.699",
+      "lon": "69.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tjumen'",
+      "en": "Tjumen'",
+      "slug": "tjumen-ru11d019"
+    },
+    "code": {
+      "id": "RU11D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.184",
+      "lon": "65.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tjumenskiy",
+      "en": "Tjumenskiy",
+      "slug": "tjumenskiy-ru11d020"
+    },
+    "code": {
+      "id": "RU11D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.071",
+      "lon": "65.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tobol'sk",
+      "en": "Tobol'sk",
+      "slug": "tobol-sk-ru11d021"
+    },
+    "code": {
+      "id": "RU11D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.235",
+      "lon": "68.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tobol'skiy",
+      "en": "Tobol'skiy",
+      "slug": "tobol-skiy-ru11d002"
+    },
+    "code": {
+      "id": "RU11D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.471",
+      "lon": "67.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uporovskiy",
+      "en": "Uporovskiy",
+      "slug": "uporovskiy-ru11d022"
+    },
+    "code": {
+      "id": "RU11D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.238",
+      "lon": "65.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uvatskiy",
+      "en": "Uvatskiy",
+      "slug": "uvatskiy-ru11d001"
+    },
+    "code": {
+      "id": "RU11D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "59.139",
+      "lon": "71.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vagajskiy",
+      "en": "Vagajskiy",
+      "slug": "vagajskiy-ru11d023"
+    },
+    "code": {
+      "id": "RU11D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.727",
+      "lon": "69.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vikulovskiy",
+      "en": "Vikulovskiy",
+      "slug": "vikulovskiy-ru11d024"
+    },
+    "code": {
+      "id": "RU11D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.878",
+      "lon": "70.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU11D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zavodoukovsk",
+      "en": "Zavodoukovsk",
+      "slug": "zavodoukovsk-ru11d025"
+    },
+    "code": {
+      "id": "RU11D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU11",
+        "level": 1,
+        "name": {
+          "local": "Tyumen",
+          "en": "Tyumen",
+          "slug": "tyumen-ru11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.507",
+      "lon": "66.8"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

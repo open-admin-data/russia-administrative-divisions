@@ -1,0 +1,45 @@
+{
+  "id": "RU31D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chernozemel'skiy",
+    "en": "Chernozemel'skiy",
+    "slug": "chernozemel-skiy-ru31d001"
+  },
+  "code": {
+    "id": "RU31D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU31",
+    "level": 1,
+    "name": {
+      "local": "Kalmykia",
+      "en": "Kalmykia",
+      "slug": "kalmykia-ru31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "45.47",
+    "lon": "45.96"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU10D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Umetskiy",
+    "en": "Umetskiy",
+    "slug": "umetskiy-ru10d024"
+  },
+  "code": {
+    "id": "RU10D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU10",
+    "level": 1,
+    "name": {
+      "local": "Tambov",
+      "en": "Tambov",
+      "slug": "tambov-ru10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.681",
+    "lon": "43.008"
+  },
+  "metadata": {},
+  "source": {}
+}

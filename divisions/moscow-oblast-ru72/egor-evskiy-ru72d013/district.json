@@ -1,0 +1,45 @@
+{
+  "id": "RU72D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Egor'evskiy",
+    "en": "Egor'evskiy",
+    "slug": "egor-evskiy-ru72d013"
+  },
+  "code": {
+    "id": "RU72D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.333",
+    "lon": "39.271"
+  },
+  "metadata": {},
+  "source": {}
+}

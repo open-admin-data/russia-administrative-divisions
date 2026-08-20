@@ -1,0 +1,45 @@
+{
+  "id": "RU05D042",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kiginskiy",
+    "en": "Kiginskiy",
+    "slug": "kiginskiy-ru05d042"
+  },
+  "code": {
+    "id": "RU05D042",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.452",
+    "lon": "58.709"
+  },
+  "metadata": {},
+  "source": {}
+}

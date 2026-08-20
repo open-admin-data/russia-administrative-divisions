@@ -1,0 +1,45 @@
+{
+  "id": "RU80D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zakamenskiy",
+    "en": "Zakamenskiy",
+    "slug": "zakamenskiy-ru80d023"
+  },
+  "code": {
+    "id": "RU80D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU80",
+    "level": 1,
+    "name": {
+      "local": "Buryat",
+      "en": "Buryat",
+      "slug": "buryat-ru80"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU80",
+      "level": 1,
+      "name": {
+        "local": "Buryat",
+        "en": "Buryat",
+        "slug": "buryat-ru80"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.652",
+    "lon": "103.536"
+  },
+  "metadata": {},
+  "source": {}
+}

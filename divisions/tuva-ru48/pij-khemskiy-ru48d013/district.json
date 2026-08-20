@@ -1,0 +1,45 @@
+{
+  "id": "RU48D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pij-Khemskiy",
+    "en": "Pij-Khemskiy",
+    "slug": "pij-khemskiy-ru48d013"
+  },
+  "code": {
+    "id": "RU48D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU48",
+    "level": 1,
+    "name": {
+      "local": "Tuva",
+      "en": "Tuva",
+      "slug": "tuva-ru48"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.214",
+    "lon": "94.057"
+  },
+  "metadata": {},
+  "source": {}
+}

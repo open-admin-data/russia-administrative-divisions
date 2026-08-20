@@ -1,0 +1,45 @@
+{
+  "id": "RU03D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Juzhnoural'skiy",
+    "en": "Juzhnoural'skiy",
+    "slug": "juzhnoural-skiy-ru03d015"
+  },
+  "code": {
+    "id": "RU03D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU03",
+    "level": 1,
+    "name": {
+      "local": "Chelyabinsk",
+      "en": "Chelyabinsk",
+      "slug": "chelyabinsk-ru03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.45",
+    "lon": "61.238"
+  },
+  "metadata": {},
+  "source": {}
+}

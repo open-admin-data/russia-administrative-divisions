@@ -1,0 +1,45 @@
+{
+  "id": "RU78D043",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Levashinskiy",
+    "en": "Levashinskiy",
+    "slug": "levashinskiy-ru78d043"
+  },
+  "code": {
+    "id": "RU78D043",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU78",
+    "level": 1,
+    "name": {
+      "local": "Dagestan",
+      "en": "Dagestan",
+      "slug": "dagestan-ru78"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "42.439",
+    "lon": "47.297"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU35D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pinezhskiy",
+    "en": "Pinezhskiy",
+    "slug": "pinezhskiy-ru35d022"
+  },
+  "code": {
+    "id": "RU35D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU35",
+    "level": 1,
+    "name": {
+      "local": "Arkhangelsk",
+      "en": "Arkhangelsk",
+      "slug": "arkhangelsk-ru35"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU35",
+      "level": 1,
+      "name": {
+        "local": "Arkhangelsk",
+        "en": "Arkhangelsk",
+        "slug": "arkhangelsk-ru35"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "63.993",
+    "lon": "44.33"
+  },
+  "metadata": {},
+  "source": {}
+}

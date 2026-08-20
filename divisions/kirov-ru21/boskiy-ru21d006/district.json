@@ -1,0 +1,45 @@
+{
+  "id": "RU21D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Boskiy",
+    "en": "Boskiy",
+    "slug": "boskiy-ru21d006"
+  },
+  "code": {
+    "id": "RU21D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU21",
+    "level": 1,
+    "name": {
+      "local": "Kirov",
+      "en": "Kirov",
+      "slug": "kirov-ru21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.811",
+    "lon": "50.766"
+  },
+  "metadata": {},
+  "source": {}
+}

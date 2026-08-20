@@ -1,0 +1,45 @@
+{
+  "id": "RU63D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shumerlinskiy",
+    "en": "Shumerlinskiy",
+    "slug": "shumerlinskiy-ru63d022"
+  },
+  "code": {
+    "id": "RU63D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU63",
+    "level": 1,
+    "name": {
+      "local": "Chuvash",
+      "en": "Chuvash",
+      "slug": "chuvash-ru63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.398",
+    "lon": "46.534"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU58D078",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Perovo",
+    "en": "Perovo",
+    "slug": "perovo-ru58d078"
+  },
+  "code": {
+    "id": "RU58D078",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.749",
+    "lon": "37.769"
+  },
+  "metadata": {},
+  "source": {}
+}

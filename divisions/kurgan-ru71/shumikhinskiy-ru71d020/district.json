@@ -1,0 +1,45 @@
+{
+  "id": "RU71D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shumikhinskiy",
+    "en": "Shumikhinskiy",
+    "slug": "shumikhinskiy-ru71d020"
+  },
+  "code": {
+    "id": "RU71D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.465",
+    "lon": "63.213"
+  },
+  "metadata": {},
+  "source": {}
+}

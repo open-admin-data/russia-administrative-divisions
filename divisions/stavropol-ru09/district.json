@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "RU09D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Andropovskiy",
+      "en": "Andropovskiy",
+      "slug": "andropovskiy-ru09d002"
+    },
+    "code": {
+      "id": "RU09D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.57",
+      "lon": "42.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Apanasenkovskiy",
+      "en": "Apanasenkovskiy",
+      "slug": "apanasenkovskiy-ru09d003"
+    },
+    "code": {
+      "id": "RU09D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.801",
+      "lon": "43.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arzgirskiy",
+      "en": "Arzgirskiy",
+      "slug": "arzgirskiy-ru09d004"
+    },
+    "code": {
+      "id": "RU09D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.31",
+      "lon": "44.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Blagodarnenskiy",
+      "en": "Blagodarnenskiy",
+      "slug": "blagodarnenskiy-ru09d005"
+    },
+    "code": {
+      "id": "RU09D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.078",
+      "lon": "43.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Budennovskiy",
+      "en": "Budennovskiy",
+      "slug": "budennovskiy-ru09d006"
+    },
+    "code": {
+      "id": "RU09D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.654",
+      "lon": "44.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Budjonnovsk",
+      "en": "Budjonnovsk",
+      "slug": "budjonnovsk-ru09d007"
+    },
+    "code": {
+      "id": "RU09D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.799",
+      "lon": "44.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Essentuki",
+      "en": "Essentuki",
+      "slug": "essentuki-ru09d008"
+    },
+    "code": {
+      "id": "RU09D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.048",
+      "lon": "42.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Georgievsk",
+      "en": "Georgievsk",
+      "slug": "georgievsk-ru09d010"
+    },
+    "code": {
+      "id": "RU09D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.156",
+      "lon": "43.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Georgievskiy",
+      "en": "Georgievskiy",
+      "slug": "georgievskiy-ru09d009"
+    },
+    "code": {
+      "id": "RU09D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.352",
+      "lon": "43.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ipatovskiy",
+      "en": "Ipatovskiy",
+      "slug": "ipatovskiy-ru09d011"
+    },
+    "code": {
+      "id": "RU09D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.795",
+      "lon": "42.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Izobil'nenskiy",
+      "en": "Izobil'nenskiy",
+      "slug": "izobil-nenskiy-ru09d012"
+    },
+    "code": {
+      "id": "RU09D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.377",
+      "lon": "41.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kislovodsk",
+      "en": "Kislovodsk",
+      "slug": "kislovodsk-ru09d013"
+    },
+    "code": {
+      "id": "RU09D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.899",
+      "lon": "42.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kochubeevskiy",
+      "en": "Kochubeevskiy",
+      "slug": "kochubeevskiy-ru09d014"
+    },
+    "code": {
+      "id": "RU09D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.653",
+      "lon": "41.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lermontov",
+      "en": "Lermontov",
+      "slug": "lermontov-ru09d015"
+    },
+    "code": {
+      "id": "RU09D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.096",
+      "lon": "43.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Levokumskiy",
+      "en": "Levokumskiy",
+      "slug": "levokumskiy-ru09d016"
+    },
+    "code": {
+      "id": "RU09D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.058",
+      "lon": "44.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mineralovodskiy",
+      "en": "Mineralovodskiy",
+      "slug": "mineralovodskiy-ru09d017"
+    },
+    "code": {
+      "id": "RU09D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.369",
+      "lon": "42.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Neftekumskiy",
+      "en": "Neftekumskiy",
+      "slug": "neftekumskiy-ru09d018"
+    },
+    "code": {
+      "id": "RU09D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.564",
+      "lon": "45.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nevinnomyssk",
+      "en": "Nevinnomyssk",
+      "slug": "nevinnomyssk-ru09d019"
+    },
+    "code": {
+      "id": "RU09D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.641",
+      "lon": "41.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novoaleksandrovskiy",
+      "en": "Novoaleksandrovskiy",
+      "slug": "novoaleksandrovskiy-ru09d020"
+    },
+    "code": {
+      "id": "RU09D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.453",
+      "lon": "41.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novoselickij",
+      "en": "Novoselickij",
+      "slug": "novoselickij-ru09d021"
+    },
+    "code": {
+      "id": "RU09D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.739",
+      "lon": "43.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pjatigorsk",
+      "en": "Pjatigorsk",
+      "slug": "pjatigorsk-ru09d022"
+    },
+    "code": {
+      "id": "RU09D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.043",
+      "lon": "43.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Predgornyj",
+      "en": "Predgornyj",
+      "slug": "predgornyj-ru09d023"
+    },
+    "code": {
+      "id": "RU09D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.12",
+      "lon": "42.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shpakovskiy",
+      "en": "Shpakovskiy",
+      "slug": "shpakovskiy-ru09d024"
+    },
+    "code": {
+      "id": "RU09D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.914",
+      "lon": "42.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Stavropol'",
+      "en": "Stavropol'",
+      "slug": "stavropol-ru09d001"
+    },
+    "code": {
+      "id": "RU09D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.034",
+      "lon": "41.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Stepnovskiy",
+      "en": "Stepnovskiy",
+      "slug": "stepnovskiy-ru09d025"
+    },
+    "code": {
+      "id": "RU09D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.271",
+      "lon": "44.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Trunovskiy",
+      "en": "Trunovskiy",
+      "slug": "trunovskiy-ru09d026"
+    },
+    "code": {
+      "id": "RU09D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.556",
+      "lon": "42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Turkmenskiy",
+      "en": "Turkmenskiy",
+      "slug": "turkmenskiy-ru09d027"
+    },
+    "code": {
+      "id": "RU09D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.466",
+      "lon": "43.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU09D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zheleznovodsk",
+      "en": "Zheleznovodsk",
+      "slug": "zheleznovodsk-ru09d028"
+    },
+    "code": {
+      "id": "RU09D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU09",
+        "level": 1,
+        "name": {
+          "local": "Stavropol",
+          "en": "Stavropol",
+          "slug": "stavropol-ru09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.108",
+      "lon": "43.07"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

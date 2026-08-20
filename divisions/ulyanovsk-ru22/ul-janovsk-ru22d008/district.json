@@ -1,0 +1,45 @@
+{
+  "id": "RU22D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ul'janovsk",
+    "en": "Ul'janovsk",
+    "slug": "ul-janovsk-ru22d008"
+  },
+  "code": {
+    "id": "RU22D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU22",
+    "level": 1,
+    "name": {
+      "local": "Ulyanovsk",
+      "en": "Ulyanovsk",
+      "slug": "ulyanovsk-ru22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.306",
+    "lon": "48.365"
+  },
+  "metadata": {},
+  "source": {}
+}

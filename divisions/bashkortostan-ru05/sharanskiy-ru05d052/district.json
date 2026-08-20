@@ -1,0 +1,45 @@
+{
+  "id": "RU05D052",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sharanskiy",
+    "en": "Sharanskiy",
+    "slug": "sharanskiy-ru05d052"
+  },
+  "code": {
+    "id": "RU05D052",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.852",
+    "lon": "53.997"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RU38",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Astrakhan",
+    "en": "Astrakhan",
+    "slug": "astrakhan-ru38"
+  },
+  "code": {
+    "id": "RU38",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "46.899",
+    "lon": "47.746"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/astrakhan-ru38/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

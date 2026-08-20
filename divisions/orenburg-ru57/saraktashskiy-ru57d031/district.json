@@ -1,0 +1,45 @@
+{
+  "id": "RU57D031",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Saraktashskiy",
+    "en": "Saraktashskiy",
+    "slug": "saraktashskiy-ru57d031"
+  },
+  "code": {
+    "id": "RU57D031",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU57",
+    "level": 1,
+    "name": {
+      "local": "Orenburg",
+      "en": "Orenburg",
+      "slug": "orenburg-ru57"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU57",
+      "level": 1,
+      "name": {
+        "local": "Orenburg",
+        "en": "Orenburg",
+        "slug": "orenburg-ru57"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.857",
+    "lon": "56.354"
+  },
+  "metadata": {},
+  "source": {}
+}

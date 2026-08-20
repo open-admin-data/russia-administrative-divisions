@@ -1,0 +1,179 @@
+# Novosibirsk — Russia Administrative Divisions
+
+> 34 districts
+> Code: RU26
+> Coordinates: 55.361, 78.866
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Baganskiy
+
+Code: RU26D006, Coordinates: 54.004, 77.582
+
+
+### Barabinskiy
+
+Code: RU26D007, Coordinates: 55.066, 78.087
+
+
+### Berdsk
+
+Code: RU26D008, Coordinates: 54.747, 83.064
+
+
+### Bolotninskiy
+
+Code: RU26D009, Coordinates: 55.73, 84.181
+
+
+### Chanovskiy
+
+Code: RU26D010, Coordinates: 55.224, 77.073
+
+
+### Cherepanovskiy
+
+Code: RU26D011, Coordinates: 54.213, 83.413
+
+
+### Chistoozjornyj
+
+Code: RU26D012, Coordinates: 54.652, 76.497
+
+
+### Chulymskiy
+
+Code: RU26D013, Coordinates: 54.934, 80.965
+
+
+### Dovolenskiy
+
+Code: RU26D014, Coordinates: 54.515, 79.784
+
+
+### Iskitim
+
+Code: RU26D015, Coordinates: 54.633, 83.302
+
+
+### Iskitimskiy
+
+Code: RU26D002, Coordinates: 54.7, 83.568
+
+
+### Karasukskiy
+
+Code: RU26D016, Coordinates: 53.787, 78.357
+
+
+### Kargatskiy
+
+Code: RU26D017, Coordinates: 55.209, 80.289
+
+
+### Kochenjovskiy
+
+Code: RU26D018, Coordinates: 55.099, 81.924
+
+
+### Kochkovskiy
+
+Code: RU26D019, Coordinates: 54.272, 80.363
+
+
+### Kol&#39;covo
+
+Code: RU26D020, Coordinates: 54.925, 83.181
+
+
+### Kolyvanskiy
+
+Code: RU26D021, Coordinates: 55.894, 82.605
+
+
+### Krasnozjorskiy
+
+Code: RU26D022, Coordinates: 53.972, 79.182
+
+
+### Kupinskiy
+
+Code: RU26D023, Coordinates: 54.497, 77.424
+
+
+### Kuybyshevskiy
+
+Code: RU26D026, Coordinates: 55.47, 78.342
+
+
+### Kyshtovskiy
+
+Code: RU26D024, Coordinates: 56.702, 76.905
+
+
+### Masljaninskiy
+
+Code: RU26D025, Coordinates: 54.426, 84.381
+
+
+### Moshkovskiy
+
+Code: RU26D005, Coordinates: 55.358, 83.58
+
+
+### Novosibirsk
+
+Code: RU26D003, Coordinates: 55.028, 82.928
+
+
+### Novosibirskiy
+
+Code: RU26D001, Coordinates: 54.833, 82.751
+
+
+### Ob&#39;
+
+Code: RU26D027, Coordinates: 55.003, 82.678
+
+
+### Ordynskiy
+
+Code: RU26D028, Coordinates: 54.353, 81.783
+
+
+### Suzunskiy
+
+Code: RU26D029, Coordinates: 53.964, 82.348
+
+
+### Tatarskiy
+
+Code: RU26D004, Coordinates: 55.136, 75.866
+
+
+### Toguchinskiy
+
+Code: RU26D030, Coordinates: 55.087, 84.43
+
+
+### Ubinskiy
+
+Code: RU26D031, Coordinates: 55.951, 80.391
+
+
+### Ust&#39;-Tarkskiy
+
+Code: RU26D032, Coordinates: 55.805, 75.809
+
+
+### Vengerovskiy
+
+Code: RU26D033, Coordinates: 55.894, 76.925
+
+
+### Zdvinskiy
+
+Code: RU26D034, Coordinates: 54.631, 78.58
+
+

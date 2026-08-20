@@ -1,0 +1,45 @@
+{
+  "id": "RU41D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Luninskiy",
+    "en": "Luninskiy",
+    "slug": "luninskiy-ru41d014"
+  },
+  "code": {
+    "id": "RU41D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.656",
+    "lon": "45.273"
+  },
+  "metadata": {},
+  "source": {}
+}

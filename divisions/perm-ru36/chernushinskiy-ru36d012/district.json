@@ -1,0 +1,45 @@
+{
+  "id": "RU36D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chernushinskiy",
+    "en": "Chernushinskiy",
+    "slug": "chernushinskiy-ru36d012"
+  },
+  "code": {
+    "id": "RU36D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU36",
+    "level": 1,
+    "name": {
+      "local": "Perm",
+      "en": "Perm",
+      "slug": "perm-ru36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.523",
+    "lon": "56.178"
+  },
+  "metadata": {},
+  "source": {}
+}

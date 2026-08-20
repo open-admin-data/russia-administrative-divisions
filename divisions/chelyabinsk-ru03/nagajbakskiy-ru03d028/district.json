@@ -1,0 +1,45 @@
+{
+  "id": "RU03D028",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nagajbakskiy",
+    "en": "Nagajbakskiy",
+    "slug": "nagajbakskiy-ru03d028"
+  },
+  "code": {
+    "id": "RU03D028",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU03",
+    "level": 1,
+    "name": {
+      "local": "Chelyabinsk",
+      "en": "Chelyabinsk",
+      "slug": "chelyabinsk-ru03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.528",
+    "lon": "59.867"
+  },
+  "metadata": {},
+  "source": {}
+}

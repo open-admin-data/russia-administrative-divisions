@@ -1,0 +1,45 @@
+{
+  "id": "RU19D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zubovo-Poljanskiy",
+    "en": "Zubovo-Poljanskiy",
+    "slug": "zubovo-poljanskiy-ru19d022"
+  },
+  "code": {
+    "id": "RU19D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.011",
+    "lon": "42.782"
+  },
+  "metadata": {},
+  "source": {}
+}

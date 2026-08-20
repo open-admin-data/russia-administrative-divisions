@@ -1,0 +1,45 @@
+{
+  "id": "RU67D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ferzikovskiy",
+    "en": "Ferzikovskiy",
+    "slug": "ferzikovskiy-ru67d003"
+  },
+  "code": {
+    "id": "RU67D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU67",
+    "level": 1,
+    "name": {
+      "local": "Kaluga",
+      "en": "Kaluga",
+      "slug": "kaluga-ru67"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU67",
+      "level": 1,
+      "name": {
+        "local": "Kaluga",
+        "en": "Kaluga",
+        "slug": "kaluga-ru67"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.556",
+    "lon": "36.682"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU72D052",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Klimovsk",
+    "en": "Klimovsk",
+    "slug": "klimovsk-ru72d052"
+  },
+  "code": {
+    "id": "RU72D052",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.372",
+    "lon": "37.544"
+  },
+  "metadata": {},
+  "source": {}
+}

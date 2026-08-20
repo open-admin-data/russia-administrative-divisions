@@ -1,0 +1,45 @@
+{
+  "id": "RU71D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dalmatovskiy",
+    "en": "Dalmatovskiy",
+    "slug": "dalmatovskiy-ru71d004"
+  },
+  "code": {
+    "id": "RU71D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU71",
+    "level": 1,
+    "name": {
+      "local": "Kurgan",
+      "en": "Kurgan",
+      "slug": "kurgan-ru71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU71",
+      "level": 1,
+      "name": {
+        "local": "Kurgan",
+        "en": "Kurgan",
+        "slug": "kurgan-ru71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.168",
+    "lon": "62.971"
+  },
+  "metadata": {},
+  "source": {}
+}

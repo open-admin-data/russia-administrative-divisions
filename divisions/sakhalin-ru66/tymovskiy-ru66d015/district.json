@@ -1,0 +1,45 @@
+{
+  "id": "RU66D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tymovskiy",
+    "en": "Tymovskiy",
+    "slug": "tymovskiy-ru66d015"
+  },
+  "code": {
+    "id": "RU66D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU66",
+    "level": 1,
+    "name": {
+      "local": "Sakhalin",
+      "en": "Sakhalin",
+      "slug": "sakhalin-ru66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.776",
+    "lon": "142.749"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU61D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Frolovo",
+    "en": "Frolovo",
+    "slug": "frolovo-ru61d009"
+  },
+  "code": {
+    "id": "RU61D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "49.76",
+    "lon": "43.675"
+  },
+  "metadata": {},
+  "source": {}
+}

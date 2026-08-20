@@ -1,0 +1,45 @@
+{
+  "id": "RU52D028",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pil'ninskiy",
+    "en": "Pil'ninskiy",
+    "slug": "pil-ninskiy-ru52d028"
+  },
+  "code": {
+    "id": "RU52D028",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU52",
+    "level": 1,
+    "name": {
+      "local": "Nizhny Novgorod",
+      "en": "Nizhny Novgorod",
+      "slug": "nizhny-novgorod-ru52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU52",
+      "level": 1,
+      "name": {
+        "local": "Nizhny Novgorod",
+        "en": "Nizhny Novgorod",
+        "slug": "nizhny-novgorod-ru52"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.507",
+    "lon": "45.966"
+  },
+  "metadata": {},
+  "source": {}
+}

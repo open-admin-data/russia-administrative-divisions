@@ -1,0 +1,45 @@
+{
+  "id": "RU58D073",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ochakovo-Matveevskoe",
+    "en": "Ochakovo-Matveevskoe",
+    "slug": "ochakovo-matveevskoe-ru58d073"
+  },
+  "code": {
+    "id": "RU58D073",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.69",
+    "lon": "37.448"
+  },
+  "metadata": {},
+  "source": {}
+}

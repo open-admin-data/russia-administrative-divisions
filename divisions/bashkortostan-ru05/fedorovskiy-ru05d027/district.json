@@ -1,0 +1,45 @@
+{
+  "id": "RU05D027",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Fedorovskiy",
+    "en": "Fedorovskiy",
+    "slug": "fedorovskiy-ru05d027"
+  },
+  "code": {
+    "id": "RU05D027",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.095",
+    "lon": "55.249"
+  },
+  "metadata": {},
+  "source": {}
+}

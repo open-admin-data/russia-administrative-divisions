@@ -1,0 +1,45 @@
+{
+  "id": "RU54D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Atninskiy",
+    "en": "Atninskiy",
+    "slug": "atninskiy-ru54d017"
+  },
+  "code": {
+    "id": "RU54D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU54",
+    "level": 1,
+    "name": {
+      "local": "Tatarstan",
+      "en": "Tatarstan",
+      "slug": "tatarstan-ru54"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU54",
+      "level": 1,
+      "name": {
+        "local": "Tatarstan",
+        "en": "Tatarstan",
+        "slug": "tatarstan-ru54"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.273",
+    "lon": "49.456"
+  },
+  "metadata": {},
+  "source": {}
+}

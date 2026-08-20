@@ -1,0 +1,45 @@
+{
+  "id": "RU31D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Maloderbetovskiy",
+    "en": "Maloderbetovskiy",
+    "slug": "maloderbetovskiy-ru31d010"
+  },
+  "code": {
+    "id": "RU31D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU31",
+    "level": 1,
+    "name": {
+      "local": "Kalmykia",
+      "en": "Kalmykia",
+      "slug": "kalmykia-ru31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU31",
+      "level": 1,
+      "name": {
+        "local": "Kalmykia",
+        "en": "Kalmykia",
+        "slug": "kalmykia-ru31"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.878",
+    "lon": "44.954"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU45D024",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ternejskiy",
+    "en": "Ternejskiy",
+    "slug": "ternejskiy-ru45d024"
+  },
+  "code": {
+    "id": "RU45D024",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU45",
+    "level": 1,
+    "name": {
+      "local": "Primorsky",
+      "en": "Primorsky",
+      "slug": "primorsky-ru45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.059",
+    "lon": "138.134"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU07D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Belskiy",
+    "en": "Belskiy",
+    "slug": "belskiy-ru07d005"
+  },
+  "code": {
+    "id": "RU07D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU07",
+    "level": 1,
+    "name": {
+      "local": "Belgorod",
+      "en": "Belgorod",
+      "slug": "belgorod-ru07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.45",
+    "lon": "36.363"
+  },
+  "metadata": {},
+  "source": {}
+}

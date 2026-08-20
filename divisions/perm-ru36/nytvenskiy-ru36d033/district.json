@@ -1,0 +1,45 @@
+{
+  "id": "RU36D033",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nytvenskiy",
+    "en": "Nytvenskiy",
+    "slug": "nytvenskiy-ru36d033"
+  },
+  "code": {
+    "id": "RU36D033",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU36",
+    "level": 1,
+    "name": {
+      "local": "Perm",
+      "en": "Perm",
+      "slug": "perm-ru36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.201",
+    "lon": "55.371"
+  },
+  "metadata": {},
+  "source": {}
+}

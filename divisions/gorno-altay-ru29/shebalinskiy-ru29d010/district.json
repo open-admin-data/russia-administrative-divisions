@@ -1,0 +1,45 @@
+{
+  "id": "RU29D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shebalinskiy",
+    "en": "Shebalinskiy",
+    "slug": "shebalinskiy-ru29d010"
+  },
+  "code": {
+    "id": "RU29D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU29",
+    "level": 1,
+    "name": {
+      "local": "Gorno-Altay",
+      "en": "Gorno-Altay",
+      "slug": "gorno-altay-ru29"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.324",
+    "lon": "85.499"
+  },
+  "metadata": {},
+  "source": {}
+}

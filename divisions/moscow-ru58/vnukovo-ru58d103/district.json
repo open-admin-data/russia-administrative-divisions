@@ -1,0 +1,45 @@
+{
+  "id": "RU58D103",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vnukovo",
+    "en": "Vnukovo",
+    "slug": "vnukovo-ru58d103"
+  },
+  "code": {
+    "id": "RU58D103",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.603",
+    "lon": "37.273"
+  },
+  "metadata": {},
+  "source": {}
+}

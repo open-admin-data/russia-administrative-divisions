@@ -1,0 +1,45 @@
+{
+  "id": "RU37D003",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kirzhachskiy",
+    "en": "Kirzhachskiy",
+    "slug": "kirzhachskiy-ru37d003"
+  },
+  "code": {
+    "id": "RU37D003",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU37",
+    "level": 1,
+    "name": {
+      "local": "Vladimir",
+      "en": "Vladimir",
+      "slug": "vladimir-ru37"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.138",
+    "lon": "38.896"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU62D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kemerovo",
+    "en": "Kemerovo",
+    "slug": "kemerovo-ru62d013"
+  },
+  "code": {
+    "id": "RU62D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU62",
+    "level": 1,
+    "name": {
+      "local": "Kemerovo",
+      "en": "Kemerovo",
+      "slug": "kemerovo-ru62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.36",
+    "lon": "86.056"
+  },
+  "metadata": {},
+  "source": {}
+}

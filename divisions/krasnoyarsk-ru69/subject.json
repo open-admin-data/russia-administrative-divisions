@@ -1,0 +1,33 @@
+{
+  "id": "RU69",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Krasnoyarsk",
+    "en": "Krasnoyarsk",
+    "slug": "krasnoyarsk-ru69"
+  },
+  "code": {
+    "id": "RU69",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 57
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "66.797",
+    "lon": "95.982"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/krasnoyarsk-ru69/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

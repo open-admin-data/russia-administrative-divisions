@@ -1,0 +1,45 @@
+{
+  "id": "RU50D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kesovogorskiy",
+    "en": "Kesovogorskiy",
+    "slug": "kesovogorskiy-ru50d022"
+  },
+  "code": {
+    "id": "RU50D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.585",
+    "lon": "37.291"
+  },
+  "metadata": {},
+  "source": {}
+}

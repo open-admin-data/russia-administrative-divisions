@@ -1,0 +1,45 @@
+{
+  "id": "RU43D019",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Obojanskiy",
+    "en": "Obojanskiy",
+    "slug": "obojanskiy-ru43d019"
+  },
+  "code": {
+    "id": "RU43D019",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU43",
+    "level": 1,
+    "name": {
+      "local": "Kursk",
+      "en": "Kursk",
+      "slug": "kursk-ru43"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.231",
+    "lon": "36.167"
+  },
+  "metadata": {},
+  "source": {}
+}

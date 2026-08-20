@@ -1,0 +1,45 @@
+{
+  "id": "RU58D029",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chertanovo Central'noe",
+    "en": "Chertanovo Central'noe",
+    "slug": "chertanovo-central-noe-ru58d029"
+  },
+  "code": {
+    "id": "RU58D029",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.614",
+    "lon": "37.604"
+  },
+  "metadata": {},
+  "source": {}
+}

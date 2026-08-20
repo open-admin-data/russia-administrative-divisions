@@ -1,0 +1,45 @@
+{
+  "id": "RU24D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Izmalkovskiy",
+    "en": "Izmalkovskiy",
+    "slug": "izmalkovskiy-ru24d010"
+  },
+  "code": {
+    "id": "RU24D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU24",
+    "level": 1,
+    "name": {
+      "local": "Lipetsk",
+      "en": "Lipetsk",
+      "slug": "lipetsk-ru24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.62",
+    "lon": "37.98"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU63D023",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Urmarskiy",
+    "en": "Urmarskiy",
+    "slug": "urmarskiy-ru63d023"
+  },
+  "code": {
+    "id": "RU63D023",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU63",
+    "level": 1,
+    "name": {
+      "local": "Chuvash",
+      "en": "Chuvash",
+      "slug": "chuvash-ru63"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU63",
+      "level": 1,
+      "name": {
+        "local": "Chuvash",
+        "en": "Chuvash",
+        "slug": "chuvash-ru63"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.693",
+    "lon": "47.931"
+  },
+  "metadata": {},
+  "source": {}
+}

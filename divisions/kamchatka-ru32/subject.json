@@ -1,0 +1,33 @@
+{
+  "id": "RU32",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Kamchatka",
+    "en": "Kamchatka",
+    "slug": "kamchatka-ru32"
+  },
+  "code": {
+    "id": "RU32",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.461",
+    "lon": "159.857"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/kamchatka-ru32/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

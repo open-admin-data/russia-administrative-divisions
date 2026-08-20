@@ -1,0 +1,45 @@
+{
+  "id": "RU58D114",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Timirjazevskiy",
+    "en": "Timirjazevskiy",
+    "slug": "timirjazevskiy-ru58d114"
+  },
+  "code": {
+    "id": "RU58D114",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.827",
+    "lon": "37.555"
+  },
+  "metadata": {},
+  "source": {}
+}

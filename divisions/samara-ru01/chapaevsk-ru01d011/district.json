@@ -1,0 +1,45 @@
+{
+  "id": "RU01D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chapaevsk",
+    "en": "Chapaevsk",
+    "slug": "chapaevsk-ru01d011"
+  },
+  "code": {
+    "id": "RU01D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU01",
+    "level": 1,
+    "name": {
+      "local": "Samara",
+      "en": "Samara",
+      "slug": "samara-ru01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.981",
+    "lon": "49.715"
+  },
+  "metadata": {},
+  "source": {}
+}

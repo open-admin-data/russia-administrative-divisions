@@ -1,0 +1,45 @@
+{
+  "id": "RU19D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bol'sheignatovskiy",
+    "en": "Bol'sheignatovskiy",
+    "slug": "bol-sheignatovskiy-ru19d004"
+  },
+  "code": {
+    "id": "RU19D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.969",
+    "lon": "45.577"
+  },
+  "metadata": {},
+  "source": {}
+}

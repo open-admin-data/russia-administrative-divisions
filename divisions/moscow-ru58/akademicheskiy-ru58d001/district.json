@@ -1,0 +1,45 @@
+{
+  "id": "RU58D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Akademicheskiy",
+    "en": "Akademicheskiy",
+    "slug": "akademicheskiy-ru58d001"
+  },
+  "code": {
+    "id": "RU58D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.689",
+    "lon": "37.577"
+  },
+  "metadata": {},
+  "source": {}
+}

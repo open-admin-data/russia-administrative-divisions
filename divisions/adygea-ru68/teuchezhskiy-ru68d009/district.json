@@ -1,0 +1,45 @@
+{
+  "id": "RU68D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Teuchezhskiy",
+    "en": "Teuchezhskiy",
+    "slug": "teuchezhskiy-ru68d009"
+  },
+  "code": {
+    "id": "RU68D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU68",
+    "level": 1,
+    "name": {
+      "local": "Adygea",
+      "en": "Adygea",
+      "slug": "adygea-ru68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU68",
+      "level": 1,
+      "name": {
+        "local": "Adygea",
+        "en": "Adygea",
+        "slug": "adygea-ru68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.909",
+    "lon": "39.352"
+  },
+  "metadata": {},
+  "source": {}
+}

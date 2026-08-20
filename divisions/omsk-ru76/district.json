@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "RU76D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Azovskiy Nemeckij Nacional'nyj",
+      "en": "Azovskiy Nemeckij Nacional'nyj",
+      "slug": "azovskiy-nemeckij-nacional-nyj-ru76d003"
+    },
+    "code": {
+      "id": "RU76D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.728",
+      "lon": "73.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bol'sherechenskiy",
+      "en": "Bol'sherechenskiy",
+      "slug": "bol-sherechenskiy-ru76d004"
+    },
+    "code": {
+      "id": "RU76D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.085",
+      "lon": "74.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bol'sheukovskiy",
+      "en": "Bol'sheukovskiy",
+      "slug": "bol-sheukovskiy-ru76d005"
+    },
+    "code": {
+      "id": "RU76D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.925",
+      "lon": "72.337"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cherlakskiy",
+      "en": "Cherlakskiy",
+      "slug": "cherlakskiy-ru76d006"
+    },
+    "code": {
+      "id": "RU76D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.22",
+      "lon": "75.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gor'kovskiy",
+      "en": "Gor'kovskiy",
+      "slug": "gor-kovskiy-ru76d007"
+    },
+    "code": {
+      "id": "RU76D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.486",
+      "lon": "74.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Isil'kul'skiy",
+      "en": "Isil'kul'skiy",
+      "slug": "isil-kul-skiy-ru76d008"
+    },
+    "code": {
+      "id": "RU76D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.967",
+      "lon": "71.278"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kalachinskiy",
+      "en": "Kalachinskiy",
+      "slug": "kalachinskiy-ru76d009"
+    },
+    "code": {
+      "id": "RU76D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.098",
+      "lon": "74.739"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kolosovskiy",
+      "en": "Kolosovskiy",
+      "slug": "kolosovskiy-ru76d010"
+    },
+    "code": {
+      "id": "RU76D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.404",
+      "lon": "73.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kormilovskiy",
+      "en": "Kormilovskiy",
+      "slug": "kormilovskiy-ru76d011"
+    },
+    "code": {
+      "id": "RU76D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.002",
+      "lon": "74.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krutinskiy",
+      "en": "Krutinskiy",
+      "slug": "krutinskiy-ru76d012"
+    },
+    "code": {
+      "id": "RU76D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.295",
+      "lon": "71.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ljubinskiy",
+      "en": "Ljubinskiy",
+      "slug": "ljubinskiy-ru76d013"
+    },
+    "code": {
+      "id": "RU76D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.318",
+      "lon": "72.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mar'janovskiy",
+      "en": "Mar'janovskiy",
+      "slug": "mar-janovskiy-ru76d014"
+    },
+    "code": {
+      "id": "RU76D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.914",
+      "lon": "72.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Moskalenskiy",
+      "en": "Moskalenskiy",
+      "slug": "moskalenskiy-ru76d015"
+    },
+    "code": {
+      "id": "RU76D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.96",
+      "lon": "71.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Muromcevskiy",
+      "en": "Muromcevskiy",
+      "slug": "muromcevskiy-ru76d016"
+    },
+    "code": {
+      "id": "RU76D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.318",
+      "lon": "75.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nazyvaevskiy",
+      "en": "Nazyvaevskiy",
+      "slug": "nazyvaevskiy-ru76d017"
+    },
+    "code": {
+      "id": "RU76D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.614",
+      "lon": "71.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizhneomskiy",
+      "en": "Nizhneomskiy",
+      "slug": "nizhneomskiy-ru76d018"
+    },
+    "code": {
+      "id": "RU76D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.597",
+      "lon": "74.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novovarshavskiy",
+      "en": "Novovarshavskiy",
+      "slug": "novovarshavskiy-ru76d019"
+    },
+    "code": {
+      "id": "RU76D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.058",
+      "lon": "74.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Odesskiy",
+      "en": "Odesskiy",
+      "slug": "odesskiy-ru76d020"
+    },
+    "code": {
+      "id": "RU76D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.223",
+      "lon": "72.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Okoneshnikovskiy",
+      "en": "Okoneshnikovskiy",
+      "slug": "okoneshnikovskiy-ru76d021"
+    },
+    "code": {
+      "id": "RU76D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.714",
+      "lon": "75.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Omsk",
+      "en": "Omsk",
+      "slug": "omsk-ru76d002"
+    },
+    "code": {
+      "id": "RU76D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.956",
+      "lon": "73.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Omskiy",
+      "en": "Omskiy",
+      "slug": "omskiy-ru76d001"
+    },
+    "code": {
+      "id": "RU76D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.258",
+      "lon": "73.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pavlogradskiy",
+      "en": "Pavlogradskiy",
+      "slug": "pavlogradskiy-ru76d022"
+    },
+    "code": {
+      "id": "RU76D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.215",
+      "lon": "73.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Poltavskiy",
+      "en": "Poltavskiy",
+      "slug": "poltavskiy-ru76d023"
+    },
+    "code": {
+      "id": "RU76D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.372",
+      "lon": "71.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Russko-Poljanskiy",
+      "en": "Russko-Poljanskiy",
+      "slug": "russko-poljanskiy-ru76d024"
+    },
+    "code": {
+      "id": "RU76D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.804",
+      "lon": "73.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sargatskiy",
+      "en": "Sargatskiy",
+      "slug": "sargatskiy-ru76d025"
+    },
+    "code": {
+      "id": "RU76D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.785",
+      "lon": "73.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sedel'nikovskiy",
+      "en": "Sedel'nikovskiy",
+      "slug": "sedel-nikovskiy-ru76d026"
+    },
+    "code": {
+      "id": "RU76D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.024",
+      "lon": "75.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sherbakul'skiy",
+      "en": "Sherbakul'skiy",
+      "slug": "sherbakul-skiy-ru76d027"
+    },
+    "code": {
+      "id": "RU76D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.505",
+      "lon": "72.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tarskiy",
+      "en": "Tarskiy",
+      "slug": "tarskiy-ru76d028"
+    },
+    "code": {
+      "id": "RU76D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.675",
+      "lon": "74.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tavricheskiy",
+      "en": "Tavricheskiy",
+      "slug": "tavricheskiy-ru76d029"
+    },
+    "code": {
+      "id": "RU76D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.538",
+      "lon": "73.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tevrizskiy",
+      "en": "Tevrizskiy",
+      "slug": "tevrizskiy-ru76d030"
+    },
+    "code": {
+      "id": "RU76D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.635",
+      "lon": "72.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tjukalinskiy",
+      "en": "Tjukalinskiy",
+      "slug": "tjukalinskiy-ru76d031"
+    },
+    "code": {
+      "id": "RU76D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.951",
+      "lon": "72.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU76D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Ishimskiy",
+      "en": "Ust'-Ishimskiy",
+      "slug": "ust-ishimskiy-ru76d032"
+    },
+    "code": {
+      "id": "RU76D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU76",
+        "level": 1,
+        "name": {
+          "local": "Omsk",
+          "en": "Omsk",
+          "slug": "omsk-ru76"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.718",
+      "lon": "71.101"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

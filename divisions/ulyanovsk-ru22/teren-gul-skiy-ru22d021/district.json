@@ -1,0 +1,45 @@
+{
+  "id": "RU22D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Teren'gul'skiy",
+    "en": "Teren'gul'skiy",
+    "slug": "teren-gul-skiy-ru22d021"
+  },
+  "code": {
+    "id": "RU22D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU22",
+    "level": 1,
+    "name": {
+      "local": "Ulyanovsk",
+      "en": "Ulyanovsk",
+      "slug": "ulyanovsk-ru22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.769",
+    "lon": "48.201"
+  },
+  "metadata": {},
+  "source": {}
+}

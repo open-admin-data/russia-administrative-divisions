@@ -1,0 +1,362 @@
+[
+  {
+    "id": "RU17D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alagirskiy",
+      "en": "Alagirskiy",
+      "slug": "alagirskiy-ru17d001"
+    },
+    "code": {
+      "id": "RU17D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU17",
+      "level": 1,
+      "name": {
+        "local": "North Ossetia-Alania",
+        "en": "North Ossetia-Alania",
+        "slug": "north-ossetia-alania-ru17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU17",
+        "level": 1,
+        "name": {
+          "local": "North Ossetia-Alania",
+          "en": "North Ossetia-Alania",
+          "slug": "north-ossetia-alania-ru17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.778",
+      "lon": "44.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU17D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ardonskiy",
+      "en": "Ardonskiy",
+      "slug": "ardonskiy-ru17d002"
+    },
+    "code": {
+      "id": "RU17D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU17",
+      "level": 1,
+      "name": {
+        "local": "North Ossetia-Alania",
+        "en": "North Ossetia-Alania",
+        "slug": "north-ossetia-alania-ru17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU17",
+        "level": 1,
+        "name": {
+          "local": "North Ossetia-Alania",
+          "en": "North Ossetia-Alania",
+          "slug": "north-ossetia-alania-ru17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.159",
+      "lon": "44.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU17D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Digorskiy",
+      "en": "Digorskiy",
+      "slug": "digorskiy-ru17d003"
+    },
+    "code": {
+      "id": "RU17D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU17",
+      "level": 1,
+      "name": {
+        "local": "North Ossetia-Alania",
+        "en": "North Ossetia-Alania",
+        "slug": "north-ossetia-alania-ru17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU17",
+        "level": 1,
+        "name": {
+          "local": "North Ossetia-Alania",
+          "en": "North Ossetia-Alania",
+          "slug": "north-ossetia-alania-ru17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.139",
+      "lon": "44.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU17D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Irafskiy",
+      "en": "Irafskiy",
+      "slug": "irafskiy-ru17d004"
+    },
+    "code": {
+      "id": "RU17D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU17",
+      "level": 1,
+      "name": {
+        "local": "North Ossetia-Alania",
+        "en": "North Ossetia-Alania",
+        "slug": "north-ossetia-alania-ru17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU17",
+        "level": 1,
+        "name": {
+          "local": "North Ossetia-Alania",
+          "en": "North Ossetia-Alania",
+          "slug": "north-ossetia-alania-ru17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.935",
+      "lon": "43.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU17D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mozdokskiy",
+      "en": "Mozdokskiy",
+      "slug": "mozdokskiy-ru17d005"
+    },
+    "code": {
+      "id": "RU17D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU17",
+      "level": 1,
+      "name": {
+        "local": "North Ossetia-Alania",
+        "en": "North Ossetia-Alania",
+        "slug": "north-ossetia-alania-ru17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU17",
+        "level": 1,
+        "name": {
+          "local": "North Ossetia-Alania",
+          "en": "North Ossetia-Alania",
+          "slug": "north-ossetia-alania-ru17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.649",
+      "lon": "44.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU17D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pravoberezhnyj",
+      "en": "Pravoberezhnyj",
+      "slug": "pravoberezhnyj-ru17d006"
+    },
+    "code": {
+      "id": "RU17D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU17",
+      "level": 1,
+      "name": {
+        "local": "North Ossetia-Alania",
+        "en": "North Ossetia-Alania",
+        "slug": "north-ossetia-alania-ru17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU17",
+        "level": 1,
+        "name": {
+          "local": "North Ossetia-Alania",
+          "en": "North Ossetia-Alania",
+          "slug": "north-ossetia-alania-ru17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.292",
+      "lon": "44.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU17D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Prinyj",
+      "en": "Prinyj",
+      "slug": "prinyj-ru17d007"
+    },
+    "code": {
+      "id": "RU17D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU17",
+      "level": 1,
+      "name": {
+        "local": "North Ossetia-Alania",
+        "en": "North Ossetia-Alania",
+        "slug": "north-ossetia-alania-ru17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU17",
+        "level": 1,
+        "name": {
+          "local": "North Ossetia-Alania",
+          "en": "North Ossetia-Alania",
+          "slug": "north-ossetia-alania-ru17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.037",
+      "lon": "44.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU17D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vladikavkaz",
+      "en": "Vladikavkaz",
+      "slug": "vladikavkaz-ru17d008"
+    },
+    "code": {
+      "id": "RU17D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU17",
+      "level": 1,
+      "name": {
+        "local": "North Ossetia-Alania",
+        "en": "North Ossetia-Alania",
+        "slug": "north-ossetia-alania-ru17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU17",
+        "level": 1,
+        "name": {
+          "local": "North Ossetia-Alania",
+          "en": "North Ossetia-Alania",
+          "slug": "north-ossetia-alania-ru17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.806",
+      "lon": "44.645"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

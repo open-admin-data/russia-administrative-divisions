@@ -1,0 +1,45 @@
+{
+  "id": "RU78D032",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kizljar",
+    "en": "Kizljar",
+    "slug": "kizljar-ru78d032"
+  },
+  "code": {
+    "id": "RU78D032",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU78",
+    "level": 1,
+    "name": {
+      "local": "Dagestan",
+      "en": "Dagestan",
+      "slug": "dagestan-ru78"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.846",
+    "lon": "46.718"
+  },
+  "metadata": {},
+  "source": {}
+}

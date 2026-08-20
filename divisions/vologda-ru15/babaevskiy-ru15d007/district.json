@@ -1,0 +1,45 @@
+{
+  "id": "RU15D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Babaevskiy",
+    "en": "Babaevskiy",
+    "slug": "babaevskiy-ru15d007"
+  },
+  "code": {
+    "id": "RU15D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU15",
+    "level": 1,
+    "name": {
+      "local": "Vologda",
+      "en": "Vologda",
+      "slug": "vologda-ru15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.961",
+    "lon": "36.021"
+  },
+  "metadata": {},
+  "source": {}
+}

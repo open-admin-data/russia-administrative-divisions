@@ -1,0 +1,45 @@
+{
+  "id": "RU02D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mozhga",
+    "en": "Mozhga",
+    "slug": "mozhga-ru02d020"
+  },
+  "code": {
+    "id": "RU02D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU02",
+    "level": 1,
+    "name": {
+      "local": "Udmurt",
+      "en": "Udmurt",
+      "slug": "udmurt-ru02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU02",
+      "level": 1,
+      "name": {
+        "local": "Udmurt",
+        "en": "Udmurt",
+        "slug": "udmurt-ru02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.45",
+    "lon": "52.241"
+  },
+  "metadata": {},
+  "source": {}
+}

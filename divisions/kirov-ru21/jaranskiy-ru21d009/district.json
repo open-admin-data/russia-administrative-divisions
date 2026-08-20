@@ -1,0 +1,45 @@
+{
+  "id": "RU21D009",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jaranskiy",
+    "en": "Jaranskiy",
+    "slug": "jaranskiy-ru21d009"
+  },
+  "code": {
+    "id": "RU21D009",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU21",
+    "level": 1,
+    "name": {
+      "local": "Kirov",
+      "en": "Kirov",
+      "slug": "kirov-ru21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.225",
+    "lon": "47.921"
+  },
+  "metadata": {},
+  "source": {}
+}

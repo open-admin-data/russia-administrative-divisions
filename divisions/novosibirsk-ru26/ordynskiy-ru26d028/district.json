@@ -1,0 +1,45 @@
+{
+  "id": "RU26D028",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ordynskiy",
+    "en": "Ordynskiy",
+    "slug": "ordynskiy-ru26d028"
+  },
+  "code": {
+    "id": "RU26D028",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU26",
+    "level": 1,
+    "name": {
+      "local": "Novosibirsk",
+      "en": "Novosibirsk",
+      "slug": "novosibirsk-ru26"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU26",
+      "level": 1,
+      "name": {
+        "local": "Novosibirsk",
+        "en": "Novosibirsk",
+        "slug": "novosibirsk-ru26"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.353",
+    "lon": "81.783"
+  },
+  "metadata": {},
+  "source": {}
+}

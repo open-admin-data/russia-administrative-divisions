@@ -1,0 +1,45 @@
+{
+  "id": "RU58D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Losinoostrovskiy",
+    "en": "Losinoostrovskiy",
+    "slug": "losinoostrovskiy-ru58d010"
+  },
+  "code": {
+    "id": "RU58D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.884",
+    "lon": "37.694"
+  },
+  "metadata": {},
+  "source": {}
+}

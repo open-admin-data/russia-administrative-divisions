@@ -1,0 +1,45 @@
+{
+  "id": "RU12D053",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Togul'skiy",
+    "en": "Togul'skiy",
+    "slug": "togul-skiy-ru12d053"
+  },
+  "code": {
+    "id": "RU12D053",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU12",
+    "level": 1,
+    "name": {
+      "local": "Altai",
+      "en": "Altai",
+      "slug": "altai-ru12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU12",
+      "level": 1,
+      "name": {
+        "local": "Altai",
+        "en": "Altai",
+        "slug": "altai-ru12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.501",
+    "lon": "86.018"
+  },
+  "metadata": {},
+  "source": {}
+}

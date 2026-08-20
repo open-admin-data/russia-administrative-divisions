@@ -1,0 +1,45 @@
+{
+  "id": "RU21D026",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Oparinskiy",
+    "en": "Oparinskiy",
+    "slug": "oparinskiy-ru21d026"
+  },
+  "code": {
+    "id": "RU21D026",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU21",
+    "level": 1,
+    "name": {
+      "local": "Kirov",
+      "en": "Kirov",
+      "slug": "kirov-ru21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU21",
+      "level": 1,
+      "name": {
+        "local": "Kirov",
+        "en": "Kirov",
+        "slug": "kirov-ru21"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.685",
+    "lon": "47.873"
+  },
+  "metadata": {},
+  "source": {}
+}

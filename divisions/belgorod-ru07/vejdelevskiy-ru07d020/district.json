@@ -1,0 +1,45 @@
+{
+  "id": "RU07D020",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vejdelevskiy",
+    "en": "Vejdelevskiy",
+    "slug": "vejdelevskiy-ru07d020"
+  },
+  "code": {
+    "id": "RU07D020",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU07",
+    "level": 1,
+    "name": {
+      "local": "Belgorod",
+      "en": "Belgorod",
+      "slug": "belgorod-ru07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.154",
+    "lon": "38.584"
+  },
+  "metadata": {},
+  "source": {}
+}

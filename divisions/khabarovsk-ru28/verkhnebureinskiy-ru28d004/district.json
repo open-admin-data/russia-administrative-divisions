@@ -1,0 +1,45 @@
+{
+  "id": "RU28D004",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Verkhnebureinskiy",
+    "en": "Verkhnebureinskiy",
+    "slug": "verkhnebureinskiy-ru28d004"
+  },
+  "code": {
+    "id": "RU28D004",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU28",
+    "level": 1,
+    "name": {
+      "local": "Khabarovsk",
+      "en": "Khabarovsk",
+      "slug": "khabarovsk-ru28"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU28",
+      "level": 1,
+      "name": {
+        "local": "Khabarovsk",
+        "en": "Khabarovsk",
+        "slug": "khabarovsk-ru28"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.925",
+    "lon": "132.741"
+  },
+  "metadata": {},
+  "source": {}
+}

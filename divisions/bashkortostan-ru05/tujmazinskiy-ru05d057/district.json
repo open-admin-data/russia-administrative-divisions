@@ -1,0 +1,45 @@
+{
+  "id": "RU05D057",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tujmazinskiy",
+    "en": "Tujmazinskiy",
+    "slug": "tujmazinskiy-ru05d057"
+  },
+  "code": {
+    "id": "RU05D057",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU05",
+    "level": 1,
+    "name": {
+      "local": "Bashkortostan",
+      "en": "Bashkortostan",
+      "slug": "bashkortostan-ru05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU05",
+      "level": 1,
+      "name": {
+        "local": "Bashkortostan",
+        "en": "Bashkortostan",
+        "slug": "bashkortostan-ru05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.502",
+    "lon": "53.837"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU24D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dolgorukovskiy",
+    "en": "Dolgorukovskiy",
+    "slug": "dolgorukovskiy-ru24d006"
+  },
+  "code": {
+    "id": "RU24D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU24",
+    "level": 1,
+    "name": {
+      "local": "Lipetsk",
+      "en": "Lipetsk",
+      "slug": "lipetsk-ru24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU24",
+      "level": 1,
+      "name": {
+        "local": "Lipetsk",
+        "en": "Lipetsk",
+        "slug": "lipetsk-ru24"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.348",
+    "lon": "38.331"
+  },
+  "metadata": {},
+  "source": {}
+}

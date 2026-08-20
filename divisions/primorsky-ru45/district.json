@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "RU45D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anuchinskiy",
+      "en": "Anuchinskiy",
+      "slug": "anuchinskiy-ru45d004"
+    },
+    "code": {
+      "id": "RU45D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.947",
+      "lon": "133.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arsen'evskiy",
+      "en": "Arsen'evskiy",
+      "slug": "arsen-evskiy-ru45d005"
+    },
+    "code": {
+      "id": "RU45D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.144",
+      "lon": "133.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Artemovskiy",
+      "en": "Artemovskiy",
+      "slug": "artemovskiy-ru45d006"
+    },
+    "code": {
+      "id": "RU45D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.4",
+      "lon": "132.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bol'shoj Kamen'",
+      "en": "Bol'shoj Kamen'",
+      "slug": "bol-shoj-kamen-ru45d007"
+    },
+    "code": {
+      "id": "RU45D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.1",
+      "lon": "132.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chernigovskiy",
+      "en": "Chernigovskiy",
+      "slug": "chernigovskiy-ru45d008"
+    },
+    "code": {
+      "id": "RU45D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.285",
+      "lon": "132.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chuguevskiy",
+      "en": "Chuguevskiy",
+      "slug": "chuguevskiy-ru45d009"
+    },
+    "code": {
+      "id": "RU45D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.314",
+      "lon": "134.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dal'negorskiy",
+      "en": "Dal'negorskiy",
+      "slug": "dal-negorskiy-ru45d010"
+    },
+    "code": {
+      "id": "RU45D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.734",
+      "lon": "135.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dal'nerechenskiy",
+      "en": "Dal'nerechenskiy",
+      "slug": "dal-nerechenskiy-ru45d011"
+    },
+    "code": {
+      "id": "RU45D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.906",
+      "lon": "133.739"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Fokino (ZATO)",
+      "en": "Fokino (ZATO)",
+      "slug": "fokino-zato-ru45d012"
+    },
+    "code": {
+      "id": "RU45D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.99",
+      "lon": "132.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kavalerovskiy",
+      "en": "Kavalerovskiy",
+      "slug": "kavalerovskiy-ru45d001"
+    },
+    "code": {
+      "id": "RU45D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.381",
+      "lon": "135.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khankajskiy",
+      "en": "Khankajskiy",
+      "slug": "khankajskiy-ru45d013"
+    },
+    "code": {
+      "id": "RU45D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.928",
+      "lon": "131.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khasanskiy",
+      "en": "Khasanskiy",
+      "slug": "khasanskiy-ru45d014"
+    },
+    "code": {
+      "id": "RU45D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.187",
+      "lon": "131.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khorol'skiy",
+      "en": "Khorol'skiy",
+      "slug": "khorol-skiy-ru45d015"
+    },
+    "code": {
+      "id": "RU45D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.396",
+      "lon": "132.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lazovskiy",
+      "en": "Lazovskiy",
+      "slug": "lazovskiy-ru45d016"
+    },
+    "code": {
+      "id": "RU45D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.224",
+      "lon": "133.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lesozavodskiy",
+      "en": "Lesozavodskiy",
+      "slug": "lesozavodskiy-ru45d017"
+    },
+    "code": {
+      "id": "RU45D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "45.491",
+      "lon": "133.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nadezhdinskiy",
+      "en": "Nadezhdinskiy",
+      "slug": "nadezhdinskiy-ru45d003"
+    },
+    "code": {
+      "id": "RU45D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.508",
+      "lon": "131.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nakhodkinskiy",
+      "en": "Nakhodkinskiy",
+      "slug": "nakhodkinskiy-ru45d018"
+    },
+    "code": {
+      "id": "RU45D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "42.831",
+      "lon": "132.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ol'ginskiy",
+      "en": "Ol'ginskiy",
+      "slug": "ol-ginskiy-ru45d019"
+    },
+    "code": {
+      "id": "RU45D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.723",
+      "lon": "134.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Partizanskiy",
+      "en": "Partizanskiy",
+      "slug": "partizanskiy-ru45d002"
+    },
+    "code": {
+      "id": "RU45D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.291",
+      "lon": "133.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pogranichnyj",
+      "en": "Pogranichnyj",
+      "slug": "pogranichnyj-ru45d020"
+    },
+    "code": {
+      "id": "RU45D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.535",
+      "lon": "131.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pozharskiy",
+      "en": "Pozharskiy",
+      "slug": "pozharskiy-ru45d021"
+    },
+    "code": {
+      "id": "RU45D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "46.707",
+      "lon": "135.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shkotovskiy",
+      "en": "Shkotovskiy",
+      "slug": "shkotovskiy-ru45d022"
+    },
+    "code": {
+      "id": "RU45D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.351",
+      "lon": "132.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Spassk-Dal'nij",
+      "en": "Spassk-Dal'nij",
+      "slug": "spassk-dal-nij-ru45d023"
+    },
+    "code": {
+      "id": "RU45D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "44.589",
+      "lon": "132.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ternejskiy",
+      "en": "Ternejskiy",
+      "slug": "ternejskiy-ru45d024"
+    },
+    "code": {
+      "id": "RU45D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "47.059",
+      "lon": "138.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ussurijskiy okrug",
+      "en": "Ussurijskiy okrug",
+      "slug": "ussurijskiy-okrug-ru45d025"
+    },
+    "code": {
+      "id": "RU45D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.711",
+      "lon": "131.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU45D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vladivostokskiy",
+      "en": "Vladivostokskiy",
+      "slug": "vladivostokskiy-ru45d026"
+    },
+    "code": {
+      "id": "RU45D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU45",
+      "level": 1,
+      "name": {
+        "local": "Primorsky",
+        "en": "Primorsky",
+        "slug": "primorsky-ru45"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU45",
+        "level": 1,
+        "name": {
+          "local": "Primorsky",
+          "en": "Primorsky",
+          "slug": "primorsky-ru45"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "43.179",
+      "lon": "132.006"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

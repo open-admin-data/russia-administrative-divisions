@@ -1,0 +1,45 @@
+{
+  "id": "RU10D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Uvarovo",
+    "en": "Uvarovo",
+    "slug": "uvarovo-ru10d013"
+  },
+  "code": {
+    "id": "RU10D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU10",
+    "level": 1,
+    "name": {
+      "local": "Tambov",
+      "en": "Tambov",
+      "slug": "tambov-ru10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.976",
+    "lon": "42.26"
+  },
+  "metadata": {},
+  "source": {}
+}

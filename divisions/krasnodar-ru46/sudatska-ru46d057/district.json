@@ -1,0 +1,45 @@
+{
+  "id": "RU46D057",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sudatska",
+    "en": "Sudatska",
+    "slug": "sudatska-ru46d057"
+  },
+  "code": {
+    "id": "RU46D057",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU46",
+    "level": 1,
+    "name": {
+      "local": "Krasnodar",
+      "en": "Krasnodar",
+      "slug": "krasnodar-ru46"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU46",
+      "level": 1,
+      "name": {
+        "local": "Krasnodar",
+        "en": "Krasnodar",
+        "slug": "krasnodar-ru46"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.914",
+    "lon": "34.958"
+  },
+  "metadata": {},
+  "source": {}
+}

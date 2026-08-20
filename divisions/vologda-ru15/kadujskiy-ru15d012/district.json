@@ -1,0 +1,45 @@
+{
+  "id": "RU15D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kadujskiy",
+    "en": "Kadujskiy",
+    "slug": "kadujskiy-ru15d012"
+  },
+  "code": {
+    "id": "RU15D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU15",
+    "level": 1,
+    "name": {
+      "local": "Vologda",
+      "en": "Vologda",
+      "slug": "vologda-ru15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "59.416",
+    "lon": "36.896"
+  },
+  "metadata": {},
+  "source": {}
+}

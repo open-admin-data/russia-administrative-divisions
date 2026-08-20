@@ -1,0 +1,45 @@
+{
+  "id": "RU77D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Belomorskiy",
+    "en": "Belomorskiy",
+    "slug": "belomorskiy-ru77d007"
+  },
+  "code": {
+    "id": "RU77D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU77",
+    "level": 1,
+    "name": {
+      "local": "Karelia",
+      "en": "Karelia",
+      "slug": "karelia-ru77"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU77",
+      "level": 1,
+      "name": {
+        "local": "Karelia",
+        "en": "Karelia",
+        "slug": "karelia-ru77"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "64.503",
+    "lon": "34.449"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU51D021",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Povorinskiy",
+    "en": "Povorinskiy",
+    "slug": "povorinskiy-ru51d021"
+  },
+  "code": {
+    "id": "RU51D021",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.228",
+    "lon": "42.519"
+  },
+  "metadata": {},
+  "source": {}
+}

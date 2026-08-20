@@ -1,0 +1,139 @@
+# Vologda — Russia Administrative Divisions
+
+> 26 districts
+> Code: RU15
+> Coordinates: 59.654, 40.384
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Babaevskiy
+
+Code: RU15D007, Coordinates: 59.961, 36.021
+
+
+### Babushkinskiy
+
+Code: RU15D004, Coordinates: 59.67, 43.947
+
+
+### Belozerskiy
+
+Code: RU15D005, Coordinates: 59.963, 37.195
+
+
+### Chagodoshhenskiy
+
+Code: RU15D008, Coordinates: 59.05, 35.424
+
+
+### Cherepovec
+
+Code: RU15D010, Coordinates: 59.11, 37.932
+
+
+### Cherepoveckij
+
+Code: RU15D009, Coordinates: 58.894, 37.623
+
+
+### Grjazoveckij
+
+Code: RU15D011, Coordinates: 58.843, 40.416
+
+
+### Kadujskiy
+
+Code: RU15D012, Coordinates: 59.416, 36.896
+
+
+### Kharovskiy
+
+Code: RU15D013, Coordinates: 59.971, 40.24
+
+
+### Kichmengsko-eckij
+
+Code: RU15D014, Coordinates: 60.017, 45.875
+
+
+### Kirillovskiy
+
+Code: RU15D001, Coordinates: 59.992, 38.622
+
+
+### Mezhdurechenskiy
+
+Code: RU15D015, Coordinates: 59.276, 41.202
+
+
+### Njuksenskiy
+
+Code: RU15D016, Coordinates: 60.419, 44.51
+
+
+### Sheksninskiy
+
+Code: RU15D017, Coordinates: 59.292, 38.537
+
+
+### Sjamzhenskiy
+
+Code: RU15D018, Coordinates: 60.043, 41.307
+
+
+### Tarnogskiy
+
+Code: RU15D019, Coordinates: 60.522, 43.651
+
+
+### Totemskiy
+
+Code: RU15D020, Coordinates: 59.922, 42.435
+
+
+### Ust&#39;-Kubinskiy
+
+Code: RU15D021, Coordinates: 59.928, 39.342
+
+
+### Ustjuzhenskiy
+
+Code: RU15D022, Coordinates: 58.864, 36.443
+
+
+### Vashkinskiy
+
+Code: RU15D023, Coordinates: 60.42, 38.046
+
+
+### Velikoustjugskiy
+
+Code: RU15D024, Coordinates: 60.649, 46.043
+
+
+### Verkhovazhskiy
+
+Code: RU15D025, Coordinates: 60.61, 42.017
+
+
+### Vologda
+
+Code: RU15D006, Coordinates: 59.223, 39.901
+
+
+### Vologodskiy
+
+Code: RU15D002, Coordinates: 59.355, 39.396
+
+
+### Vozhegodskiy
+
+Code: RU15D026, Coordinates: 60.484, 40.212
+
+
+### Vytegorskiy
+
+Code: RU15D003, Coordinates: 61.019, 36.798
+
+

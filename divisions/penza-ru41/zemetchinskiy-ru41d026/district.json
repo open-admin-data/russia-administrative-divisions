@@ -1,0 +1,45 @@
+{
+  "id": "RU41D026",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zemetchinskiy",
+    "en": "Zemetchinskiy",
+    "slug": "zemetchinskiy-ru41d026"
+  },
+  "code": {
+    "id": "RU41D026",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU41",
+    "level": 1,
+    "name": {
+      "local": "Penza",
+      "en": "Penza",
+      "slug": "penza-ru41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU41",
+      "level": 1,
+      "name": {
+        "local": "Penza",
+        "en": "Penza",
+        "slug": "penza-ru41"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.547",
+    "lon": "42.482"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU07D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novooskol'skiy",
+    "en": "Novooskol'skiy",
+    "slug": "novooskol-skiy-ru07d013"
+  },
+  "code": {
+    "id": "RU07D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU07",
+    "level": 1,
+    "name": {
+      "local": "Belgorod",
+      "en": "Belgorod",
+      "slug": "belgorod-ru07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU07",
+      "level": 1,
+      "name": {
+        "local": "Belgorod",
+        "en": "Belgorod",
+        "slug": "belgorod-ru07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.741",
+    "lon": "37.836"
+  },
+  "metadata": {},
+  "source": {}
+}

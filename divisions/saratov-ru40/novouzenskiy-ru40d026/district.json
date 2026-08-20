@@ -1,0 +1,45 @@
+{
+  "id": "RU40D026",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novouzenskiy",
+    "en": "Novouzenskiy",
+    "slug": "novouzenskiy-ru40d026"
+  },
+  "code": {
+    "id": "RU40D026",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.498",
+    "lon": "48.036"
+  },
+  "metadata": {},
+  "source": {}
+}

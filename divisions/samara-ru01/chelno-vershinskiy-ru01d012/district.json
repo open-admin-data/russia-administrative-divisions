@@ -1,0 +1,45 @@
+{
+  "id": "RU01D012",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chelno-Vershinskiy",
+    "en": "Chelno-Vershinskiy",
+    "slug": "chelno-vershinskiy-ru01d012"
+  },
+  "code": {
+    "id": "RU01D012",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU01",
+    "level": 1,
+    "name": {
+      "local": "Samara",
+      "en": "Samara",
+      "slug": "samara-ru01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU01",
+      "level": 1,
+      "name": {
+        "local": "Samara",
+        "en": "Samara",
+        "slug": "samara-ru01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.397",
+    "lon": "51.117"
+  },
+  "metadata": {},
+  "source": {}
+}

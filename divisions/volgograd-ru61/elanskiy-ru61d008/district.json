@@ -1,0 +1,45 @@
+{
+  "id": "RU61D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Elanskiy",
+    "en": "Elanskiy",
+    "slug": "elanskiy-ru61d008"
+  },
+  "code": {
+    "id": "RU61D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.84",
+    "lon": "43.725"
+  },
+  "metadata": {},
+  "source": {}
+}

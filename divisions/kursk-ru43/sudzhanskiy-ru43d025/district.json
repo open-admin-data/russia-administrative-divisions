@@ -1,0 +1,45 @@
+{
+  "id": "RU43D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sudzhanskiy",
+    "en": "Sudzhanskiy",
+    "slug": "sudzhanskiy-ru43d025"
+  },
+  "code": {
+    "id": "RU43D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU43",
+    "level": 1,
+    "name": {
+      "local": "Kursk",
+      "en": "Kursk",
+      "slug": "kursk-ru43"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU43",
+      "level": 1,
+      "name": {
+        "local": "Kursk",
+        "en": "Kursk",
+        "slug": "kursk-ru43"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.223",
+    "lon": "35.289"
+  },
+  "metadata": {},
+  "source": {}
+}

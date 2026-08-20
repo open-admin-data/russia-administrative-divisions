@@ -1,0 +1,45 @@
+{
+  "id": "RU37D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Selivanovskiy",
+    "en": "Selivanovskiy",
+    "slug": "selivanovskiy-ru37d008"
+  },
+  "code": {
+    "id": "RU37D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU37",
+    "level": 1,
+    "name": {
+      "local": "Vladimir",
+      "en": "Vladimir",
+      "slug": "vladimir-ru37"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.843",
+    "lon": "41.648"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU19D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Romodanovskiy",
+    "en": "Romodanovskiy",
+    "slug": "romodanovskiy-ru19d017"
+  },
+  "code": {
+    "id": "RU19D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU19",
+    "level": 1,
+    "name": {
+      "local": "Mordovia",
+      "en": "Mordovia",
+      "slug": "mordovia-ru19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU19",
+      "level": 1,
+      "name": {
+        "local": "Mordovia",
+        "en": "Mordovia",
+        "slug": "mordovia-ru19"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.446",
+    "lon": "45.414"
+  },
+  "metadata": {},
+  "source": {}
+}

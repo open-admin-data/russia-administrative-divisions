@@ -1,0 +1,45 @@
+{
+  "id": "RU11D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Golyshmanovskiy",
+    "en": "Golyshmanovskiy",
+    "slug": "golyshmanovskiy-ru11d007"
+  },
+  "code": {
+    "id": "RU11D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.43",
+    "lon": "68.424"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU30D025",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zeja",
+    "en": "Zeja",
+    "slug": "zeja-ru30d025"
+  },
+  "code": {
+    "id": "RU30D025",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU30",
+    "level": 1,
+    "name": {
+      "local": "Amur",
+      "en": "Amur",
+      "slug": "amur-ru30"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU30",
+      "level": 1,
+      "name": {
+        "local": "Amur",
+        "en": "Amur",
+        "slug": "amur-ru30"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.746",
+    "lon": "127.243"
+  },
+  "metadata": {},
+  "source": {}
+}

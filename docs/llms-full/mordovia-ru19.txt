@@ -1,0 +1,119 @@
+# Mordovia — Russia Administrative Divisions
+
+> 22 districts
+> Code: RU19
+> Coordinates: 54.145, 44.24
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Atjashevskiy
+
+Code: RU19D001, Coordinates: 54.581, 46.103
+
+
+### Atjur&#39;evskiy
+
+Code: RU19D002, Coordinates: 54.352, 43.296
+
+
+### Bol&#39;shebereznikovskiy
+
+Code: RU19D003, Coordinates: 54.17, 45.868
+
+
+### Bol&#39;sheignatovskiy
+
+Code: RU19D004, Coordinates: 54.969, 45.577
+
+
+### Chamzinskiy
+
+Code: RU19D005, Coordinates: 54.414, 45.745
+
+
+### Dubenskiy
+
+Code: RU19D006, Coordinates: 54.38, 46.383
+
+
+### El&#39;nikovskiy
+
+Code: RU19D007, Coordinates: 54.673, 43.792
+
+
+### Ichalkovskiy
+
+Code: RU19D009, Coordinates: 54.709, 45.342
+
+
+### Insarskiy
+
+Code: RU19D010, Coordinates: 53.796, 44.473
+
+
+### Kadoshkinskiy
+
+Code: RU19D011, Coordinates: 54.023, 44.398
+
+
+### Kochkurovskiy
+
+Code: RU19D012, Coordinates: 53.993, 45.455
+
+
+### Kovylkinskiy
+
+Code: RU19D013, Coordinates: 54.109, 43.907
+
+
+### Krasnoslobodskiy
+
+Code: RU19D014, Coordinates: 54.413, 43.816
+
+
+### Ljambirskiy
+
+Code: RU19D015, Coordinates: 54.282, 45.036
+
+
+### Romodanovskiy
+
+Code: RU19D017, Coordinates: 54.446, 45.414
+
+
+### Ruzaevskiy
+
+Code: RU19D018, Coordinates: 54.091, 44.748
+
+
+### Saransk
+
+Code: RU19D008, Coordinates: 54.158, 45.186
+
+
+### Staroshajgovskiy
+
+Code: RU19D019, Coordinates: 54.34, 44.53
+
+
+### Temnikovskiy
+
+Code: RU19D016, Coordinates: 54.88, 43.344
+
+
+### Ten&#39;gushevskiy
+
+Code: RU19D020, Coordinates: 54.675, 42.747
+
+
+### Torbeevskiy
+
+Code: RU19D021, Coordinates: 54.114, 43.148
+
+
+### Zubovo-Poljanskiy
+
+Code: RU19D022, Coordinates: 54.011, 42.782
+
+

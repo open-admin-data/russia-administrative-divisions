@@ -1,0 +1,45 @@
+{
+  "id": "RU58D088",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Severnoe Tushino",
+    "en": "Severnoe Tushino",
+    "slug": "severnoe-tushino-ru58d088"
+  },
+  "code": {
+    "id": "RU58D088",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.866",
+    "lon": "37.427"
+  },
+  "metadata": {},
+  "source": {}
+}

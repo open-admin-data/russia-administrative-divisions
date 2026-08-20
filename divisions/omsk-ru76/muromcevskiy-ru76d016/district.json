@@ -1,0 +1,45 @@
+{
+  "id": "RU76D016",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Muromcevskiy",
+    "en": "Muromcevskiy",
+    "slug": "muromcevskiy-ru76d016"
+  },
+  "code": {
+    "id": "RU76D016",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU76",
+    "level": 1,
+    "name": {
+      "local": "Omsk",
+      "en": "Omsk",
+      "slug": "omsk-ru76"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU76",
+      "level": 1,
+      "name": {
+        "local": "Omsk",
+        "en": "Omsk",
+        "slug": "omsk-ru76"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.318",
+    "lon": "75.228"
+  },
+  "metadata": {},
+  "source": {}
+}

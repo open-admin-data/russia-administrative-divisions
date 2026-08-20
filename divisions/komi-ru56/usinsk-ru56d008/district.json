@@ -1,0 +1,45 @@
+{
+  "id": "RU56D008",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Usinsk",
+    "en": "Usinsk",
+    "slug": "usinsk-ru56d008"
+  },
+  "code": {
+    "id": "RU56D008",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU56",
+    "level": 1,
+    "name": {
+      "local": "Komi",
+      "en": "Komi",
+      "slug": "komi-ru56"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU56",
+      "level": 1,
+      "name": {
+        "local": "Komi",
+        "en": "Komi",
+        "slug": "komi-ru56"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "66.29",
+    "lon": "56.478"
+  },
+  "metadata": {},
+  "source": {}
+}

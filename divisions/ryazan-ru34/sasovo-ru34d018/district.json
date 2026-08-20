@@ -1,0 +1,45 @@
+{
+  "id": "RU34D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sasovo",
+    "en": "Sasovo",
+    "slug": "sasovo-ru34d018"
+  },
+  "code": {
+    "id": "RU34D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU34",
+    "level": 1,
+    "name": {
+      "local": "Ryazan",
+      "en": "Ryazan",
+      "slug": "ryazan-ru34"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.35",
+    "lon": "41.918"
+  },
+  "metadata": {},
+  "source": {}
+}

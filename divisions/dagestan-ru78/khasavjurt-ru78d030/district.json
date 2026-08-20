@@ -1,0 +1,45 @@
+{
+  "id": "RU78D030",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Khasavjurt",
+    "en": "Khasavjurt",
+    "slug": "khasavjurt-ru78d030"
+  },
+  "code": {
+    "id": "RU78D030",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU78",
+    "level": 1,
+    "name": {
+      "local": "Dagestan",
+      "en": "Dagestan",
+      "slug": "dagestan-ru78"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU78",
+      "level": 1,
+      "name": {
+        "local": "Dagestan",
+        "en": "Dagestan",
+        "slug": "dagestan-ru78"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "43.272",
+    "lon": "46.59"
+  },
+  "metadata": {},
+  "source": {}
+}

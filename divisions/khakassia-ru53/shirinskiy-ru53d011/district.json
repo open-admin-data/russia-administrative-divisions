@@ -1,0 +1,45 @@
+{
+  "id": "RU53D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shirinskiy",
+    "en": "Shirinskiy",
+    "slug": "shirinskiy-ru53d011"
+  },
+  "code": {
+    "id": "RU53D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU53",
+    "level": 1,
+    "name": {
+      "local": "Khakassia",
+      "en": "Khakassia",
+      "slug": "khakassia-ru53"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU53",
+      "level": 1,
+      "name": {
+        "local": "Khakassia",
+        "en": "Khakassia",
+        "slug": "khakassia-ru53"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.414",
+    "lon": "89.813"
+  },
+  "metadata": {},
+  "source": {}
+}

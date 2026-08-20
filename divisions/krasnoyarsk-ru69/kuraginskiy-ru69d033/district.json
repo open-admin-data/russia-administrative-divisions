@@ -1,0 +1,45 @@
+{
+  "id": "RU69D033",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kuraginskiy",
+    "en": "Kuraginskiy",
+    "slug": "kuraginskiy-ru69d033"
+  },
+  "code": {
+    "id": "RU69D033",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU69",
+    "level": 1,
+    "name": {
+      "local": "Krasnoyarsk",
+      "en": "Krasnoyarsk",
+      "slug": "krasnoyarsk-ru69"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU69",
+      "level": 1,
+      "name": {
+        "local": "Krasnoyarsk",
+        "en": "Krasnoyarsk",
+        "slug": "krasnoyarsk-ru69"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.987",
+    "lon": "94.389"
+  },
+  "metadata": {},
+  "source": {}
+}

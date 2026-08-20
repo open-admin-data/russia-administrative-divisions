@@ -1,0 +1,45 @@
+{
+  "id": "RU33D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Danilovskiy",
+    "en": "Danilovskiy",
+    "slug": "danilovskiy-ru33d011"
+  },
+  "code": {
+    "id": "RU33D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU33",
+    "level": 1,
+    "name": {
+      "local": "Yaroslavl",
+      "en": "Yaroslavl",
+      "slug": "yaroslavl-ru33"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU33",
+      "level": 1,
+      "name": {
+        "local": "Yaroslavl",
+        "en": "Yaroslavl",
+        "slug": "yaroslavl-ru33"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "58.098",
+    "lon": "40.204"
+  },
+  "metadata": {},
+  "source": {}
+}

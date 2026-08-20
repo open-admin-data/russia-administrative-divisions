@@ -1,0 +1,45 @@
+{
+  "id": "RU61D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mikhajlovka",
+    "en": "Mikhajlovka",
+    "slug": "mikhajlovka-ru61d018"
+  },
+  "code": {
+    "id": "RU61D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.079",
+    "lon": "43.223"
+  },
+  "metadata": {},
+  "source": {}
+}

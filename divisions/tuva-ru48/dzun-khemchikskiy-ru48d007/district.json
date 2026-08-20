@@ -1,0 +1,45 @@
+{
+  "id": "RU48D007",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dzun-Khemchikskiy",
+    "en": "Dzun-Khemchikskiy",
+    "slug": "dzun-khemchikskiy-ru48d007"
+  },
+  "code": {
+    "id": "RU48D007",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU48",
+    "level": 1,
+    "name": {
+      "local": "Tuva",
+      "en": "Tuva",
+      "slug": "tuva-ru48"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU48",
+      "level": 1,
+      "name": {
+        "local": "Tuva",
+        "en": "Tuva",
+        "slug": "tuva-ru48"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.147",
+    "lon": "91.631"
+  },
+  "metadata": {},
+  "source": {}
+}

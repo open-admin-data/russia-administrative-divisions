@@ -1,0 +1,45 @@
+{
+  "id": "RU47D029",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Novoshakhtinsk",
+    "en": "Novoshakhtinsk",
+    "slug": "novoshakhtinsk-ru47d029"
+  },
+  "code": {
+    "id": "RU47D029",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.784",
+    "lon": "39.921"
+  },
+  "metadata": {},
+  "source": {}
+}

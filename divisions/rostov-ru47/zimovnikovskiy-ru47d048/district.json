@@ -1,0 +1,45 @@
+{
+  "id": "RU47D048",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Zimovnikovskiy",
+    "en": "Zimovnikovskiy",
+    "slug": "zimovnikovskiy-ru47d048"
+  },
+  "code": {
+    "id": "RU47D048",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.015",
+    "lon": "42.636"
+  },
+  "metadata": {},
+  "source": {}
+}

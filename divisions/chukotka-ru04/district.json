@@ -1,0 +1,317 @@
+[
+  {
+    "id": "RU04D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anadyr'",
+      "en": "Anadyr'",
+      "slug": "anadyr-ru04d006"
+    },
+    "code": {
+      "id": "RU04D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU04",
+      "level": 1,
+      "name": {
+        "local": "Chukotka",
+        "en": "Chukotka",
+        "slug": "chukotka-ru04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU04",
+        "level": 1,
+        "name": {
+          "local": "Chukotka",
+          "en": "Chukotka",
+          "slug": "chukotka-ru04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "64.718",
+      "lon": "177.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU04D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anadyrskiy",
+      "en": "Anadyrskiy",
+      "slug": "anadyrskiy-ru04d002"
+    },
+    "code": {
+      "id": "RU04D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU04",
+      "level": 1,
+      "name": {
+        "local": "Chukotka",
+        "en": "Chukotka",
+        "slug": "chukotka-ru04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU04",
+        "level": 1,
+        "name": {
+          "local": "Chukotka",
+          "en": "Chukotka",
+          "slug": "chukotka-ru04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "65.131",
+      "lon": "172.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU04D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bilibinskiy",
+      "en": "Bilibinskiy",
+      "slug": "bilibinskiy-ru04d003"
+    },
+    "code": {
+      "id": "RU04D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU04",
+      "level": 1,
+      "name": {
+        "local": "Chukotka",
+        "en": "Chukotka",
+        "slug": "chukotka-ru04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU04",
+        "level": 1,
+        "name": {
+          "local": "Chukotka",
+          "en": "Chukotka",
+          "slug": "chukotka-ru04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "67.285",
+      "lon": "164.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU04D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chaunskiy",
+      "en": "Chaunskiy",
+      "slug": "chaunskiy-ru04d004"
+    },
+    "code": {
+      "id": "RU04D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU04",
+      "level": 1,
+      "name": {
+        "local": "Chukotka",
+        "en": "Chukotka",
+        "slug": "chukotka-ru04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU04",
+        "level": 1,
+        "name": {
+          "local": "Chukotka",
+          "en": "Chukotka",
+          "slug": "chukotka-ru04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "68.875",
+      "lon": "172.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU04D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chukotskiy",
+      "en": "Chukotskiy",
+      "slug": "chukotskiy-ru04d005"
+    },
+    "code": {
+      "id": "RU04D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU04",
+      "level": 1,
+      "name": {
+        "local": "Chukotka",
+        "en": "Chukotka",
+        "slug": "chukotka-ru04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU04",
+        "level": 1,
+        "name": {
+          "local": "Chukotka",
+          "en": "Chukotka",
+          "slug": "chukotka-ru04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "66.372",
+      "lon": "-172.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU04D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Iul'tinskiy",
+      "en": "Iul'tinskiy",
+      "slug": "iul-tinskiy-ru04d007"
+    },
+    "code": {
+      "id": "RU04D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU04",
+      "level": 1,
+      "name": {
+        "local": "Chukotka",
+        "en": "Chukotka",
+        "slug": "chukotka-ru04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU04",
+        "level": 1,
+        "name": {
+          "local": "Chukotka",
+          "en": "Chukotka",
+          "slug": "chukotka-ru04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "68.157",
+      "lon": "177.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU04D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Providenskiy",
+      "en": "Providenskiy",
+      "slug": "providenskiy-ru04d001"
+    },
+    "code": {
+      "id": "RU04D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU04",
+      "level": 1,
+      "name": {
+        "local": "Chukotka",
+        "en": "Chukotka",
+        "slug": "chukotka-ru04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU04",
+        "level": 1,
+        "name": {
+          "local": "Chukotka",
+          "en": "Chukotka",
+          "slug": "chukotka-ru04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "65.155",
+      "lon": "-174.275"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

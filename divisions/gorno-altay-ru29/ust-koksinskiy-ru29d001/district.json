@@ -1,0 +1,45 @@
+{
+  "id": "RU29D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ust'-Koksinskiy",
+    "en": "Ust'-Koksinskiy",
+    "slug": "ust-koksinskiy-ru29d001"
+  },
+  "code": {
+    "id": "RU29D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU29",
+    "level": 1,
+    "name": {
+      "local": "Gorno-Altay",
+      "en": "Gorno-Altay",
+      "slug": "gorno-altay-ru29"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU29",
+      "level": 1,
+      "name": {
+        "local": "Gorno-Altay",
+        "en": "Gorno-Altay",
+        "slug": "gorno-altay-ru29"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.065",
+    "lon": "85.538"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,5267 @@
+[
+  {
+    "id": "RU58D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aehroport",
+      "en": "Aehroport",
+      "slug": "aehroport-ru58d019"
+    },
+    "code": {
+      "id": "RU58D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.804",
+      "lon": "37.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Akademicheskiy",
+      "en": "Akademicheskiy",
+      "slug": "akademicheskiy-ru58d001"
+    },
+    "code": {
+      "id": "RU58D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.689",
+      "lon": "37.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Altuf'evskiy",
+      "en": "Altuf'evskiy",
+      "slug": "altuf-evskiy-ru58d002"
+    },
+    "code": {
+      "id": "RU58D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.879",
+      "lon": "37.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arbat",
+      "en": "Arbat",
+      "slug": "arbat-ru58d020"
+    },
+    "code": {
+      "id": "RU58D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.751",
+      "lon": "37.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Basmannyj",
+      "en": "Basmannyj",
+      "slug": "basmannyj-ru58d003"
+    },
+    "code": {
+      "id": "RU58D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.765",
+      "lon": "37.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Begovoj",
+      "en": "Begovoj",
+      "slug": "begovoj-ru58d021"
+    },
+    "code": {
+      "id": "RU58D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.782",
+      "lon": "37.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Beskudnikovskiy",
+      "en": "Beskudnikovskiy",
+      "slug": "beskudnikovskiy-ru58d004"
+    },
+    "code": {
+      "id": "RU58D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.867",
+      "lon": "37.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bibirevo",
+      "en": "Bibirevo",
+      "slug": "bibirevo-ru58d022"
+    },
+    "code": {
+      "id": "RU58D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.891",
+      "lon": "37.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Birjuljovo Vostochnoe",
+      "en": "Birjuljovo Vostochnoe",
+      "slug": "birjuljovo-vostochnoe-ru58d023"
+    },
+    "code": {
+      "id": "RU58D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.591",
+      "lon": "37.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Birjuljovo Zapadnoe",
+      "en": "Birjuljovo Zapadnoe",
+      "slug": "birjuljovo-zapadnoe-ru58d024"
+    },
+    "code": {
+      "id": "RU58D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.588",
+      "lon": "37.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Boskoe",
+      "en": "Boskoe",
+      "slug": "boskoe-ru58d025"
+    },
+    "code": {
+      "id": "RU58D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.815",
+      "lon": "37.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Brateevo",
+      "en": "Brateevo",
+      "slug": "brateevo-ru58d026"
+    },
+    "code": {
+      "id": "RU58D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.633",
+      "lon": "37.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Butyrskiy",
+      "en": "Butyrskiy",
+      "slug": "butyrskiy-ru58d005"
+    },
+    "code": {
+      "id": "RU58D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.814",
+      "lon": "37.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Caricyno",
+      "en": "Caricyno",
+      "slug": "caricyno-ru58d027"
+    },
+    "code": {
+      "id": "RU58D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.626",
+      "lon": "37.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cherjomushki",
+      "en": "Cherjomushki",
+      "slug": "cherjomushki-ru58d028"
+    },
+    "code": {
+      "id": "RU58D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.665",
+      "lon": "37.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chertanovo Central'noe",
+      "en": "Chertanovo Central'noe",
+      "slug": "chertanovo-central-noe-ru58d029"
+    },
+    "code": {
+      "id": "RU58D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.614",
+      "lon": "37.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chertanovo JUzhnoe",
+      "en": "Chertanovo JUzhnoe",
+      "slug": "chertanovo-juzhnoe-ru58d030"
+    },
+    "code": {
+      "id": "RU58D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.59",
+      "lon": "37.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chertanovo Severnoe",
+      "en": "Chertanovo Severnoe",
+      "slug": "chertanovo-severnoe-ru58d031"
+    },
+    "code": {
+      "id": "RU58D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.633",
+      "lon": "37.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Donskoj",
+      "en": "Donskoj",
+      "slug": "donskoj-ru58d006"
+    },
+    "code": {
+      "id": "RU58D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.705",
+      "lon": "37.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dorogomilovo",
+      "en": "Dorogomilovo",
+      "slug": "dorogomilovo-ru58d032"
+    },
+    "code": {
+      "id": "RU58D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.738",
+      "lon": "37.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Fili-Davydkovo",
+      "en": "Fili-Davydkovo",
+      "slug": "fili-davydkovo-ru58d033"
+    },
+    "code": {
+      "id": "RU58D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.729",
+      "lon": "37.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Filjovskiy Park",
+      "en": "Filjovskiy Park",
+      "slug": "filjovskiy-park-ru58d034"
+    },
+    "code": {
+      "id": "RU58D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.751",
+      "lon": "37.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gol'janovo",
+      "en": "Gol'janovo",
+      "slug": "gol-janovo-ru58d035"
+    },
+    "code": {
+      "id": "RU58D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.829",
+      "lon": "37.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Golovinskiy",
+      "en": "Golovinskiy",
+      "slug": "golovinskiy-ru58d007"
+    },
+    "code": {
+      "id": "RU58D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.853",
+      "lon": "37.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ivanovskoe",
+      "en": "Ivanovskoe",
+      "slug": "ivanovskoe-ru58d036"
+    },
+    "code": {
+      "id": "RU58D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.773",
+      "lon": "37.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Izmajlovo",
+      "en": "Izmajlovo",
+      "slug": "izmajlovo-ru58d037"
+    },
+    "code": {
+      "id": "RU58D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.785",
+      "lon": "37.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jakimanka",
+      "en": "Jakimanka",
+      "slug": "jakimanka-ru58d038"
+    },
+    "code": {
+      "id": "RU58D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.733",
+      "lon": "37.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jasenevo",
+      "en": "Jasenevo",
+      "slug": "jasenevo-ru58d039"
+    },
+    "code": {
+      "id": "RU58D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.609",
+      "lon": "37.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Juzhnoe Butovo",
+      "en": "Juzhnoe Butovo",
+      "slug": "juzhnoe-butovo-ru58d040"
+    },
+    "code": {
+      "id": "RU58D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.531",
+      "lon": "37.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Juzhnoe Medvedkovo",
+      "en": "Juzhnoe Medvedkovo",
+      "slug": "juzhnoe-medvedkovo-ru58d041"
+    },
+    "code": {
+      "id": "RU58D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.877",
+      "lon": "37.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D042",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Juzhnoe Tushino",
+      "en": "Juzhnoe Tushino",
+      "slug": "juzhnoe-tushino-ru58d042"
+    },
+    "code": {
+      "id": "RU58D042",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.845",
+      "lon": "37.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Juzhnoportovyj",
+      "en": "Juzhnoportovyj",
+      "slug": "juzhnoportovyj-ru58d008"
+    },
+    "code": {
+      "id": "RU58D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.717",
+      "lon": "37.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D043",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kapotnja",
+      "en": "Kapotnja",
+      "slug": "kapotnja-ru58d043"
+    },
+    "code": {
+      "id": "RU58D043",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.645",
+      "lon": "37.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D044",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khamovniki",
+      "en": "Khamovniki",
+      "slug": "khamovniki-ru58d044"
+    },
+    "code": {
+      "id": "RU58D044",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.728",
+      "lon": "37.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D045",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khoroshjovo-Mnjovniki",
+      "en": "Khoroshjovo-Mnjovniki",
+      "slug": "khoroshjovo-mnjovniki-ru58d045"
+    },
+    "code": {
+      "id": "RU58D045",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.775",
+      "lon": "37.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khoroshjovskiy",
+      "en": "Khoroshjovskiy",
+      "slug": "khoroshjovskiy-ru58d009"
+    },
+    "code": {
+      "id": "RU58D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.781",
+      "lon": "37.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D046",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Khovrino",
+      "en": "Khovrino",
+      "slug": "khovrino-ru58d046"
+    },
+    "code": {
+      "id": "RU58D046",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.867",
+      "lon": "37.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D047",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kon'kovo",
+      "en": "Kon'kovo",
+      "slug": "kon-kovo-ru58d047"
+    },
+    "code": {
+      "id": "RU58D047",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.642",
+      "lon": "37.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D048",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Koptevo",
+      "en": "Koptevo",
+      "slug": "koptevo-ru58d048"
+    },
+    "code": {
+      "id": "RU58D048",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.831",
+      "lon": "37.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D049",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kosino-Ukhtomskiy",
+      "en": "Kosino-Ukhtomskiy",
+      "slug": "kosino-ukhtomskiy-ru58d049"
+    },
+    "code": {
+      "id": "RU58D049",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.712",
+      "lon": "37.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D050",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kotlovka",
+      "en": "Kotlovka",
+      "slug": "kotlovka-ru58d050"
+    },
+    "code": {
+      "id": "RU58D050",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.677",
+      "lon": "37.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D051",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krjukovo",
+      "en": "Krjukovo",
+      "slug": "krjukovo-ru58d051"
+    },
+    "code": {
+      "id": "RU58D051",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.968",
+      "lon": "37.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D052",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Krylatskoe",
+      "en": "Krylatskoe",
+      "slug": "krylatskoe-ru58d052"
+    },
+    "code": {
+      "id": "RU58D052",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.761",
+      "lon": "37.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D053",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kuncevo",
+      "en": "Kuncevo",
+      "slug": "kuncevo-ru58d053"
+    },
+    "code": {
+      "id": "RU58D053",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.808",
+      "lon": "37.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D054",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kurkino",
+      "en": "Kurkino",
+      "slug": "kurkino-ru58d054"
+    },
+    "code": {
+      "id": "RU58D054",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.891",
+      "lon": "37.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D055",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kuz'minki",
+      "en": "Kuz'minki",
+      "slug": "kuz-minki-ru58d055"
+    },
+    "code": {
+      "id": "RU58D055",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.701",
+      "lon": "37.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D056",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lefortovo",
+      "en": "Lefortovo",
+      "slug": "lefortovo-ru58d056"
+    },
+    "code": {
+      "id": "RU58D056",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.757",
+      "lon": "37.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D057",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Levoberezhnyj",
+      "en": "Levoberezhnyj",
+      "slug": "levoberezhnyj-ru58d057"
+    },
+    "code": {
+      "id": "RU58D057",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.866",
+      "lon": "37.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D058",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lianozovo",
+      "en": "Lianozovo",
+      "slug": "lianozovo-ru58d058"
+    },
+    "code": {
+      "id": "RU58D058",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.901",
+      "lon": "37.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D059",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ljublino",
+      "en": "Ljublino",
+      "slug": "ljublino-ru58d059"
+    },
+    "code": {
+      "id": "RU58D059",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.672",
+      "lon": "37.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Losinoostrovskiy",
+      "en": "Losinoostrovskiy",
+      "slug": "losinoostrovskiy-ru58d010"
+    },
+    "code": {
+      "id": "RU58D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.884",
+      "lon": "37.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D060",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mar'ina Roshha",
+      "en": "Mar'ina Roshha",
+      "slug": "mar-ina-roshha-ru58d060"
+    },
+    "code": {
+      "id": "RU58D060",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.798",
+      "lon": "37.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D061",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mar'ino",
+      "en": "Mar'ino",
+      "slug": "mar-ino-ru58d061"
+    },
+    "code": {
+      "id": "RU58D061",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.65",
+      "lon": "37.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D062",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marfino",
+      "en": "Marfino",
+      "slug": "marfino-ru58d062"
+    },
+    "code": {
+      "id": "RU58D062",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.832",
+      "lon": "37.587"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D063",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Matushkino",
+      "en": "Matushkino",
+      "slug": "matushkino-ru58d063"
+    },
+    "code": {
+      "id": "RU58D063",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.007",
+      "lon": "37.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Meshhanskiy",
+      "en": "Meshhanskiy",
+      "slug": "meshhanskiy-ru58d011"
+    },
+    "code": {
+      "id": "RU58D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.782",
+      "lon": "37.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D064",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Metrook",
+      "en": "Metrook",
+      "slug": "metrook-ru58d064"
+    },
+    "code": {
+      "id": "RU58D064",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.841",
+      "lon": "37.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D065",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mitino",
+      "en": "Mitino",
+      "slug": "mitino-ru58d065"
+    },
+    "code": {
+      "id": "RU58D065",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.846",
+      "lon": "37.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Molzhaninovskiy",
+      "en": "Molzhaninovskiy",
+      "slug": "molzhaninovskiy-ru58d012"
+    },
+    "code": {
+      "id": "RU58D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.932",
+      "lon": "37.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D066",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Moskvorech'e-Saburovo",
+      "en": "Moskvorech'e-Saburovo",
+      "slug": "moskvorech-e-saburovo-ru58d066"
+    },
+    "code": {
+      "id": "RU58D066",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.644",
+      "lon": "37.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D067",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nagatino-Sadovniki",
+      "en": "Nagatino-Sadovniki",
+      "slug": "nagatino-sadovniki-ru58d067"
+    },
+    "code": {
+      "id": "RU58D067",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.671",
+      "lon": "37.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D068",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nagatinskiy Zaton",
+      "en": "Nagatinskiy Zaton",
+      "slug": "nagatinskiy-zaton-ru58d068"
+    },
+    "code": {
+      "id": "RU58D068",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.683",
+      "lon": "37.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nagornyj",
+      "en": "Nagornyj",
+      "slug": "nagornyj-ru58d013"
+    },
+    "code": {
+      "id": "RU58D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.67",
+      "lon": "37.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D069",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nekrasovka",
+      "en": "Nekrasovka",
+      "slug": "nekrasovka-ru58d069"
+    },
+    "code": {
+      "id": "RU58D069",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.691",
+      "lon": "37.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizheskiy",
+      "en": "Nizheskiy",
+      "slug": "nizheskiy-ru58d014"
+    },
+    "code": {
+      "id": "RU58D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.726",
+      "lon": "37.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D070",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novo-Peredelkino",
+      "en": "Novo-Peredelkino",
+      "slug": "novo-peredelkino-ru58d070"
+    },
+    "code": {
+      "id": "RU58D070",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.65",
+      "lon": "37.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D071",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novogireevo",
+      "en": "Novogireevo",
+      "slug": "novogireevo-ru58d071"
+    },
+    "code": {
+      "id": "RU58D071",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.751",
+      "lon": "37.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D072",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Novokosino",
+      "en": "Novokosino",
+      "slug": "novokosino-ru58d072"
+    },
+    "code": {
+      "id": "RU58D072",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.738",
+      "lon": "37.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Obruchevskiy",
+      "en": "Obruchevskiy",
+      "slug": "obruchevskiy-ru58d016"
+    },
+    "code": {
+      "id": "RU58D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.657",
+      "lon": "37.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D073",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ochakovo-Matveevskoe",
+      "en": "Ochakovo-Matveevskoe",
+      "slug": "ochakovo-matveevskoe-ru58d073"
+    },
+    "code": {
+      "id": "RU58D073",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.69",
+      "lon": "37.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D074",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Orekhovo-Borisovo JUzhnoe",
+      "en": "Orekhovo-Borisovo JUzhnoe",
+      "slug": "orekhovo-borisovo-juzhnoe-ru58d074"
+    },
+    "code": {
+      "id": "RU58D074",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.601",
+      "lon": "37.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D075",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Orekhovo-Borisovo Severnoe",
+      "en": "Orekhovo-Borisovo Severnoe",
+      "slug": "orekhovo-borisovo-severnoe-ru58d075"
+    },
+    "code": {
+      "id": "RU58D075",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.621",
+      "lon": "37.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ostankinskiy",
+      "en": "Ostankinskiy",
+      "slug": "ostankinskiy-ru58d017"
+    },
+    "code": {
+      "id": "RU58D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.829",
+      "lon": "37.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D076",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Otradnoe",
+      "en": "Otradnoe",
+      "slug": "otradnoe-ru58d076"
+    },
+    "code": {
+      "id": "RU58D076",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.864",
+      "lon": "37.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D077",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pechatniki",
+      "en": "Pechatniki",
+      "slug": "pechatniki-ru58d077"
+    },
+    "code": {
+      "id": "RU58D077",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.705",
+      "lon": "37.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D078",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Perovo",
+      "en": "Perovo",
+      "slug": "perovo-ru58d078"
+    },
+    "code": {
+      "id": "RU58D078",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.749",
+      "lon": "37.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Podolsky",
+      "en": "Podolsky",
+      "slug": "podolsky-ru58d015"
+    },
+    "code": {
+      "id": "RU58D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.394",
+      "lon": "37.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D079",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pokrovskoe-Streshnevo",
+      "en": "Pokrovskoe-Streshnevo",
+      "slug": "pokrovskoe-streshnevo-ru58d079"
+    },
+    "code": {
+      "id": "RU58D079",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.823",
+      "lon": "37.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D080",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Preobrazhenskoe",
+      "en": "Preobrazhenskoe",
+      "slug": "preobrazhenskoe-ru58d080"
+    },
+    "code": {
+      "id": "RU58D080",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.797",
+      "lon": "37.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Presnenskiy",
+      "en": "Presnenskiy",
+      "slug": "presnenskiy-ru58d018"
+    },
+    "code": {
+      "id": "RU58D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.761",
+      "lon": "37.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D081",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Prospekt Vernadskogo",
+      "en": "Prospekt Vernadskogo",
+      "slug": "prospekt-vernadskogo-ru58d081"
+    },
+    "code": {
+      "id": "RU58D081",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.677",
+      "lon": "37.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D082",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ramenki",
+      "en": "Ramenki",
+      "slug": "ramenki-ru58d082"
+    },
+    "code": {
+      "id": "RU58D082",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.708",
+      "lon": "37.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D111",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rjazanskiy",
+      "en": "Rjazanskiy",
+      "slug": "rjazanskiy-ru58d111"
+    },
+    "code": {
+      "id": "RU58D111",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.725",
+      "lon": "37.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D083",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rostokino",
+      "en": "Rostokino",
+      "slug": "rostokino-ru58d083"
+    },
+    "code": {
+      "id": "RU58D083",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.837",
+      "lon": "37.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D084",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Savjolki",
+      "en": "Savjolki",
+      "slug": "savjolki-ru58d084"
+    },
+    "code": {
+      "id": "RU58D084",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.991",
+      "lon": "37.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D112",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Savjolovskiy",
+      "en": "Savjolovskiy",
+      "slug": "savjolovskiy-ru58d112"
+    },
+    "code": {
+      "id": "RU58D112",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.799",
+      "lon": "37.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D085",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Severnoe Butovo",
+      "en": "Severnoe Butovo",
+      "slug": "severnoe-butovo-ru58d085"
+    },
+    "code": {
+      "id": "RU58D085",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.567",
+      "lon": "37.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D086",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Severnoe Izmajlovo",
+      "en": "Severnoe Izmajlovo",
+      "slug": "severnoe-izmajlovo-ru58d086"
+    },
+    "code": {
+      "id": "RU58D086",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.806",
+      "lon": "37.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D087",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Severnoe Medvedkovo",
+      "en": "Severnoe Medvedkovo",
+      "slug": "severnoe-medvedkovo-ru58d087"
+    },
+    "code": {
+      "id": "RU58D087",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.886",
+      "lon": "37.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D088",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Severnoe Tushino",
+      "en": "Severnoe Tushino",
+      "slug": "severnoe-tushino-ru58d088"
+    },
+    "code": {
+      "id": "RU58D088",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.866",
+      "lon": "37.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D089",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Severnyj",
+      "en": "Severnyj",
+      "slug": "severnyj-ru58d089"
+    },
+    "code": {
+      "id": "RU58D089",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.932",
+      "lon": "37.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D090",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shhukino",
+      "en": "Shhukino",
+      "slug": "shhukino-ru58d090"
+    },
+    "code": {
+      "id": "RU58D090",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.801",
+      "lon": "37.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D091",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Silino",
+      "en": "Silino",
+      "slug": "silino-ru58d091"
+    },
+    "code": {
+      "id": "RU58D091",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56",
+      "lon": "37.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D094",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sokol",
+      "en": "Sokol",
+      "slug": "sokol-ru58d094"
+    },
+    "code": {
+      "id": "RU58D094",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.804",
+      "lon": "37.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D092",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sokol'niki",
+      "en": "Sokol'niki",
+      "slug": "sokol-niki-ru58d092"
+    },
+    "code": {
+      "id": "RU58D092",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.8",
+      "lon": "37.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D093",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sokolinaja Gora",
+      "en": "Sokolinaja Gora",
+      "slug": "sokolinaja-gora-ru58d093"
+    },
+    "code": {
+      "id": "RU58D093",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.772",
+      "lon": "37.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D095",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Solncevo",
+      "en": "Solncevo",
+      "slug": "solncevo-ru58d095"
+    },
+    "code": {
+      "id": "RU58D095",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.646",
+      "lon": "37.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D096",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Staroe Krjukovo",
+      "en": "Staroe Krjukovo",
+      "slug": "staroe-krjukovo-ru58d096"
+    },
+    "code": {
+      "id": "RU58D096",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.982",
+      "lon": "37.201"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D097",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Strogino",
+      "en": "Strogino",
+      "slug": "strogino-ru58d097"
+    },
+    "code": {
+      "id": "RU58D097",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.803",
+      "lon": "37.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D098",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sviblovo",
+      "en": "Sviblovo",
+      "slug": "sviblovo-ru58d098"
+    },
+    "code": {
+      "id": "RU58D098",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.855",
+      "lon": "37.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D113",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Taganskiy",
+      "en": "Taganskiy",
+      "slug": "taganskiy-ru58d113"
+    },
+    "code": {
+      "id": "RU58D113",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.74",
+      "lon": "37.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D099",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tekstil'shhiki",
+      "en": "Tekstil'shhiki",
+      "slug": "tekstil-shhiki-ru58d099"
+    },
+    "code": {
+      "id": "RU58D099",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.706",
+      "lon": "37.739"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D114",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Timirjazevskiy",
+      "en": "Timirjazevskiy",
+      "slug": "timirjazevskiy-ru58d114"
+    },
+    "code": {
+      "id": "RU58D114",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.827",
+      "lon": "37.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D100",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tjoplyj Stan",
+      "en": "Tjoplyj Stan",
+      "slug": "tjoplyj-stan-ru58d100"
+    },
+    "code": {
+      "id": "RU58D100",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.632",
+      "lon": "37.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D101",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Troparjovo-Nikulino",
+      "en": "Troparjovo-Nikulino",
+      "slug": "troparjovo-nikulino-ru58d101"
+    },
+    "code": {
+      "id": "RU58D101",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.659",
+      "lon": "37.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D115",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tverskoj",
+      "en": "Tverskoj",
+      "slug": "tverskoj-ru58d115"
+    },
+    "code": {
+      "id": "RU58D115",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.771",
+      "lon": "37.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D102",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Veshnjaki",
+      "en": "Veshnjaki",
+      "slug": "veshnjaki-ru58d102"
+    },
+    "code": {
+      "id": "RU58D102",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.729",
+      "lon": "37.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D103",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vnukovo",
+      "en": "Vnukovo",
+      "slug": "vnukovo-ru58d103"
+    },
+    "code": {
+      "id": "RU58D103",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.603",
+      "lon": "37.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D116",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vojkovskiy",
+      "en": "Vojkovskiy",
+      "slug": "vojkovskiy-ru58d116"
+    },
+    "code": {
+      "id": "RU58D116",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.825",
+      "lon": "37.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D104",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vostochnoe Degunino",
+      "en": "Vostochnoe Degunino",
+      "slug": "vostochnoe-degunino-ru58d104"
+    },
+    "code": {
+      "id": "RU58D104",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.885",
+      "lon": "37.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D105",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vostochnoe Izmajlovo",
+      "en": "Vostochnoe Izmajlovo",
+      "slug": "vostochnoe-izmajlovo-ru58d105"
+    },
+    "code": {
+      "id": "RU58D105",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.799",
+      "lon": "37.823"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D117",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vostochnyj",
+      "en": "Vostochnyj",
+      "slug": "vostochnyj-ru58d117"
+    },
+    "code": {
+      "id": "RU58D117",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.814",
+      "lon": "37.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D106",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vykhino-ZHulebino",
+      "en": "Vykhino-ZHulebino",
+      "slug": "vykhino-zhulebino-ru58d106"
+    },
+    "code": {
+      "id": "RU58D106",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.697",
+      "lon": "37.82"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D107",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zamoskvorech'e",
+      "en": "Zamoskvorech'e",
+      "slug": "zamoskvorech-e-ru58d107"
+    },
+    "code": {
+      "id": "RU58D107",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.735",
+      "lon": "37.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D108",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zapadnoe Degunino",
+      "en": "Zapadnoe Degunino",
+      "slug": "zapadnoe-degunino-ru58d108"
+    },
+    "code": {
+      "id": "RU58D108",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.881",
+      "lon": "37.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D109",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zjablikovo",
+      "en": "Zjablikovo",
+      "slug": "zjablikovo-ru58d109"
+    },
+    "code": {
+      "id": "RU58D109",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.621",
+      "lon": "37.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU58D110",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zjuzino",
+      "en": "Zjuzino",
+      "slug": "zjuzino-ru58d110"
+    },
+    "code": {
+      "id": "RU58D110",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU58",
+        "level": 1,
+        "name": {
+          "local": "Moscow",
+          "en": "Moscow",
+          "slug": "moscow-ru58"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.654",
+      "lon": "37.59"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "RU36D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bardymskiy",
+    "en": "Bardymskiy",
+    "slug": "bardymskiy-ru36d006"
+  },
+  "code": {
+    "id": "RU36D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU36",
+    "level": 1,
+    "name": {
+      "local": "Perm",
+      "en": "Perm",
+      "slug": "perm-ru36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU36",
+      "level": 1,
+      "name": {
+        "local": "Perm",
+        "en": "Perm",
+        "slug": "perm-ru36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.842",
+    "lon": "55.7"
+  },
+  "metadata": {},
+  "source": {}
+}

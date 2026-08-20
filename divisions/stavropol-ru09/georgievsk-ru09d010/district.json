@@ -1,0 +1,45 @@
+{
+  "id": "RU09D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Georgievsk",
+    "en": "Georgievsk",
+    "slug": "georgievsk-ru09d010"
+  },
+  "code": {
+    "id": "RU09D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU09",
+    "level": 1,
+    "name": {
+      "local": "Stavropol",
+      "en": "Stavropol",
+      "slug": "stavropol-ru09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU09",
+      "level": 1,
+      "name": {
+        "local": "Stavropol",
+        "en": "Stavropol",
+        "slug": "stavropol-ru09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.156",
+    "lon": "43.469"
+  },
+  "metadata": {},
+  "source": {}
+}

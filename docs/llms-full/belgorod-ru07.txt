@@ -1,0 +1,109 @@
+# Belgorod — Russia Administrative Divisions
+
+> 20 districts
+> Code: RU07
+> Coordinates: 50.682, 38.013
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Alekseevskiy
+
+Code: RU07D004, Coordinates: 50.533, 38.798
+
+
+### Bel
+
+Code: RU07D007, Coordinates: 50.603, 36.573
+
+
+### Belskiy
+
+Code: RU07D005, Coordinates: 50.45, 36.363
+
+
+### Borisovskiy
+
+Code: RU07D001, Coordinates: 50.595, 35.988
+
+
+### Chernjanskiy
+
+Code: RU07D006, Coordinates: 50.963, 37.832
+
+
+### Grajvoronskiy
+
+Code: RU07D008, Coordinates: 50.534, 35.673
+
+
+### Ivnjanskiy
+
+Code: RU07D009, Coordinates: 51.009, 36.231
+
+
+### Jakovlevskiy
+
+Code: RU07D010, Coordinates: 50.76, 36.275
+
+
+### Korochanskiy
+
+Code: RU07D002, Coordinates: 50.812, 37.211
+
+
+### Krasnenskiy
+
+Code: RU07D011, Coordinates: 50.916, 38.566
+
+
+### Krasnojaruzhskiy
+
+Code: RU07D012, Coordinates: 50.788, 35.564
+
+
+### Novooskol&#39;skiy
+
+Code: RU07D013, Coordinates: 50.741, 37.836
+
+
+### Prokhorovskiy
+
+Code: RU07D014, Coordinates: 51.006, 36.82
+
+
+### Rakitjanskiy
+
+Code: RU07D015, Coordinates: 50.831, 35.875
+
+
+### Roven&#39;skoj
+
+Code: RU07D016, Coordinates: 50.018, 39.008
+
+
+### Shebekinskiy
+
+Code: RU07D017, Coordinates: 50.524, 37.097
+
+
+### Starooskol&#39;skiy
+
+Code: RU07D018, Coordinates: 51.24, 37.912
+
+
+### Valujskiy
+
+Code: RU07D019, Coordinates: 50.186, 38.026
+
+
+### Vejdelevskiy
+
+Code: RU07D020, Coordinates: 50.154, 38.584
+
+
+### Volokonovskiy
+
+Code: RU07D003, Coordinates: 50.466, 37.8
+
+

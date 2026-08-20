@@ -1,0 +1,45 @@
+{
+  "id": "RU66D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Aleksandrovsk-Sakhalinskiy",
+    "en": "Aleksandrovsk-Sakhalinskiy",
+    "slug": "aleksandrovsk-sakhalinskiy-ru66d005"
+  },
+  "code": {
+    "id": "RU66D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU66",
+    "level": 1,
+    "name": {
+      "local": "Sakhalin",
+      "en": "Sakhalin",
+      "slug": "sakhalin-ru66"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU66",
+      "level": 1,
+      "name": {
+        "local": "Sakhalin",
+        "en": "Sakhalin",
+        "slug": "sakhalin-ru66"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.698",
+    "lon": "142.17"
+  },
+  "metadata": {},
+  "source": {}
+}

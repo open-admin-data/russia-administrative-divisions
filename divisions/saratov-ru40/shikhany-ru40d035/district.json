@@ -1,0 +1,45 @@
+{
+  "id": "RU40D035",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shikhany",
+    "en": "Shikhany",
+    "slug": "shikhany-ru40d035"
+  },
+  "code": {
+    "id": "RU40D035",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU40",
+    "level": 1,
+    "name": {
+      "local": "Saratov",
+      "en": "Saratov",
+      "slug": "saratov-ru40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU40",
+      "level": 1,
+      "name": {
+        "local": "Saratov",
+        "en": "Saratov",
+        "slug": "saratov-ru40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.12",
+    "lon": "47.19"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RU80",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Buryat",
+    "en": "Buryat",
+    "slug": "buryat-ru80"
+  },
+  "code": {
+    "id": "RU80",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 23
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.468",
+    "lon": "111.655"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/buryat-ru80/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU15D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kichmengsko-eckij",
+    "en": "Kichmengsko-eckij",
+    "slug": "kichmengsko-eckij-ru15d014"
+  },
+  "code": {
+    "id": "RU15D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU15",
+    "level": 1,
+    "name": {
+      "local": "Vologda",
+      "en": "Vologda",
+      "slug": "vologda-ru15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU15",
+      "level": 1,
+      "name": {
+        "local": "Vologda",
+        "en": "Vologda",
+        "slug": "vologda-ru15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.017",
+    "lon": "45.875"
+  },
+  "metadata": {},
+  "source": {}
+}

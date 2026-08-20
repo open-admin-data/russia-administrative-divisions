@@ -1,0 +1,45 @@
+{
+  "id": "RU62D027",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Promyshlennovskiy",
+    "en": "Promyshlennovskiy",
+    "slug": "promyshlennovskiy-ru62d027"
+  },
+  "code": {
+    "id": "RU62D027",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU62",
+    "level": 1,
+    "name": {
+      "local": "Kemerovo",
+      "en": "Kemerovo",
+      "slug": "kemerovo-ru62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU62",
+      "level": 1,
+      "name": {
+        "local": "Kemerovo",
+        "en": "Kemerovo",
+        "slug": "kemerovo-ru62"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.894",
+    "lon": "85.392"
+  },
+  "metadata": {},
+  "source": {}
+}

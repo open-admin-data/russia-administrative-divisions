@@ -1,0 +1,45 @@
+{
+  "id": "RU42D005",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dul'durginskiy",
+    "en": "Dul'durginskiy",
+    "slug": "dul-durginskiy-ru42d005"
+  },
+  "code": {
+    "id": "RU42D005",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU42",
+    "level": 1,
+    "name": {
+      "local": "Zabaykalsky",
+      "en": "Zabaykalsky",
+      "slug": "zabaykalsky-ru42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU42",
+      "level": 1,
+      "name": {
+        "local": "Zabaykalsky",
+        "en": "Zabaykalsky",
+        "slug": "zabaykalsky-ru42"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.815",
+    "lon": "113.475"
+  },
+  "metadata": {},
+  "source": {}
+}

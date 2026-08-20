@@ -1,0 +1,33 @@
+{
+  "id": "RU34",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Ryazan",
+    "en": "Ryazan",
+    "slug": "ryazan-ru34"
+  },
+  "code": {
+    "id": "RU34",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.373",
+    "lon": "40.598"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/ryazan-ru34/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

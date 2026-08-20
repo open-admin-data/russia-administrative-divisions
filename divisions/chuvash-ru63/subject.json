@@ -1,0 +1,33 @@
+{
+  "id": "RU63",
+  "level": 1,
+  "level_name": {
+    "local": "Субъект",
+    "en": "Federal Subject"
+  },
+  "name": {
+    "local": "Chuvash",
+    "en": "Chuvash",
+    "slug": "chuvash-ru63"
+  },
+  "code": {
+    "id": "RU63",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.55",
+    "lon": "47.067"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ru/subjects/chuvash-ru63/",
+    "api": "https://openadmindata.org/api/ru/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RU65D014",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Klincovskiy",
+    "en": "Klincovskiy",
+    "slug": "klincovskiy-ru65d014"
+  },
+  "code": {
+    "id": "RU65D014",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU65",
+    "level": 1,
+    "name": {
+      "local": "Bryansk",
+      "en": "Bryansk",
+      "slug": "bryansk-ru65"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU65",
+      "level": 1,
+      "name": {
+        "local": "Bryansk",
+        "en": "Bryansk",
+        "slug": "bryansk-ru65"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.775",
+    "lon": "32.064"
+  },
+  "metadata": {},
+  "source": {}
+}

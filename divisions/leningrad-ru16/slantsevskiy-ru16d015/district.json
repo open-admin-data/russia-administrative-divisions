@@ -1,0 +1,45 @@
+{
+  "id": "RU16D015",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Slantsevskiy",
+    "en": "Slantsevskiy",
+    "slug": "slantsevskiy-ru16d015"
+  },
+  "code": {
+    "id": "RU16D015",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU16",
+    "level": 1,
+    "name": {
+      "local": "Leningrad",
+      "en": "Leningrad",
+      "slug": "leningrad-ru16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU16",
+      "level": 1,
+      "name": {
+        "local": "Leningrad",
+        "en": "Leningrad",
+        "slug": "leningrad-ru16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "60.278",
+    "lon": "32.4"
+  },
+  "metadata": {},
+  "source": {}
+}

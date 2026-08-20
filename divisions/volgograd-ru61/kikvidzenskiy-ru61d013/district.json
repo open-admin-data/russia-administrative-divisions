@@ -1,0 +1,45 @@
+{
+  "id": "RU61D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kikvidzenskiy",
+    "en": "Kikvidzenskiy",
+    "slug": "kikvidzenskiy-ru61d013"
+  },
+  "code": {
+    "id": "RU61D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU61",
+    "level": 1,
+    "name": {
+      "local": "Volgograd",
+      "en": "Volgograd",
+      "slug": "volgograd-ru61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU61",
+      "level": 1,
+      "name": {
+        "local": "Volgograd",
+        "en": "Volgograd",
+        "slug": "volgograd-ru61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "50.747",
+    "lon": "43.148"
+  },
+  "metadata": {},
+  "source": {}
+}

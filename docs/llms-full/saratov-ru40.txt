@@ -1,0 +1,199 @@
+# Saratov — Russia Administrative Divisions
+
+> 38 districts
+> Code: RU40
+> Coordinates: 51.63, 46.796
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Aleksandrovo-Gajskiy
+
+Code: RU40D006, Coordinates: 50.125, 48.515
+
+
+### Arkadakskiy
+
+Code: RU40D007, Coordinates: 51.945, 43.686
+
+
+### Atkarskiy
+
+Code: RU40D008, Coordinates: 51.853, 45
+
+
+### Balakovskiy
+
+Code: RU40D009, Coordinates: 51.862, 47.881
+
+
+### Balashovskiy
+
+Code: RU40D010, Coordinates: 51.565, 43.227
+
+
+### Baltajskiy
+
+Code: RU40D011, Coordinates: 52.505, 46.653
+
+
+### Bazarno-Karabulakskiy
+
+Code: RU40D012, Coordinates: 52.269, 46.365
+
+
+### Dergachevskiy
+
+Code: RU40D013, Coordinates: 51.083, 48.925
+
+
+### Dukhovnickij
+
+Code: RU40D014, Coordinates: 52.446, 48.39
+
+
+### EHngel&#39;sskiy
+
+Code: RU40D015, Coordinates: 51.358, 46.36
+
+
+### Ekaterinovskiy
+
+Code: RU40D016, Coordinates: 52.069, 44.401
+
+
+### Ershovskiy
+
+Code: RU40D017, Coordinates: 51.316, 48.282
+
+
+### Fjodorovskiy
+
+Code: RU40D018, Coordinates: 51.214, 47.586
+
+
+### Ivanteevskiy
+
+Code: RU40D019, Coordinates: 52.238, 49.317
+
+
+### Khvalynskiy
+
+Code: RU40D020, Coordinates: 52.454, 47.934
+
+
+### Krasnokutskiy
+
+Code: RU40D021, Coordinates: 50.829, 46.973
+
+
+### Krasnopartizanskiy
+
+Code: RU40D022, Coordinates: 51.708, 48.723
+
+
+### Lysogorskiy
+
+Code: RU40D023, Coordinates: 51.385, 44.997
+
+
+### Marksovskiy
+
+Code: RU40D024, Coordinates: 51.699, 47.183
+
+
+### Novoburasskiy
+
+Code: RU40D025, Coordinates: 52.1, 46.026
+
+
+### Novouzenskiy
+
+Code: RU40D026, Coordinates: 50.498, 48.036
+
+
+### Ozinskiy
+
+Code: RU40D027, Coordinates: 51.399, 49.747
+
+
+### Pereljubskiy
+
+Code: RU40D028, Coordinates: 51.818, 50.163
+
+
+### Petrovskiy
+
+Code: RU40D029, Coordinates: 52.195, 45.365
+
+
+### Piterskiy
+
+Code: RU40D030, Coordinates: 50.669, 47.473
+
+
+### Pugachjovskiy
+
+Code: RU40D031, Coordinates: 51.999, 49.047
+
+
+### Rovenskiy
+
+Code: RU40D032, Coordinates: 50.77, 46.255
+
+
+### Rtishhevskiy
+
+Code: RU40D033, Coordinates: 52.275, 43.75
+
+
+### Samojlovskiy
+
+Code: RU40D034, Coordinates: 51.274, 43.571
+
+
+### Saratov
+
+Code: RU40D004, Coordinates: 51.551, 45.937
+
+
+### Saratovskiy
+
+Code: RU40D002, Coordinates: 51.361, 45.676
+
+
+### Shikhany
+
+Code: RU40D035, Coordinates: 52.12, 47.19
+
+
+### Sovetskiy
+
+Code: RU40D003, Coordinates: 51.306, 46.899
+
+
+### Svetlyj
+
+Code: RU40D036, Coordinates: 51.674, 45.623
+
+
+### Tatishhevskiy
+
+Code: RU40D037, Coordinates: 51.855, 45.685
+
+
+### Turkovskiy
+
+Code: RU40D038, Coordinates: 52.12, 43.107
+
+
+### Vol&#39;skiy
+
+Code: RU40D001, Coordinates: 52.301, 47.39
+
+
+### Voskresenskiy
+
+Code: RU40D005, Coordinates: 51.894, 46.695
+
+

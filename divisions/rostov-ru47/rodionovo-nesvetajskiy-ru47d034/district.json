@@ -1,0 +1,45 @@
+{
+  "id": "RU47D034",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rodionovo-Nesvetajskiy",
+    "en": "Rodionovo-Nesvetajskiy",
+    "slug": "rodionovo-nesvetajskiy-ru47d034"
+  },
+  "code": {
+    "id": "RU47D034",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU47",
+    "level": 1,
+    "name": {
+      "local": "Rostov",
+      "en": "Rostov",
+      "slug": "rostov-ru47"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU47",
+      "level": 1,
+      "name": {
+        "local": "Rostov",
+        "en": "Rostov",
+        "slug": "rostov-ru47"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "47.68",
+    "lon": "39.587"
+  },
+  "metadata": {},
+  "source": {}
+}

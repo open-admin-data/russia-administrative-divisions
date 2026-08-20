@@ -1,0 +1,45 @@
+{
+  "id": "RU68D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Majkopskiy",
+    "en": "Majkopskiy",
+    "slug": "majkopskiy-ru68d006"
+  },
+  "code": {
+    "id": "RU68D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU68",
+    "level": 1,
+    "name": {
+      "local": "Adygea",
+      "en": "Adygea",
+      "slug": "adygea-ru68"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU68",
+      "level": 1,
+      "name": {
+        "local": "Adygea",
+        "en": "Adygea",
+        "slug": "adygea-ru68"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "44.375",
+    "lon": "40.223"
+  },
+  "metadata": {},
+  "source": {}
+}

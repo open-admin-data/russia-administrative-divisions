@@ -1,0 +1,45 @@
+{
+  "id": "RU22D022",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Veshkajmskiy",
+    "en": "Veshkajmskiy",
+    "slug": "veshkajmskiy-ru22d022"
+  },
+  "code": {
+    "id": "RU22D022",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU22",
+    "level": 1,
+    "name": {
+      "local": "Ulyanovsk",
+      "en": "Ulyanovsk",
+      "slug": "ulyanovsk-ru22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU22",
+      "level": 1,
+      "name": {
+        "local": "Ulyanovsk",
+        "en": "Ulyanovsk",
+        "slug": "ulyanovsk-ru22"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.028",
+    "lon": "47.175"
+  },
+  "metadata": {},
+  "source": {}
+}

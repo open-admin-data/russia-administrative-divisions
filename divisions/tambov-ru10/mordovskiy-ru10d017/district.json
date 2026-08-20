@@ -1,0 +1,45 @@
+{
+  "id": "RU10D017",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mordovskiy",
+    "en": "Mordovskiy",
+    "slug": "mordovskiy-ru10d017"
+  },
+  "code": {
+    "id": "RU10D017",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU10",
+    "level": 1,
+    "name": {
+      "local": "Tambov",
+      "en": "Tambov",
+      "slug": "tambov-ru10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU10",
+      "level": 1,
+      "name": {
+        "local": "Tambov",
+        "en": "Tambov",
+        "slug": "tambov-ru10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "52.208",
+    "lon": "40.894"
+  },
+  "metadata": {},
+  "source": {}
+}

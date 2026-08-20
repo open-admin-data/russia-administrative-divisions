@@ -1,0 +1,74 @@
+# Kabardino-Balkar — Russia Administrative Divisions
+
+> 13 districts
+> Code: RU59
+> Coordinates: 43.415, 43.324
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Baksan
+
+Code: RU59D002, Coordinates: 43.683, 43.546
+
+
+### Baksanskiy
+
+Code: RU59D003, Coordinates: 43.691, 43.419
+
+
+### Chegemskiy
+
+Code: RU59D004, Coordinates: 43.466, 43.343
+
+
+### Cherekskiy
+
+Code: RU59D005, Coordinates: 43.155, 43.4
+
+
+### Ehl&#39;brusskiy
+
+Code: RU59D006, Coordinates: 43.407, 42.867
+
+
+### Leskenskiy
+
+Code: RU59D007, Coordinates: 43.368, 43.954
+
+
+### Majskiy
+
+Code: RU59D008, Coordinates: 43.537, 44.037
+
+
+### Nal&#39;chik
+
+Code: RU59D001, Coordinates: 43.486, 43.604
+
+
+### Prokhladnenskiy
+
+Code: RU59D009, Coordinates: 43.877, 43.933
+
+
+### Prokhladnyj
+
+Code: RU59D010, Coordinates: 43.76, 44.011
+
+
+### Terskiy
+
+Code: RU59D011, Coordinates: 43.563, 44.247
+
+
+### Urvanskiy
+
+Code: RU59D012, Coordinates: 43.507, 43.84
+
+
+### Zol&#39;skiy
+
+Code: RU59D013, Coordinates: 43.771, 43
+
+

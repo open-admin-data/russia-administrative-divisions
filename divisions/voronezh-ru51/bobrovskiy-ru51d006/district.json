@@ -1,0 +1,45 @@
+{
+  "id": "RU51D006",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bobrovskiy",
+    "en": "Bobrovskiy",
+    "slug": "bobrovskiy-ru51d006"
+  },
+  "code": {
+    "id": "RU51D006",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU51",
+    "level": 1,
+    "name": {
+      "local": "Voronezh",
+      "en": "Voronezh",
+      "slug": "voronezh-ru51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU51",
+      "level": 1,
+      "name": {
+        "local": "Voronezh",
+        "en": "Voronezh",
+        "slug": "voronezh-ru51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "51.101",
+    "lon": "40.083"
+  },
+  "metadata": {},
+  "source": {}
+}

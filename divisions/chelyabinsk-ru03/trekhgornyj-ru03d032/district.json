@@ -1,0 +1,45 @@
+{
+  "id": "RU03D032",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Trekhgornyj",
+    "en": "Trekhgornyj",
+    "slug": "trekhgornyj-ru03d032"
+  },
+  "code": {
+    "id": "RU03D032",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU03",
+    "level": 1,
+    "name": {
+      "local": "Chelyabinsk",
+      "en": "Chelyabinsk",
+      "slug": "chelyabinsk-ru03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU03",
+      "level": 1,
+      "name": {
+        "local": "Chelyabinsk",
+        "en": "Chelyabinsk",
+        "slug": "chelyabinsk-ru03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.793",
+    "lon": "58.48"
+  },
+  "metadata": {},
+  "source": {}
+}

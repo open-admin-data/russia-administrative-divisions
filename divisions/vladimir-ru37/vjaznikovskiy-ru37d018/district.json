@@ -1,0 +1,45 @@
+{
+  "id": "RU37D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vjaznikovskiy",
+    "en": "Vjaznikovskiy",
+    "slug": "vjaznikovskiy-ru37d018"
+  },
+  "code": {
+    "id": "RU37D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU37",
+    "level": 1,
+    "name": {
+      "local": "Vladimir",
+      "en": "Vladimir",
+      "slug": "vladimir-ru37"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU37",
+      "level": 1,
+      "name": {
+        "local": "Vladimir",
+        "en": "Vladimir",
+        "slug": "vladimir-ru37"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.178",
+    "lon": "42.005"
+  },
+  "metadata": {},
+  "source": {}
+}

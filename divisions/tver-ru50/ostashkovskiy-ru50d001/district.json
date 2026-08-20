@@ -1,0 +1,45 @@
+{
+  "id": "RU50D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ostashkovskiy",
+    "en": "Ostashkovskiy",
+    "slug": "ostashkovskiy-ru50d001"
+  },
+  "code": {
+    "id": "RU50D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.209",
+    "lon": "33.322"
+  },
+  "metadata": {},
+  "source": {}
+}

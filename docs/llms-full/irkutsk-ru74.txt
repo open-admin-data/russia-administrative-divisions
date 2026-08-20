@@ -1,0 +1,219 @@
+# Irkutsk — Russia Administrative Divisions
+
+> 42 districts
+> Code: RU74
+> Coordinates: 55.648, 105.566
+> Last updated: 2026-08-20. License: CC-BY-4.0.
+
+## Districts
+
+### Alarskiy
+
+Code: RU74D010, Coordinates: 53.227, 102.661
+
+
+### Angarskiy
+
+Code: RU74D006, Coordinates: 52.361, 103.748
+
+
+### Bajandaevskiy
+
+Code: RU74D011, Coordinates: 53.11, 105.586
+
+
+### Balaganskiy
+
+Code: RU74D012, Coordinates: 54.618, 102.793
+
+
+### Bodajbinskiy
+
+Code: RU74D013, Coordinates: 58.842, 115.647
+
+
+### Bokhanskiy
+
+Code: RU74D014, Coordinates: 53.113, 103.808
+
+
+### Bratsk
+
+Code: RU74D015, Coordinates: 56.161, 101.62
+
+
+### Bratskiy
+
+Code: RU74D005, Coordinates: 55.565, 101.232
+
+
+### Cheremkhovo
+
+Code: RU74D016, Coordinates: 53.141, 103.079
+
+
+### Cheremkhovskiy
+
+Code: RU74D017, Coordinates: 52.718, 102.258
+
+
+### Chunskiy
+
+Code: RU74D018, Coordinates: 56.751, 99.445
+
+
+### Ehkhirit-Bulagatskiy
+
+Code: RU74D019, Coordinates: 52.87, 104.812
+
+
+### Irkutsk
+
+Code: RU74D020, Coordinates: 52.274, 104.309
+
+
+### Irkutskiy
+
+Code: RU74D003, Coordinates: 52.071, 105.13
+
+
+### Kachugskiy
+
+Code: RU74D021, Coordinates: 54.123, 106.659
+
+
+### Katangskiy
+
+Code: RU74D007, Coordinates: 60.637, 107.641
+
+
+### Kazachinsko-Lenskiy
+
+Code: RU74D022, Coordinates: 55.837, 107.874
+
+
+### Kirenskiy
+
+Code: RU74D023, Coordinates: 58.077, 109.649
+
+
+### Kujtunskiy
+
+Code: RU74D024, Coordinates: 54.544, 101.581
+
+
+### Mamsko-Chujskiy
+
+Code: RU74D025, Coordinates: 57.847, 112.256
+
+
+### Nizhneilimskiy
+
+Code: RU74D026, Coordinates: 56.946, 103.774
+
+
+### Nizhneudinskiy
+
+Code: RU74D004, Coordinates: 53.998, 98.498
+
+
+### Nukutskiy
+
+Code: RU74D027, Coordinates: 53.728, 102.867
+
+
+### Ol&#39;khonskiy
+
+Code: RU74D008, Coordinates: 53.042, 106.872
+
+
+### Osinskiy
+
+Code: RU74D028, Coordinates: 53.595, 104.048
+
+
+### Sajansk
+
+Code: RU74D029, Coordinates: 54.113, 102.187
+
+
+### Shelekhovskiy
+
+Code: RU74D030, Coordinates: 52.042, 103.843
+
+
+### Sljudjanskiy
+
+Code: RU74D031, Coordinates: 51.552, 104.08
+
+
+### Svirsk
+
+Code: RU74D032, Coordinates: 53.088, 103.333
+
+
+### Tajshetskiy
+
+Code: RU74D033, Coordinates: 55.465, 97.508
+
+
+### Tulun
+
+Code: RU74D034, Coordinates: 54.542, 100.605
+
+
+### Tulunskiy
+
+Code: RU74D009, Coordinates: 54.088, 100.214
+
+
+### Usol&#39;e Sibirskoe
+
+Code: RU74D035, Coordinates: 52.767, 103.632
+
+
+### Usol&#39;skiy
+
+Code: RU74D036, Coordinates: 52.594, 103.219
+
+
+### Ust&#39;-Ilimsk
+
+Code: RU74D037, Coordinates: 58.006, 102.78
+
+
+### Ust&#39;-Ilimskiy
+
+Code: RU74D002, Coordinates: 57.56, 101.821
+
+
+### Ust&#39;-Kutskiy
+
+Code: RU74D038, Coordinates: 56.817, 105.877
+
+
+### Ust&#39;-Udinskiy
+
+Code: RU74D039, Coordinates: 55.558, 104.043
+
+
+### Zalarinskiy
+
+Code: RU74D001, Coordinates: 53.254, 101.584
+
+
+### Zhigalovskiy
+
+Code: RU74D040, Coordinates: 55.132, 105.576
+
+
+### Zima
+
+Code: RU74D041, Coordinates: 53.913, 102.044
+
+
+### Ziminskiy
+
+Code: RU74D042, Coordinates: 53.756, 101.568
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "RU50D038",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Vyshnevolockij",
+    "en": "Vyshnevolockij",
+    "slug": "vyshnevolockij-ru50d038"
+  },
+  "code": {
+    "id": "RU50D038",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU50",
+    "level": 1,
+    "name": {
+      "local": "Tver",
+      "en": "Tver",
+      "slug": "tver-ru50"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU50",
+      "level": 1,
+      "name": {
+        "local": "Tver",
+        "en": "Tver",
+        "slug": "tver-ru50"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.477",
+    "lon": "34.305"
+  },
+  "metadata": {},
+  "source": {}
+}

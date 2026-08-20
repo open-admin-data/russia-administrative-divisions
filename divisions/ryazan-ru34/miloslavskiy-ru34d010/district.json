@@ -1,0 +1,45 @@
+{
+  "id": "RU34D010",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Miloslavskiy",
+    "en": "Miloslavskiy",
+    "slug": "miloslavskiy-ru34d010"
+  },
+  "code": {
+    "id": "RU34D010",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU34",
+    "level": 1,
+    "name": {
+      "local": "Ryazan",
+      "en": "Ryazan",
+      "slug": "ryazan-ru34"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "53.541",
+    "lon": "39.287"
+  },
+  "metadata": {},
+  "source": {}
+}

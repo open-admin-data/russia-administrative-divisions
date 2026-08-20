@@ -1,0 +1,45 @@
+{
+  "id": "RU08D011",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Glinkovskiy",
+    "en": "Glinkovskiy",
+    "slug": "glinkovskiy-ru08d011"
+  },
+  "code": {
+    "id": "RU08D011",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU08",
+    "level": 1,
+    "name": {
+      "local": "Smolensk",
+      "en": "Smolensk",
+      "slug": "smolensk-ru08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU08",
+      "level": 1,
+      "name": {
+        "local": "Smolensk",
+        "en": "Smolensk",
+        "slug": "smolensk-ru08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.663",
+    "lon": "32.81"
+  },
+  "metadata": {},
+  "source": {}
+}

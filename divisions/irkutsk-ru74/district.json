@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "RU74D010",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alarskiy",
+      "en": "Alarskiy",
+      "slug": "alarskiy-ru74d010"
+    },
+    "code": {
+      "id": "RU74D010",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.227",
+      "lon": "102.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D006",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Angarskiy",
+      "en": "Angarskiy",
+      "slug": "angarskiy-ru74d006"
+    },
+    "code": {
+      "id": "RU74D006",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.361",
+      "lon": "103.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D011",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bajandaevskiy",
+      "en": "Bajandaevskiy",
+      "slug": "bajandaevskiy-ru74d011"
+    },
+    "code": {
+      "id": "RU74D011",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.11",
+      "lon": "105.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D012",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Balaganskiy",
+      "en": "Balaganskiy",
+      "slug": "balaganskiy-ru74d012"
+    },
+    "code": {
+      "id": "RU74D012",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.618",
+      "lon": "102.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D013",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bodajbinskiy",
+      "en": "Bodajbinskiy",
+      "slug": "bodajbinskiy-ru74d013"
+    },
+    "code": {
+      "id": "RU74D013",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.842",
+      "lon": "115.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D014",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bokhanskiy",
+      "en": "Bokhanskiy",
+      "slug": "bokhanskiy-ru74d014"
+    },
+    "code": {
+      "id": "RU74D014",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.113",
+      "lon": "103.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D015",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bratsk",
+      "en": "Bratsk",
+      "slug": "bratsk-ru74d015"
+    },
+    "code": {
+      "id": "RU74D015",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.161",
+      "lon": "101.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D005",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bratskiy",
+      "en": "Bratskiy",
+      "slug": "bratskiy-ru74d005"
+    },
+    "code": {
+      "id": "RU74D005",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.565",
+      "lon": "101.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D016",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cheremkhovo",
+      "en": "Cheremkhovo",
+      "slug": "cheremkhovo-ru74d016"
+    },
+    "code": {
+      "id": "RU74D016",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.141",
+      "lon": "103.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D017",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cheremkhovskiy",
+      "en": "Cheremkhovskiy",
+      "slug": "cheremkhovskiy-ru74d017"
+    },
+    "code": {
+      "id": "RU74D017",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.718",
+      "lon": "102.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D018",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chunskiy",
+      "en": "Chunskiy",
+      "slug": "chunskiy-ru74d018"
+    },
+    "code": {
+      "id": "RU74D018",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.751",
+      "lon": "99.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D019",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ehkhirit-Bulagatskiy",
+      "en": "Ehkhirit-Bulagatskiy",
+      "slug": "ehkhirit-bulagatskiy-ru74d019"
+    },
+    "code": {
+      "id": "RU74D019",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.87",
+      "lon": "104.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D020",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Irkutsk",
+      "en": "Irkutsk",
+      "slug": "irkutsk-ru74d020"
+    },
+    "code": {
+      "id": "RU74D020",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.274",
+      "lon": "104.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D003",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Irkutskiy",
+      "en": "Irkutskiy",
+      "slug": "irkutskiy-ru74d003"
+    },
+    "code": {
+      "id": "RU74D003",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.071",
+      "lon": "105.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D021",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kachugskiy",
+      "en": "Kachugskiy",
+      "slug": "kachugskiy-ru74d021"
+    },
+    "code": {
+      "id": "RU74D021",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.123",
+      "lon": "106.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D007",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Katangskiy",
+      "en": "Katangskiy",
+      "slug": "katangskiy-ru74d007"
+    },
+    "code": {
+      "id": "RU74D007",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "60.637",
+      "lon": "107.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D022",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kazachinsko-Lenskiy",
+      "en": "Kazachinsko-Lenskiy",
+      "slug": "kazachinsko-lenskiy-ru74d022"
+    },
+    "code": {
+      "id": "RU74D022",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.837",
+      "lon": "107.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D023",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kirenskiy",
+      "en": "Kirenskiy",
+      "slug": "kirenskiy-ru74d023"
+    },
+    "code": {
+      "id": "RU74D023",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.077",
+      "lon": "109.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D024",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kujtunskiy",
+      "en": "Kujtunskiy",
+      "slug": "kujtunskiy-ru74d024"
+    },
+    "code": {
+      "id": "RU74D024",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.544",
+      "lon": "101.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D025",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mamsko-Chujskiy",
+      "en": "Mamsko-Chujskiy",
+      "slug": "mamsko-chujskiy-ru74d025"
+    },
+    "code": {
+      "id": "RU74D025",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.847",
+      "lon": "112.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D026",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizhneilimskiy",
+      "en": "Nizhneilimskiy",
+      "slug": "nizhneilimskiy-ru74d026"
+    },
+    "code": {
+      "id": "RU74D026",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.946",
+      "lon": "103.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D004",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nizhneudinskiy",
+      "en": "Nizhneudinskiy",
+      "slug": "nizhneudinskiy-ru74d004"
+    },
+    "code": {
+      "id": "RU74D004",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.998",
+      "lon": "98.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D027",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nukutskiy",
+      "en": "Nukutskiy",
+      "slug": "nukutskiy-ru74d027"
+    },
+    "code": {
+      "id": "RU74D027",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.728",
+      "lon": "102.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D008",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ol'khonskiy",
+      "en": "Ol'khonskiy",
+      "slug": "ol-khonskiy-ru74d008"
+    },
+    "code": {
+      "id": "RU74D008",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.042",
+      "lon": "106.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D028",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Osinskiy",
+      "en": "Osinskiy",
+      "slug": "osinskiy-ru74d028"
+    },
+    "code": {
+      "id": "RU74D028",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.595",
+      "lon": "104.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D029",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sajansk",
+      "en": "Sajansk",
+      "slug": "sajansk-ru74d029"
+    },
+    "code": {
+      "id": "RU74D029",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.113",
+      "lon": "102.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D030",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shelekhovskiy",
+      "en": "Shelekhovskiy",
+      "slug": "shelekhovskiy-ru74d030"
+    },
+    "code": {
+      "id": "RU74D030",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.042",
+      "lon": "103.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D031",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sljudjanskiy",
+      "en": "Sljudjanskiy",
+      "slug": "sljudjanskiy-ru74d031"
+    },
+    "code": {
+      "id": "RU74D031",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "51.552",
+      "lon": "104.08"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D032",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Svirsk",
+      "en": "Svirsk",
+      "slug": "svirsk-ru74d032"
+    },
+    "code": {
+      "id": "RU74D032",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.088",
+      "lon": "103.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D033",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tajshetskiy",
+      "en": "Tajshetskiy",
+      "slug": "tajshetskiy-ru74d033"
+    },
+    "code": {
+      "id": "RU74D033",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.465",
+      "lon": "97.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D034",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tulun",
+      "en": "Tulun",
+      "slug": "tulun-ru74d034"
+    },
+    "code": {
+      "id": "RU74D034",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.542",
+      "lon": "100.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D009",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tulunskiy",
+      "en": "Tulunskiy",
+      "slug": "tulunskiy-ru74d009"
+    },
+    "code": {
+      "id": "RU74D009",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "54.088",
+      "lon": "100.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D035",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Usol'e Sibirskoe",
+      "en": "Usol'e Sibirskoe",
+      "slug": "usol-e-sibirskoe-ru74d035"
+    },
+    "code": {
+      "id": "RU74D035",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.767",
+      "lon": "103.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D036",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Usol'skiy",
+      "en": "Usol'skiy",
+      "slug": "usol-skiy-ru74d036"
+    },
+    "code": {
+      "id": "RU74D036",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "52.594",
+      "lon": "103.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D037",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Ilimsk",
+      "en": "Ust'-Ilimsk",
+      "slug": "ust-ilimsk-ru74d037"
+    },
+    "code": {
+      "id": "RU74D037",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "58.006",
+      "lon": "102.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D002",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Ilimskiy",
+      "en": "Ust'-Ilimskiy",
+      "slug": "ust-ilimskiy-ru74d002"
+    },
+    "code": {
+      "id": "RU74D002",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "57.56",
+      "lon": "101.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D038",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Kutskiy",
+      "en": "Ust'-Kutskiy",
+      "slug": "ust-kutskiy-ru74d038"
+    },
+    "code": {
+      "id": "RU74D038",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "56.817",
+      "lon": "105.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D039",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ust'-Udinskiy",
+      "en": "Ust'-Udinskiy",
+      "slug": "ust-udinskiy-ru74d039"
+    },
+    "code": {
+      "id": "RU74D039",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.558",
+      "lon": "104.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D001",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zalarinskiy",
+      "en": "Zalarinskiy",
+      "slug": "zalarinskiy-ru74d001"
+    },
+    "code": {
+      "id": "RU74D001",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.254",
+      "lon": "101.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D040",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zhigalovskiy",
+      "en": "Zhigalovskiy",
+      "slug": "zhigalovskiy-ru74d040"
+    },
+    "code": {
+      "id": "RU74D040",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "55.132",
+      "lon": "105.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D041",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zima",
+      "en": "Zima",
+      "slug": "zima-ru74d041"
+    },
+    "code": {
+      "id": "RU74D041",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.913",
+      "lon": "102.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RU74D042",
+    "level": 2,
+    "level_name": {
+      "local": "Район",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ziminskiy",
+      "en": "Ziminskiy",
+      "slug": "ziminskiy-ru74d042"
+    },
+    "code": {
+      "id": "RU74D042",
+      "iso": null
+    },
+    "parent": {
+      "id": "RU74",
+      "level": 1,
+      "name": {
+        "local": "Irkutsk",
+        "en": "Irkutsk",
+        "slug": "irkutsk-ru74"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RU74",
+        "level": 1,
+        "name": {
+          "local": "Irkutsk",
+          "en": "Irkutsk",
+          "slug": "irkutsk-ru74"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "53.756",
+      "lon": "101.568"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "RU72D063",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Shaturskiy",
+    "en": "Shaturskiy",
+    "slug": "shaturskiy-ru72d063"
+  },
+  "code": {
+    "id": "RU72D063",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.417",
+    "lon": "39.826"
+  },
+  "metadata": {},
+  "source": {}
+}

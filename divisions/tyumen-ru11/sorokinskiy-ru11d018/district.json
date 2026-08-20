@@ -1,0 +1,45 @@
+{
+  "id": "RU11D018",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Sorokinskiy",
+    "en": "Sorokinskiy",
+    "slug": "sorokinskiy-ru11d018"
+  },
+  "code": {
+    "id": "RU11D018",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU11",
+    "level": 1,
+    "name": {
+      "local": "Tyumen",
+      "en": "Tyumen",
+      "slug": "tyumen-ru11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU11",
+      "level": 1,
+      "name": {
+        "local": "Tyumen",
+        "en": "Tyumen",
+        "slug": "tyumen-ru11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "56.699",
+    "lon": "69.815"
+  },
+  "metadata": {},
+  "source": {}
+}

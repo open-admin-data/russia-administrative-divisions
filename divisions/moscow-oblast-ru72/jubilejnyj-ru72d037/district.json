@@ -1,0 +1,45 @@
+{
+  "id": "RU72D037",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Jubilejnyj",
+    "en": "Jubilejnyj",
+    "slug": "jubilejnyj-ru72d037"
+  },
+  "code": {
+    "id": "RU72D037",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU72",
+    "level": 1,
+    "name": {
+      "local": "Moscow Oblast",
+      "en": "Moscow Oblast",
+      "slug": "moscow-oblast-ru72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU72",
+      "level": 1,
+      "name": {
+        "local": "Moscow Oblast",
+        "en": "Moscow Oblast",
+        "slug": "moscow-oblast-ru72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.939",
+    "lon": "37.845"
+  },
+  "metadata": {},
+  "source": {}
+}

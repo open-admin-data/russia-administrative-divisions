@@ -1,0 +1,45 @@
+{
+  "id": "RU34D001",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rybnovskiy",
+    "en": "Rybnovskiy",
+    "slug": "rybnovskiy-ru34d001"
+  },
+  "code": {
+    "id": "RU34D001",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU34",
+    "level": 1,
+    "name": {
+      "local": "Ryazan",
+      "en": "Ryazan",
+      "slug": "ryazan-ru34"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU34",
+      "level": 1,
+      "name": {
+        "local": "Ryazan",
+        "en": "Ryazan",
+        "slug": "ryazan-ru34"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.842",
+    "lon": "39.574"
+  },
+  "metadata": {},
+  "source": {}
+}

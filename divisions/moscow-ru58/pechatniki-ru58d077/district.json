@@ -1,0 +1,45 @@
+{
+  "id": "RU58D077",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pechatniki",
+    "en": "Pechatniki",
+    "slug": "pechatniki-ru58d077"
+  },
+  "code": {
+    "id": "RU58D077",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU58",
+    "level": 1,
+    "name": {
+      "local": "Moscow",
+      "en": "Moscow",
+      "slug": "moscow-ru58"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU58",
+      "level": 1,
+      "name": {
+        "local": "Moscow",
+        "en": "Moscow",
+        "slug": "moscow-ru58"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "55.705",
+    "lon": "37.714"
+  },
+  "metadata": {},
+  "source": {}
+}

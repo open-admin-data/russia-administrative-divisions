@@ -1,0 +1,45 @@
+{
+  "id": "RU82D013",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ladushkinskiy",
+    "en": "Ladushkinskiy",
+    "slug": "ladushkinskiy-ru82d013"
+  },
+  "code": {
+    "id": "RU82D013",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU82",
+    "level": 1,
+    "name": {
+      "local": "Kaliningrad",
+      "en": "Kaliningrad",
+      "slug": "kaliningrad-ru82"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU82",
+      "level": 1,
+      "name": {
+        "local": "Kaliningrad",
+        "en": "Kaliningrad",
+        "slug": "kaliningrad-ru82"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "54.584",
+    "lon": "20.186"
+  },
+  "metadata": {},
+  "source": {}
+}

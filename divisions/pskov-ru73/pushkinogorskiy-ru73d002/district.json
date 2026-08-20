@@ -1,0 +1,45 @@
+{
+  "id": "RU73D002",
+  "level": 2,
+  "level_name": {
+    "local": "Район",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pushkinogorskiy",
+    "en": "Pushkinogorskiy",
+    "slug": "pushkinogorskiy-ru73d002"
+  },
+  "code": {
+    "id": "RU73D002",
+    "iso": null
+  },
+  "parent": {
+    "id": "RU73",
+    "level": 1,
+    "name": {
+      "local": "Pskov",
+      "en": "Pskov",
+      "slug": "pskov-ru73"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RU73",
+      "level": 1,
+      "name": {
+        "local": "Pskov",
+        "en": "Pskov",
+        "slug": "pskov-ru73"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "57.013",
+    "lon": "28.821"
+  },
+  "metadata": {},
+  "source": {}
+}
