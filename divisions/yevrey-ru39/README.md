@@ -1,8 +1,8 @@
-# Yevrey
+# Еврейская автономная область (Yevrey)
 
 [Home](../../) > **Yevrey**
 
-Yevrey is a federal subject in Russia.
+Еврейская автономная область (Yevrey) is a federal subject in Russia.
 
 ## Overview
 

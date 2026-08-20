@@ -1,8 +1,8 @@
-# Bryansk
+# Брянская область (Bryansk)
 
 [Home](../../) > **Bryansk**
 
-Bryansk is a federal subject in Russia.
+Брянская область (Bryansk) is a federal subject in Russia.
 
 ## Overview
 

@@ -1,8 +1,8 @@
-# Khabarovsk
+# Хабаровский край (Khabarovsk)
 
 [Home](../../) > **Khabarovsk**
 
-Khabarovsk is a federal subject in Russia.
+Хабаровский край (Khabarovsk) is a federal subject in Russia.
 
 ## Overview
 

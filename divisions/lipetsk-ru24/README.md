@@ -1,8 +1,8 @@
-# Lipetsk
+# Липецкая область (Lipetsk)
 
 [Home](../../) > **Lipetsk**
 
-Lipetsk is a federal subject in Russia.
+Липецкая область (Lipetsk) is a federal subject in Russia.
 
 ## Overview
 

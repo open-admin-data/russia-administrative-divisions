@@ -1,8 +1,8 @@
-# Oryol
+# Орловская область (Oryol)
 
 [Home](../../) > **Oryol**
 
-Oryol is a federal subject in Russia.
+Орловская область (Oryol) is a federal subject in Russia.
 
 ## Overview
 

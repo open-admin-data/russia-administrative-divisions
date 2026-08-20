@@ -1,8 +1,8 @@
-# Murmansk
+# Мурманская область (Murmansk)
 
 [Home](../../) > **Murmansk**
 
-Murmansk is a federal subject in Russia.
+Мурманская область (Murmansk) is a federal subject in Russia.
 
 ## Overview
 

@@ -1,8 +1,8 @@
-# Kursk
+# Курская область (Kursk)
 
 [Home](../../) > **Kursk**
 
-Kursk is a federal subject in Russia.
+Курская область (Kursk) is a federal subject in Russia.
 
 ## Overview
 

@@ -1,8 +1,8 @@
-# North Ossetia-Alania
+# Республика Северная Осетия — Алания (North Ossetia-Alania)
 
 [Home](../../) > **North Ossetia-Alania**
 
-North Ossetia-Alania is a federal subject in Russia.
+Республика Северная Осетия — Алания (North Ossetia-Alania) is a federal subject in Russia.
 
 ## Overview
 

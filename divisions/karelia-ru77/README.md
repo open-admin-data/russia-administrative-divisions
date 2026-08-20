@@ -1,8 +1,8 @@
-# Karelia
+# Республика Карелия (Karelia)
 
 [Home](../../) > **Karelia**
 
-Karelia is a federal subject in Russia.
+Республика Карелия (Karelia) is a federal subject in Russia.
 
 ## Overview
 

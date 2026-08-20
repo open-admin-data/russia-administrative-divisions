@@ -1,8 +1,8 @@
-# Samara
+# Самарская область (Samara)
 
 [Home](../../) > **Samara**
 
-Samara is a federal subject in Russia.
+Самарская область (Samara) is a federal subject in Russia.
 
 ## Overview
 

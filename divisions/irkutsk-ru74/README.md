@@ -1,8 +1,8 @@
-# Irkutsk
+# Иркутская область (Irkutsk)
 
 [Home](../../) > **Irkutsk**
 
-Irkutsk is a federal subject in Russia.
+Иркутская область (Irkutsk) is a federal subject in Russia.
 
 ## Overview
 

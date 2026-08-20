@@ -1,8 +1,8 @@
-# Ryazan
+# Рязанская область (Ryazan)
 
 [Home](../../) > **Ryazan**
 
-Ryazan is a federal subject in Russia.
+Рязанская область (Ryazan) is a federal subject in Russia.
 
 ## Overview
 

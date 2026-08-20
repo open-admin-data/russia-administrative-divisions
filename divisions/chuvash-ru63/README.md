@@ -1,8 +1,8 @@
-# Chuvash
+# Чувашская Республика (Chuvash)
 
 [Home](../../) > **Chuvash**
 
-Chuvash is a federal subject in Russia.
+Чувашская Республика (Chuvash) is a federal subject in Russia.
 
 ## Overview
 

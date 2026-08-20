@@ -1,8 +1,8 @@
-# Kostroma
+# Костромская область (Kostroma)
 
 [Home](../../) > **Kostroma**
 
-Kostroma is a federal subject in Russia.
+Костромская область (Kostroma) is a federal subject in Russia.
 
 ## Overview
 

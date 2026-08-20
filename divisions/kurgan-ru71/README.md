@@ -1,8 +1,8 @@
-# Kurgan
+# Курганская область (Kurgan)
 
 [Home](../../) > **Kurgan**
 
-Kurgan is a federal subject in Russia.
+Курганская область (Kurgan) is a federal subject in Russia.
 
 ## Overview
 

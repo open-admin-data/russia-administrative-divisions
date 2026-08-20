@@ -1,8 +1,8 @@
-# Buryat
+# Республика Бурятия (Buryat)
 
 [Home](../../) > **Buryat**
 
-Buryat is a federal subject in Russia.
+Республика Бурятия (Buryat) is a federal subject in Russia.
 
 ## Overview
 

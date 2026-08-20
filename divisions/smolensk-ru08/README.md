@@ -1,8 +1,8 @@
-# Smolensk
+# Смоленская область (Smolensk)
 
 [Home](../../) > **Smolensk**
 
-Smolensk is a federal subject in Russia.
+Смоленская область (Smolensk) is a federal subject in Russia.
 
 ## Overview
 

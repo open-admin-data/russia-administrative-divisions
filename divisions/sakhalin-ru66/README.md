@@ -1,8 +1,8 @@
-# Sakhalin
+# Сахалинская область (Sakhalin)
 
 [Home](../../) > **Sakhalin**
 
-Sakhalin is a federal subject in Russia.
+Сахалинская область (Sakhalin) is a federal subject in Russia.
 
 ## Overview
 

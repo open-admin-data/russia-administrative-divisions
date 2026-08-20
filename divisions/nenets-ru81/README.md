@@ -1,8 +1,8 @@
-# Nenets
+# Ненецкий АО (Nenets)
 
 [Home](../../) > **Nenets**
 
-Nenets is a federal subject in Russia.
+Ненецкий АО (Nenets) is a federal subject in Russia.
 
 ## Overview
 

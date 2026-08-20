@@ -1,8 +1,8 @@
-# Adygea
+# Республика Адыгея (Adygea)
 
 [Home](../../) > **Adygea**
 
-Adygea is a federal subject in Russia.
+Республика Адыгея (Adygea) is a federal subject in Russia.
 
 ## Overview
 

@@ -1,8 +1,8 @@
-# Novosibirsk
+# Новосибирская область (Novosibirsk)
 
 [Home](../../) > **Novosibirsk**
 
-Novosibirsk is a federal subject in Russia.
+Новосибирская область (Novosibirsk) is a federal subject in Russia.
 
 ## Overview
 

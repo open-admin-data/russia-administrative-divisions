@@ -1,8 +1,8 @@
-# Moscow
+# Москва (Moscow)
 
 [Home](../../) > **Moscow**
 
-Moscow is a federal subject in Russia.
+Москва (Moscow) is a federal subject in Russia.
 
 ## Overview
 

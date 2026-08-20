@@ -21,89 +21,89 @@
 
 | # | Federal Subject | Districts | Link |
 |---|----|----|------|
-| 1 | Samara | 34 | [Browse](divisions/samara-ru01/) |
-| 2 | Udmurt | 28 | [Browse](divisions/udmurt-ru02/) |
-| 3 | Chelyabinsk | 40 | [Browse](divisions/chelyabinsk-ru03/) |
-| 4 | Chukotka | 7 | [Browse](divisions/chukotka-ru04/) |
-| 5 | Bashkortostan | 61 | [Browse](divisions/bashkortostan-ru05/) |
-| 6 | Tomsk | 19 | [Browse](divisions/tomsk-ru06/) |
-| 7 | Belgorod | 20 | [Browse](divisions/belgorod-ru07/) |
-| 8 | Smolensk | 23 | [Browse](divisions/smolensk-ru08/) |
-| 9 | Stavropol | 28 | [Browse](divisions/stavropol-ru09/) |
-| 10 | Tambov | 26 | [Browse](divisions/tambov-ru10/) |
-| 11 | Tyumen | 25 | [Browse](divisions/tyumen-ru11/) |
-| 12 | Altai | 64 | [Browse](divisions/altai-ru12/) |
-| 13 | Sakha | 36 | [Browse](divisions/sakha-ru13/) |
-| 14 | Oryol | 24 | [Browse](divisions/oryol-ru14/) |
-| 15 | Vologda | 26 | [Browse](divisions/vologda-ru15/) |
-| 16 | Leningrad | 17 | [Browse](divisions/leningrad-ru16/) |
-| 17 | North Ossetia-Alania | 8 | [Browse](divisions/north-ossetia-alania-ru17/) |
-| 18 | Murmansk | 15 | [Browse](divisions/murmansk-ru18/) |
-| 19 | Mordovia | 22 | [Browse](divisions/mordovia-ru19/) |
-| 20 | Magadan | 9 | [Browse](divisions/magadan-ru20/) |
-| 21 | Kirov | 42 | [Browse](divisions/kirov-ru21/) |
-| 22 | Ulyanovsk | 22 | [Browse](divisions/ulyanovsk-ru22/) |
-| 23 | Karachay-Cherkess | 11 | [Browse](divisions/karachay-cherkess-ru23/) |
-| 24 | Lipetsk | 19 | [Browse](divisions/lipetsk-ru24/) |
-| 25 | Khanty-Mansi | 18 | [Browse](divisions/khanty-mansi-ru25/) |
-| 26 | Novosibirsk | 34 | [Browse](divisions/novosibirsk-ru26/) |
-| 27 | Yamalo-Nenets | 13 | [Browse](divisions/yamalo-nenets-ru27/) |
-| 28 | Khabarovsk | 19 | [Browse](divisions/khabarovsk-ru28/) |
-| 29 | Gorno-Altay | 11 | [Browse](divisions/gorno-altay-ru29/) |
-| 30 | Amur | 26 | [Browse](divisions/amur-ru30/) |
-| 31 | Kalmykia | 12 | [Browse](divisions/kalmykia-ru31/) |
-| 32 | Kamchatka | 14 | [Browse](divisions/kamchatka-ru32/) |
-| 33 | Yaroslavl | 17 | [Browse](divisions/yaroslavl-ru33/) |
-| 34 | Ryazan | 26 | [Browse](divisions/ryazan-ru34/) |
-| 35 | Arkhangelsk | 27 | [Browse](divisions/arkhangelsk-ru35/) |
-| 36 | Perm | 41 | [Browse](divisions/perm-ru36/) |
-| 37 | Vladimir | 18 | [Browse](divisions/vladimir-ru37/) |
-| 38 | Astrakhan | 12 | [Browse](divisions/astrakhan-ru38/) |
-| 39 | Yevrey | 4 | [Browse](divisions/yevrey-ru39/) |
-| 40 | Saratov | 38 | [Browse](divisions/saratov-ru40/) |
-| 41 | Penza | 26 | [Browse](divisions/penza-ru41/) |
-| 42 | Zabaykalsky | 32 | [Browse](divisions/zabaykalsky-ru42/) |
-| 43 | Kursk | 28 | [Browse](divisions/kursk-ru43/) |
-| 44 | Chechnya | 12 | [Browse](divisions/chechnya-ru44/) |
-| 45 | Primorsky | 26 | [Browse](divisions/primorsky-ru45/) |
-| 46 | Krasnodar | 68 | [Browse](divisions/krasnodar-ru46/) |
-| 47 | Rostov | 49 | [Browse](divisions/rostov-ru47/) |
-| 48 | Tuva | 19 | [Browse](divisions/tuva-ru48/) |
-| 49 | Mari El | 15 | [Browse](divisions/mari-el-ru49/) |
-| 50 | Tver | 42 | [Browse](divisions/tver-ru50/) |
-| 51 | Voronezh | 29 | [Browse](divisions/voronezh-ru51/) |
-| 52 | Nizhny Novgorod | 44 | [Browse](divisions/nizhny-novgorod-ru52/) |
-| 53 | Khakassia | 12 | [Browse](divisions/khakassia-ru53/) |
-| 54 | Tatarstan | 44 | [Browse](divisions/tatarstan-ru54/) |
-| 55 | Saint Petersburg | 1 | [Browse](divisions/saint-petersburg-ru55/) |
-| 56 | Komi | 20 | [Browse](divisions/komi-ru56/) |
-| 57 | Orenburg | 39 | [Browse](divisions/orenburg-ru57/) |
-| 58 | Moscow | 117 | [Browse](divisions/moscow-ru58/) |
-| 59 | Kabardino-Balkar | 13 | [Browse](divisions/kabardino-balkar-ru59/) |
-| 60 | Novgorod | 22 | [Browse](divisions/novgorod-ru60/) |
-| 61 | Volgograd | 30 | [Browse](divisions/volgograd-ru61/) |
-| 62 | Kemerovo | 30 | [Browse](divisions/kemerovo-ru62/) |
-| 63 | Chuvash | 24 | [Browse](divisions/chuvash-ru63/) |
-| 64 | Kostroma | 29 | [Browse](divisions/kostroma-ru64/) |
-| 65 | Bryansk | 33 | [Browse](divisions/bryansk-ru65/) |
-| 66 | Sakhalin | 16 | [Browse](divisions/sakhalin-ru66/) |
-| 67 | Kaluga | 24 | [Browse](divisions/kaluga-ru67/) |
-| 68 | Adygea | 9 | [Browse](divisions/adygea-ru68/) |
-| 69 | Krasnoyarsk | 57 | [Browse](divisions/krasnoyarsk-ru69/) |
-| 70 | Ivanovo | 25 | [Browse](divisions/ivanovo-ru70/) |
-| 71 | Kurgan | 22 | [Browse](divisions/kurgan-ru71/) |
-| 72 | Moscow Oblast | 69 | [Browse](divisions/moscow-oblast-ru72/) |
-| 73 | Pskov | 24 | [Browse](divisions/pskov-ru73/) |
-| 74 | Irkutsk | 42 | [Browse](divisions/irkutsk-ru74/) |
-| 75 | Sverdlovsk | 71 | [Browse](divisions/sverdlovsk-ru75/) |
-| 76 | Omsk | 32 | [Browse](divisions/omsk-ru76/) |
-| 77 | Karelia | 18 | [Browse](divisions/karelia-ru77/) |
-| 78 | Dagestan | 51 | [Browse](divisions/dagestan-ru78/) |
-| 79 | Tula | 21 | [Browse](divisions/tula-ru79/) |
-| 80 | Buryat | 23 | [Browse](divisions/buryat-ru80/) |
-| 81 | Nenets | 2 | [Browse](divisions/nenets-ru81/) |
-| 82 | Kaliningrad | 20 | [Browse](divisions/kaliningrad-ru82/) |
-| 83 | Ingushetia | 1 | [Browse](divisions/ingushetia-ru83/) |
+| 1 | Самарская область (Samara) | 34 | [Browse](divisions/samara-ru01/) |
+| 2 | Удмуртская Республика (Udmurt) | 28 | [Browse](divisions/udmurt-ru02/) |
+| 3 | Челябинская область (Chelyabinsk) | 40 | [Browse](divisions/chelyabinsk-ru03/) |
+| 4 | Чукотский АО (Chukotka) | 7 | [Browse](divisions/chukotka-ru04/) |
+| 5 | Республика Башкортостан (Bashkortostan) | 61 | [Browse](divisions/bashkortostan-ru05/) |
+| 6 | Томская область (Tomsk) | 19 | [Browse](divisions/tomsk-ru06/) |
+| 7 | Белгородская область (Belgorod) | 20 | [Browse](divisions/belgorod-ru07/) |
+| 8 | Смоленская область (Smolensk) | 23 | [Browse](divisions/smolensk-ru08/) |
+| 9 | Ставропольский край (Stavropol) | 28 | [Browse](divisions/stavropol-ru09/) |
+| 10 | Тамбовская область (Tambov) | 26 | [Browse](divisions/tambov-ru10/) |
+| 11 | Тюменская область (Tyumen) | 25 | [Browse](divisions/tyumen-ru11/) |
+| 12 | Алтайский край (Altai) | 64 | [Browse](divisions/altai-ru12/) |
+| 13 | Республика Саха (Якутия) (Sakha) | 36 | [Browse](divisions/sakha-ru13/) |
+| 14 | Орловская область (Oryol) | 24 | [Browse](divisions/oryol-ru14/) |
+| 15 | Вологодская область (Vologda) | 26 | [Browse](divisions/vologda-ru15/) |
+| 16 | Ленинградская область (Leningrad) | 17 | [Browse](divisions/leningrad-ru16/) |
+| 17 | Республика Северная Осетия — Алания (North Ossetia-Alania) | 8 | [Browse](divisions/north-ossetia-alania-ru17/) |
+| 18 | Мурманская область (Murmansk) | 15 | [Browse](divisions/murmansk-ru18/) |
+| 19 | Республика Мордовия (Mordovia) | 22 | [Browse](divisions/mordovia-ru19/) |
+| 20 | Магаданская область (Magadan) | 9 | [Browse](divisions/magadan-ru20/) |
+| 21 | Кировская область (Kirov) | 42 | [Browse](divisions/kirov-ru21/) |
+| 22 | Ульяновская область (Ulyanovsk) | 22 | [Browse](divisions/ulyanovsk-ru22/) |
+| 23 | Карачаево-Черкесская Республика (Karachay-Cherkess) | 11 | [Browse](divisions/karachay-cherkess-ru23/) |
+| 24 | Липецкая область (Lipetsk) | 19 | [Browse](divisions/lipetsk-ru24/) |
+| 25 | Ханты-Мансийский АО (Khanty-Mansi) | 18 | [Browse](divisions/khanty-mansi-ru25/) |
+| 26 | Новосибирская область (Novosibirsk) | 34 | [Browse](divisions/novosibirsk-ru26/) |
+| 27 | Ямало-Ненецкий АО (Yamalo-Nenets) | 13 | [Browse](divisions/yamalo-nenets-ru27/) |
+| 28 | Хабаровский край (Khabarovsk) | 19 | [Browse](divisions/khabarovsk-ru28/) |
+| 29 | Республика Алтай (Gorno-Altay) | 11 | [Browse](divisions/gorno-altay-ru29/) |
+| 30 | Амурская область (Amur) | 26 | [Browse](divisions/amur-ru30/) |
+| 31 | Республика Калмыкия (Kalmykia) | 12 | [Browse](divisions/kalmykia-ru31/) |
+| 32 | Камчатский край (Kamchatka) | 14 | [Browse](divisions/kamchatka-ru32/) |
+| 33 | Ярославская область (Yaroslavl) | 17 | [Browse](divisions/yaroslavl-ru33/) |
+| 34 | Рязанская область (Ryazan) | 26 | [Browse](divisions/ryazan-ru34/) |
+| 35 | Архангельская область (Arkhangelsk) | 27 | [Browse](divisions/arkhangelsk-ru35/) |
+| 36 | Пермский край (Perm) | 41 | [Browse](divisions/perm-ru36/) |
+| 37 | Владимирская область (Vladimir) | 18 | [Browse](divisions/vladimir-ru37/) |
+| 38 | Астраханская область (Astrakhan) | 12 | [Browse](divisions/astrakhan-ru38/) |
+| 39 | Еврейская автономная область (Yevrey) | 4 | [Browse](divisions/yevrey-ru39/) |
+| 40 | Саратовская область (Saratov) | 38 | [Browse](divisions/saratov-ru40/) |
+| 41 | Пензенская область (Penza) | 26 | [Browse](divisions/penza-ru41/) |
+| 42 | Забайкальский край (Zabaykalsky) | 32 | [Browse](divisions/zabaykalsky-ru42/) |
+| 43 | Курская область (Kursk) | 28 | [Browse](divisions/kursk-ru43/) |
+| 44 | Чеченская Республика (Chechnya) | 12 | [Browse](divisions/chechnya-ru44/) |
+| 45 | Приморский край (Primorsky) | 26 | [Browse](divisions/primorsky-ru45/) |
+| 46 | Краснодарский край (Krasnodar) | 68 | [Browse](divisions/krasnodar-ru46/) |
+| 47 | Ростовская область (Rostov) | 49 | [Browse](divisions/rostov-ru47/) |
+| 48 | Республика Тыва (Tuva) | 19 | [Browse](divisions/tuva-ru48/) |
+| 49 | Республика Марий Эл (Mari El) | 15 | [Browse](divisions/mari-el-ru49/) |
+| 50 | Тверская область (Tver) | 42 | [Browse](divisions/tver-ru50/) |
+| 51 | Воронежская область (Voronezh) | 29 | [Browse](divisions/voronezh-ru51/) |
+| 52 | Нижегородская область (Nizhny Novgorod) | 44 | [Browse](divisions/nizhny-novgorod-ru52/) |
+| 53 | Республика Хакасия (Khakassia) | 12 | [Browse](divisions/khakassia-ru53/) |
+| 54 | Республика Татарстан (Tatarstan) | 44 | [Browse](divisions/tatarstan-ru54/) |
+| 55 | Санкт-Петербург (Saint Petersburg) | 1 | [Browse](divisions/saint-petersburg-ru55/) |
+| 56 | Республика Коми (Komi) | 20 | [Browse](divisions/komi-ru56/) |
+| 57 | Оренбургская область (Orenburg) | 39 | [Browse](divisions/orenburg-ru57/) |
+| 58 | Москва (Moscow) | 117 | [Browse](divisions/moscow-ru58/) |
+| 59 | Кабардино-Балкарская Республика (Kabardino-Balkar) | 13 | [Browse](divisions/kabardino-balkar-ru59/) |
+| 60 | Новгородская область (Novgorod) | 22 | [Browse](divisions/novgorod-ru60/) |
+| 61 | Волгоградская область (Volgograd) | 30 | [Browse](divisions/volgograd-ru61/) |
+| 62 | Кемеровская область (Kemerovo) | 30 | [Browse](divisions/kemerovo-ru62/) |
+| 63 | Чувашская Республика (Chuvash) | 24 | [Browse](divisions/chuvash-ru63/) |
+| 64 | Костромская область (Kostroma) | 29 | [Browse](divisions/kostroma-ru64/) |
+| 65 | Брянская область (Bryansk) | 33 | [Browse](divisions/bryansk-ru65/) |
+| 66 | Сахалинская область (Sakhalin) | 16 | [Browse](divisions/sakhalin-ru66/) |
+| 67 | Калужская область (Kaluga) | 24 | [Browse](divisions/kaluga-ru67/) |
+| 68 | Республика Адыгея (Adygea) | 9 | [Browse](divisions/adygea-ru68/) |
+| 69 | Красноярский край (Krasnoyarsk) | 57 | [Browse](divisions/krasnoyarsk-ru69/) |
+| 70 | Ивановская область (Ivanovo) | 25 | [Browse](divisions/ivanovo-ru70/) |
+| 71 | Курганская область (Kurgan) | 22 | [Browse](divisions/kurgan-ru71/) |
+| 72 | Московская область (Moscow Oblast) | 69 | [Browse](divisions/moscow-oblast-ru72/) |
+| 73 | Псковская область (Pskov) | 24 | [Browse](divisions/pskov-ru73/) |
+| 74 | Иркутская область (Irkutsk) | 42 | [Browse](divisions/irkutsk-ru74/) |
+| 75 | Свердловская область (Sverdlovsk) | 71 | [Browse](divisions/sverdlovsk-ru75/) |
+| 76 | Омская область (Omsk) | 32 | [Browse](divisions/omsk-ru76/) |
+| 77 | Республика Карелия (Karelia) | 18 | [Browse](divisions/karelia-ru77/) |
+| 78 | Республика Дагестан (Dagestan) | 51 | [Browse](divisions/dagestan-ru78/) |
+| 79 | Тульская область (Tula) | 21 | [Browse](divisions/tula-ru79/) |
+| 80 | Республика Бурятия (Buryat) | 23 | [Browse](divisions/buryat-ru80/) |
+| 81 | Ненецкий АО (Nenets) | 2 | [Browse](divisions/nenets-ru81/) |
+| 82 | Калининградская область (Kaliningrad) | 20 | [Browse](divisions/kaliningrad-ru82/) |
+| 83 | Республика Ингушетия (Ingushetia) | 1 | [Browse](divisions/ingushetia-ru83/) |
 
 ## Data Files
 

@@ -1,8 +1,8 @@
-# Yamalo-Nenets
+# Ямало-Ненецкий АО (Yamalo-Nenets)
 
 [Home](../../) > **Yamalo-Nenets**
 
-Yamalo-Nenets is a federal subject in Russia.
+Ямало-Ненецкий АО (Yamalo-Nenets) is a federal subject in Russia.
 
 ## Overview
 

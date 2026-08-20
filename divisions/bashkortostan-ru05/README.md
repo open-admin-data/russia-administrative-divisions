@@ -1,8 +1,8 @@
-# Bashkortostan
+# Республика Башкортостан (Bashkortostan)
 
 [Home](../../) > **Bashkortostan**
 
-Bashkortostan is a federal subject in Russia.
+Республика Башкортостан (Bashkortostan) is a federal subject in Russia.
 
 ## Overview
 

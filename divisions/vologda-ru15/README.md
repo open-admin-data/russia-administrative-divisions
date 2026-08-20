@@ -1,8 +1,8 @@
-# Vologda
+# Вологодская область (Vologda)
 
 [Home](../../) > **Vologda**
 
-Vologda is a federal subject in Russia.
+Вологодская область (Vologda) is a federal subject in Russia.
 
 ## Overview
 

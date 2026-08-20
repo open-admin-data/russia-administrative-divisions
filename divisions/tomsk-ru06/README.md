@@ -1,8 +1,8 @@
-# Tomsk
+# Томская область (Tomsk)
 
 [Home](../../) > **Tomsk**
 
-Tomsk is a federal subject in Russia.
+Томская область (Tomsk) is a federal subject in Russia.
 
 ## Overview
 

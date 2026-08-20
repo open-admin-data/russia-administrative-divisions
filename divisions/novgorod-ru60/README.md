@@ -1,8 +1,8 @@
-# Novgorod
+# Новгородская область (Novgorod)
 
 [Home](../../) > **Novgorod**
 
-Novgorod is a federal subject in Russia.
+Новгородская область (Novgorod) is a federal subject in Russia.
 
 ## Overview
 

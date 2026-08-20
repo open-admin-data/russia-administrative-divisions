@@ -1,8 +1,8 @@
-# Penza
+# Пензенская область (Penza)
 
 [Home](../../) > **Penza**
 
-Penza is a federal subject in Russia.
+Пензенская область (Penza) is a federal subject in Russia.
 
 ## Overview
 

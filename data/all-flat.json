@@ -9,7 +9,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Samara",
+        "local": "Самарская область",
         "en": "Samara",
         "slug": "samara-ru01"
       },
@@ -42,7 +42,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Udmurt",
+        "local": "Удмуртская Республика",
         "en": "Udmurt",
         "slug": "udmurt-ru02"
       },
@@ -75,7 +75,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Chelyabinsk",
+        "local": "Челябинская область",
         "en": "Chelyabinsk",
         "slug": "chelyabinsk-ru03"
       },
@@ -108,7 +108,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Chukotka",
+        "local": "Чукотский АО",
         "en": "Chukotka",
         "slug": "chukotka-ru04"
       },
@@ -141,7 +141,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Bashkortostan",
+        "local": "Республика Башкортостан",
         "en": "Bashkortostan",
         "slug": "bashkortostan-ru05"
       },
@@ -174,7 +174,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Tomsk",
+        "local": "Томская область",
         "en": "Tomsk",
         "slug": "tomsk-ru06"
       },
@@ -207,7 +207,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Belgorod",
+        "local": "Белгородская область",
         "en": "Belgorod",
         "slug": "belgorod-ru07"
       },
@@ -240,7 +240,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Smolensk",
+        "local": "Смоленская область",
         "en": "Smolensk",
         "slug": "smolensk-ru08"
       },
@@ -273,7 +273,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Stavropol",
+        "local": "Ставропольский край",
         "en": "Stavropol",
         "slug": "stavropol-ru09"
       },
@@ -306,7 +306,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Tambov",
+        "local": "Тамбовская область",
         "en": "Tambov",
         "slug": "tambov-ru10"
       },
@@ -339,7 +339,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Tyumen",
+        "local": "Тюменская область",
         "en": "Tyumen",
         "slug": "tyumen-ru11"
       },
@@ -372,7 +372,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Altai",
+        "local": "Алтайский край",
         "en": "Altai",
         "slug": "altai-ru12"
       },
@@ -405,7 +405,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Sakha",
+        "local": "Республика Саха (Якутия)",
         "en": "Sakha",
         "slug": "sakha-ru13"
       },
@@ -438,7 +438,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Oryol",
+        "local": "Орловская область",
         "en": "Oryol",
         "slug": "oryol-ru14"
       },
@@ -471,7 +471,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Vologda",
+        "local": "Вологодская область",
         "en": "Vologda",
         "slug": "vologda-ru15"
       },
@@ -504,7 +504,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Leningrad",
+        "local": "Ленинградская область",
         "en": "Leningrad",
         "slug": "leningrad-ru16"
       },
@@ -537,7 +537,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "North Ossetia-Alania",
+        "local": "Республика Северная Осетия — Алания",
         "en": "North Ossetia-Alania",
         "slug": "north-ossetia-alania-ru17"
       },
@@ -570,7 +570,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Murmansk",
+        "local": "Мурманская область",
         "en": "Murmansk",
         "slug": "murmansk-ru18"
       },
@@ -603,7 +603,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Mordovia",
+        "local": "Республика Мордовия",
         "en": "Mordovia",
         "slug": "mordovia-ru19"
       },
@@ -636,7 +636,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Magadan",
+        "local": "Магаданская область",
         "en": "Magadan",
         "slug": "magadan-ru20"
       },
@@ -669,7 +669,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Kirov",
+        "local": "Кировская область",
         "en": "Kirov",
         "slug": "kirov-ru21"
       },
@@ -702,7 +702,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Ulyanovsk",
+        "local": "Ульяновская область",
         "en": "Ulyanovsk",
         "slug": "ulyanovsk-ru22"
       },
@@ -735,7 +735,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Karachay-Cherkess",
+        "local": "Карачаево-Черкесская Республика",
         "en": "Karachay-Cherkess",
         "slug": "karachay-cherkess-ru23"
       },
@@ -768,7 +768,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Lipetsk",
+        "local": "Липецкая область",
         "en": "Lipetsk",
         "slug": "lipetsk-ru24"
       },
@@ -801,7 +801,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Khanty-Mansi",
+        "local": "Ханты-Мансийский АО",
         "en": "Khanty-Mansi",
         "slug": "khanty-mansi-ru25"
       },
@@ -834,7 +834,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Novosibirsk",
+        "local": "Новосибирская область",
         "en": "Novosibirsk",
         "slug": "novosibirsk-ru26"
       },
@@ -867,7 +867,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Yamalo-Nenets",
+        "local": "Ямало-Ненецкий АО",
         "en": "Yamalo-Nenets",
         "slug": "yamalo-nenets-ru27"
       },
@@ -900,7 +900,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Khabarovsk",
+        "local": "Хабаровский край",
         "en": "Khabarovsk",
         "slug": "khabarovsk-ru28"
       },
@@ -933,7 +933,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Gorno-Altay",
+        "local": "Республика Алтай",
         "en": "Gorno-Altay",
         "slug": "gorno-altay-ru29"
       },
@@ -966,7 +966,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Amur",
+        "local": "Амурская область",
         "en": "Amur",
         "slug": "amur-ru30"
       },
@@ -999,7 +999,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Kalmykia",
+        "local": "Республика Калмыкия",
         "en": "Kalmykia",
         "slug": "kalmykia-ru31"
       },
@@ -1032,7 +1032,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Kamchatka",
+        "local": "Камчатский край",
         "en": "Kamchatka",
         "slug": "kamchatka-ru32"
       },
@@ -1065,7 +1065,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Yaroslavl",
+        "local": "Ярославская область",
         "en": "Yaroslavl",
         "slug": "yaroslavl-ru33"
       },
@@ -1098,7 +1098,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Ryazan",
+        "local": "Рязанская область",
         "en": "Ryazan",
         "slug": "ryazan-ru34"
       },
@@ -1131,7 +1131,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Arkhangelsk",
+        "local": "Архангельская область",
         "en": "Arkhangelsk",
         "slug": "arkhangelsk-ru35"
       },
@@ -1164,7 +1164,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Perm",
+        "local": "Пермский край",
         "en": "Perm",
         "slug": "perm-ru36"
       },
@@ -1197,7 +1197,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Vladimir",
+        "local": "Владимирская область",
         "en": "Vladimir",
         "slug": "vladimir-ru37"
       },
@@ -1230,7 +1230,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Astrakhan",
+        "local": "Астраханская область",
         "en": "Astrakhan",
         "slug": "astrakhan-ru38"
       },
@@ -1263,7 +1263,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Yevrey",
+        "local": "Еврейская автономная область",
         "en": "Yevrey",
         "slug": "yevrey-ru39"
       },
@@ -1296,7 +1296,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Saratov",
+        "local": "Саратовская область",
         "en": "Saratov",
         "slug": "saratov-ru40"
       },
@@ -1329,7 +1329,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Penza",
+        "local": "Пензенская область",
         "en": "Penza",
         "slug": "penza-ru41"
       },
@@ -1362,7 +1362,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Zabaykalsky",
+        "local": "Забайкальский край",
         "en": "Zabaykalsky",
         "slug": "zabaykalsky-ru42"
       },
@@ -1395,7 +1395,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Kursk",
+        "local": "Курская область",
         "en": "Kursk",
         "slug": "kursk-ru43"
       },
@@ -1428,7 +1428,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Chechnya",
+        "local": "Чеченская Республика",
         "en": "Chechnya",
         "slug": "chechnya-ru44"
       },
@@ -1461,7 +1461,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Primorsky",
+        "local": "Приморский край",
         "en": "Primorsky",
         "slug": "primorsky-ru45"
       },
@@ -1494,7 +1494,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Krasnodar",
+        "local": "Краснодарский край",
         "en": "Krasnodar",
         "slug": "krasnodar-ru46"
       },
@@ -1527,7 +1527,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Rostov",
+        "local": "Ростовская область",
         "en": "Rostov",
         "slug": "rostov-ru47"
       },
@@ -1560,7 +1560,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Tuva",
+        "local": "Республика Тыва",
         "en": "Tuva",
         "slug": "tuva-ru48"
       },
@@ -1593,7 +1593,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Mari El",
+        "local": "Республика Марий Эл",
         "en": "Mari El",
         "slug": "mari-el-ru49"
       },
@@ -1626,7 +1626,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Tver",
+        "local": "Тверская область",
         "en": "Tver",
         "slug": "tver-ru50"
       },
@@ -1659,7 +1659,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Voronezh",
+        "local": "Воронежская область",
         "en": "Voronezh",
         "slug": "voronezh-ru51"
       },
@@ -1692,7 +1692,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Nizhny Novgorod",
+        "local": "Нижегородская область",
         "en": "Nizhny Novgorod",
         "slug": "nizhny-novgorod-ru52"
       },
@@ -1725,7 +1725,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Khakassia",
+        "local": "Республика Хакасия",
         "en": "Khakassia",
         "slug": "khakassia-ru53"
       },
@@ -1758,7 +1758,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Tatarstan",
+        "local": "Республика Татарстан",
         "en": "Tatarstan",
         "slug": "tatarstan-ru54"
       },
@@ -1791,7 +1791,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Saint Petersburg",
+        "local": "Санкт-Петербург",
         "en": "Saint Petersburg",
         "slug": "saint-petersburg-ru55"
       },
@@ -1824,7 +1824,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Komi",
+        "local": "Республика Коми",
         "en": "Komi",
         "slug": "komi-ru56"
       },
@@ -1857,7 +1857,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Orenburg",
+        "local": "Оренбургская область",
         "en": "Orenburg",
         "slug": "orenburg-ru57"
       },
@@ -1890,7 +1890,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Moscow",
+        "local": "Москва",
         "en": "Moscow",
         "slug": "moscow-ru58"
       },
@@ -1923,7 +1923,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Kabardino-Balkar",
+        "local": "Кабардино-Балкарская Республика",
         "en": "Kabardino-Balkar",
         "slug": "kabardino-balkar-ru59"
       },
@@ -1956,7 +1956,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Novgorod",
+        "local": "Новгородская область",
         "en": "Novgorod",
         "slug": "novgorod-ru60"
       },
@@ -1989,7 +1989,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Volgograd",
+        "local": "Волгоградская область",
         "en": "Volgograd",
         "slug": "volgograd-ru61"
       },
@@ -2022,7 +2022,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Kemerovo",
+        "local": "Кемеровская область",
         "en": "Kemerovo",
         "slug": "kemerovo-ru62"
       },
@@ -2055,7 +2055,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Chuvash",
+        "local": "Чувашская Республика",
         "en": "Chuvash",
         "slug": "chuvash-ru63"
       },
@@ -2088,7 +2088,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Kostroma",
+        "local": "Костромская область",
         "en": "Kostroma",
         "slug": "kostroma-ru64"
       },
@@ -2121,7 +2121,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Bryansk",
+        "local": "Брянская область",
         "en": "Bryansk",
         "slug": "bryansk-ru65"
       },
@@ -2154,7 +2154,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Sakhalin",
+        "local": "Сахалинская область",
         "en": "Sakhalin",
         "slug": "sakhalin-ru66"
       },
@@ -2187,7 +2187,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Kaluga",
+        "local": "Калужская область",
         "en": "Kaluga",
         "slug": "kaluga-ru67"
       },
@@ -2220,7 +2220,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Adygea",
+        "local": "Республика Адыгея",
         "en": "Adygea",
         "slug": "adygea-ru68"
       },
@@ -2253,7 +2253,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Krasnoyarsk",
+        "local": "Красноярский край",
         "en": "Krasnoyarsk",
         "slug": "krasnoyarsk-ru69"
       },
@@ -2286,7 +2286,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Ivanovo",
+        "local": "Ивановская область",
         "en": "Ivanovo",
         "slug": "ivanovo-ru70"
       },
@@ -2319,7 +2319,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Kurgan",
+        "local": "Курганская область",
         "en": "Kurgan",
         "slug": "kurgan-ru71"
       },
@@ -2352,7 +2352,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Moscow Oblast",
+        "local": "Московская область",
         "en": "Moscow Oblast",
         "slug": "moscow-oblast-ru72"
       },
@@ -2385,7 +2385,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Pskov",
+        "local": "Псковская область",
         "en": "Pskov",
         "slug": "pskov-ru73"
       },
@@ -2418,7 +2418,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Irkutsk",
+        "local": "Иркутская область",
         "en": "Irkutsk",
         "slug": "irkutsk-ru74"
       },
@@ -2451,7 +2451,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Sverdlovsk",
+        "local": "Свердловская область",
         "en": "Sverdlovsk",
         "slug": "sverdlovsk-ru75"
       },
@@ -2484,7 +2484,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Omsk",
+        "local": "Омская область",
         "en": "Omsk",
         "slug": "omsk-ru76"
       },
@@ -2517,7 +2517,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Karelia",
+        "local": "Республика Карелия",
         "en": "Karelia",
         "slug": "karelia-ru77"
       },
@@ -2550,7 +2550,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Dagestan",
+        "local": "Республика Дагестан",
         "en": "Dagestan",
         "slug": "dagestan-ru78"
       },
@@ -2583,7 +2583,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Tula",
+        "local": "Тульская область",
         "en": "Tula",
         "slug": "tula-ru79"
       },
@@ -2616,7 +2616,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Buryat",
+        "local": "Республика Бурятия",
         "en": "Buryat",
         "slug": "buryat-ru80"
       },
@@ -2649,7 +2649,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Nenets",
+        "local": "Ненецкий АО",
         "en": "Nenets",
         "slug": "nenets-ru81"
       },
@@ -2682,7 +2682,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Kaliningrad",
+        "local": "Калининградская область",
         "en": "Kaliningrad",
         "slug": "kaliningrad-ru82"
       },
@@ -2715,7 +2715,7 @@
         "en": "Federal Subject"
       },
       "name": {
-        "local": "Ingushetia",
+        "local": "Республика Ингушетия",
         "en": "Ingushetia",
         "slug": "ingushetia-ru83"
       },

@@ -1,8 +1,8 @@
-# Yaroslavl
+# Ярославская область (Yaroslavl)
 
 [Home](../../) > **Yaroslavl**
 
-Yaroslavl is a federal subject in Russia.
+Ярославская область (Yaroslavl) is a federal subject in Russia.
 
 ## Overview
 

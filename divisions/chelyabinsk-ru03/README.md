@@ -1,8 +1,8 @@
-# Chelyabinsk
+# Челябинская область (Chelyabinsk)
 
 [Home](../../) > **Chelyabinsk**
 
-Chelyabinsk is a federal subject in Russia.
+Челябинская область (Chelyabinsk) is a federal subject in Russia.
 
 ## Overview
 

@@ -1,8 +1,8 @@
-# Kamchatka
+# Камчатский край (Kamchatka)
 
 [Home](../../) > **Kamchatka**
 
-Kamchatka is a federal subject in Russia.
+Камчатский край (Kamchatka) is a federal subject in Russia.
 
 ## Overview
 

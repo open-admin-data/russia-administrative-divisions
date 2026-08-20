@@ -1,8 +1,8 @@
-# Ingushetia
+# Республика Ингушетия (Ingushetia)
 
 [Home](../../) > **Ingushetia**
 
-Ingushetia is a federal subject in Russia.
+Республика Ингушетия (Ingushetia) is a federal subject in Russia.
 
 ## Overview
 

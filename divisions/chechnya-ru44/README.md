@@ -1,8 +1,8 @@
-# Chechnya
+# Чеченская Республика (Chechnya)
 
 [Home](../../) > **Chechnya**
 
-Chechnya is a federal subject in Russia.
+Чеченская Республика (Chechnya) is a federal subject in Russia.
 
 ## Overview
 

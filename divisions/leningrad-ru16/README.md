@@ -1,8 +1,8 @@
-# Leningrad
+# Ленинградская область (Leningrad)
 
 [Home](../../) > **Leningrad**
 
-Leningrad is a federal subject in Russia.
+Ленинградская область (Leningrad) is a federal subject in Russia.
 
 ## Overview
 

@@ -1,8 +1,8 @@
-# Khanty-Mansi
+# Ханты-Мансийский АО (Khanty-Mansi)
 
 [Home](../../) > **Khanty-Mansi**
 
-Khanty-Mansi is a federal subject in Russia.
+Ханты-Мансийский АО (Khanty-Mansi) is a federal subject in Russia.
 
 ## Overview
 

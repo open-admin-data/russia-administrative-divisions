@@ -1,8 +1,8 @@
-# Orenburg
+# Оренбургская область (Orenburg)
 
 [Home](../../) > **Orenburg**
 
-Orenburg is a federal subject in Russia.
+Оренбургская область (Orenburg) is a federal subject in Russia.
 
 ## Overview
 

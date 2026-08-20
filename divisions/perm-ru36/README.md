@@ -1,8 +1,8 @@
-# Perm
+# Пермский край (Perm)
 
 [Home](../../) > **Perm**
 
-Perm is a federal subject in Russia.
+Пермский край (Perm) is a federal subject in Russia.
 
 ## Overview
 

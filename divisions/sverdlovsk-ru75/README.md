@@ -1,8 +1,8 @@
-# Sverdlovsk
+# Свердловская область (Sverdlovsk)
 
 [Home](../../) > **Sverdlovsk**
 
-Sverdlovsk is a federal subject in Russia.
+Свердловская область (Sverdlovsk) is a federal subject in Russia.
 
 ## Overview
 

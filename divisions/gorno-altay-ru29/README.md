@@ -1,8 +1,8 @@
-# Gorno-Altay
+# Республика Алтай (Gorno-Altay)
 
 [Home](../../) > **Gorno-Altay**
 
-Gorno-Altay is a federal subject in Russia.
+Республика Алтай (Gorno-Altay) is a federal subject in Russia.
 
 ## Overview
 

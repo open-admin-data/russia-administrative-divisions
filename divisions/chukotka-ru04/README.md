@@ -1,8 +1,8 @@
-# Chukotka
+# Чукотский АО (Chukotka)
 
 [Home](../../) > **Chukotka**
 
-Chukotka is a federal subject in Russia.
+Чукотский АО (Chukotka) is a federal subject in Russia.
 
 ## Overview
 

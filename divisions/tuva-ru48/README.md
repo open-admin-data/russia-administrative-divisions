@@ -1,8 +1,8 @@
-# Tuva
+# Республика Тыва (Tuva)
 
 [Home](../../) > **Tuva**
 
-Tuva is a federal subject in Russia.
+Республика Тыва (Tuva) is a federal subject in Russia.
 
 ## Overview
 

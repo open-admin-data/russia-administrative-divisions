@@ -1,8 +1,8 @@
-# Altai
+# Алтайский край (Altai)
 
 [Home](../../) > **Altai**
 
-Altai is a federal subject in Russia.
+Алтайский край (Altai) is a federal subject in Russia.
 
 ## Overview
 

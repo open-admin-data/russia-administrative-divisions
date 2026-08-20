@@ -1,8 +1,8 @@
-# Udmurt
+# Удмуртская Республика (Udmurt)
 
 [Home](../../) > **Udmurt**
 
-Udmurt is a federal subject in Russia.
+Удмуртская Республика (Udmurt) is a federal subject in Russia.
 
 ## Overview
 

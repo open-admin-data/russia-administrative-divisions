@@ -1,8 +1,8 @@
-# Magadan
+# Магаданская область (Magadan)
 
 [Home](../../) > **Magadan**
 
-Magadan is a federal subject in Russia.
+Магаданская область (Magadan) is a federal subject in Russia.
 
 ## Overview
 

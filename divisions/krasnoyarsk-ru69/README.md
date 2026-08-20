@@ -1,8 +1,8 @@
-# Krasnoyarsk
+# Красноярский край (Krasnoyarsk)
 
 [Home](../../) > **Krasnoyarsk**
 
-Krasnoyarsk is a federal subject in Russia.
+Красноярский край (Krasnoyarsk) is a federal subject in Russia.
 
 ## Overview
 

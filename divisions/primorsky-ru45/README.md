@@ -1,8 +1,8 @@
-# Primorsky
+# Приморский край (Primorsky)
 
 [Home](../../) > **Primorsky**
 
-Primorsky is a federal subject in Russia.
+Приморский край (Primorsky) is a federal subject in Russia.
 
 ## Overview
 

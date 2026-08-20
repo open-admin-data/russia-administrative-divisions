@@ -1,8 +1,8 @@
-# Nizhny Novgorod
+# Нижегородская область (Nizhny Novgorod)
 
 [Home](../../) > **Nizhny Novgorod**
 
-Nizhny Novgorod is a federal subject in Russia.
+Нижегородская область (Nizhny Novgorod) is a federal subject in Russia.
 
 ## Overview
 

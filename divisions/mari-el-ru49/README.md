@@ -1,8 +1,8 @@
-# Mari El
+# Республика Марий Эл (Mari El)
 
 [Home](../../) > **Mari El**
 
-Mari El is a federal subject in Russia.
+Республика Марий Эл (Mari El) is a federal subject in Russia.
 
 ## Overview
 

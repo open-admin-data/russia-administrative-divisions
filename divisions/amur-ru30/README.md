@@ -1,8 +1,8 @@
-# Amur
+# Амурская область (Amur)
 
 [Home](../../) > **Amur**
 
-Amur is a federal subject in Russia.
+Амурская область (Amur) is a federal subject in Russia.
 
 ## Overview
 

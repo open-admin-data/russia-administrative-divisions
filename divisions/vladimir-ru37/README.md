@@ -1,8 +1,8 @@
-# Vladimir
+# Владимирская область (Vladimir)
 
 [Home](../../) > **Vladimir**
 
-Vladimir is a federal subject in Russia.
+Владимирская область (Vladimir) is a federal subject in Russia.
 
 ## Overview
 

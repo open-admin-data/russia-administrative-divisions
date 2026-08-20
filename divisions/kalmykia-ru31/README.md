@@ -1,8 +1,8 @@
-# Kalmykia
+# Республика Калмыкия (Kalmykia)
 
 [Home](../../) > **Kalmykia**
 
-Kalmykia is a federal subject in Russia.
+Республика Калмыкия (Kalmykia) is a federal subject in Russia.
 
 ## Overview
 

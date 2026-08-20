@@ -1,8 +1,8 @@
-# Arkhangelsk
+# Архангельская область (Arkhangelsk)
 
 [Home](../../) > **Arkhangelsk**
 
-Arkhangelsk is a federal subject in Russia.
+Архангельская область (Arkhangelsk) is a federal subject in Russia.
 
 ## Overview
 

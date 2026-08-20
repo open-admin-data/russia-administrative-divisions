@@ -1,8 +1,8 @@
-# Ulyanovsk
+# Ульяновская область (Ulyanovsk)
 
 [Home](../../) > **Ulyanovsk**
 
-Ulyanovsk is a federal subject in Russia.
+Ульяновская область (Ulyanovsk) is a federal subject in Russia.
 
 ## Overview
 

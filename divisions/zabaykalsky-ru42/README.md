@@ -1,8 +1,8 @@
-# Zabaykalsky
+# Забайкальский край (Zabaykalsky)
 
 [Home](../../) > **Zabaykalsky**
 
-Zabaykalsky is a federal subject in Russia.
+Забайкальский край (Zabaykalsky) is a federal subject in Russia.
 
 ## Overview
 

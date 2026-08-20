@@ -1,8 +1,8 @@
-# Volgograd
+# Волгоградская область (Volgograd)
 
 [Home](../../) > **Volgograd**
 
-Volgograd is a federal subject in Russia.
+Волгоградская область (Volgograd) is a federal subject in Russia.
 
 ## Overview
 

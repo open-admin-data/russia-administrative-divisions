@@ -1,8 +1,8 @@
-# Kaluga
+# Калужская область (Kaluga)
 
 [Home](../../) > **Kaluga**
 
-Kaluga is a federal subject in Russia.
+Калужская область (Kaluga) is a federal subject in Russia.
 
 ## Overview
 

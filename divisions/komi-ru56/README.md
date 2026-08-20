@@ -1,8 +1,8 @@
-# Komi
+# Республика Коми (Komi)
 
 [Home](../../) > **Komi**
 
-Komi is a federal subject in Russia.
+Республика Коми (Komi) is a federal subject in Russia.
 
 ## Overview
 

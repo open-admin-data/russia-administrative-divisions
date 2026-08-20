@@ -1,8 +1,8 @@
-# Tver
+# Тверская область (Tver)
 
 [Home](../../) > **Tver**
 
-Tver is a federal subject in Russia.
+Тверская область (Tver) is a federal subject in Russia.
 
 ## Overview
 

@@ -1,8 +1,8 @@
-# Tula
+# Тульская область (Tula)
 
 [Home](../../) > **Tula**
 
-Tula is a federal subject in Russia.
+Тульская область (Tula) is a federal subject in Russia.
 
 ## Overview
 

@@ -1,8 +1,8 @@
-# Khakassia
+# Республика Хакасия (Khakassia)
 
 [Home](../../) > **Khakassia**
 
-Khakassia is a federal subject in Russia.
+Республика Хакасия (Khakassia) is a federal subject in Russia.
 
 ## Overview
 

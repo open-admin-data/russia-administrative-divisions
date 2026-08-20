@@ -1,8 +1,8 @@
-# Stavropol
+# Ставропольский край (Stavropol)
 
 [Home](../../) > **Stavropol**
 
-Stavropol is a federal subject in Russia.
+Ставропольский край (Stavropol) is a federal subject in Russia.
 
 ## Overview
 

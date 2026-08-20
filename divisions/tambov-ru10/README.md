@@ -1,8 +1,8 @@
-# Tambov
+# Тамбовская область (Tambov)
 
 [Home](../../) > **Tambov**
 
-Tambov is a federal subject in Russia.
+Тамбовская область (Tambov) is a federal subject in Russia.
 
 ## Overview
 

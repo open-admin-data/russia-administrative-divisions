@@ -1,8 +1,8 @@
-# Dagestan
+# Республика Дагестан (Dagestan)
 
 [Home](../../) > **Dagestan**
 
-Dagestan is a federal subject in Russia.
+Республика Дагестан (Dagestan) is a federal subject in Russia.
 
 ## Overview
 

@@ -1,8 +1,8 @@
-# Pskov
+# Псковская область (Pskov)
 
 [Home](../../) > **Pskov**
 
-Pskov is a federal subject in Russia.
+Псковская область (Pskov) is a federal subject in Russia.
 
 ## Overview
 

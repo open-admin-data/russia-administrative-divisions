@@ -1,8 +1,8 @@
-# Karachay-Cherkess
+# Карачаево-Черкесская Республика (Karachay-Cherkess)
 
 [Home](../../) > **Karachay-Cherkess**
 
-Karachay-Cherkess is a federal subject in Russia.
+Карачаево-Черкесская Республика (Karachay-Cherkess) is a federal subject in Russia.
 
 ## Overview
 

@@ -1,8 +1,8 @@
-# Kaliningrad
+# Калининградская область (Kaliningrad)
 
 [Home](../../) > **Kaliningrad**
 
-Kaliningrad is a federal subject in Russia.
+Калининградская область (Kaliningrad) is a federal subject in Russia.
 
 ## Overview
 

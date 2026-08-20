@@ -1,8 +1,8 @@
-# Krasnodar
+# Краснодарский край (Krasnodar)
 
 [Home](../../) > **Krasnodar**
 
-Krasnodar is a federal subject in Russia.
+Краснодарский край (Krasnodar) is a federal subject in Russia.
 
 ## Overview
 

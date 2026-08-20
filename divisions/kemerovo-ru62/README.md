@@ -1,8 +1,8 @@
-# Kemerovo
+# Кемеровская область (Kemerovo)
 
 [Home](../../) > **Kemerovo**
 
-Kemerovo is a federal subject in Russia.
+Кемеровская область (Kemerovo) is a federal subject in Russia.
 
 ## Overview
 

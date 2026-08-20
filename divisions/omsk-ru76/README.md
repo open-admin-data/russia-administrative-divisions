@@ -1,8 +1,8 @@
-# Omsk
+# Омская область (Omsk)
 
 [Home](../../) > **Omsk**
 
-Omsk is a federal subject in Russia.
+Омская область (Omsk) is a federal subject in Russia.
 
 ## Overview
 

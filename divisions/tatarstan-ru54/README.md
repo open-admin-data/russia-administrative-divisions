@@ -1,8 +1,8 @@
-# Tatarstan
+# Республика Татарстан (Tatarstan)
 
 [Home](../../) > **Tatarstan**
 
-Tatarstan is a federal subject in Russia.
+Республика Татарстан (Tatarstan) is a federal subject in Russia.
 
 ## Overview
 

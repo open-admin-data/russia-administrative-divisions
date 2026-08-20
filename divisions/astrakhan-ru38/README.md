@@ -1,8 +1,8 @@
-# Astrakhan
+# Астраханская область (Astrakhan)
 
 [Home](../../) > **Astrakhan**
 
-Astrakhan is a federal subject in Russia.
+Астраханская область (Astrakhan) is a federal subject in Russia.
 
 ## Overview
 

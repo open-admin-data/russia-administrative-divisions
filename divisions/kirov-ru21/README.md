@@ -1,8 +1,8 @@
-# Kirov
+# Кировская область (Kirov)
 
 [Home](../../) > **Kirov**
 
-Kirov is a federal subject in Russia.
+Кировская область (Kirov) is a federal subject in Russia.
 
 ## Overview
 

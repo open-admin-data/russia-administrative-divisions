@@ -1,8 +1,8 @@
-# Belgorod
+# Белгородская область (Belgorod)
 
 [Home](../../) > **Belgorod**
 
-Belgorod is a federal subject in Russia.
+Белгородская область (Belgorod) is a federal subject in Russia.
 
 ## Overview
 

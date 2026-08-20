@@ -1,8 +1,8 @@
-# Kabardino-Balkar
+# Кабардино-Балкарская Республика (Kabardino-Balkar)
 
 [Home](../../) > **Kabardino-Balkar**
 
-Kabardino-Balkar is a federal subject in Russia.
+Кабардино-Балкарская Республика (Kabardino-Balkar) is a federal subject in Russia.
 
 ## Overview
 

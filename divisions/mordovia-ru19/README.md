@@ -1,8 +1,8 @@
-# Mordovia
+# Республика Мордовия (Mordovia)
 
 [Home](../../) > **Mordovia**
 
-Mordovia is a federal subject in Russia.
+Республика Мордовия (Mordovia) is a federal subject in Russia.
 
 ## Overview
 

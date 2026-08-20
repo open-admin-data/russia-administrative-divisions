@@ -1,8 +1,8 @@
-# Moscow Oblast
+# Московская область (Moscow Oblast)
 
 [Home](../../) > **Moscow Oblast**
 
-Moscow Oblast is a federal subject in Russia.
+Московская область (Moscow Oblast) is a federal subject in Russia.
 
 ## Overview
 

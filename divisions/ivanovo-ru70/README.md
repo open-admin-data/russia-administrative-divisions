@@ -1,8 +1,8 @@
-# Ivanovo
+# Ивановская область (Ivanovo)
 
 [Home](../../) > **Ivanovo**
 
-Ivanovo is a federal subject in Russia.
+Ивановская область (Ivanovo) is a federal subject in Russia.
 
 ## Overview
 
